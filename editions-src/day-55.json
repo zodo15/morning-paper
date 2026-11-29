@@ -6,7 +6,7 @@
   "longread": 55
  },
  "edition": {
-  "fact": "Edition 55. Sunday 29 November 2026. This edition runs 3057 words. BPCL's board approved a Rs 1,26,656 crore refinery and petrochemical complex in Andhra Pradesh; the finance ministry's November review warned of inflation risks from El Nino and West Asia; Anthropic denied on record that Claude is trained to sabotage work; and Monday brings the Tata Sons board meeting and the July-September GDP print.",
+  "fact": "Edition 55. Sunday 29 November 2026. This edition runs 3020 words. BPCL's board approved a Rs 1,26,656 crore refinery and petrochemical complex in Andhra Pradesh; the finance ministry's November review warned of inflation risks from El Nino and West Asia; Anthropic denied on record that Claude is trained to sabotage work; and Monday brings the Tata Sons board meeting and the July-September GDP print.",
   "intro": "The 5-minute lead route is first; sections carry the detail. The long read: 937 private mines taken over in four acts of Parliament, a holding company born in a ministry in 1975, the biggest public offer India had ever seen, and a subsidiary that faced the market on its own for the first time on Friday. Coal India, the 937 mines that became one company.",
   "hero": {
    "img": "photos/d55-hero.jpg",
@@ -38,7 +38,7 @@
      },
      {
       "t": "p",
-      "html": "The GDP print lands tomorrow. The statistics ministry releases the July-September growth figure at a 4:30 PM press conference, alongside October industrial output (<a href=\"https://www.pib.gov.in/MediaInvitationShare.aspx?InvitationID=159438&lang=2&reg=48\" target=\"_blank\" rel=\"noopener\">PIB's media invitation</a>). The Reserve Bank's own projection for the quarter is 7.2%, after 7.8% in April-June (<a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742\" target=\"_blank\" rel=\"noopener\">the Reserve Bank's own policy statement</a>)."
+      "html": "The GDP print lands tomorrow. The statistics ministry releases the July-September growth figure at a 4:30 PM press conference, alongside October industrial output (<a href=\"https://www.pib.gov.in/MediaInvitationShare.aspx?InvitationID=159438&lang=2&reg=48\" target=\"_blank\" rel=\"noopener\">PIB's media invitation</a>). April-June growth was 7.8% (<a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742\" target=\"_blank\" rel=\"noopener\">the Reserve Bank's policy statement</a>)."
      },
      {
       "t": "p",
@@ -172,7 +172,7 @@
      },
      {
       "t": "p",
-      "html": "Why an El Nino is in a finance ministry document. El Nino weakens the Indian monsoon; a deficient monsoon raises food prices; food is the heaviest part of the consumer price basket. The November review therefore tracks the weather as an inflation risk, alongside the West Asia conflict's effect on oil and freight, and demand from the festive and wedding seasons (<a href=\"https://indianexpress.com/article/business/ministry-of-finance-monthly-economic-review-november-2026-growth-resilient-inflation-risks-west-asia-el-nino-gdp-10982724/\" target=\"_blank\" rel=\"noopener\">The Indian Express's report on the review</a>). The Reserve Bank's own October statement lists the same supply-side chain and projects consumer inflation averaging almost 5.8% over the next three quarters (<a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742\" target=\"_blank\" rel=\"noopener\">the Reserve Bank's own policy statement</a>)."
+      "html": "Why an El Nino is in a finance ministry document. El Nino weakens the Indian monsoon; a deficient monsoon raises food prices; food is the heaviest part of the consumer price basket. The November review therefore tracks the weather as an inflation risk, alongside the West Asia conflict's effect on oil and freight, and demand from the festive and wedding seasons (<a href=\"https://indianexpress.com/article/business/ministry-of-finance-monthly-economic-review-november-2026-growth-resilient-inflation-risks-west-asia-el-nino-gdp-10982724/\" target=\"_blank\" rel=\"noopener\">The Indian Express's report on the review</a>). The Reserve Bank's own October statement lists the same supply-side chain (<a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742\" target=\"_blank\" rel=\"noopener\">the Reserve Bank's policy statement</a>)."
      },
      {
       "t": "p",
@@ -271,7 +271,7 @@
        {
         "n": "2",
         "title": "Mon 30 Nov",
-        "detail": "Tata Sons board meeting, its decisions subject to the High Court's final orders in January 2027. July-September GDP and October industrial output at the statistics ministry's 4:30 PM press conference; the Reserve Bank's projection is 7.2% after 7.8% in April-June. Tech Mahindra's 1:1 bonus record date."
+        "detail": "Tata Sons board meeting, its decisions subject to the High Court's final orders in January 2027. July-September GDP and October industrial output at the statistics ministry's 4:30 PM press conference. Tech Mahindra's 1:1 bonus record date."
        },
        {
         "n": "3",
@@ -293,7 +293,7 @@
      {
       "t": "bullets",
       "items": [
-       "Sources read for this edition: BPCL's exchange filing as reported by Hindu BusinessLine, The Hindu and CNBC-TV18; the finance ministry's November Monthly Economic Review as reported by the Indian Express and Business Today; the Reserve Bank's own October policy statement for the repo rate, stance and GDP projection; PIB's media invitation for Monday's data; The Hindu's Tata curtain-raiser and Hindustan Times for the board agenda; TechCrunch for the Anthropic exchanges; the Oregon and Virginia attorneys general's own releases for the Grok suits; Reuters for OPEC+ and Spain; Moneycontrol and Upstox for the coming IPOs; BSE's bhavcopy for every Indian price; CNBC-TV18 for the Mahanadi listing and provisional flows; the Los Angeles Times, RTHK, Kabutan, Yonhap and Investing.com for Friday's closes; Stinchcombe's 1965 chapter and the Harvard Business School working paper for imprinting.",
+       "Sources read for this edition: BPCL's exchange filing as reported by Hindu BusinessLine, The Hindu and CNBC-TV18; the finance ministry's November Monthly Economic Review as reported by the Indian Express and Business Today; the Reserve Bank's own October policy statement for the repo rate and stance; PIB's media invitation for Monday's data; The Hindu's Tata curtain-raiser and Hindustan Times for the board agenda; TechCrunch for the Anthropic exchanges; the Oregon and Virginia attorneys general's own releases for the Grok suits; Reuters for OPEC+ and Spain; Moneycontrol and Upstox for the coming IPOs; BSE's bhavcopy for every Indian price; CNBC-TV18 for the Mahanadi listing and provisional flows; the Los Angeles Times, RTHK, Kabutan, Yonhap and Investing.com for Friday's closes; Stinchcombe's 1965 chapter and the Harvard Business School working paper for imprinting.",
        "Prices: every Indian price is a BSE official print and is unchanged from Friday's edition because no session has run since; flows are provisional exchange data as reported by CNBC-TV18. OPEC+'s decision and Spain's result land after this paper's print time and are carried as schedule only.",
        "The Tata case: reports differ on the exact date of the next hearing, so only the month is printed, and they differ on the Reserve Bank's listing deadline, so no date is printed for it."
       ]
