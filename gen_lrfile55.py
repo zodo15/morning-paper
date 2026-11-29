@@ -39,7 +39,7 @@ out.append('export function App() {')
 out.append('    return <FileCard>')
 out.append('        <Header title="%s"' % lr['title'])
 out.append('            fact={`%s`}' % lr['fact'].replace('`', '\\`'))
-out.append('            intro="%s" />' % "Six chapters: the riverbank, four acts of Parliament, the holding company, the biggest offer India had seen, scale and the miss, and selling slices. The record here is the Ministry of Coal's history, Coal India's own archive and site, Gautam Chikermane's chapter for the Observer Research Foundation, VCCircle and the IPO record for the 2010 offer, Hindu BusinessLine for the latest year and the stake sale, CNBC-TV18 for the Mahanadi listing, and BSE's own prints for Friday's close.")
+out.append('            intro="%s" />' % "Six chapters: the riverbank, three acts and an ordinance, the holding company, the biggest offer India had seen, scale and the miss, and selling slices. The record here is the Ministry of Coal's history, Coal India's own archive and site, Gautam Chikermane's chapter for the Observer Research Foundation, VCCircle and the IPO record for the 2010 offer, Hindu BusinessLine for the latest year and the stake sale, CNBC-TV18 for the Mahanadi listing, and BSE's own prints for Friday's close.")
 out.append('        <Figure src={lr55hero} alt="Abstract plate: a pithead frame and winding wheel in soft silhouette against a pale morning sky, a line of coal wagons below, one warm lamp still lit" caption="Abstract plate for the long read - the pithead, and the lamp." fit="cover" />')
 
 figmap = {'lr55-int1': 'lr55int1', 'lr55-int2': 'lr55int2', 'lr55-int3': 'lr55int3'}
