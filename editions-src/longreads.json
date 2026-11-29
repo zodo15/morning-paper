@@ -8322,6 +8322,15 @@
      }
     ]
    }
-  ]
+  ],
+  "audio": {
+   "full": "audio/lr55-full.m4a",
+   "durations": {
+    "full": 758.6
+   },
+   "times": {
+    "full": "audio/lr55-full.times.json"
+   }
+  }
  }
 }

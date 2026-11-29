@@ -173,7 +173,7 @@ def edition_blocks(day_src):
             elif b['t'] == 'rows':
                 blocks.extend(strip_html(r['detail']) for r in b['items'])
             elif b['t'] in ('callout', 'closing'):
-                blocks.append(strip_html(b['html']))
+                blocks.append(strip_html(b.get('html', b.get('text', ''))))
     return blocks
 
 def transcribe_clips(audio, tmpdir):
