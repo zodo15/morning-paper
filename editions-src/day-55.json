@@ -353,7 +353,16 @@
     "key": "segment8",
     "label": "The week ahead and the notes on this edition"
    }
-  ]
+  ],
+  "segment1": "audio/d55-segment1.m4a",
+  "segment2": "audio/d55-segment2.m4a",
+  "segment3": "audio/d55-segment3.m4a",
+  "segment4": "audio/d55-segment4.m4a",
+  "segment5": "audio/d55-segment5.m4a",
+  "segment6": "audio/d55-segment6.m4a",
+  "segment7": "audio/d55-segment7.m4a",
+  "segment8": "audio/d55-segment8.m4a",
+  "full": "audio/d55-full.m4a"
  },
  "times": {
   "full": "audio/d55-full.times.json"
