@@ -348,6 +348,7 @@
     ],
     "times": {
       "full": "audio/d56-full.times.json"
-    }
+    },
+    "full": "audio/d56-full.m4a"
   }
 }
