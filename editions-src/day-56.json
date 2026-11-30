@@ -1,0 +1,305 @@
+{
+ "day": 56,
+ "meta": {
+  "date": "Monday 30 November 2026",
+  "short": "Mon 30 Nov",
+  "longread": "56"
+ },
+ "edition": {
+  "fact": "Edition 56. Monday 30 November 2026. This edition runs 2,787 words. OPEC+ ended Sunday's meeting without 2027 quotas after Iraq held up the capacity review; Spain's Popular Party won and, with Vox, holds an absolute majority as Pedro Sanchez conceded; the Tata Sons board meets today on the proposed listing agenda; the July-September GDP print lands at 4:30 PM; and OpenAI has countersued Apple. The long read: Tata Steel, the company that built a city.",
+  "intro": "The 5-minute lead route is first; sections carry the detail. The long read: a geologist's letter, a fortune raised in three weeks in 1907, a city renamed by a viceroy, an auction won at 608 pence, and the furnace that outgrew it all.",
+  "groups": [
+   {
+    "heading": "The 5-minute lead route",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The cartel that could not decide. OPEC+ ended Sunday's meeting without setting any 2027 production quotas, after Iraq held up the capacity review meant to guide them; current targets stay unchanged for now and the decision moves to June (<a href=\"https://www.opec.org/pr-detail/628-29-november-2026.html\" target=\"_blank\" rel=\"noopener\">OPEC's own statement</a>; <a href=\"https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html\" target=\"_blank\" rel=\"noopener\">CNBC's report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Spain turns right. The conservative Popular Party won Sunday's snap election and, with the far-right Vox, holds an absolute majority; Prime Minister Pedro Sanchez conceded on the night, ending eight years in office (<a href=\"https://efe.com/english/latest-news/2026-11-29/spanish-conservatives-far-right-win-absolute-majority-in-snap-election/\" target=\"_blank\" rel=\"noopener\">EFE's count</a>; <a href=\"https://www.bbc.com/news/live/ck1ew0l2dj6dt\" target=\"_blank\" rel=\"noopener\">the BBC's live coverage</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The Tata board meets today. Listing compliance, an extraordinary general meeting and fund infusions into four group companies are on the proposed agenda, after the Bombay High Court on Friday refused to defer the meeting (<a href=\"https://indianexpress.com/article/business/tata-sons-board-meeting-noel-tata-demands-rbi-listing-egm-n-chandrasekaran-10983397/\" target=\"_blank\" rel=\"noopener\">The Indian Express's agenda report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The GDP print lands today. The statistics ministry releases the July-September growth figure at a 4:30 PM press conference, alongside October industrial output (<a href=\"https://www.pib.gov.in/MediaInvitationShare.aspx?InvitationID=159438&lang=2&reg=48\" target=\"_blank\" rel=\"noopener\">PIB's media invitation</a>). April-June growth was 7.8%."
+     },
+     {
+      "t": "p",
+      "html": "OpenAI hits back at Apple. In a Friday countersuit, OpenAI accuses Apple of obtaining its trade secrets through a former employee and of pressuring shared suppliers; Apple calls the filing a distraction from its own July suit (<a href=\"https://www.bbc.com/news/articles/cm15ekqvlezeo\" target=\"_blank\" rel=\"noopener\">the BBC's report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Knuth's moratorium. Donald Knuth will not read error reports submitted after 25 November until his errata lists are updated: LLM-assisted readers are filing faster than he can read, and most of it is repetition (<a href=\"https://cs.stanford.edu/~knuth/moratorium.html\" target=\"_blank\" rel=\"noopener\">Knuth's own page</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The fines file. Both exchanges fined ONGC for board-composition lapses the company says are the government's to fix; Yes Bank disclosed a new S&P rating that strips out government support; Turtlemint's GST search closed with tax, interest and penalty paid (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachLive/6204189a-5af8-4bca-b583-e9632526710a.pdf\" target=\"_blank\" rel=\"noopener\">ONGC's exchange filing</a>; <a href=\"https://nsearchives.nseindia.com/corporate/YESBANK_28112026204617_SE_Intimation_SPRXG_signed.pdf\" target=\"_blank\" rel=\"noopener\">Yes Bank's exchange filing</a>; <a href=\"https://nsearchives.nseindia.in/corporate/TURTLEMINT_28112026205436_Intimation_for_GST_Search_completion.pdf\" target=\"_blank\" rel=\"noopener\">Turtlemint's exchange filing</a>)."
+     },
+     {
+      "t": "p",
+      "html": "No weekend session. Friday's closes stand as reported in yesterday's edition (<a href=\"https://www.thehindubusinessline.com/markets/sensex-sheds-989-points-as-crude-rupee-end-four-week-nifty-rally/article71750532.ece\" target=\"_blank\" rel=\"noopener\">Hindu BusinessLine's close report</a>). Today brings Mahanadi's second trading day, Tech Mahindra's 1:1 bonus record date, the GDP print and the Tata meeting. The long read is Tata Steel: the company that built a city, and the raise that built it."
+     },
+     {
+      "t": "p",
+      "html": "The 5-minute lead route is first; sections carry the detail. The long read: a geologist's letter, a fortune raised in three weeks in 1907, a city renamed by a viceroy, an auction won at 608 pence, and the furnace that outgrew it all."
+     }
+    ]
+   },
+   {
+    "heading": "Front page",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "No quotas, in the group's own words. Sunday's ministerial meeting endorsed the capacity assessment as the reference for 2027 baselines, but noted that some members asked for more time with the independent consultants, to conclude by the end of March 2027. Production levels for the next period will be decided at the 6 June 2027 meeting, or earlier if market conditions permit; the statement lists no quotas for next year, a departure from the group's practice (<a href=\"https://www.opec.org/pr-detail/628-29-november-2026.html\" target=\"_blank\" rel=\"noopener\">OPEC's own statement</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The hold-up, reported. Iraq challenged its assessed capacity of 4.9 million barrels a day as too low and has warned it may leave the group; Kazakhstan also disputes the findings. Algeria said current targets stay unchanged, with delegates pointing to the first quarter of 2027. Russia's Alexander Novak said about 4 million barrels a day, roughly 4% of world demand, remains off the market through the disrupted Strait of Hormuz (<a href=\"https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html\" target=\"_blank\" rel=\"noopener\">CNBC's report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Spain, the numbers. With 99.5% of votes counted, EFE puts the Popular Party at 132 seats on 32.54% of the vote, plus two for its Navarre ally UPN, and Vox at 52 seats on 16%, up nineteen from 2023: 186 on the right against the 176 needed. The Socialists fall to 116; Podemos loses every seat; turnout was the highest since 1982, Euronews reported (<a href=\"https://efe.com/espana/2026-11-30/pp-gana-elecciones-mayoria-vox/\" target=\"_blank\" rel=\"noopener\">EFE's count</a>; <a href=\"https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox\" target=\"_blank\" rel=\"noopener\">Euronews's report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The concession, and the caretaker. Sanchez called Alberto Nunez Feijoo to congratulate him, then told supporters it was a sad night for the country; his government stays on in a caretaker role until a new prime minister is invested (<a href=\"https://efe.com/english/latest-news/2026-11-29/spanish-conservatives-far-right-win-absolute-majority-in-snap-election/\" target=\"_blank\" rel=\"noopener\">EFE's count</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The Tata agenda, as proposed. Today's board meeting is set to take up confirmation of the 17 September minutes, Noel Tata's letters of 28 September, 26 October, 29 October and 25 November, compliance with RBI letters of 11 September and 16 November on the upper-layer NBFC listing obligation, an EGM for the proposed IPO and the reappointment, the first-half performance review, and equity infusion into Air India, Agratas, Tejas Networks and Tata AIG. The agenda is proposed, not approved; the High Court's Friday order allows the meeting while keeping any decision subject to the proceedings (<a href=\"https://indianexpress.com/article/business/tata-sons-board-meeting-noel-tata-demands-rbi-listing-egm-n-chandrasekaran-10983397/\" target=\"_blank\" rel=\"noopener\">The Indian Express's agenda report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The deadline, as stated in court. Tata Sons told the High Court that deferring the meeting would breach the RBI's 10 December deadline for submitting a listing plan, and that an uninterrupted process could make it a listed company by the autumn of 2027; any listing needs shareholder approval, and the trusts hold 66%. That date is the company's statement in court, not an RBI notice (<a href=\"https://www.ndtvprofit.com/business/tata-trust-vs-tata-trust-tata-sons-says-deferring-nov-30-meet-will-breach-dec-10-rbi-listing-deadline-12385449\" target=\"_blank\" rel=\"noopener\">NDTV Profit's court report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "OpenAI's counterclaim. Filed Friday in federal court in San Jose: Apple rehired a former OpenAI employee who sent dozens of internal documents to personal phone numbers and presented OpenAI's device plans to senior Apple staff at Apple's request, and Apple discouraged hardware suppliers from working on future OpenAI devices. OpenAI's line: it now appears stealing those documents may have been the employee's reason for joining (<a href=\"https://www.bbc.com/news/articles/cm15ekqvlezeo\" target=\"_blank\" rel=\"noopener\">the BBC's report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Apple's original suit. Apple went first in July, suing OpenAI, two former Apple employees and io Products, the Jony Ive design startup OpenAI acquired last year for $6.5 billion, over what it called a pattern of theft of proprietary information. Apple's answer to the countersuit: a transparent attempt to distract from the substance of its case (<a href=\"https://www.bbc.com/news/articles/cm15ekqvlezeo\" target=\"_blank\" rel=\"noopener\">the BBC's report</a>; <a href=\"https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/\" target=\"_blank\" rel=\"noopener\">Reuters' report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The moratorium, in Knuth's words. For more than fifty years he welcomed error reports on his books; now the rise of LLMs has increased the productivity of his readers so greatly that reports arrive faster than he can read them, and random sampling shows the vast majority of recent ones repeat issues already filed. Reports submitted after 25 November wait until updated errata lists are posted (<a href=\"https://cs.stanford.edu/~knuth/moratorium.html\" target=\"_blank\" rel=\"noopener\">Knuth's own page</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Markets",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "US, Friday's half session (the week's last): S&P 500 7,297.49 (+1.6%), Dow 50,774.94 (+1.2%), Nasdaq 24,129.50 (+2.3%). The S&P's 5.6% weekly gain was its best since April 2025 (<a href=\"https://www.latimes.com/business/story/2026-11-27/stocks-jump-to-close-out-erratic-week-that-was-also-wall-streets-best-in-more-than-year\" target=\"_blank\" rel=\"noopener\">the Los Angeles Times' close report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Asia, Friday: Nikkei 58,711.11 (+2.11%) (<a href=\"https://en.kabutan.com/jp/news/n202611270807\" target=\"_blank\" rel=\"noopener\">Kabutan's Tokyo close report</a>); Kospi 4,915.68 (+4.34%) (<a href=\"https://en.yna.co.kr/view/AEN20261127004852320\" target=\"_blank\" rel=\"noopener\">Yonhap's Seoul close report</a>); Hang Seng 22,694 (+2.1%); Shanghai 3,606 (+3.73%); Shenzhen Component 10,814 (+7.24%) (<a href=\"https://news.rthk.hk/rthk/en/component/k2/1879502-20261127.htm\" target=\"_blank\" rel=\"noopener\">RTHK's close report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "India, Friday: Sensex 83,339.26 (-1.17%), Nifty 25,607.20 (-1.07%), Bank Nifty 63,040.90 (-0.78%); the Nifty lost 0.75% on the week, ending a four-week rally (<a href=\"https://www.thehindubusinessline.com/markets/sensex-sheds-989-points-as-crude-rupee-end-four-week-nifty-rally/article71750532.ece\" target=\"_blank\" rel=\"noopener\">Hindu BusinessLine's close report</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261127_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>). Foreign investors made it nineteen straight buying sessions, +Rs 1,634.33 crore on Friday and about +Rs 17,630 crore across the week's four sessions; domestic institutions sold Rs 556.42 crore on Friday but bought Rs 6,332.90 crore on the week (<a href=\"https://www.cnbctv18.com/market/fiis-infuse-nearly-%E2%82%B917630-crore-in-4-days-even-as-nifty-snaps-four-week-rally-20043283.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's provisional tally</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Europe, Friday: STOXX 600 643.85 (+1%), up roughly 3% on the week (<a href=\"https://www.investing.com/news/stock-market-news/european-stocks-extend-recovery-as-tech-miners-advance-5053129\" target=\"_blank\" rel=\"noopener\">Investing.com's European close report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Commodities, Friday: Brent $95.44 (-$1.13, +3% on the week); WTI $83.08 (<a href=\"https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html\" target=\"_blank\" rel=\"noopener\">CNBC's settlement report</a>). Comex gold (December) $3,639.60, +$103.80 on Friday and +3.53% on the week (<a href=\"https://www.morningstar.com/news/dow-jones/202611274508/comex-gold-ends-the-week-353-higher-at-363960-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' Comex settlement report</a>). Sunday's quota-free OPEC+ outcome had no session to trade in before this paper printed."
+     }
+    ]
+   },
+   {
+    "heading": "IPOs",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Mahanadi's second day. Friday's debut closed at Rs 132.60 against the Rs 136 issue price (open 133.15, high 137.85, low 130.70, 8,316,367 shares traded); the band was Rs 129 to 136 (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261127_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>; <a href=\"https://www.cnbctv18.com/market/mahanadi-coalfields-mcl-coal-india-subsidiary-listing-ipo-subscription-financials-production-offtake-dividends-share-price-20042647.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's listing report</a>). Today's session is the first full one since the debut."
+     },
+     {
+      "t": "p",
+      "html": "The week's issues. Matangi Rubber's Rs 125.16 crore issue runs its anchor book today; the public issue opens tomorrow, 1 December, and closes on 3 December, at Rs 163 to 172 a share (the company's price-band advertisement). Swara Baby Products' issue of about Rs 800 crore opens 2 December at Rs 105 to 111; Monomark Engineering opens the same day (Moneycontrol's reports)."
+     }
+    ]
+   },
+   {
+    "heading": "Top movers - Friday's board stands",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Friday's board stands. With no session since, Friday's verdicts remain the latest prints: HCL Technologies -2.81% to 1,423.80, TCS -2.46% to 2,575.00, Bajaj Auto -2.56% to 10,562.00 and Shriram Finance -4.00% to 924.50 led the fall; Bharat Electronics +1.56% to 411.10 and JSW Steel +1.30% to 1,322.00 led what rose (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261127_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>; <a href=\"https://economictimes.indiatimes.com/markets/stocks/news/market-wrap-bel-jsw-steel-shriram-finance-bajaj-auto-top-gainers-and-losers-on-nifty-and-sensex-on-friday/articleshow/136221692.cms\" target=\"_blank\" rel=\"noopener\">the Economic Times market wrap</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "<svg viewBox=\"0 0 760 456\" role=\"img\" aria-label=\"Leaders and laggards among the large names this paper tracks, Friday 27 Nov (% vs Thursday close), BSE official prints\"><text x=\"8\" y=\"47\" font-size=\"21\" fill=\"#334155\">BEL</text><rect x=\"440\" y=\"30\" width=\"62.4\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"502.4\" y=\"49\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+1.56%</text><text x=\"8\" y=\"95\" font-size=\"21\" fill=\"#334155\">JSW Steel</text><rect x=\"440\" y=\"78\" width=\"52.0\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"492.0\" y=\"97\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+1.30%</text><text x=\"8\" y=\"143\" font-size=\"21\" fill=\"#334155\">Hindalco</text><rect x=\"440\" y=\"126\" width=\"38.0\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"478.0\" y=\"145\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+0.95%</text><text x=\"8\" y=\"191\" font-size=\"21\" fill=\"#334155\">ONGC</text><rect x=\"440\" y=\"174\" width=\"20.8\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"460.8\" y=\"193\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+0.52%</text><text x=\"8\" y=\"239\" font-size=\"21\" fill=\"#334155\">Kotak Bank</text><rect x=\"369.6\" y=\"222\" width=\"70.4\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"362.6\" y=\"241\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-1.76%</text><text x=\"8\" y=\"287\" font-size=\"21\" fill=\"#334155\">TCS</text><rect x=\"341.6\" y=\"270\" width=\"98.4\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"334.6\" y=\"289\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-2.46%</text><text x=\"8\" y=\"335\" font-size=\"21\" fill=\"#334155\">Bajaj Auto</text><rect x=\"337.6\" y=\"318\" width=\"102.4\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"330.6\" y=\"337\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-2.56%</text><text x=\"8\" y=\"383\" font-size=\"21\" fill=\"#334155\">HCL Tech</text><rect x=\"327.6\" y=\"366\" width=\"112.4\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"320.6\" y=\"385\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-2.81%</text><text x=\"8\" y=\"431\" font-size=\"21\" fill=\"#334155\">Shriram Finance</text><rect x=\"280.0\" y=\"414\" width=\"160.0\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"273.0\" y=\"433\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-4.00%</text><line x1=\"440\" y1=\"14\" x2=\"440\" y2=\"436\" stroke=\"#94a3b8\" stroke-width=\"1\"/></svg>"
+     },
+     {
+      "t": "p",
+      "html": "The paper's own names, also unchanged since Friday: Hindalco 923.75 (+0.95%), ONGC 224.20 (+0.52%), Kotak Mahindra Bank 500.05 (-1.76%), Infosys 1,152.00 (-2.55%), Voltas 1,191.00 (-2.54%), Tech Mahindra 1,815.00 (-2.15%), Asian Paints 2,532.25 (-0.42%). All are BSE official closes (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261127_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Corporate actions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "ONGC's fines. BSE and NSE each fined the company Rs 12,43,720 including GST, in notices dated 27 November, for board-composition, board-quorum and committee-composition lapses in the quarter ended 30 September. ONGC's reply, in its filing: the power to appoint directors, including independent ones, vests with the Government of India, which it has been pursuing; two of the four committees cited have been compliant since 19 August (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachLive/6204189a-5af8-4bca-b583-e9632526710a.pdf\" target=\"_blank\" rel=\"noopener\">ONGC's exchange filing</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Yes Bank's new rating, and Turtlemint's closure. S&P assigned the bank a long-term BB+rxg and short-term Brxg under a new rating category that excludes extraordinary government support; the bank's issuer ratings are unaffected and it is one of seven Indian banks covered (<a href=\"https://nsearchives.nseindia.com/corporate/YESBANK_28112026204617_SE_Intimation_SPRXG_signed.pdf\" target=\"_blank\" rel=\"noopener\">Yes Bank's exchange filing</a>). Turtlemint told the exchanges the GST department's search at its insurance-broking subsidiary, opened 23 November, completed on 27 November; the subsidiary voluntarily deposited the tax, interest and penalty through Form GST DRC-03 (<a href=\"https://nsearchives.nseindia.in/corporate/TURTLEMINT_28112026205436_Intimation_for_GST_Search_completion.pdf\" target=\"_blank\" rel=\"noopener\">Turtlemint's exchange filing</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Finance Goldmine",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Term of the day: rating excluding government support. An RXG rates a bank's creditworthiness assuming no rescue arrives. S&P's new series strips out the uplift a bank might get from a government standing behind it, which is why the same bank can carry a higher issuer rating and a lower RXG at the same time (<a href=\"https://nsearchives.nseindia.com/corporate/YESBANK_28112026204617_SE_Intimation_SPRXG_signed.pdf\" target=\"_blank\" rel=\"noopener\">Yes Bank's exchange filing</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Why a steel-era holding company answers to a banking rule. Tata Sons is classified as an upper-layer non-banking financial company, a category the Reserve Bank uses for NBFCs whose size and reach can transmit stress. Upper-layer classification carries a listing obligation; the letters of 11 September and 16 November on today's board agenda reiterate it (<a href=\"https://indianexpress.com/article/business/tata-sons-board-meeting-noel-tata-demands-rbi-listing-egm-n-chandrasekaran-10983397/\" target=\"_blank\" rel=\"noopener\">The Indian Express's agenda report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Where the rate stands. At its 5 to 7 October meeting the Monetary Policy Committee voted unanimously to raise the repo rate by 25 basis points to 5.50% and moved its stance to calibrated tightening. The next decision lands Friday (<a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742\" target=\"_blank\" rel=\"noopener\">the Reserve Bank's own policy statement</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "AI Race",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The accusation and the counter-accusation. OpenAI's Friday countersuit says Apple's hire of a short-tenured OpenAI employee was an information raid: dozens of documents to personal phones, OpenAI's hardware roadmap presented to senior Apple staff, and pressure on shared suppliers to stay away from future OpenAI devices. Apple's July suit says the theft ran the other way: at least two long-time Apple employees emailed themselves internal information on their way to OpenAI (<a href=\"https://www.bbc.com/news/articles/cm15ekqvlezeo\" target=\"_blank\" rel=\"noopener\">the BBC's report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Why the fight is not really about papers. OpenAI is building AI-enabled personal devices with the io Products team it bought for $6.5 billion; the countersuit says those devices could outcompete Apple on its own turf. Trade-secret cases are where platform owners and device challengers now meet (<a href=\"https://www.bbc.com/news/articles/cm15ekqvlezeo\" target=\"_blank\" rel=\"noopener\">the BBC's report</a>; <a href=\"https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/\" target=\"_blank\" rel=\"noopener\">Reuters' report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "A quieter signal from Palo Alto. Donald Knuth's one-man errata operation is an unusual casualty of the agent era: readers running LLMs over his books generate candidate errors faster than the 88-year-old can verify them, and most candidates duplicate ones already filed. His response is a queue discipline, not a complaint: reports after 25 November wait until the known-error lists catch up (<a href=\"https://cs.stanford.edu/~knuth/moratorium.html\" target=\"_blank\" rel=\"noopener\">Knuth's own page</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "One concept: the casting vote",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "When a board or a house splits evenly, someone holds a second vote. That tie-breaker is the casting vote, and it usually sits with the chair. Its power is dormant until the exact moment the room divides, which is why rules around it matter more than its daily use. The Tata Trusts' case in the Bombay High Court turns on precisely this: whether the chairman's casting vote at the 17 September Tata Sons meeting could pass resolutions, including his own reappointment, when the Articles require an affirmative vote of a majority of trust-nominated directors. The court has allowed the meetings to proceed while it examines the question; whatever it settles will outlive this dispute, because every board with an even split and a contested chair runs on the same hinge (<a href=\"https://www.ndtvprofit.com/business/tata-trust-vs-tata-trust-tata-sons-says-deferring-nov-30-meet-will-breach-dec-10-rbi-listing-deadline-12385449\" target=\"_blank\" rel=\"noopener\">NDTV Profit's court report</a>; <a href=\"https://indianexpress.com/article/business/tata-sons-board-meeting-noel-tata-demands-rbi-listing-egm-n-chandrasekaran-10983397/\" target=\"_blank\" rel=\"noopener\">The Indian Express's agenda report</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Setup board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "No session, no change. Friday's four open lines carried through the weekend untouched: Kotak's trigger holds a twenty-fourth session, ONGC's coil floor a twelfth, JSW Steel's target untested, and Hindalco's hold above 911-912 runs to a third session if it survives today. Mahanadi's debut below issue adds no line to the board; the print is stated without inference."
+     },
+     {
+      "t": "p",
+      "html": "Today is heavy. A 4:30 PM GDP print, the Tata Sons meeting, Tech Mahindra's bonus record date and Mahanadi's second session land in one day. Cash-only swing setups under Rs 1,500 a share; research, not advice."
+     },
+     {
+      "t": "chart",
+      "svg": "<p style=\"color:#64748b;font-size:13px\">Open lines, BSE official closes, Friday 27 November (the latest session): <b>Kotak Mahindra Bank</b> 500.05 (-1.76%) - trigger holds, twenty-third session above 437.55 (day's low 499.80); stop far away at 420. <b>ONGC</b> 224.20 (+0.52%) - eleventh session below the 228 breakout line (high 224.90); coil floor 218.50 intact (low 222.65). <b>JSW Steel</b> 1,322.00 (+1.30%) - target 1,370 untouched (high 1,329.50); reward-to-risk at the worst fill versus the 1,158.95 floor is about 0.29 to 1, still failing the screen. <b>Hindalco</b> 923.75 (+0.95%) - a second straight close above the 911-912 zone (low 913.45), the first time the reclaim has held into the next session; the candidate case strengthens, still no verified entry zone. Ledger: <b>HCLTech</b> 1,423.80 (-2.81%), resolved earlier at the 1,468.00 exit; <b>Infosys</b> 1,152.00 (-2.55%). Shelved: <b>Voltas</b> 1,191.00 (-2.54%); <b>Tech Mahindra</b> 1,815.00 (-2.15%), above the Rs 1,500 cap.</p>"
+     },
+     {
+      "t": "chart",
+      "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"ONGC: coil floor to coil top, Friday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">ONGC</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"313.4\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 218.50</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">coil top 238.75</text><text x=\"313.4\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Fri close 224.20</text><text x=\"386.0\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">breakout line 228</text></svg>"
+     }
+    ]
+   },
+   {
+    "heading": "How the board scores",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "No prior-day stop trade",
+        "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+       },
+       {
+        "n": "2",
+        "title": "Worst fill in the zone",
+        "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+       },
+       {
+        "n": "3",
+        "title": "R:R on the worst fill",
+        "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+       },
+       {
+        "n": "4",
+        "title": "Resolution only",
+        "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The week ahead",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "Mon 30 Nov",
+        "detail": "Tata Sons board meeting, its decisions subject to the High Court proceedings. July-September GDP and October industrial output at the statistics ministry's 4:30 PM press conference. Tech Mahindra's 1:1 bonus record date. Mahanadi's second trading day. Matangi Rubber's anchor book."
+       },
+       {
+        "n": "2",
+        "title": "Tue 1 Dec",
+        "detail": "Character.AI's platform and chat records go to auction, which a coalition of 42 state attorneys general has asked the court to block. Matangi Rubber's public issue opens."
+       },
+       {
+        "n": "3",
+        "title": "Wed 2 Dec",
+        "detail": "Swara Baby Products and Monomark Engineering open."
+       },
+       {
+        "n": "4",
+        "title": "Thu 3 to Fri 4 Dec",
+        "detail": "Matangi's issue closes Thursday. The Reserve Bank's rate decision lands Friday, with the repo rate at 5.50% since the October rise. US jobs data comes Friday."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Notes on this edition",
+    "blocks": [
+     {
+      "t": "bullets",
+      "items": [
+       "Sources read for this edition: OPEC's own press statement, CNBC on the OPEC+ hold-up, EFE and the BBC for Spain's count and concession, Euronews for turnout, The Indian Express for the Tata Sons agenda, NDTV Profit for the court hearing, PIB's invitation for the GDP print, the BBC and Reuters for OpenAI v Apple, Donald Knuth's own page for the moratorium, ONGC's, Yes Bank's and Turtlemint's exchange filings, BSE's official bhavcopy for Friday's prints, CNBC-TV18 for the week's flows, and the Reserve Bank's October policy statement.",
+       "Spain's seat counts are EFE's figures with 99.5% of votes counted; the BBC reported the concession. The Tata agenda is the proposed agenda as reported; the 10 December date is Tata Sons' statement in court, not an RBI notice. No forecasts are printed for the GDP release or the rate decision.",
+       "Friday's market figures repeat Sunday's verified prints because no session has run since. This paper reports and explains; it does not predict."
+      ]
+     },
+     {
+      "t": "closing",
+      "text": "See you tomorrow."
+     }
+    ]
+   }
+  ]
+ }
+}

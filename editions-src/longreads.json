@@ -8332,5 +8332,137 @@
     "full": "audio/lr55-full.times.json"
    }
   }
+ },
+ "56": {
+  "title": "The city that steel built",
+  "fact": "A Slow Burn long read, Monday 30 November 2026. Tata Steel was registered on 26 August 1907 after Indian investors subscribed its seed capital of Rs 2,31,75,000 within three weeks. It produced its first steel ingot at Sakchi in February 1912, gave India its first eight-hour working day and first profit-sharing bonus, bought Corus for 6.7 billion pounds in 2007, and made a record 23.4 million tonnes of steel in India in FY26. Today the board of Tata Sons, the company it founded the fortune for, meets with a listing on the proposed agenda.",
+  "thumb": "photos/lr56-hero.jpg",
+  "hero": {
+   "img": "photos/lr56-hero.jpg",
+   "alt": "Abstract plate: a blast furnace silhouette against a pale early sky, a small town's rooftops below it, one lit window",
+   "caption": "Abstract plate for the long read - the furnace, and the town."
+  },
+  "groups": [
+   {
+    "heading": "1. The geologist's letter",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The idea arrived as paperwork. In 1882 Jamsetji Tata read a German geologist's report on the iron-working prospects of the Chanda district, pointing to rich ore at Lohara; the plan died there, because suitable coal was nowhere near it. He was a textile man then, running the Empress Mills he had planted in Nagpur rather than Bombay, but he kept the thought of steel for nearly two decades. In 1900 he took it to Lord George Hamilton, the Secretary of State for India, in England, and set the project officially rolling. The decisive document came in 1904: a letter from the Indian geologist P N Bose, reporting rich iron-ore deposits in Mayurbhanj with limestone and coalfields close by, and a Maharaja willing to help. Ore, fuel, flux and water on one patch of ground. The site chosen was a village called Sakchi, near the meeting of two rivers (<a href=\"https://www.tatasteel.com/heritage/heritage.html\" target=\"_blank\" rel=\"noopener\">Tata Steel's heritage timeline</a>; <a href=\"https://www.tata.com/about-us/tata-group-our-heritage/Our-Timeline-The-Early-Years-1868-1917\" target=\"_blank\" rel=\"noopener\">the group's own timeline</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What Jamsetji wanted was not a mill but an argument: that Indians could fund and run heavy industry themselves. He died in 1904, the year the letter arrived. The execution fell to his son Dorabji (<a href=\"https://www.tatasteel.com/heritage/heritage.html\" target=\"_blank\" rel=\"noopener\">Tata Steel's heritage timeline</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The company's own account of those years reads like a checklist of everything a steel town needs, gathered one report at a time: a geologist for the ore, a viceroy's government for the permissions, a princely state for the land, and then the public for the money (<a href=\"https://www.tatasteel.com/heritage/heritage.html\" target=\"_blank\" rel=\"noopener\">Tata Steel's heritage timeline</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "2. Three weeks",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The raise is the part that still startles. In 1907, at the height of the Swadeshi movement, the Tata Iron and Steel Company went to Indian investors for its seed capital: Rs 2,31,75,000. It was raised within three weeks. On 26 August 1907 the company was registered, with a plant planned at 100,000 tonnes a year, and shares in Indian hands (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2021/tata-steel-celebrates-its-115th-foundation-day/\" target=\"_blank\" rel=\"noopener\">the company's foundation-day record</a>; <a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2007/tata-steel-a-100-years-and-still-counting/\" target=\"_blank\" rel=\"noopener\">the centenary record</a>)."
+     },
+     {
+      "t": "p",
+      "html": "There was no development bank, no foreign partner, no sovereign guarantee in that number. Three weeks of subscriptions from a country that British industrial opinion considered a customer, not a competitor, is as close as Indian capitalism has to a founding transaction (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2021/tata-steel-celebrates-its-115th-foundation-day/\" target=\"_blank\" rel=\"noopener\">the company's foundation-day record</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Dorabji Tata spent the next years turning paper into ground: the first colliery in 1910, the first general manager, R G Wells, in 1909, and the town rising around the works at Sakchi (<a href=\"https://www.tatasteel.com/heritage/heritage.html\" target=\"_blank\" rel=\"noopener\">Tata Steel's heritage timeline</a>)."
+     },
+     {
+      "t": "figure",
+      "img": "photos/lr56-int1.jpg",
+      "alt": "Abstract plate: a folded 1907 share prospectus on a wooden counter, a stack of subscription slips and a brass inkpot beside it, soft morning light",
+      "caption": "The prospectus that India filled in three weeks."
+     }
+    ]
+   },
+   {
+    "heading": "3. Sakchi to Jamshedpur",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The 'A' blast furnace began operations in 1911. In February 1912 the first ingot of steel rolled out of the Sakchi plant; the bar mills followed that October, and the second furnace came up the same year. That year the company also introduced the eight-hour working day, decades before Indian law required it (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2007/tata-steel-a-100-years-and-still-counting/\" target=\"_blank\" rel=\"noopener\">the centenary record</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Then the world caught fire. Through the First World War the works supplied steel for the war effort in India, and in acknowledgment of that contribution Lord Chelmsford, the Viceroy, visited Sakchi after the war and renamed it Jamshedpur, after the founder. A city had been built to feed a furnace, and now it carried his name (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2007/tata-steel-a-100-years-and-still-counting/\" target=\"_blank\" rel=\"noopener\">the centenary record</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The pattern set early: the company ran the town, and the town's standards became the industry's. The Jamshedpur Technical Institute opened in 1921 with 23 students; the rail mill, merchant mill and sheet mill went into operation in 1925 (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2007/tata-steel-a-100-years-and-still-counting/\" target=\"_blank\" rel=\"noopener\">the centenary record</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "4. Welfare before law",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The ledger of firsts is long and oddly dated: free medical care in 1915, paid leave and a provident fund in 1920, maternity benefit in 1928, a profit-sharing bonus in 1934, the first of its kind in India, and a retirement gratuity in 1937. Each preceded the law that would eventually require it. Whatever the motive, paternalism or strategy, the result was an industrial peace the company itself celebrated at seventy-five years in 2004 (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2007/tata-steel-a-100-years-and-still-counting/\" target=\"_blank\" rel=\"noopener\">the centenary record</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The Second World War turned the works to armour. In 1942 and 1943 the company produced special steels for defence, including the armoured cars called Tatanagars, and its steel built the Howrah Bridge, opened in 1943 (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2007/tata-steel-a-100-years-and-still-counting/\" target=\"_blank\" rel=\"noopener\">the centenary record</a>)."
+     },
+     {
+      "t": "p",
+      "html": "After independence came the long modernisation: the two-million-tonne expansion of the 1950s, the Growth Shop in 1968, the LD converter shop in 1982 that made liquid steel in forty-five minutes where open-hearth furnaces took nearer five hundred, and, in 1967, an IBM 1401 that made Tata Steel the first institution in India to computerise its operations end to end (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2007/tata-steel-a-100-years-and-still-counting/\" target=\"_blank\" rel=\"noopener\">the centenary record</a>)."
+     },
+     {
+      "t": "figure",
+      "img": "photos/lr56-int2.jpg",
+      "alt": "Abstract plate: an auctioneer's gavel resting on a bid sheet marked in pence, a telephone and a half-empty glass behind it, late evening light",
+      "caption": "The 608-pence bid that ended an auction."
+     }
+    ]
+   },
+   {
+    "heading": "5. The auction",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "By the mid-2000s the company had renamed itself Tata Steel, in 2005, and begun buying abroad: NatSteel in Singapore, and a joint venture with Australia's BlueScope at home. Then came the bid that made it global. In 2006 Tata Steel agreed to buy Corus, the Anglo-Dutch producer formed from British Steel, at 455 pence a share. Brazil's CSN countered at 475. Tata raised to 500; CSN went to 515. On 31 January 2007 an auction settled it: Tata Steel's final bid of 608 pence valued Corus at 6.7 billion pounds, about 12 billion dollars. Corus then produced more than three times as much steel as its buyer. The acquisition completed on 2 April 2007 (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2007/tata-steel-a-100-years-and-still-counting/\" target=\"_blank\" rel=\"noopener\">the centenary record</a>)."
+     },
+     {
+      "t": "p",
+      "html": "It was the largest outward acquisition an Indian company had made, and it defined the next decade: Europe's costs and cycles inside an Indian balance sheet. The story of the years that followed, restructuring the UK and steadying the Netherlands, runs into the present tense (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2007/tata-steel-a-100-years-and-still-counting/\" target=\"_blank\" rel=\"noopener\">the centenary record</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What matters for this story is the shape of the bet: the company that India funded in three weeks was now buying the industrial core of the country that had once dismissed it (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2007/tata-steel-a-100-years-and-still-counting/\" target=\"_blank\" rel=\"noopener\">the centenary record</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "6. The furnace that outgrew the town",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The numbers of the latest year belong to a different scale. In FY26 Tata Steel India produced a best-ever 23.4 million tonnes of crude steel, as the Kalinganagar plant in Odisha ramped up. Kalinganagar's second phase is now commissioned: the site's capacity went from 3 to 8 million tonnes, taking India capacity to 26.1 million tonnes, behind what the company calls India's largest blast furnace. The stated destination is 40 million tonnes. Consolidated revenue grew 6% to Rs 2,32,140 crore, EBITDA rose 35% to Rs 34,848 crore, profit after tax rose 243% to Rs 10,886 crore, and net debt came down to Rs 80,144 crore (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2026/tata-steel-reports-consolidated-ebitda-of-rs-34-848-crores-and-profit-after-tax-of-rs-10-886-crores-for-the-twelve-months-ended-march-31-2026/\" target=\"_blank\" rel=\"noopener\">the FY26 results report</a>; <a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2026/119th-annual-general-meeting-agm-speech-by-natarajan-chandrasekaran-chairman-tata-steel/\" target=\"_blank\" rel=\"noopener\">the chairman's July address</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Abroad, the group has broken ground on a 1.25-billion-pound electric-arc furnace at Port Talbot, the UK's largest low-carbon steelmaking transition, while the Netherlands business is being renegotiated against environmental rules the company says its legacy assets cannot meet on the required clock. Group capacity stands at 35 million tonnes a year (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2026/tata-steel-4qfy2026-and-fy2026-production-and-delivery-volumes-provisional/\" target=\"_blank\" rel=\"noopener\">the FY26 production report</a>; <a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2026/119th-annual-general-meeting-agm-speech-by-natarajan-chandrasekaran-chairman-tata-steel/\" target=\"_blank\" rel=\"noopener\">the chairman's July address</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Today the question returns to the top of the pyramid. The Tata Sons board meets this morning with a listing of the holding company on the proposed agenda, a Reserve Bank deadline the company cited in court, and a family of trusts divided over the route. Tata Steel has lived on the other side of that question since 1907: it asked the Indian public for money before it had a furnace, got it in three weeks, and has answered to shareholders every quarter since. Whatever the board decides, the oldest company in the room is the one that has already run the experiment (<a href=\"https://www.tatasteel.com/newsroom/press-releases/india/2026/119th-annual-general-meeting-agm-speech-by-natarajan-chandrasekaran-chairman-tata-steel/\" target=\"_blank\" rel=\"noopener\">the chairman's July address</a>)."
+     },
+     {
+      "t": "figure",
+      "img": "photos/lr56-int3.jpg",
+      "alt": "Abstract plate: a vast new blast furnace at first light, older plant buildings small beside it, a single line of ore wagons in the foreground",
+      "caption": "Kalinganagar, the furnace that outgrew the town."
+     }
+    ]
+   }
+  ]
  }
 }
