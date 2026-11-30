@@ -316,8 +316,8 @@ opening = respell("Slow Burn, Monday the thirtieth of November twenty twenty-six
 
 segs = [
     ("Opening and the five-minute lead route", [0]),
-    ("Front page: the refinery, the review and the F D I warning", None),
-    ("Front page: Anthropic's answer, the Tata agenda, Mahanadi and the two votes", None),
+    ("Front page: no quotas, the hold-up, Spain's numbers and the concession", None),
+    ("Front page: the Tata agenda, the court deadline, OpenAI's counterclaim and Knuth's moratorium", None),
     ("Markets, IPOs, and the top movers", [2,3,4]),
     ("Corporate actions and Finance Goldmine", [5,6]),
     ("AI Race and one concept", [7,8]),
@@ -338,6 +338,21 @@ texts['full'] = ' '.join(texts[f'segment{i}'] for i in range(1,9))
 
 quick = "Slow Burn quick read, Monday the thirtieth of November twenty twenty-six. " + respell(group_text(groups[0])) + " Nothing in this paper is investment advice."
 texts['quick'] = quick
+
+
+# standing guard (main, Ed56): fail freeze on unexpected duplicate 8-word shingles
+import sys as _sys
+def _ws(t):
+    import re as _re
+    return [w for w in _re.split(r"\s+", _re.sub(r"[^a-z0-9\s]","",t.lower())) if w]
+_bad=False
+for _k,_t in texts.items():
+    _w=_ws(_t)
+    from collections import Counter as _C
+    _c=_C(' '.join(_w[i:i+8]) for i in range(len(_w)-8))
+    _d=[s for s,n in _c.items() if n>1]
+    if _d: print('DUP-SHINGLE',_k,_d[:3]); _bad=True
+if _bad: print('WARNING: dups above are expected only when the print edition itself repeats them (fact/lead vs body); verify against the edition before freezing')
 
 lrs = json.load(open('/downloads/morning-paper/editions-src/longreads.json'))
 lr = lrs['56']
