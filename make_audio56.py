@@ -312,7 +312,7 @@ def group_text(g):
 
 fact_clean = re.sub(r"This edition runs (?:[0-9,]+|WORDCOUNT) words\.", "", ed['fact'])
 fact_clean = re.sub(r"^Edition 56\. [^.]+\. ", "", fact_clean)
-opening = respell("Slow Burn, Sunday the twenty-ninth of November twenty twenty-six, edition fifty-five. " + fact_clean + " " + ed['intro'])
+opening = respell("Slow Burn, Monday the thirtieth of November twenty twenty-six, edition fifty-six. " + fact_clean + " " + ed['intro'])
 
 segs = [
     ("Opening and the five-minute lead route", [0]),
@@ -336,12 +336,12 @@ for n, (key, idxs) in enumerate(segs[3:], start=4):
 
 texts['full'] = ' '.join(texts[f'segment{i}'] for i in range(1,9))
 
-quick = "Slow Burn quick read, Sunday the twenty-ninth of November twenty twenty-six. " + respell(group_text(groups[0])) + " Nothing in this paper is investment advice."
+quick = "Slow Burn quick read, Monday the thirtieth of November twenty twenty-six. " + respell(group_text(groups[0])) + " Nothing in this paper is investment advice."
 texts['quick'] = quick
 
 lrs = json.load(open('/downloads/morning-paper/editions-src/longreads.json'))
 lr = lrs['56']
-lr_parts = ["Slow Burn long read. " + lr['title'] + ". " + re.sub(r"^A Slow Burn long read, Sunday 29 November 2026\. ", "", lr['fact'])]
+lr_parts = ["Slow Burn long read. " + lr['title'] + ". " + re.sub(r"^A Slow Burn long read, Monday 30 November 2026\. ", "", lr['fact'])]
 for g in lr['groups']:
     h = re.sub(r"^(\d)\. ", r"Chapter \1. ", g['heading'])
     lr_parts.append(h + '. ' + group_text(g))
