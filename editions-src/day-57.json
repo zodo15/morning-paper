@@ -6,7 +6,7 @@
     "longread": "57"
   },
   "edition": {
-    "fact": "Edition 57. Tuesday 1 December 2026. This edition runs 2,907 words. The Tata Sons board voted five to one to send its listing plan to the Reserve Bank, with Noel Tata's dissent recorded and the chairman's casting vote used; the economy grew 7.9% in July-September; the Sensex rose 2% ahead of the print; and Anthropic delayed its next frontier model to January. The long read: Amul, the co-operative that made milk a protest.",
+    "fact": "Edition 57. Tuesday 1 December 2026. This edition runs 2,953 words. The Tata Sons board voted five to one to send its listing plan to the Reserve Bank, with Noel Tata's dissent recorded and the chairman's casting vote used; the economy grew 7.9% in July-September; the Sensex rose 2% ahead of the print; and Anthropic delayed its next frontier model to January. The long read: Amul, the co-operative that made milk a protest.",
     "intro": "The 5-minute lead route is first; sections carry the detail. The long read: a milk strike in 1946, an engineer who meant to leave Anand, half a million farmers who funded a film at two rupees each, and the co-operative that crossed a lakh crore.",
     "groups": [
       {
@@ -42,7 +42,7 @@
           },
           {
             "t": "p",
-            "html": "Today. Matangi Rubber's Rs 125-crore issue opens at Rs 163 to 172; Mahanadi Coalfields trades its third session; Tokyo traded through 58,000 this morning. The long read is Amul: a milk strike in 1946, an engineer who meant to leave, and the co-operative that crossed a lakh crore."
+            "html": "Today. Matangi Rubber's Rs 125-crore issue opens at Rs 163 to 172; Mahanadi Coalfields trades its third session. The long read is Amul: a milk strike in 1946, an engineer who meant to leave, and the co-operative that crossed a lakh crore."
           }
         ]
       },
@@ -96,7 +96,7 @@
           },
           {
             "t": "p",
-            "html": "Asia, this morning: the Nikkei traded through 58,000, up about 1.7% in early Tokyo dealing, and Korean shares led the region after authorities and financial institutions agreed to expand the market-stabilisation fund; Sydney futures pointed to a flat open. US Treasury yields firmed and the dollar sat near a 20-month high as markets priced a rate rise at the Federal Reserve's 9 December meeting (<a href=\"https://www.fxbus.com/en/live/p/32\" target=\"_blank\" rel=\"noopener\">the live wire</a>; <a href=\"https://www.westpaciq.com.au/economics/2026/12/Morning-report-1-Dec-2026\" target=\"_blank\" rel=\"noopener\">Westpac's morning report</a>)."
+            "html": "Asia: the Nikkei closed Monday up 2.32% at 60,070.75, a gain of 1,359.64 points (<a href=\"https://www.nikkei.com/markets/kabu/marketcalendar/?DispMonth=202612&SelectDate=20261201\" target=\"_blank\" rel=\"noopener\">Nikkei's own market data</a>). Korean shares drew support after five of the country's top financial groups agreed at an emergency meeting with the Financial Services Commission to expand the stock-market stabilisation fund, now 10.76 trillion won, possibly to 20 trillion (<a href=\"https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294\" target=\"_blank\" rel=\"noopener\">Yonhap's report</a>). The dollar index firmed to 104.08, near a 20-month high, on bets on tighter Federal Reserve policy (<a href=\"https://www.cnbc.com/2026/11/30/dollar-ai-federal-reserve-forex-currency-euro.html\" target=\"_blank\" rel=\"noopener\">CNBC's FX report</a>)."
           },
           {
             "t": "p",
@@ -108,7 +108,7 @@
           },
           {
             "t": "p",
-            "html": "Commodities, Monday: Brent settled at $95.95, up 51 cents, still posting its first monthly fall in five months (<a href=\"https://markets.ft.com/data/commodities/tearsheet/historical?c=Brent+Crude+Oil\" target=\"_blank\" rel=\"noopener\">the FT's price table</a>). Gold's December futures settled at $3,637.70, down 0.1%, with spot at $3,629.55; bullion lost about 6.3% in November, a third straight monthly decline, after touching its lowest since August 2025 last week (<a href=\"https://www.mining.com/web/gold-price-heads-for-third-monthly-drop-on-higher-dollar-and-rate-hike-bets/\" target=\"_blank\" rel=\"noopener\">Reuters' settlement report</a>). MCX gold for December delivery eased 0.45% to Rs 1,24,650 (<a href=\"https://www.capitalmarket.com/markets/news/live-news/benchmarks-end-with-substantial-gains;-realty-index-outperforms/1752681\" target=\"_blank\" rel=\"noopener\">the session report</a>)."
+            "html": "Commodities, Monday: oil settled mixed as the front-month January Brent contract expired at $95.66, up 22 cents, while the more-active February contract settled at $90.44, down about 40 cents; Brent lost about 19% in November, its first monthly fall since June and the largest one-month decline since March 2020 (<a href=\"https://live.euronext.com/en/financial-news/oil-falls-and-marks-first-monthly-loss-june-middle-east-exports\" target=\"_blank\" rel=\"noopener\">Reuters' settlement report</a>; <a href=\"https://www.morningstar.com/news/dow-jones/202611307014/front-month-ice-brent-crude-fell-1868-this-month-to-settle-at-9566-largest-one-month-net-decline-since-march-2020-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' data note</a>). Gold's December futures settled at $3,637.70, down 0.1%, with spot at $3,629.55; bullion lost about 6.3% in November, a third straight monthly decline, after touching its lowest since August 2025 last week (<a href=\"https://www.mining.com/web/gold-price-heads-for-third-monthly-drop-on-higher-dollar-and-rate-hike-bets/\" target=\"_blank\" rel=\"noopener\">Reuters' settlement report</a>). MCX gold for December delivery eased 0.45% to Rs 1,24,650 (<a href=\"https://www.capitalmarket.com/markets/news/live-news/benchmarks-end-with-substantial-gains;-realty-index-outperforms/1752681\" target=\"_blank\" rel=\"noopener\">the session report</a>)."
           }
         ]
       },
@@ -177,7 +177,7 @@
         "blocks": [
           {
             "t": "p",
-            "html": "The delay, in context. Anthropic's January pushback is the first time a frontier lab has put a public date-slip on capability grounds alone: Amodei's essay frames it as time bought for weight security and alignment quality, not a response to any incident. Most of the steps are experiments, he says, not permanent commitments; smaller-scale internal research continues through the pause (<a href=\"https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>; <a href=\"https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay\" target=\"_blank\" rel=\"noopener\">Axios</a>)."
+            "html": "The delay, in context. Anthropic's pushback to January is a public date-slip made on capability grounds alone: Amodei's essay frames it as time bought for weight security and alignment quality, not a response to any incident. Most of the steps are experiments, he says, not permanent commitments; smaller-scale internal research continues through the pause (<a href=\"https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>; <a href=\"https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay\" target=\"_blank\" rel=\"noopener\">Axios</a>)."
           },
           {
             "t": "p",
@@ -285,8 +285,8 @@
           {
             "t": "bullets",
             "items": [
-              "Sources read for this edition: The Hindu, Reuters and Fortune India on the Tata Sons vote; the statistics ministry's GDP release; the session report and BSE's official bhavcopy for prices; CNBC for the US close; the FT's table for Brent; Reuters for gold; the Associated Press and Axios for the Anthropic delay; OpenAI's own essay and deprecations page; Anadolu's European close; Westpac and the live wires for Asia; Angel One's IPO calendar; The Hindu's evening wrap for the bills.",
-              "The Tata Sons vote is as reported by The Hindu and corroborated by Reuters and Fortune India; the wording here is \"dissent recorded\", not the looser headline versions. FII and DII figures are provisional, compiled by the exchanges; the confirmed figures come from the depository and are dated to the previous trading day. Tokyo's move is early trade, not a close. No forecasts are printed for the rate decision or the jobs report.",
+              "Sources read for this edition: The Hindu, Reuters and Fortune India on the Tata Sons vote; the statistics ministry's GDP release; the session report and BSE's official bhavcopy for prices; CNBC for the US close and the dollar; Reuters and Dow Jones for oil; Reuters for gold; the Associated Press and Axios for the Anthropic delay; OpenAI's own essay and deprecations page; Anadolu's European close; Nikkei's own market data and Yonhap for Asia; Angel One's IPO calendar; The Hindu's evening wrap for the bills.",
+              "The Tata Sons vote is as reported by The Hindu and corroborated by Reuters and Fortune India; the wording here is \"dissent recorded\", not the looser headline versions. FII and DII figures are provisional, compiled by the exchanges; the confirmed figures come from the depository and are dated to the previous trading day. The Nikkei figure is Monday's published close; an earlier live-wire figure for Tokyo proved stale and was corrected. No forecasts are printed for the rate decision or the jobs report.",
               "This paper reports and explains; it does not predict."
             ]
           },
