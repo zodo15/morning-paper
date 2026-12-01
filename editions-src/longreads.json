@@ -8473,5 +8473,138 @@
         "full": "audio/lr56-full.times.json"
       }
     }
+  },
+  "57": {
+    "title": "The strike that became a brand",
+    "fact": "A Slow Burn long read, Tuesday 1 December 2026. In 1946 the farmers of Kaira district refused to sell to Polson's monopoly and poured for themselves: two village societies, 247 litres a day. Eighty years on, the Amul brand they built has crossed Rs 1 lakh crore a year, owned by 36 lakh farmers, on the structure Sardar Patel sketched and Verghese Kurien ran for sixty-three years.",
+    "thumb": "photos/lr57-hero.jpg",
+    "hero": {
+      "img": "photos/lr57-hero.jpg",
+      "alt": "Abstract plate: rows of brass milk cans on a village collection platform at first light, one farmer's silhouette lifting a can onto a scale",
+      "caption": "Abstract plate for the long read - the collection platform where it all began."
+    },
+    "groups": [
+      {
+        "heading": "1. The middleman",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "In 1945 the Bombay Municipal Corporation ran a milk scheme, and it bought from one supplier: Polson Ltd, a dairy at Anand, some 400 kilometres away. Polson did not milk cows; it bought milk from the farmers of Kaira district through networks of contractors and agents, and it set the price alone. The system ran on the farmer having exactly one buyer and no say (<a href=\"https://www.nddb.coop/farmer/dairying/movement\" target=\"_blank\" rel=\"noopener\">NDDB's history of the movement</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The squeeze had a logic to it. Milk spoils by the hour, so the farmer cannot bargain or walk away; whoever owns the route to the city owns the price. Through the war years the arrangement hardened, and the farmers of Kaira watched Polson's margin widen on their own animals (<a href=\"https://www.nddb.coop/farmer/dairying/movement\" target=\"_blank\" rel=\"noopener\">NDDB's history of the movement</a>)."
+          },
+          {
+            "t": "p",
+            "html": "In 1946 Bombay made its milk scheme a statutory body - the Bombay Milk Scheme - and kept Polson as its contractor, which made the monopoly official. The farmers' counter-move was not a petition. It was a refusal to pour (<a href=\"https://www.nddb.coop/farmer/dairying/movement\" target=\"_blank\" rel=\"noopener\">NDDB's history of the movement</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "2. The strike",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The farmers went to Sardar Vallabhbhai Patel, and his advice was short: throw out the middleman, form your own co-operative, sell to the government direct. Morarji Desai helped organise it; Tribhuvandas Patel, a Kaira farmer, led it. In June 1946 the first village co-operatives were registered, and the farmers stopped supplying Polson. The milk strike was on (<a href=\"https://www.amul.com/index.php?q=m%2Fabout-us\" target=\"_blank\" rel=\"noopener\">the co-operative's own account</a>; <a href=\"https://www.nddb.coop/farmer/dairying/movement\" target=\"_blank\" rel=\"noopener\">NDDB's history of the movement</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The co-operative they built had a shape designed to be impossible to buy: the Kaira District Co-operative Milk Producers Union began with two village societies collecting 247 litres a day. AMUL - for Anand Milk Union Limited - was registered as its brand in December 1946, with five member societies (<a href=\"https://www.amul.com/index.php?q=m%2Fabout-us\" target=\"_blank\" rel=\"noopener\">the co-operative's own account</a>; <a href=\"https://www.nddb.coop/farmer/dairying/movement\" target=\"_blank\" rel=\"noopener\">NDDB's history of the movement</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The strike worked because milk cannot wait. Polson's route to Bombay was gone within months. The farmers had done the one thing a perishable-commodity seller can do: organise the perishability against the buyer."
+          },
+          {
+            "t": "figure",
+            "img": "photos/lr57-int1.jpg",
+            "alt": "Abstract plate: brass milk cans lined up on a village courtyard at dawn, each tagged with a small cloth label, one can set apart and empty",
+            "caption": "Two societies, 247 litres a day, and a strike."
+          }
+        ]
+      },
+      {
+        "heading": "3. The engineer who meant to leave",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Verghese Kurien arrived in Anand on Friday, 13 May 1949, and he arrived unwillingly. Born in Kozhikode on 26 November 1921, trained at Guindy engineering college after Loyola, with a stint at Tata Steel in Jamshedpur, he had come on a government scholarship bond that posted him to a dairy he did not care about. His plan was to serve out the bond and leave (<a href=\"https://www.amul.com/index.php?q=m%2Fdr-v-kurien\" target=\"_blank\" rel=\"noopener\">Amul's obituary for him</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Tribhuvandas Patel asked him to stay, and he stayed for sixty-three years. Kurien took charge of running the union from 1950, and under him the Kaira union solved the problems a milk co-op must solve to grow: how to make powder from buffalo milk, which the world said could not be done, so that flush-season surplus could be stored and sold in the lean months (<a href=\"https://www.amul.com/index.php?q=m%2Fdr-v-kurien\" target=\"_blank\" rel=\"noopener\">Amul's obituary for him</a>)."
+          },
+          {
+            "t": "p",
+            "html": "He kept the ownership where it started. By the time he died, on 9 September 2012, aged 91, he had collected the Padma Vibhushan, the World Food Prize and the Magsaysay - and India's milk output had gone from 20 million tonnes a year in the 1960s to 122 million in 2011 (<a href=\"https://www.amul.com/index.php?q=m%2Fdr-v-kurien\" target=\"_blank\" rel=\"noopener\">Amul's obituary for him</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "4. The flood",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "In 1964 Prime Minister Lal Bahadur Shastri visited Anand and decided the whole country should work this way. The National Dairy Development Board was created in 1965, with Kurien as its founder-chairman, to replicate Anand across India (<a href=\"https://www.amul.com/index.php?q=m%2Fabout-us\" target=\"_blank\" rel=\"noopener\">the co-operative's own account</a>; <a href=\"https://www.amul.com/index.php?q=m%2Fdr-v-kurien\" target=\"_blank\" rel=\"noopener\">Amul's obituary for him</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The result was Operation Flood, launched in 1970 - arguably the largest dairy development programme ever run. Its first phase was financed without foreign loans: Europe's food-aid skimmed-milk powder and butter oil were sold in Indian cities, and the proceeds built the co-ops. Phase I linked 18 milksheds to the four metros. Phase II, from 1981, reached 136 milksheds and 290 urban markets through 43,000 co-operatives and 4.25 million producers; powder capacity went from 22,000 tonnes to 140,000 tonnes by 1989. Phase III added another 30,000 societies (<a href=\"https://www.nddb.org/about/genesis/flood\" target=\"_blank\" rel=\"noopener\">NDDB's record</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The before picture is worth holding: in the 1950s India's milk production grew 1.6% a year, then 1.15% in the 1960s, while per-capita availability fell from 124 grams a day to 107 - this with the world's largest cattle population. The World Bank's 1997 assessment called Operation Flood a twenty-year experiment confirming the rural development vision. India now produces roughly a quarter of the world's milk (<a href=\"https://www.ibef.org/research/case-study/india-s-white-revolution\" target=\"_blank\" rel=\"noopener\">IBEF's case study</a>; <a href=\"https://www.bbc.com/news/world-asia-india-69014789\" target=\"_blank\" rel=\"noopener\">the BBC's account</a>)."
+          },
+          {
+            "t": "figure",
+            "img": "photos/lr57-int2.jpg",
+            "alt": "Abstract plate: a hand-drawn map on a wooden desk, milk-collection routes drawn in pencil radiating from villages toward four city circles, a brass paperweight holding a corner",
+            "caption": "Operation Flood: 18 milksheds to 173, four cities to the whole country."
+          }
+        ]
+      },
+      {
+        "heading": "5. The film the farmers paid for",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "In 1976 Shyam Benegal made Manthan - The Churning - a feature film about the Kaira struggle, with Girish Karnad, Smita Patil, Naseeruddin Shah and Om Puri, and a story credit from Vijay Tendulkar. Nobody would fund it. So roughly 500,000 Gujarat dairy farmers did, at two rupees each, collected as a deduction at the milk centres on Kurien's suggestion: India's first crowd-funded film, decades before the word (<a href=\"https://www.bbc.com/news/world-asia-india-69014789\" target=\"_blank\" rel=\"noopener\">the BBC's account</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The film won national honours and then became an heirloom; restored, it walked the red carpet at Cannes in 2024, nearly half a century after the farmers paid for it (<a href=\"https://www.bbc.com/news/world-asia-india-69014789\" target=\"_blank\" rel=\"noopener\">the BBC's account</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The other cultural artefact is the butter girl. The polka-dotted Amul moppet has commented on Indian public life from hoardings since 1966, when Sylvester daCunha's agency took the account - from sales of about 1,000 tonnes of butter a year then to 25,000 by the late 1990s, and a claim to the longest-running outdoor campaign anywhere (<a href=\"https://www.amul.com/index.php?q=m%2Ftopical-story\" target=\"_blank\" rel=\"noopener\">Amul's own telling</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "6. A lakh crore, owned by 36 lakh farmers",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The structure Patel sketched in 1946 now has three tiers: 185,903 village societies, 222 district unions and 28 state federations, covering more than 16 million producers across the Amul model's full replication (<a href=\"https://www.amul.com/index.php?q=m%2Fabout-us\" target=\"_blank\" rel=\"noopener\">the co-operative's own account</a>)."
+          },
+          {
+            "t": "p",
+            "html": "In the year ended March 2026, the Gujarat federation announced the Amul brand's unduplicated turnover had crossed Rs 1 lakh crore, up 11% from about Rs 90,000 crore; the federation's own sales were Rs 73,450 crore, making it India's largest food organisation by value. The International Cooperative Alliance ranks it the world's number one co-operative. Its 36 lakh member farmers are also its only shareholders (<a href=\"https://www.moneycontrol.com/news/business/amul-brand-turnover-rises-11-to-over-rs-1-lakh-cr-in-fy26-on-better-demand-13880364.html\" target=\"_blank\" rel=\"noopener\">moneycontrol's report on the announcement</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The federation used the same announcement to launch a body named for the man who gave the original advice - the Sardar Patel Cooperative Dairy Federation - for what it calls a Second White Revolution. The first one took eighty years, from 247 litres a day to a quarter of the world's milk. The strike that started it is still the business model: no middleman, one member one vote, the surplus back to the person who milked the animal (<a href=\"https://www.moneycontrol.com/news/business/amul-brand-turnover-rises-11-to-over-rs-1-lakh-cr-in-fy26-on-better-demand-13880364.html\" target=\"_blank\" rel=\"noopener\">moneycontrol's report on the announcement</a>; <a href=\"https://www.amul.com/index.php?q=m%2Fabout-us\" target=\"_blank\" rel=\"noopener\">the co-operative's own account</a>)."
+          },
+          {
+            "t": "figure",
+            "img": "photos/lr57-int3.jpg",
+            "alt": "Abstract plate: a cinema ticket stub and a two-rupee coin on an old wooden counter, a film reel's shadow falling across them, warm evening light",
+            "caption": "Manthan: half a million farmers, two rupees each, one film."
+          }
+        ]
+      }
+    ],
+    "audio": {}
   }
 }

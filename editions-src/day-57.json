@@ -1,0 +1,301 @@
+{
+  "day": 57,
+  "meta": {
+    "date": "Tuesday 1 December 2026",
+    "short": "Tue 1 Dec",
+    "longread": "57"
+  },
+  "edition": {
+    "fact": "Edition 57. Tuesday 1 December 2026. This edition runs 2,907 words. The Tata Sons board voted five to one to send its listing plan to the Reserve Bank, with Noel Tata's dissent recorded and the chairman's casting vote used; the economy grew 7.9% in July-September; the Sensex rose 2% ahead of the print; and Anthropic delayed its next frontier model to January. The long read: Amul, the co-operative that made milk a protest.",
+    "intro": "The 5-minute lead route is first; sections carry the detail. The long read: a milk strike in 1946, an engineer who meant to leave Anand, half a million farmers who funded a film at two rupees each, and the co-operative that crossed a lakh crore.",
+    "groups": [
+      {
+        "heading": "The 5-minute lead route",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The board decides. The Tata Sons board voted on Monday night to send its listing implementation plan to the Reserve Bank; Tata Trusts chairman Noel Tata voted against, his dissent recorded, and chairman N Chandrasekaran used his casting vote to make it five to one (<a href=\"https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>; <a href=\"https://www.devdiscourse.com/article/international/4014097-indias-tata-group-pushes-ahead-with-listing-plan-in-setback-for-family-patriarch\" target=\"_blank\" rel=\"noopener\">Reuters' report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Growth at 7.9%. The economy grew 7.9% in July-September, up from 7.8% in April-June, driven by manufacturing, construction and financial services; mining shrank 5.2% (<a href=\"https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343758&lang=2&reg=48\" target=\"_blank\" rel=\"noopener\">the statistics ministry's release</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The rally that front-ran the print. The Sensex jumped 1,681.76 points, 2.02%, to 85,021.02 and the Nifty 2.12% to 26,150.55 on Monday, hours before the GDP release; foreign investors were provisional net buyers of Rs 6,305 crore (<a href=\"https://www.capitalmarket.com/markets/news/live-news/benchmarks-end-with-substantial-gains;-realty-index-outperforms/1752681\" target=\"_blank\" rel=\"noopener\">the session report</a>; <a href=\"https://equitylore.com/fii-dii\" target=\"_blank\" rel=\"noopener\">the provisional flow tally</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Wall Street's mixed Monday. The Nasdaq rose 1.45%, the S&P 500 0.65%, closing just under its 200-day line, and the Dow 0.1%; all three ended November lower after a month that took each into correction territory (<a href=\"https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's close report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Anthropic taps the brakes. The lab delayed training its next frontier model by at least six weeks, to January, and will keep a 14-day gap between finishing a top model and using it to build the next one (<a href=\"https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>)."
+          },
+          {
+            "t": "p",
+            "html": "OpenAI's limits, and its landfill. Sam Altman and Greg Brockman published an essay proposing enforceable limits on superintelligence; the same day, OpenAI switched off Agent Builder, its Evals platform and saved prompts, and older image models go dark today (<a href=\"https://openai.com/index/people-must-remain-in-control-of-the-future\" target=\"_blank\" rel=\"noopener\">the essay</a>; <a href=\"https://platform.openai.com/docs/deprecations\" target=\"_blank\" rel=\"noopener\">the deprecations page</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The women's quota bills. Three bills to implement women's reservation before the 2029 election were introduced in the Lok Sabha on Monday, including a Constitution amendment raising the House's maximum strength from 543 to 850 (<a href=\"https://www.thehindu.com/newsletter/the-evening-wrap/\" target=\"_blank\" rel=\"noopener\">The Hindu's wrap</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Today. Matangi Rubber's Rs 125-crore issue opens at Rs 163 to 172; Mahanadi Coalfields trades its third session; Tokyo traded through 58,000 this morning. The long read is Amul: a milk strike in 1946, an engineer who meant to leave, and the co-operative that crossed a lakh crore."
+          }
+        ]
+      },
+      {
+        "heading": "Front page",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The vote, in the record. The resolution was to submit the company's listing implementation plan to the Reserve Bank. Voting in favour: chairman N Chandrasekaran, directors Harish Manwani, Anita George and Saurabh Agrawal, and Tata Trusts nominee Venu Srinivasan; Chandrasekaran also exercised his casting vote. Against: Noel Tata, the Tata Trusts chairman, whose dissent was formally recorded. Five to one (<a href=\"https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>; <a href=\"https://www.fortuneindia.com/business-news/noel-tatas-veto-chandrasekarans-casting-vote-as-tata-sons-board-approves-ipo-plan/173099\" target=\"_blank\" rel=\"noopener\">Fortune India's account</a>)."
+          },
+          {
+            "t": "p",
+            "html": "What the board declined. Noel Tata's alternative was a reorganisation: merge two operating companies into Tata Sons to change its regulatory classification, and cut capital to comply. The board refused to take it up, citing business viability and implementation difficulty; Chandrasekaran argued it would turn a parent holding company into an operating one and weaken its ability to fund the group (<a href=\"https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The conditions around it. The outcome stays subject to the Bombay High Court's final orders - the court refused interim relief last week but made the meeting's outcome conditional - and Tata Sons has filed caveats in both the High Court and the Supreme Court. The Reserve Bank has set 11 December for a written response. Still contested: whether the three-year listing clock began in September 2022, when Tata Sons was classified an upper-layer NBFC, or September 2026, when its deregistration plea was rejected (<a href=\"https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The Mistry money and the infusions. On the Shapoorji Pallonji group's liquidity, the board was unanimous: funds must be made available, as SP Group chairman Shapoorji Pallonji Mistry proposed. He has sought a Rs 25,000-crore buyback; the board did not approve one, but authorised Chandrasekaran to lead the exercise, with Noel Tata participating. Capital infusion into Air India, Agratas, Tejas Networks and Tata AIG was approved unanimously. The board also confirmed the 17 September minutes, which record the listing approval and Chandrasekaran's third five-year term from February 2027 (<a href=\"https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The GDP print, in numbers. Real GDP grew 7.9% in July-September, to Rs 81.39 lakh crore from Rs 75.41 lakh crore a year ago; nominal GDP grew 12.5%. Real gross value added grew 7.8%. The first half of the financial year stands at 7.9% real growth, on the new 2022-23 base series (<a href=\"https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343758&lang=2&reg=48\" target=\"_blank\" rel=\"noopener\">the statistics ministry's release</a>)."
+          },
+          {
+            "t": "p",
+            "html": "What drove it. The secondary sector grew 9.6% in real terms: manufacturing 9.3%, powered by listed companies' double-digit growth at current prices, and construction 9.8% on cement and building materials. Services grew 8.8%, led by financial, real estate, IT and professional services. The primary sector grew just 1.2%: agriculture managed 2.1% through adverse weather, while mining and quarrying shrank 5.2%. Investment, measured as gross fixed capital formation, grew 10.4%; private consumption grew 7.1% (<a href=\"https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343758&lang=2&reg=48\" target=\"_blank\" rel=\"noopener\">the statistics ministry's release</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The session that preceded it. Markets rallied into the print: the Sensex's 2.02% rise and the Nifty's 2.12% came on positive global cues and sustained foreign buying, with realty, PSU banks and private banks leading and the volatility index easing to 16.23. The rupee firmed to 92.4125 from 93.00; the ten-year yield edged to 7.315. The GDP data landed after the close (<a href=\"https://www.capitalmarket.com/markets/news/live-news/benchmarks-end-with-substantial-gains;-realty-index-outperforms/1752681\" target=\"_blank\" rel=\"noopener\">the session report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Anthropic's delay, in detail. Training of the company's next frontier model is pushed to January so it can strengthen security around model weights and improve alignment; Dario Amodei says no safety or security incident caused the delay, and it will extend if progress falls short. The lab has moved dozens of technical staff to safety and security work, is moving more than a hundred more, and says it has fixed over 18,000 security issues internally. The 14-day wait between training a top model and using it for successor research is an experiment - Amodei calls it a first small step towards a speed limit on recursive self-improvement - and he proposes 60-plus days in an outline for frontier AI law (<a href=\"https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>; <a href=\"https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay\" target=\"_blank\" rel=\"noopener\">Axios</a>)."
+          },
+          {
+            "t": "p",
+            "html": "OpenAI's two moves. The essay proposes evolving limits on how smart superintelligence may become relative to people, safeguards demonstrated before each capability threshold, and perplexity as a shared measure of progress, with OpenAI publishing its own; it also discloses a September pause in training its most capable models, at what it calls real competitive cost. The same day brought housekeeping with teeth: Agent Builder, the Evals API and dashboard, and reusable saved prompts shut on 30 November; gpt-image-1.5, gpt-image-1-mini and chatgpt-image-latest shut today, replaced by gpt-image-2.6-sunburst or flare; and the gpt-5 family and o3 retire on 11 December (<a href=\"https://openai.com/index/people-must-remain-in-control-of-the-future\" target=\"_blank\" rel=\"noopener\">the essay</a>; <a href=\"https://platform.openai.com/docs/deprecations\" target=\"_blank\" rel=\"noopener\">OpenAI's deprecations page</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Markets",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "US, Monday: Nasdaq 24,479.21 (+1.45%), S&P 500 7,344.73 (+0.65%), Dow 50,823.73 (+0.10%). The S&P's intraday high of 7,368.68 stopped just short of its 200-day moving average. November closed as a correction month for all three: Nasdaq -3.8%, S&P -3.1%, Dow -1.8%. Nvidia added 1% after roughly 20% last week (<a href=\"https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's close report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Asia, this morning: the Nikkei traded through 58,000, up about 1.7% in early Tokyo dealing, and Korean shares led the region after authorities and financial institutions agreed to expand the market-stabilisation fund; Sydney futures pointed to a flat open. US Treasury yields firmed and the dollar sat near a 20-month high as markets priced a rate rise at the Federal Reserve's 9 December meeting (<a href=\"https://www.fxbus.com/en/live/p/32\" target=\"_blank\" rel=\"noopener\">the live wire</a>; <a href=\"https://www.westpaciq.com.au/economics/2026/12/Morning-report-1-Dec-2026\" target=\"_blank\" rel=\"noopener\">Westpac's morning report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "India, Monday: Sensex 85,021.02 (+2.02%), Nifty 26,150.55 (+2.12%), MidCap 150 +1.70%, SmallCap 250 +0.64%. Realty +2.73%, PSU banks +2.70% and private banks +2.69% led; media and consumer durables slipped. India VIX 16.23 (-1.91%), ten-year 7.315, rupee 92.4125 (<a href=\"https://www.capitalmarket.com/markets/news/live-news/benchmarks-end-with-substantial-gains;-realty-index-outperforms/1752681\" target=\"_blank\" rel=\"noopener\">the session report</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261130_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Europe, Monday: STOXX 600 643.92 (+0.01%), leaving the index down about 0.4% for November; DAX 25,373.68 (-0.27%), CAC 40 8,150.11 (-0.07%), FTSE 100 10,695.16 (-0.03%). German inflation eased while the ECB warned price risks remain tilted upward (<a href=\"https://www.aa.com.tr/en/economy/european-stocks-close-mixed-ahead-of-eurozone-inflation-data/4143225\" target=\"_blank\" rel=\"noopener\">the European close report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Commodities, Monday: Brent settled at $95.95, up 51 cents, still posting its first monthly fall in five months (<a href=\"https://markets.ft.com/data/commodities/tearsheet/historical?c=Brent+Crude+Oil\" target=\"_blank\" rel=\"noopener\">the FT's price table</a>). Gold's December futures settled at $3,637.70, down 0.1%, with spot at $3,629.55; bullion lost about 6.3% in November, a third straight monthly decline, after touching its lowest since August 2025 last week (<a href=\"https://www.mining.com/web/gold-price-heads-for-third-monthly-drop-on-higher-dollar-and-rate-hike-bets/\" target=\"_blank\" rel=\"noopener\">Reuters' settlement report</a>). MCX gold for December delivery eased 0.45% to Rs 1,24,650 (<a href=\"https://www.capitalmarket.com/markets/news/live-news/benchmarks-end-with-substantial-gains;-realty-index-outperforms/1752681\" target=\"_blank\" rel=\"noopener\">the session report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "IPOs",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Mahanadi's second day: flat. The stock closed at Rs 132.60, exactly Friday's close, after trading between 129.05 and 134.55 on 15,98,775 shares; that leaves it 2.5% under the Rs 136 issue price (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261130_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The week's issues. Matangi Rubber opens today: Rs 163 to 172 a share, Rs 125.16 crore in all (Rs 99.10 crore fresh, Rs 26.06 crore offer for sale), closing Thursday. Monomark Engineering opens tomorrow at Rs 60 to 65, Rs 175.50 crore, entirely fresh. Swara Baby Products opens tomorrow at Rs 105 to 111, Rs 799.88 crore. Integris Medtech opens Friday with a Rs 600-crore fresh issue. On the SME boards, A J Packaging opens today at Rs 175 to 180 and Vishwas Refoils & Consumer on Thursday at Rs 85 to 90 (<a href=\"https://www.angelone.in/news/ipos/upcoming-ipos-this-week-nov-30-dec-4-2026-in-india-matangi-rubber-monomark-engineering-and-others\" target=\"_blank\" rel=\"noopener\">the week's IPO calendar</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Top movers - Monday's board",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Monday's verdicts, from the official prints: Infosys +2.80% to 1,184.20 and Kotak Mahindra Bank +2.39% to 512.00 led the paper's tracked names; Shriram Finance +1.54%, TCS +1.13%, HCL Technologies +0.95% and JSW Steel +0.91% followed. Voltas -1.85% to 1,169.00 and Bajaj Auto -0.62% to 10,496.60 fell in a rising market (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261130_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "chart",
+            "svg": "<svg viewBox=\"0 0 760 456\" role=\"img\" aria-label=\"Leaders and laggards among the large names this paper tracks, Monday 30 Nov (% vs Friday close), BSE official prints\"><text x=\"8\" y=\"47\" font-size=\"21\" fill=\"#334155\">Infosys</text><rect x=\"440\" y=\"30\" width=\"112.0\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"552.0\" y=\"49\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+2.80%</text><text x=\"8\" y=\"95\" font-size=\"21\" fill=\"#334155\">Kotak Bank</text><rect x=\"440\" y=\"78\" width=\"95.6\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"535.6\" y=\"97\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+2.39%</text><text x=\"8\" y=\"143\" font-size=\"21\" fill=\"#334155\">Shriram Finance</text><rect x=\"440\" y=\"126\" width=\"61.6\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"501.6\" y=\"145\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+1.54%</text><text x=\"8\" y=\"191\" font-size=\"21\" fill=\"#334155\">TCS</text><rect x=\"440\" y=\"174\" width=\"45.2\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"485.2\" y=\"193\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+1.13%</text><text x=\"8\" y=\"239\" font-size=\"21\" fill=\"#334155\">HCL Tech</text><rect x=\"440\" y=\"222\" width=\"38.0\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"478.0\" y=\"241\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+0.95%</text><text x=\"8\" y=\"287\" font-size=\"21\" fill=\"#334155\">JSW Steel</text><rect x=\"440\" y=\"270\" width=\"36.4\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"476.4\" y=\"289\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+0.91%</text><text x=\"8\" y=\"335\" font-size=\"21\" fill=\"#334155\">ONGC</text><rect x=\"433.6\" y=\"318\" width=\"6.4\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"426.6\" y=\"337\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-0.16%</text><text x=\"8\" y=\"383\" font-size=\"21\" fill=\"#334155\">Bajaj Auto</text><rect x=\"415.2\" y=\"366\" width=\"24.8\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"408.2\" y=\"385\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-0.62%</text><text x=\"8\" y=\"431\" font-size=\"21\" fill=\"#334155\">Voltas</text><rect x=\"366.0\" y=\"414\" width=\"74.0\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"359.0\" y=\"433\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-1.85%</text><line x1=\"440\" y1=\"14\" x2=\"440\" y2=\"436\" stroke=\"#94a3b8\" stroke-width=\"1\"/></svg>"
+          },
+          {
+            "t": "p",
+            "html": "The paper's own names: Asian Paints 2,552.60 (+0.80%), Bharat Electronics 411.60 (+0.12%), Hindalco 924.40 (+0.07%) and ONGC 223.85 (-0.16%). Tech Mahindra printed 936.45 as it traded ex its 1:1 bonus; the halved quote is the record-date adjustment, not a fall. All are BSE official closes (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261130_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Corporate actions",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Tech Mahindra's bonus day. The stock traded ex its 1:1 bonus on Monday, the record date: it opened at 914.00 and closed at 936.45, against Friday's pre-bonus close of 1,815.00. Each share became two, so the exchange's reference price halves; the screen's -48% is that arithmetic, not a loss of value (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261130_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Tata Sons' infusions. Alongside the listing vote, the board unanimously approved capital infusion into four group companies: Air India, Agratas, Tejas Networks and Tata AIG. It also agreed unanimously that funds must be made available to the Shapoorji Pallonji group, without approving the Rs 25,000-crore buyback the SP chairman has sought (<a href=\"https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Finance Goldmine",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Term of the day: ex-bonus adjustment. When a company issues a 1:1 bonus, every shareholder's holding doubles and the exchange resets the reference price to half. Nothing is gained or lost at the reset; the same money now sits in twice as many shares. Monday's Tech Mahindra print is the cleanest possible illustration (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261130_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "p",
+            "html": "GDP versus GVA. Gross value added measures what producers add to goods and services, industry by industry; GDP adds product taxes and subtracts subsidies on top. The two move together but rarely match: July-September GVA grew 7.8% while GDP grew 7.9%, the small gap sitting in the tax-and-subsidy account (<a href=\"https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343758&lang=2&reg=48\" target=\"_blank\" rel=\"noopener\">the statistics ministry's release</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Where the rate stands. At its 5 to 7 October meeting the Monetary Policy Committee voted unanimously to raise the repo rate by 25 basis points to 5.50% and moved its stance to calibrated tightening. The next decision lands Friday (<a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742\" target=\"_blank\" rel=\"noopener\">the Reserve Bank's own policy statement</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "AI Race",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The delay, in context. Anthropic's January pushback is the first time a frontier lab has put a public date-slip on capability grounds alone: Amodei's essay frames it as time bought for weight security and alignment quality, not a response to any incident. Most of the steps are experiments, he says, not permanent commitments; smaller-scale internal research continues through the pause (<a href=\"https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>; <a href=\"https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay\" target=\"_blank\" rel=\"noopener\">Axios</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The essay. OpenAI's answer to the same question arrived the same day: competition should continue, but shared standards should govern superintelligence - limits on capability relative to people, safeguards proven at each threshold, and a common yardstick, for which it offers perplexity and its own published record. The closing line is the tell: better never to build superintelligence than to surrender humanity's control of it (<a href=\"https://openai.com/index/people-must-remain-in-control-of-the-future\" target=\"_blank\" rel=\"noopener\">the essay</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The shutdowns. While the essays argued about the far future, the present tense got shorter: Agent Builder, the Evals platform and saved API prompts went dark on 30 November after six months' notice; three image models follow today; and the entire gpt-5 line plus o3 retires on 11 December, replaced by the gpt-6.1 family (<a href=\"https://platform.openai.com/docs/deprecations\" target=\"_blank\" rel=\"noopener\">OpenAI's deprecations page</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "One concept: the co-operative",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "A company sells to customers; a co-operative is owned by them. One member, one vote - whether a farmer pours twenty litres a day or two hundred - and the surplus flows back to members as price and patronage, not to outside shareholders as dividends. That inversion changes what the firm is for: it does not exist to make its owners exit, because its owners never want to. The structure explains today's long read better than any valuation can: 36 lakh farmers own the brand that crossed a lakh crore, and no takeover code, activist fund or quarterly call can pry it loose. The trade-off is capital - co-operatives raise it slowly, from their own members - which is why the ones that scale are rare, and why Amul's scale is the story."
+          }
+        ]
+      },
+      {
+        "heading": "Setup board",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Monday resolved nothing. All four open lines stay on the watchlist: Kotak's trigger holds a twenty-fourth session, ONGC's coil floor a twelfth, JSW Steel's target untested, and Hindalco's hold above 911-912 is now three sessions old - the day's low dipped into the zone and the close held above it. Mahanadi's flat second session adds no line; the print is stated without inference."
+          },
+          {
+            "t": "p",
+            "html": "Tech Mahindra halved on paper, not in value - the shelved line traded ex its 1:1 bonus and now sits under the Rs 1,500 cap, but it stays shelved unless it clears the published screen afresh. Cash-only swing setups under Rs 1,500 a share; research, not advice."
+          },
+          {
+            "t": "chart",
+            "svg": "<p style=\"color:#64748b;font-size:13px\">Open lines, BSE official closes, Monday 30 November: <b>Kotak Mahindra Bank</b> 512.00 (+2.39%) - trigger holds, twenty-fourth session above 437.55 (day's low 504.25); stop far away at 420. <b>ONGC</b> 223.85 (-0.16%) - twelfth session below the 228 breakout line (high 225.90); coil floor 218.50 intact (low 222.20). <b>JSW Steel</b> 1,334.00 (+0.91%) - target 1,370 untouched (high 1,334.60); reward-to-risk at the worst fill versus the 1,158.95 floor stays below the screen. <b>Hindalco</b> 924.40 (+0.07%) - a third straight close above the 911-912 zone; the day's low of 911.30 dipped into it intraday and the close held. Ledger: <b>HCLTech</b> 1,437.30 (+0.95%), resolved earlier at the 1,468.00 exit; <b>Infosys</b> 1,184.20 (+2.80%). Shelved: <b>Voltas</b> 1,169.00 (-1.85%); <b>Tech Mahindra</b> 936.45, ex its 1:1 bonus - the halved print is the adjustment, and the line stays shelved unless it clears the screen afresh.</p>"
+          },
+          {
+            "t": "chart",
+            "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"ONGC: coil floor to coil top, Monday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">ONGC</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"306.7\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 218.50</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">coil top 238.75</text><text x=\"306.7\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Mon close 223.85</text><text x=\"386.0\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">breakout line 228</text></svg>"
+          }
+        ]
+      },
+      {
+        "heading": "How the board scores",
+        "blocks": [
+          {
+            "t": "rows",
+            "items": [
+              {
+                "n": "1",
+                "title": "No prior-day stop trade",
+                "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+              },
+              {
+                "n": "2",
+                "title": "Worst fill in the zone",
+                "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+              },
+              {
+                "n": "3",
+                "title": "R:R on the worst fill",
+                "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+              },
+              {
+                "n": "4",
+                "title": "Resolution only",
+                "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The week ahead",
+        "blocks": [
+          {
+            "t": "rows",
+            "items": [
+              {
+                "n": "1",
+                "title": "Tue 1 Dec",
+                "detail": "Matangi Rubber's public issue opens (to Thursday), A J Packaging opens on the NSE SME board, and Mahanadi Coalfields trades its third session. OpenAI's older image models shut down today."
+              },
+              {
+                "n": "2",
+                "title": "Wed 2 Dec",
+                "detail": "Monomark Engineering and Swara Baby Products open their public issues."
+              },
+              {
+                "n": "3",
+                "title": "Thu 3 Dec",
+                "detail": "Matangi's issue closes; Vishwas Refoils & Consumer opens on the BSE SME board."
+              },
+              {
+                "n": "4",
+                "title": "Fri 4 Dec and beyond",
+                "detail": "The Reserve Bank's rate decision lands Friday, with the repo rate at 5.50% since the October rise. US November jobs data comes the same day. Integris Medtech opens Friday. Next week: the Federal Reserve decides on 9 December, and the NYSE and Nasdaq move to 23-hour trading from 6 December."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Notes on this edition",
+        "blocks": [
+          {
+            "t": "bullets",
+            "items": [
+              "Sources read for this edition: The Hindu, Reuters and Fortune India on the Tata Sons vote; the statistics ministry's GDP release; the session report and BSE's official bhavcopy for prices; CNBC for the US close; the FT's table for Brent; Reuters for gold; the Associated Press and Axios for the Anthropic delay; OpenAI's own essay and deprecations page; Anadolu's European close; Westpac and the live wires for Asia; Angel One's IPO calendar; The Hindu's evening wrap for the bills.",
+              "The Tata Sons vote is as reported by The Hindu and corroborated by Reuters and Fortune India; the wording here is \"dissent recorded\", not the looser headline versions. FII and DII figures are provisional, compiled by the exchanges; the confirmed figures come from the depository and are dated to the previous trading day. Tokyo's move is early trade, not a close. No forecasts are printed for the rate decision or the jobs report.",
+              "This paper reports and explains; it does not predict."
+            ]
+          },
+          {
+            "t": "closing",
+            "html": "See you tomorrow."
+          }
+        ]
+      }
+    ]
+  }
+}
