@@ -1,0 +1,106 @@
+{
+ "scored_for": "2026-12-01",
+ "source": "BSE official unified bhavcopy BhavCopy_BSE_CM_0_0_0_20261201_F_0000.CSV (TradDt 2026-12-01)",
+ "session_note": "Tuesday 1 Dec 2026. File PrvsClsgPric matches Monday's official closes on all twelve tracked names held in these records (cross-check passed); BSE's own previous-close chain accepted for Shriram Finance and TCS, whose closes the Ed57 print carried as percentages only. Index closes not sourced in this leg. No resolutions today; no new setup clears the screen.",
+ "open_lines": [
+  {
+   "name": "Kotak Mahindra Bank",
+   "ticker": "KOTAKBANK",
+   "close": 521.0,
+   "prev": 512.0,
+   "chg_pct": 1.76,
+   "high": 525.15,
+   "low": 510.5,
+   "status": "Watchlist - trigger held",
+   "trigger": "post-print strength above Rs 437.55",
+   "stop": "below Rs 420 shelves it",
+   "scoring": "Trigger holds - 25th session above 437.55 (today's low 510.50). Closed 521.00 (+1.76%). Still a candidate, not a setup. Stop 420 far away. No resolution."
+  },
+  {
+   "name": "ONGC",
+   "ticker": "ONGC",
+   "close": 224.0,
+   "prev": 223.85,
+   "chg_pct": 0.07,
+   "high": 226.2,
+   "low": 223.4,
+   "status": "Watchlist - inside coil, breakout leg not re-established",
+   "trigger": "breakout above 228 with crude holding",
+   "stop": "coil floor Rs 218.50",
+   "target": "coil top Rs 238.75",
+   "scoring": "Closed 224.00 (+0.07%) - thirteenth session below the 228 breakout line (high 226.20). Coil floor 218.50 intact (low 223.40). R:R at worst fill stays below the screen. No resolution."
+  },
+  {
+   "name": "JSW Steel",
+   "ticker": "JSWSTEEL",
+   "close": 1339.0,
+   "prev": 1334.0,
+   "chg_pct": 0.37,
+   "high": 1355.4,
+   "low": 1332.4,
+   "status": "Watchlist - target untouched",
+   "trigger": null,
+   "target": "Rs 1,370",
+   "scoring": "Closed 1,339.00 (+0.37%), high 1,355.40 - the nearest approach to the 1,370 target yet (1.1% short), but the target stays untouched. R:R at worst fill still fails the screen. No resolution."
+  },
+  {
+   "name": "Hindalco",
+   "ticker": "HINDALCO",
+   "close": 911.8,
+   "prev": 924.4,
+   "chg_pct": -1.36,
+   "high": 924.65,
+   "low": 911.8,
+   "status": "Watchlist - hold above 911-912 ends at three sessions",
+   "trigger": null,
+   "scoring": "Closed 911.80 (-1.36%) - the close lands inside the 911-912 zone (low equals close), so the three-session string of closes above the zone ends. The 911 edge itself held. No stop was published for this line; no resolution. Candidate status unchanged: still no verified entry zone, not a setup."
+  }
+ ],
+ "ledger_after_close": [
+  {
+   "name": "HCL Technologies",
+   "ticker": "HCLTECH",
+   "close": 1433.7,
+   "prev": 1437.3,
+   "chg_pct": -0.25,
+   "note": "Resolved line (exit 1,468.00, gross +6.53% / net +6.23%). Post-exit print only."
+  },
+  {
+   "name": "Infosys",
+   "ticker": "INFY",
+   "close": 1177.6,
+   "prev": 1184.2,
+   "chg_pct": -0.56,
+   "note": "Ledger watch name."
+  }
+ ],
+ "shelved": [
+  {
+   "name": "Voltas",
+   "ticker": "VOLTAS",
+   "close": 1188.0,
+   "prev": 1169.0,
+   "chg_pct": 1.63
+  },
+  {
+   "name": "Tech Mahindra",
+   "ticker": "TECHM",
+   "close": 924.0,
+   "prev": 936.45,
+   "chg_pct": -1.33,
+   "note": "First full post-bonus session: -1.33% vs Monday's post-bonus close 936.45. The line stays shelved unless it clears the published screen afresh."
+  }
+ ],
+ "mahanadi": {
+  "ticker": "MAHACOAL",
+  "series": "B",
+  "open": 131.4,
+  "high": 136.5,
+  "low": 131.4,
+  "close": 133.85,
+  "prev": 132.6,
+  "chg_pct": 0.94,
+  "issue": 136,
+  "note": "Third session: closed 133.85 (+0.94%), still 1.6% below the Rs 136 issue price. Traded above the issue price intraday for the first time (high 136.50). No board line; prints stated without inference."
+ }
+}
