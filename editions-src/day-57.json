@@ -6,7 +6,7 @@
     "longread": "57"
   },
   "edition": {
-    "fact": "Edition 57. Tuesday 1 December 2026. This edition runs 2,953 words. The Tata Sons board voted five to one to send its listing plan to the Reserve Bank, with Noel Tata's dissent recorded and the chairman's casting vote used; the economy grew 7.9% in July-September; the Sensex rose 2% ahead of the print; and Anthropic delayed its next frontier model to January. The long read: Amul, the co-operative that made milk a protest.",
+    "fact": "Edition 57. Tuesday 1 December 2026. This edition runs 2,941 words. The Tata Sons board sent its listing plan to the Reserve Bank after the chairman's casting vote broke a deadlock, with Noel Tata's dissent recorded; the economy grew 7.9% in July-September; the Sensex rose 2% ahead of the print; and Anthropic delayed its next frontier model to January. The long read: Amul, the co-operative that made milk a protest.",
     "intro": "The 5-minute lead route is first; sections carry the detail. The long read: a milk strike in 1946, an engineer who meant to leave Anand, half a million farmers who funded a film at two rupees each, and the co-operative that crossed a lakh crore.",
     "groups": [
       {
@@ -14,7 +14,7 @@
         "blocks": [
           {
             "t": "p",
-            "html": "The board decides. The Tata Sons board voted on Monday night to send its listing implementation plan to the Reserve Bank; Tata Trusts chairman Noel Tata voted against, his dissent recorded, and chairman N Chandrasekaran used his casting vote to make it five to one (<a href=\"https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>; <a href=\"https://www.devdiscourse.com/article/international/4014097-indias-tata-group-pushes-ahead-with-listing-plan-in-setback-for-family-patriarch\" target=\"_blank\" rel=\"noopener\">Reuters' report</a>)."
+            "html": "The board decides. The Tata Sons board voted on Monday night to send its listing implementation plan to the Reserve Bank; Tata Trusts chairman Noel Tata voted against, his dissent recorded, and chairman N Chandrasekaran used his casting vote to break the deadlock (<a href=\"https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-roadmap-despite-noel-tatas-dissent-ahead-of-december-11-rbi-deadline/article71761525.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's report</a>; <a href=\"https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html\" target=\"_blank\" rel=\"noopener\">CNBC's account</a>)."
           },
           {
             "t": "p",
@@ -51,7 +51,7 @@
         "blocks": [
           {
             "t": "p",
-            "html": "The vote, in the record. The resolution was to submit the company's listing implementation plan to the Reserve Bank. Voting in favour: chairman N Chandrasekaran, directors Harish Manwani, Anita George and Saurabh Agrawal, and Tata Trusts nominee Venu Srinivasan; Chandrasekaran also exercised his casting vote. Against: Noel Tata, the Tata Trusts chairman, whose dissent was formally recorded. Five to one (<a href=\"https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>; <a href=\"https://www.fortuneindia.com/business-news/noel-tatas-veto-chandrasekarans-casting-vote-as-tata-sons-board-approves-ipo-plan/173099\" target=\"_blank\" rel=\"noopener\">Fortune India's account</a>)."
+            "html": "The vote, in the record. The resolution was to submit the company's listing implementation plan to the Reserve Bank. It passed after chairman N Chandrasekaran exercised his casting vote to break a deadlock; Tata Trusts chairman Noel Tata voted against, his dissent formally recorded (<a href=\"https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-roadmap-despite-noel-tatas-dissent-ahead-of-december-11-rbi-deadline/article71761525.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's report</a>; <a href=\"https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html\" target=\"_blank\" rel=\"noopener\">CNBC's account</a>)."
           },
           {
             "t": "p",
@@ -75,7 +75,7 @@
           },
           {
             "t": "p",
-            "html": "The session that preceded it. Markets rallied into the print: the Sensex's 2.02% rise and the Nifty's 2.12% came on positive global cues and sustained foreign buying, with realty, PSU banks and private banks leading and the volatility index easing to 16.23. The rupee firmed to 92.4125 from 93.00; the ten-year yield edged to 7.315. The GDP data landed after the close (<a href=\"https://www.capitalmarket.com/markets/news/live-news/benchmarks-end-with-substantial-gains;-realty-index-outperforms/1752681\" target=\"_blank\" rel=\"noopener\">the session report</a>)."
+            "html": "The session that preceded it. Markets rallied into the print: the Sensex's 2.02% rise and the Nifty's 2.12% came on positive global cues and sustained foreign buying, with realty, PSU banks and private banks leading and the volatility index easing to 16.23. The rupee firmed 70 paise to 92.30; the ten-year yield edged to 7.315. The GDP data landed after the close (<a href=\"https://www.capitalmarket.com/markets/news/live-news/benchmarks-end-with-substantial-gains;-realty-index-outperforms/1752681\" target=\"_blank\" rel=\"noopener\">the session report</a>; <a href=\"https://timesofindia.indiatimes.com/business/india-business/rupee-rebounds-70-paise-to-92-30-logs-best-monthly-gain-in-8-years/articleshow/136292074.cms\" target=\"_blank\" rel=\"noopener\">the rupee report</a>)."
           },
           {
             "t": "p",
@@ -100,7 +100,7 @@
           },
           {
             "t": "p",
-            "html": "India, Monday: Sensex 85,021.02 (+2.02%), Nifty 26,150.55 (+2.12%), MidCap 150 +1.70%, SmallCap 250 +0.64%. Realty +2.73%, PSU banks +2.70% and private banks +2.69% led; media and consumer durables slipped. India VIX 16.23 (-1.91%), ten-year 7.315, rupee 92.4125 (<a href=\"https://www.capitalmarket.com/markets/news/live-news/benchmarks-end-with-substantial-gains;-realty-index-outperforms/1752681\" target=\"_blank\" rel=\"noopener\">the session report</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261130_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+            "html": "India, Monday: Sensex 85,021.02 (+2.02%), Nifty 26,150.55 (+2.12%), MidCap 150 +1.70%, SmallCap 250 +0.64%. Realty +2.73%, PSU banks +2.70% and private banks +2.69% led; media and consumer durables slipped. India VIX 16.23 (-1.91%), ten-year 7.315, rupee 92.30 (<a href=\"https://www.capitalmarket.com/markets/news/live-news/benchmarks-end-with-substantial-gains;-realty-index-outperforms/1752681\" target=\"_blank\" rel=\"noopener\">the session report</a>; <a href=\"https://timesofindia.indiatimes.com/business/india-business/rupee-rebounds-70-paise-to-92-30-logs-best-monthly-gain-in-8-years/articleshow/136292074.cms\" target=\"_blank\" rel=\"noopener\">the rupee report</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261130_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
           },
           {
             "t": "p",
