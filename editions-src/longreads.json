@@ -8605,6 +8605,14 @@
         ]
       }
     ],
-    "audio": {}
+    "audio": {
+      "full": "audio/lr57-full.m4a",
+      "durations": {
+        "full": 531.603
+      },
+      "times": {
+        "full": "audio/lr57-full.times.json"
+      }
+    }
   }
 }

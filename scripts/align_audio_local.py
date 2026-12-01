@@ -116,13 +116,14 @@ ONES = {'zero':0,'one':1,'two':2,'three':3,'four':4,'five':5,'six':6,'seven':7,'
         'nine':9,'ten':10,'eleven':11,'twelve':12,'thirteen':13,'fourteen':14,'fifteen':15,
         'sixteen':16,'seventeen':17,'eighteen':18,'nineteen':19}
 TENS = {'twenty':20,'thirty':30,'forty':40,'fifty':50,'sixty':60,'seventy':70,'eighty':80,'ninety':90}
-MULT = {'hundred':100,'thousand':1000}
+MULT = {'hundred':100,'thousand':1000,'lakh':100000,'lac':100000,'crore':10000000}
 SKIP = {'percent'}
 
 def norm(t):
     """Normalize for matching: spoken number words become digits on both sides,
     so 'ninety-six point seven three' and '96.73' compare equal."""
     t = re.sub(r'(\d),(\d)', r'\1\2', t)  # 22,520 -> 22520
+    t = re.sub(r'(\d+(?:\.\d+)?) (lakh|lac|crore)\b', lambda m: str(int(float(m.group(1))*MULT[m.group(2)])), t)  # 36 lakh -> 3600000
     toks = TOKEN.findall(t.lower().replace('-', ' '))
     out, i = [], 0
     while i < len(toks):
@@ -131,6 +132,13 @@ def norm(t):
             i += 1; continue
         if w in ('a', 'an') and i + 1 < len(toks) and toks[i+1] in MULT:
             toks[i] = 'one'; w = 'one'
+        if w in ('nineteen','twenty') and i + 1 < len(toks) and (toks[i+1] in ONES or toks[i+1] in TENS):
+            # year form: 'nineteen seventy' -> 1970, 'twenty twenty six' -> 2026
+            base = 1900 if w == 'nineteen' else 2000
+            val, j = 0, i + 1
+            while j < len(toks) and (toks[j] in ONES or toks[j] in TENS):
+                val += ONES.get(toks[j], TENS.get(toks[j], 0)); j += 1
+            out.append(str(base + val)); i = j; continue
         if w in ONES or w in TENS:
             total, cur, j = 0, 0, i
             while j < len(toks) and (toks[j] in ONES or toks[j] in TENS or toks[j] in MULT):
