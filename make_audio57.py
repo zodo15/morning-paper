@@ -396,6 +396,18 @@ for g in lr['groups']:
     lr_parts.append(h + '. ' + group_text(g))
 texts['lr-full'] = respell(' '.join(lr_parts))
 
+# Post-synthesis speech fixes applied to the shipped audio (Ed57 build):
+# 1) split the dense Sensex/Nifty chain (Kore garbled the level twice: "85,001.02"/"25,001.02")
+# 2) date-range respell "5 to 7 October" -> "fifth to seventh" (was "five to seventh")
+_FIX_OLD = ("The Sensex jumped one thousand six hundred eighty-one point seven six points, two point oh two percent, to eighty-five thousand twenty-one point oh two and the Nifty two point one two percent to twenty-six thousand one hundred fifty point five five on Monday, hours before the G D P release; foreign investors")
+_FIX_NEW = ("The Sensex jumped one thousand six hundred eighty-one point seven six points on Monday, hours before the G D P release. That is a gain of two point oh two percent, to eighty-five thousand twenty-one point oh two. The Nifty rose two point one two percent, to twenty-six thousand one hundred fifty point five five. Foreign investors")
+for _k in ('segment1', 'full'):
+    if _FIX_OLD in texts.get(_k, ''):
+        texts[_k] = texts[_k].replace(_FIX_OLD, _FIX_NEW)
+for _k in ('segment5', 'full'):
+    if _k in texts:
+        texts[_k] = texts[_k].replace('At its five to seventh of October meeting', 'At its fifth to seventh of October meeting')
+
 import os
 os.makedirs('/downloads/ed57audio', exist_ok=True)
 for k, v in texts.items():
