@@ -6,8 +6,8 @@
     "longread": "58"
   },
   "edition": {
-    "fact": "Edition 58. Wednesday 2 December 2026. This edition runs 3,023 words. Iran's Revolutionary Guards claimed three tankers struck mines near the Strait of Hormuz - a claim the US calls false and no maritime authority has confirmed - and oil rose nearly five percent anyway; the Sensex fell 538 points in profit booking; Jensen Huang told Congress Nvidia complied with export laws; and Anthropic said its model found theoretical weaknesses in post-quantum encryption. The long read: Jamnagar, the refinery that rose from a salt desert in 36 months.",
-    "intro": "The 5-minute lead route is first; sections carry the detail. The long read: a refinery dreamed up in Aden, a coast the consultants rejected, and the 36-month build that made India self-sufficient in fuel.",
+    "fact": "Edition 58. Wednesday 2 December 2026. This edition runs 3,155 words. Iran's Revolutionary Guards claimed three tankers struck mines near the Strait of Hormuz - a claim the US calls false and no maritime authority has confirmed - and oil rose nearly five percent anyway; the Sensex fell 538 points in profit booking; Jensen Huang told Congress Nvidia complied with export laws; and Anthropic said its model found theoretical weaknesses in post-quantum encryption. The long read: Jamnagar, the refinery that rose from a salt desert in 36 months, by Reliance's count.",
+    "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The long read: a refinery dreamed up in Aden, a coast the consultants rejected, and the 36-month build, by Reliance's count, that made India self-sufficient in fuel.",
     "groups": [
       {
         "heading": "The 5-minute lead route",
@@ -18,7 +18,7 @@
           },
           {
             "t": "p",
-            "html": "Oil moved anyway. Brent settled 4.81% higher at $94.79, its biggest one-day percentage gain since 10 September, and WTI rose 4.87% to $86.41; both had just posted monthly losses for November (<a href=\"https://www.morningstar.com/news/dow-jones/202612017041/front-month-ice-brent-crude-rose-481-to-settle-at-9479-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' data note</a>; <a href=\"https://www.newsquawk.com/headlines/us-crude-wrap-wti-f7-settles-usd-401-higher-at-usd-8641bbl\" target=\"_blank\" rel=\"noopener\">the WTI wrap</a>)."
+            "html": "Oil moved anyway. Brent settled 4.81% higher at $94.79, its biggest one-day percentage gain since 10 September, and WTI rose 4.87% to $86.41; both had just posted monthly losses for November. Reports cited the shipping claim, signs of improving demand and Monday's Houthi drone strike on a Saudi gas station (<a href=\"https://www.morningstar.com/news/dow-jones/202612017041/front-month-ice-brent-crude-rose-481-to-settle-at-9479-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' data note</a>; <a href=\"https://www.newsquawk.com/headlines/us-crude-wrap-wti-f7-settles-usd-401-higher-at-usd-8641bbl\" target=\"_blank\" rel=\"noopener\">the WTI wrap</a>; <a href=\"https://live.euronext.com/en/financial-news/oil-rises-nearly-5-demand-rebounds-middle-east-supply-disrupted\" target=\"_blank\" rel=\"noopener\">Reuters' market report</a>)."
           },
           {
             "t": "p",
@@ -67,11 +67,11 @@
           },
           {
             "t": "p",
-            "html": "The market's answer. Oil traders priced the risk before the facts settled: Brent's February contract settled at $94.79, up $4.35 or 4.81%, the largest one-day dollar gain since 22 October and the largest percentage gain since 10 September, after touching $95.34; WTI settled at $86.41, up $4.01 or 4.87%. Both benchmarks had fallen through November (<a href=\"https://www.morningstar.com/news/dow-jones/202612017041/front-month-ice-brent-crude-rose-481-to-settle-at-9479-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' data note</a>; <a href=\"https://www.newsquawk.com/headlines/us-crude-wrap-wti-f7-settles-usd-401-higher-at-usd-8641bbl\" target=\"_blank\" rel=\"noopener\">the WTI wrap</a>; <a href=\"https://live.euronext.com/en/financial-news/oil-rises-nearly-5-demand-rebounds-middle-east-supply-disrupted\" target=\"_blank\" rel=\"noopener\">Reuters' market report</a>)."
+            "html": "The market's answer. Oil rose on the shipping claim, on signs of improving demand and after Monday's Houthi drone strike on a Saudi gas station: Brent's February contract settled at $94.79, up $4.35 or 4.81%, the largest one-day dollar gain since 22 October and the largest percentage gain since 10 September, after touching $95.34; WTI settled at $86.41, up $4.01 or 4.87%. Both benchmarks had fallen through November (<a href=\"https://www.morningstar.com/news/dow-jones/202612017041/front-month-ice-brent-crude-rose-481-to-settle-at-9479-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' data note</a>; <a href=\"https://www.newsquawk.com/headlines/us-crude-wrap-wti-f7-settles-usd-401-higher-at-usd-8641bbl\" target=\"_blank\" rel=\"noopener\">the WTI wrap</a>; <a href=\"https://live.euronext.com/en/financial-news/oil-rises-nearly-5-demand-rebounds-middle-east-supply-disrupted\" target=\"_blank\" rel=\"noopener\">Reuters' market report</a>)."
           },
           {
             "t": "p",
-            "html": "The tally behind the nerves. The Joint Maritime Information Center counts seventeen tankers struck since 1 November - which is why an unconfirmed claim moves the price (<a href=\"https://www.marinelog.com/news/centcom-takes-out-minelaying-iranian-usv-in-strait-of-hormuz/\" target=\"_blank\" rel=\"noopener\">Marine Log's report</a>)."
+            "html": "The tally behind the nerves. The Joint Maritime Information Center's tally counts seventeen tankers struck since 1 November, as of its 29 November update, which also records no confirmed attacks in the 72 hours before it (<a href=\"https://www.marinelog.com/news/centcom-takes-out-minelaying-iranian-usv-in-strait-of-hormuz/\" target=\"_blank\" rel=\"noopener\">Marine Log's report</a>)."
           },
           {
             "t": "p",
@@ -96,7 +96,7 @@
           },
           {
             "t": "p",
-            "html": "Yields and the dollar. The ten-year Treasury yield rose 12.9 basis points to 5.053%, its largest one-day rise since 23 September (<a href=\"https://www.morningstar.com/news/dow-jones/202612017148/10-year-treasury-yield-rises-to-5053-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' data note</a>). The dollar index firmed 0.21% to 104.67, touching 104.71, its highest since 26 March 2025, a fourth straight daily gain (<a href=\"https://www.cnbc.com/2026/12/01/us-dollar-euro-forex-data-federal-reserve.html\" target=\"_blank\" rel=\"noopener\">CNBC's FX report</a>)."
+            "html": "Yields and the dollar. The ten-year Treasury yield rose 12.9 basis points to 5.053%, its largest one-day rise since 23 September (<a href=\"https://www.morningstar.com/news/dow-jones/202612017148/10-year-treasury-yield-rises-to-5053-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' data note</a>). The dollar index firmed to about 104.7, its highest since March 2025, a fourth straight daily gain (<a href=\"https://www.cnbc.com/2026/12/01/us-dollar-euro-forex-data-federal-reserve.html\" target=\"_blank\" rel=\"noopener\">CNBC's FX report</a>)."
           },
           {
             "t": "p",
@@ -168,7 +168,7 @@
           },
           {
             "t": "p",
-            "html": "Upper layer, in one paragraph. The Reserve Bank sorts large non-banking finance companies into layers; the 'upper layer' carries bank-like discipline, including mandatory listing within a stated period. Tata Sons was classified an upper-layer NBFC in September 2022; the Reserve Bank set 11 December for its compliance response - the deadline Monday's board plan meets (<a href=\"https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-roadmap-despite-noel-tatas-dissent-ahead-of-december-11-rbi-deadline/article71761525.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's report</a>)."
+            "html": "Upper layer, in one paragraph. The Reserve Bank sorts large non-banking finance companies into layers; the 'upper layer' carries bank-like discipline, including mandatory listing within a stated period. Tata Sons was classified an upper-layer NBFC in September 2022, on the Reserve Bank's own list (<a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=54474\" target=\"_blank\" rel=\"noopener\">the Reserve Bank's 2022 upper-layer list</a>), and the central bank set 11 December for its compliance response - the deadline Monday's board plan meets (<a href=\"https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-roadmap-despite-noel-tatas-dissent-ahead-of-december-11-rbi-deadline/article71761525.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's report</a>)."
           }
         ]
       },
@@ -185,7 +185,7 @@
           },
           {
             "t": "p",
-            "html": "The money round. OpenAI is struggling to close a funding round of up to $20 billion after cutting its valuation target from at least $1.4 trillion to $1.25 trillion, and has pushed its planned listing into the first half of 2027, the Financial Times reported; it lost about $13.5 billion in operating terms last quarter against Anthropic's $567 million. Anthropic's stock, meanwhile, rose 5.3% to $112 on Tuesday, back above its $111.50 debut opening price and 50% off its late-November low (<a href=\"https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation\" target=\"_blank\" rel=\"noopener\">the FT's report via CoinDesk</a>; <a href=\"https://www.investing.com/news/stock-market-news/anthropic-shakes-off-postipo-slump-to-briefly-reclaim-debut-opening-price-5059329\" target=\"_blank\" rel=\"noopener\">Reuters' market report</a>)."
+            "html": "The money round. OpenAI is struggling to close a funding round of up to $20 billion after cutting its valuation target from at least $1.4 trillion to $1.25 trillion, and has pushed its planned listing into the first half of 2027, the Financial Times reported; it lost about $13.5 billion in operating terms last quarter against Anthropic's $567 million. Anthropic's stock, meanwhile, rose as much as 5.3% to about $112 on Tuesday, surpassing its $111.50 debut opening price intraday for the first time since the debut, before closing at $110.67; it is up 50% from its late-November low (<a href=\"https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation\" target=\"_blank\" rel=\"noopener\">the FT's report via CoinDesk</a>; <a href=\"https://www.investing.com/news/stock-market-news/anthropic-shakes-off-postipo-slump-to-briefly-reclaim-debut-opening-price-5059329\" target=\"_blank\" rel=\"noopener\">Reuters' market report</a>)."
           }
         ]
       },
@@ -207,7 +207,7 @@
           },
           {
             "t": "p",
-            "html": "Tech Mahindra is a normal quote again: -1.33% in its first full post-bonus session; the shelved line stays shelved unless it clears the published screen afresh. Cash-only swing setups under Rs 1,500 a share; research, not advice."
+            "html": "Tech Mahindra is a normal quote again: -1.33% in its first full post-bonus session; the shelved line stays shelved unless it clears the published screen afresh. Cash-only swing setups under Rs 1,500 a share; research, not advice. The vocabulary: a trigger is the price that would activate a line, the coil floor its lower bound, the breakout line the level above which a move resumes, and the zone the band a close must hold."
           },
           {
             "t": "chart",
@@ -268,7 +268,7 @@
               {
                 "n": "3",
                 "title": "Fri 4 Dec",
-                "detail": "The Reserve Bank's rate decision lands, with the repo rate at 5.50% since the October rise. US November jobs data comes the same day. Integris Medtech opens."
+                "detail": "The Reserve Bank's rate decision lands, with the repo rate at 5.50% since the October rise (the Reserve Bank's October statement: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742). US November jobs data comes the same day. Integris Medtech opens."
               },
               {
                 "n": "4",
