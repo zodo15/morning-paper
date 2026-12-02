@@ -8614,5 +8614,132 @@
         "full": "audio/lr57-full.times.json"
       }
     }
+  },
+  "58": {
+    "title": "The refinery in the desert",
+    "fact": "A Slow Burn long read, Wednesday 2 December 2026. In 1996, on a barren stretch of Gujarat coast that his own consultants told him to reject, Dhirubhai Ambani began building the world's largest grassroots refinery. It was commissioned in 36 months, added a quarter to India's refining capacity at a stroke, and grew into the largest refining complex on earth: 1.4 million barrels a day, the world's highest complexity index, and a mango orchard where the desert was.",
+    "thumb": "photos/lr58-hero.jpg",
+    "hero": {
+      "img": "photos/lr58-hero.jpg",
+      "alt": "Abstract plate: a vast refinery complex at blue hour seen from a salt-pan shore, distillation towers and flare stacks lit, green mangrove saplings in the foreground",
+      "caption": "Abstract plate for the long read - the complex from the salt pan it was built on."
+    },
+    "groups": [
+      {
+        "heading": "1. The dream from Aden",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The refinery began as a young man's grudge against geography. In the 1950s Dhirubhai Ambani worked in Aden, then the busiest bunkering port in Asia, and the story the family institution tells is that he decided there he would one day build a refinery of his own. He came home in 1957 and started trading yarn in Bombay, saying he dreamed of building India's largest company (<a href=\"https://exhibits.jioinstitute.edu.in/spotlight/shri-dhirubhai-ambani-timeline/feature/the-story-of-jamnagar\" target=\"_blank\" rel=\"noopener\">the Jio Institute's exhibit</a>; <a href=\"https://www.ril.com/about/our-history\" target=\"_blank\" rel=\"noopener\">Reliance's own history</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The route to the refinery ran backwards through the supply chain. The 1977 public issue, oversubscribed seven times, made Reliance Textile Industries a byword for the new equity cult. The Patalganga plant of 1980-82 took the company from cloth into polyester and petrochemicals; Hazira, commissioned in 1991, made it one of the world's largest integrated polyester producers. Each step bought the feedstock of the last. By the mid-1990s the chain had one link left: the crude itself (<a href=\"https://www.ril.com/about/our-history\" target=\"_blank\" rel=\"noopener\">Reliance's own history</a>)."
+          },
+          {
+            "t": "p",
+            "html": "A refinery is the link that everything else consumes. It is also the hardest industrial object a private company can attempt: capital-hungry, politically exposed, and built on a timeline measured in years. Dhirubhai wanted the biggest one ever built from scratch."
+          }
+        ]
+      },
+      {
+        "heading": "2. The site everyone rejected",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The land on offer was Motikhavdi, a barren, desolate stretch of coast about 25 kilometres from Jamnagar city, near a sleepy village of the same name. The world-class project consultants Dhirubhai hired advised him against it: no roads, no electricity, not even sufficient drinking water, and mobilising men and material into such wilderness would take extraordinary effort (<a href=\"https://economictimes.indiatimes.com/industry/energy/oil-gas/reliances-jamnagar-super-refinery-completes-25-yrs-of-operations/articleshow/116769734.cms\" target=\"_blank\" rel=\"noopener\">PTI's twenty-fifth-anniversary account</a>)."
+          },
+          {
+            "t": "p",
+            "html": "He took the land anyway - around 7,500 acres from the Gujarat government - and added a condition nobody had asked for: it would be a green refinery. He sent experts to Israel to learn how to make a desert bloom. The orchard they planted came to be called Lakhibagh, the garden of lakhs, for its mango trees (<a href=\"https://exhibits.jioinstitute.edu.in/spotlight/shri-dhirubhai-ambani-timeline/feature/the-story-of-jamnagar\" target=\"_blank\" rel=\"noopener\">the Jio Institute's exhibit</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The naysaying was the point. He did not want to build an industrial plant, he told his team; he wanted to create a Nandanwan - a celestial garden. Between 1996 and 1999, that is what the desert got."
+          }
+        ]
+      },
+      {
+        "heading": "3. Thirty-six months",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Reliance's own history records the feat in one line: the world's largest grassroots refinery, commissioned in a record time of 36 months. The company brought its own infrastructure with it - a jetty thrown up in a record four months to land equipment, its own concrete plant and pipe-bending shops, and an on-site training centre that turned local hires into welders, fitters and carpenters (<a href=\"https://www.ril.com/about/our-history\" target=\"_blank\" rel=\"noopener\">Reliance's own history</a>; <a href=\"https://exhibits.jioinstitute.edu.in/spotlight/shri-dhirubhai-ambani-timeline/feature/the-story-of-jamnagar\" target=\"_blank\" rel=\"noopener\">the Jio Institute's exhibit</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The build survived what the coast threw at it. A severe cyclone hit Jamnagar during construction. Dhirubhai had ordered the plant designed to withstand an earthquake of magnitude 9 on the Richter scale, because the site sits near a seismic zone; on 26 January 2001, Gujarat's 7.4-magnitude earthquake left the refinery unscathed (<a href=\"https://economictimes.indiatimes.com/industry/energy/oil-gas/reliances-jamnagar-super-refinery-completes-25-yrs-of-operations/articleshow/116769734.cms\" target=\"_blank\" rel=\"noopener\">PTI's twenty-fifth-anniversary account</a>; <a href=\"https://exhibits.jioinstitute.edu.in/spotlight/shri-dhirubhai-ambani-timeline/feature/the-story-of-jamnagar\" target=\"_blank\" rel=\"noopener\">the Jio Institute's exhibit</a>)."
+          },
+          {
+            "t": "p",
+            "html": "At peak construction more than 70,000 workers were on site. Bechtel, the engineering contractor, ran what it called a virtual company: some 2,800 engineers and professionals across 19 offices worldwide, joined on a purpose-built network so that drawings moved as if everyone sat in one room (<a href=\"https://www.bechtel.com/projects/jamnagar-oil-refinery/\" target=\"_blank\" rel=\"noopener\">Bechtel's project account</a>)."
+          },
+          {
+            "t": "figure",
+            "img": "photos/lr58-int1.jpg",
+            "alt": "Abstract plate: a surveyor's tripod on cracked salt-pan ground at dawn, construction cranes sketched as faint lines on the horizon, a single green sapling in a wire guard in the foreground",
+            "caption": "Motikhavdi, 1996: the survey comes before the skyline."
+          }
+        ]
+      },
+      {
+        "heading": "4. What it changed overnight",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The first refinery was launched on 28 December 1999. It was India's first private-sector refinery, and it single-handedly added 25 per cent to the country's total refining capacity: a nation that had been short of fuel became self-sufficient in transport fuels at a stroke, and then an exporter of petrol and diesel to Europe and the United States (<a href=\"https://economictimes.indiatimes.com/industry/energy/oil-gas/reliances-jamnagar-super-refinery-completes-25-yrs-of-operations/articleshow/116769734.cms\" target=\"_blank\" rel=\"noopener\">PTI's twenty-fifth-anniversary account</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The unit started at 27 million tonnes a year, about 560,000 barrels a day, and was later expanded to 33 million tonnes. It was built at nearly 40 per cent lower cost per tonne than comparable Asian refineries of its day. The experts had said an Indian company could not build the world's largest grassroots refinery in three years (<a href=\"https://economictimes.indiatimes.com/industry/energy/oil-gas/reliances-jamnagar-super-refinery-completes-25-yrs-of-operations/articleshow/116769734.cms\" target=\"_blank\" rel=\"noopener\">PTI's twenty-fifth-anniversary account</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Note the dates, because the family and the company tell them with pride: 36 months from empty land to a running refinery. PTI's anniversary account says 33; Reliance's official history says 36. Either way, nothing of that scale had been built that fast."
+          }
+        ]
+      },
+      {
+        "heading": "5. The warts",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The complex grew up faster than the region around it, and the friction showed. In September 2005, tensions over water and an influx of about 10,000 migrant contract labourers boiled into violent clashes between villagers and workers, spilling over to the neighbouring Essar refinery; an estimated 5,000 people were involved (<a href=\"https://en.wikipedia.org/wiki/Jamnagar_refinery\" target=\"_blank\" rel=\"noopener\">the public record</a>)."
+          },
+          {
+            "t": "p",
+            "html": "In September 2015 the death of a construction worker in a labour colony housing over 50,000 migrants triggered unrest: vehicles were torched, stones thrown, and police used tear gas and live fire, killing one person and injuring three; authorities said the original death was likely natural or suicide. In November 2016 a flash fire inside the complex killed two workers and burned six; operations continued (<a href=\"https://en.wikipedia.org/wiki/Jamnagar_refinery\" target=\"_blank\" rel=\"noopener\">the public record</a>)."
+          },
+          {
+            "t": "p",
+            "html": "And the world's largest refinery is, by one accounting, the world's largest refinery emitter: Climate TRACE estimated its 2022 greenhouse-gas emissions at 19.76 million tonnes. In the 2020s the complex also became one of the main refiners of sanctioned Russian crude, exporting products made from it to the very nations doing the sanctioning - legal for India, lucrative for Jamnagar, and a recurring line in shipping reports (<a href=\"https://en.wikipedia.org/wiki/Jamnagar_refinery\" target=\"_blank\" rel=\"noopener\">the public record</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "6. The desert answers",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "A decade after the first refinery, Reliance built a second beside it: 580,000 barrels a day, completed in 2008 in under three years, in a special economic zone, exporting only - the older unit serves India. The second build consumed over 200,000 engineering documents, 1.5 million cubic metres of concrete, 4 million metres of piping and 4,400 pieces of major equipment, on a work site larger than London. Guinness has listed Jamnagar as the world's largest oil refinery complex since 2008, at more than 1.2 million barrels a day combined (<a href=\"https://www.bechtel.com/projects/jamnagar-oil-refinery/\" target=\"_blank\" rel=\"noopener\">Bechtel's project account</a>; <a href=\"https://www.guinnessworldrecords.com/world-records/largest-oil-refinery-complex-\" target=\"_blank\" rel=\"noopener\">the Guinness record</a>; <a href=\"https://economictimes.indiatimes.com/industry/energy/oil-gas/reliances-jamnagar-super-refinery-completes-25-yrs-of-operations/articleshow/116769734.cms\" target=\"_blank\" rel=\"noopener\">PTI's twenty-fifth-anniversary account</a>)."
+          },
+          {
+            "t": "p",
+            "html": "What Reliance says it is today: the largest and most complex single-site refinery in the world, 1.4 million barrels a day, with a Nelson complexity index of 21.1 - the highest anywhere - and 216 grades of crude processed, which is why a week of trouble in one strait is a Jamnagar story too. The site also hosts the world's largest paraxylene complex, the largest refinery off-gas cracker and the largest petcoke gasifier (<a href=\"https://www.ril.com/businesses/energy/refining-marketing\" target=\"_blank\" rel=\"noopener\">Reliance's refining page</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The desert kept its side of the bargain. The mango orchard that began with 102,000 trees - deliberately one up on the Mughal Akbar's own Lakhibagh - is now Asia's largest, over 1.5 lakh trees of more than 200 varieties, and the mangrove belt draws migratory birds. The desalination plant Dhirubhai inaugurated on his 66th birthday turns 1.2 crore gallons of seawater into drinking water every day, and in drought years it supplies the surrounding villages - the same villages the consultants had counted as a reason not to come (<a href=\"https://en.wikipedia.org/wiki/Jamnagar_refinery\" target=\"_blank\" rel=\"noopener\">the public record</a>; <a href=\"https://economictimes.indiatimes.com/industry/energy/oil-gas/reliances-jamnagar-super-refinery-completes-25-yrs-of-operations/articleshow/116769734.cms\" target=\"_blank\" rel=\"noopener\">PTI's twenty-fifth-anniversary account</a>; <a href=\"https://exhibits.jioinstitute.edu.in/spotlight/shri-dhirubhai-ambani-timeline/feature/the-story-of-jamnagar\" target=\"_blank\" rel=\"noopener\">the Jio Institute's exhibit</a>)."
+          },
+          {
+            "t": "figure",
+            "img": "photos/lr58-int2.jpg",
+            "alt": "Abstract plate: a mangrove shoreline at dusk with flamingos in silhouette, refinery flare stacks glowing faintly far behind the tree line, a basket of mangoes on a wooden post in the foreground",
+            "caption": "Lakhibagh: 1.5 lakh mango trees, with the largest refinery on earth behind them."
+          }
+        ]
+      }
+    ],
+    "audio": {}
   }
 }
