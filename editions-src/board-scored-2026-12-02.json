@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-02",
+ "source": "BSE bhavcopy 20261202 (official prints)",
+ "open_lines": [
+  {
+   "name": "Kotak Mahindra Bank",
+   "close": 519.0,
+   "chg": "-0.38%",
+   "low": 512.6,
+   "status": "Watchlist - trigger held",
+   "note": "26th session above 437.55 trigger; stop 420 far away"
+  },
+  {
+   "name": "ONGC",
+   "close": 221.2,
+   "chg": "-1.25%",
+   "high": 225.85,
+   "low": 220.8,
+   "status": "Watchlist - inside coil",
+   "note": "14th session under the 228 breakout line; coil floor 218.50 intact (low 220.80)"
+  },
+  {
+   "name": "JSW Steel",
+   "close": 1318.05,
+   "chg": "-1.56%",
+   "high": 1338.65,
+   "status": "Watchlist - R:R fails screen",
+   "note": "target 1,370 untouched; floor 1,158.95 far"
+  },
+  {
+   "name": "Hindalco",
+   "close": 921.25,
+   "chg": "+1.04%",
+   "low": 906.4,
+   "status": "Watchlist - back above the zone",
+   "note": "closed back above 911-912 after dipping to 906.40 intraday; no stop published, so the dip ends nothing; stated without inference"
+  }
+ ],
+ "resolved_today": [],
+ "ledger": [
+  {
+   "name": "HCLTech",
+   "close": 1394.3,
+   "chg": "-2.75%",
+   "note": "resolved earlier at the 1,468.00 exit"
+  },
+  {
+   "name": "Infosys",
+   "close": 1156.0,
+   "chg": "-1.83%",
+   "note": "ledger"
+  }
+ ],
+ "shelved": [
+  {
+   "name": "Voltas",
+   "close": 1181.0,
+   "chg": "-0.59%"
+  },
+  {
+   "name": "Tech Mahindra",
+   "close": 906.5,
+   "chg": "-1.89%",
+   "note": "normal post-bonus quote"
+  }
+ ],
+ "new_setups": "none cleared the published screen"
+}
