@@ -8740,6 +8740,14 @@
         ]
       }
     ],
-    "audio": {}
+    "audio": {
+      "full": "audio/lr58-full.m4a",
+      "durations": {
+        "full": 579.603
+      },
+      "times": {
+        "full": "audio/lr58-full.times.json"
+      }
+    }
   }
 }
