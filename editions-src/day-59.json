@@ -1,0 +1,301 @@
+{
+  "day": 59,
+  "meta": {
+    "date": "Thursday 3 December 2026",
+    "short": "Thu 3 Dec",
+    "longread": "59"
+  },
+  "edition": {
+    "fact": "Edition 59. Thursday 3 December 2026. This edition runs 3,084 words. Iran's Revolutionary Guards claimed two more tankers struck mines in the Strait of Hormuz overnight, while the UK's maritime watchdog confirmed an LNG tanker struck by an 'unknown projectile', crew safe; the Sensex fell 852 points into the Reserve Bank's decision window and the rupee slid to a provisional 92.97; the NSA called for urgent encryption upgrades after private AI warnings; and Jensen Huang testifies publicly in Washington today. The long read: L&T - two Danes, a desk too small for both, and the firm that built India's refineries, reactors and a submarine hull.",
+    "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The long read: how a two-man Danish agency in wartime Bombay became L&T - the company with no promoter that outbuilt the licence raj, fought off two of India's biggest business houses, and fabricated the hull of INS Arihant.",
+    "groups": [
+      {
+        "heading": "The 5-minute lead route",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Day two of the tanker claims. Iran's Revolutionary Guards said two more oil tankers exploded and caught fire after striking naval mines in the Strait of Hormuz on Tuesday night - one near Oman's port of Khasab, the other in the eastern strait - after claiming three strikes on Tuesday; it named no vessels (<a href=\"https://www.aa.com.tr/en/middle-east/2-oil-tankers-explode-after-striking-naval-mines-in-strait-of-hormuz-iran-says-/4144875\" target=\"_blank\" rel=\"noopener\">Anadolu's report</a>; <a href=\"https://english.alarabiya.net/News/middle-east/2026/12/02/iran-s-irgc-says-two-oil-tankers-hit-sea-mines-in-strait-of-hormuz\" target=\"_blank\" rel=\"noopener\">Reuters via Al Arabiya</a>)."
+          },
+          {
+            "t": "p",
+            "html": "What the watchdog confirmed. The UK Maritime Trade Operations centre reported a verified incident: an LNG tanker struck by an 'unknown projectile' while outbound in the strait, crew safe. Note the wording - Iran says mines, the watchdog says a projectile; this paper prints both, attributed (<a href=\"https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf\" target=\"_blank\" rel=\"noopener\">UKMTO's warning 229-26</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Oil steadied after Tuesday's surge. Brent settled at $95.33, up 54 cents, and WTI at $86.99, up 58 cents; US crude inventories rose 3.3 million barrels against a 363,000 build expected, and Gulf exports ran above 80% of pre-war levels in November on tanker-tracking data (<a href=\"https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html\" target=\"_blank\" rel=\"noopener\">CNBC's oil report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "India falls again into the RBI's decision window. The Sensex dropped 852.39 points, 1.01%, to 83,630.69 and the Nifty 0.86% to 25,670, a second day of losses as crude rose and the central bank's three-day meeting opened; TCS fell 3% (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-2nd-december-2026/article71765417.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's highlights</a>; <a href=\"https://www.indiatoday.in/business/market/story/market-closing-sensex-ends-852-points-lower-nifty-below-25700-tcs-down-3-it-stocks-fall-3052055-2026-12-02\" target=\"_blank\" rel=\"noopener\">India Today's close report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The rupee's weakest close in two weeks. It settled at a provisional 92.97, about half a percent lower, as the Reserve Bank scaled back its special dollar window for state refiners and crude jumped; the policy decision lands Friday (<a href=\"https://www.thehindu.com/business/rupee-drops-55-paise-to-settle-at-9297-against-us-dollar/article71768820.ece\" target=\"_blank\" rel=\"noopener\">PTI's report</a>; <a href=\"https://www.moneycontrol.com/news/business/banks/rupee-falls-48-paise-to-two-week-low-of-92-98-on-higher-crude-omc-dollar-demand-14094141.html\" target=\"_blank\" rel=\"noopener\">Moneycontrol's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The NSA's encryption warning. The US National Security Agency called for an immediate acceleration in encryption upgrades, saying AI companies have privately disclosed discoveries that put existing systems at risk - days after Anthropic published its encryption research (<a href=\"https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning\" target=\"_blank\" rel=\"noopener\">Axios' report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Nvidia's delayed filing. The finance chief said the quarterly filing is delayed for 'more diligence' amid a reported SEC look at its accounting; Jensen Huang testifies publicly before the Senate Banking Committee today at 10:00 AM Eastern (<a href=\"https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/\" target=\"_blank\" rel=\"noopener\">CFO Dive's report</a>; <a href=\"https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\" target=\"_blank\" rel=\"noopener\">the committee's page</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Today. Matangi Rubber's issue closes after a 31-times second day; Vishwas Refoils opens; the Reserve Bank's meeting continues, decision Friday. The long read: L&T - two Danes, a desk too small for both, and the firm that built India's refineries, reactors and a submarine hull."
+          }
+        ]
+      },
+      {
+        "heading": "Front page",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "What Iran claimed, day two. The Revolutionary Guards' navy said two more tankers struck naval mines and caught fire in the strait on Tuesday night, one near Khasab and one in the eastern part, repeating Tuesday's claim of three strikes; again no vessel names, flags or owners were given (<a href=\"https://www.aa.com.tr/en/middle-east/2-oil-tankers-explode-after-striking-naval-mines-in-strait-of-hormuz-iran-says-/4144875\" target=\"_blank\" rel=\"noopener\">Anadolu's report</a>; <a href=\"https://english.alarabiya.net/News/middle-east/2026/12/02/iran-s-irgc-says-two-oil-tankers-hit-sea-mines-in-strait-of-hormuz\" target=\"_blank\" rel=\"noopener\">Reuters via Al Arabiya</a>)."
+          },
+          {
+            "t": "p",
+            "html": "What the UK watchdog confirmed. The UK Maritime Trade Operations centre issued warning 229-26: a 'verified report of an incident involving an LNG Tanker struck by an unknown projectile whilst transiting outbound the Strait of Hormuz', with the crew safe. The word is projectile, not mine - the two accounts are printed as they were made, not merged (<a href=\"https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf\" target=\"_blank\" rel=\"noopener\">UKMTO's warning</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The rhetoric around it. Iran's armed forces chief, Ali Abdollahi, said Tehran would target regional energy infrastructure if Iran's own is attacked; President Trump said he is fine with a change of Iran's leadership, and US officials say an attack on Iran remains on the table (<a href=\"https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html\" target=\"_blank\" rel=\"noopener\">CNBC's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The numbers behind the tape. US crude inventories rose 3.3 million barrels last week against an expected 363,000, the Energy Information Administration said; tanker-tracking data shows Gulf exports above 80% of pre-war levels in November; ING says significantly higher prices are unlikely - a bank's view, printed as one (<a href=\"https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html\" target=\"_blank\" rel=\"noopener\">CNBC's oil report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The market's answer. Brent settled at $95.33, up 54 cents, and WTI at $86.99, up 58 cents - a pause after Tuesday's near-5% jump, holding most of the war premium (<a href=\"https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html\" target=\"_blank\" rel=\"noopener\">CNBC's oil report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Saudi Arabia, the same night. The Saudi-led coalition said it intercepted a Houthi ballistic missile fired toward Jazan, extending the week's exchange of strikes across the region (<a href=\"https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html\" target=\"_blank\" rel=\"noopener\">CNBC's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "India's session, framed. The Sensex's 852-point fall was the second straight daily loss, wiping Rs 6.6 lakh crore off investor wealth by India Today's count; foreign investors were net buyers of Rs 1,288 crore and domestic institutions Rs 2,268 crore, per exchange data reported by CNBC-TV18. Reports attribute the fall to crude, US yields and pre-policy caution - and Reuters notes foreign inflows thinned as global AI-heavy markets recovered (<a href=\"https://www.indiatoday.in/business/market/story/market-closing-sensex-ends-852-points-lower-nifty-below-25700-tcs-down-3-it-stocks-fall-3052055-2026-12-02\" target=\"_blank\" rel=\"noopener\">India Today's close report</a>; <a href=\"https://www.cnbctv18.com/market/fiis-diis-remain-net-buyers-on-december-2-foreign-investors-purchase-rs-1288-crore-in-equities-20046785.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's flow report</a>; <a href=\"https://www.brecorder.com/news/40451742/indian-shares-extend-losses-as-high-crude-us-yields-intensify-profit-taking\" target=\"_blank\" rel=\"noopener\">Reuters' market report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The rupee, in detail. It settled at a provisional 92.97 against the dollar, about half a percent weaker on the day - the news wires disagree on the exact paise move, so this paper prints the close, not the gap. The drivers reported: a fresh crude surge and the Reserve Bank's decision to scale back the special dollar-supply window for state refiners, which pushes oil companies' dollar demand into the market. It is the weakest close in two weeks, not a record (<a href=\"https://www.thehindu.com/business/rupee-drops-55-paise-to-settle-at-9297-against-us-dollar/article71768820.ece\" target=\"_blank\" rel=\"noopener\">PTI's report</a>; <a href=\"https://www.moneycontrol.com/news/business/banks/rupee-falls-48-paise-to-two-week-low-of-92-98-on-higher-crude-omc-dollar-demand-14094141.html\" target=\"_blank\" rel=\"noopener\">Moneycontrol's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The RBI setup. The Monetary Policy Committee began its three-day review on Wednesday; the decision is Friday. The Hindu BusinessLine reports the calls are divided between a quarter- and a half-point rise - market calls, printed as such. The repo rate has been 5.50% since the October rise (<a href=\"https://www.thehindubusinessline.com/money-and-banking/rbi-mpc-begins-three-day-review-amid-divided-calls-for-25-50-bps-rate-hike/article71767874.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's preview</a>; <a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742\" target=\"_blank\" rel=\"noopener\">the Reserve Bank's October statement</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Markets",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "US, Wednesday: Dow 51,257.32 (+0.63%), S&P 500 7,401.26 (+0.04%), Nasdaq 24,689.01 (-0.45%) - the Dow carried by healthcare and financials while AI-linked stocks were sold; Nvidia fell 3%. ADP's November tally came in at 76,000 jobs against 80,000 expected, with October revised to 67,000. Macy's comparable sales rose 1% and it raised its full-year outlook for a third time (Sharecast's close report)."
+          },
+          {
+            "t": "p",
+            "html": "Yields and the dollar. The ten-year Treasury yield sat at 5.066%. The dollar index was little changed near 104.7 - 104.703 on Stooq's series, up 0.02% - holding its highest levels since March 2025 (<a href=\"https://stooq.com/q/d/?i=y&o=0000001&s=dx.f\" target=\"_blank\" rel=\"noopener\">Stooq's dollar index data</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Asia and Europe, Wednesday: the Nikkei rose 276 points to 60,632, a fifth straight gain (<a href=\"https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12022026&idx=nk225\" target=\"_blank\" rel=\"noopener\">Nikkei's own market data</a>). Europe's STOXX 600 added 1.12% to 656.02, a two-week high, with defence shares leading (Dow Jones' data note; Reuters' report)."
+          },
+          {
+            "t": "p",
+            "html": "India, Wednesday: Sensex 83,630.69 (-1.01%), Nifty 25,670.00 (-0.86%); the Sensex's day low was 83,215.06. TCS, IndiGo, HCLTech, Titan, Airtel and PowerGrid were the laggards; Trent, Adani Ports, Axis Bank and M&M the winners. The ten-year yield ended at 7.3107% from 7.2884% (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-2nd-december-2026/article71765417.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's highlights</a>; <a href=\"https://www.indiatoday.in/business/market/story/market-closing-sensex-ends-852-points-lower-nifty-below-25700-tcs-down-3-it-stocks-fall-3052055-2026-12-02\" target=\"_blank\" rel=\"noopener\">India Today's close report</a>; <a href=\"https://squawknews.com/news/1005929-india-10-year-benchmark-bond-yield-ends-at-7-3107\" target=\"_blank\" rel=\"noopener\">the bond-yield flash</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Commodities and the rupee, Wednesday: Brent $95.33 (+54 cents) and WTI $86.99 (+58 cents) (<a href=\"https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html\" target=\"_blank\" rel=\"noopener\">CNBC's oil report</a>). Gold snapped a two-session losing streak: December Comex settled 1.43% higher at $3,651.90, its best since 19 November (<a href=\"https://www.morningstar.com/news/dow-jones/202612026300/comex-gold-settles-143-higher-at-365190-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' data note</a>). The rupee settled at a provisional 92.97, about half a percent weaker (<a href=\"https://www.thehindu.com/business/rupee-drops-55-paise-to-settle-at-9297-against-us-dollar/article71768820.ece\" target=\"_blank\" rel=\"noopener\">PTI's report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "IPOs",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Matangi Rubber's second day: subscribed 31.21 times - non-institutional 60.32 times, retail 30.51 times, institutions 10.61 times - with bids for 15.9 crore shares against 50.9 lakh on offer, per NSE data reported by PTI. The Rs 125.16-crore issue (Rs 163 to 172 a share) closes today; listing is tentatively 8 December (<a href=\"https://www.ptinews.com/detail/business/Matangi-Rubber-IPO-subscribed-31-21-times-on-Day-2/4316350\" target=\"_blank\" rel=\"noopener\">PTI's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Two new issues opened Wednesday. Monomark Engineering (Rs 60-65, Rs 120 crore, closing Friday) ended day one subscribed 8.07 times - non-institutional 13.06 times, retail 10.09 times. Swara Baby Products (Rs 105-111, Rs 800 crore, 2-4 December) closed day one 0.17 times subscribed (<a href=\"https://m.economictimes.com/markets/ipos/fpos/monomark-engineering-ipo-opens-today-check-the-price-band-and-other-key-details-should-you-subscribe/amp_articleshow/136358004.cms\" target=\"_blank\" rel=\"noopener\">ET's issue note</a>; <a href=\"https://www.businesstoday.in/markets/ipo-corner/story/swara-baby-products-ipo-opens-for-subscription-today-should-you-apply-check-rating-reviews-570636-2026-12-02\" target=\"_blank\" rel=\"noopener\">Business Today's issue note</a>; <a href=\"https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-3-12409252\" target=\"_blank\" rel=\"noopener\">NDTV Profit's IPO tally</a>). Vishwas Refoils opens today on the BSE SME board; Integris Medtech opens Friday. Mahanadi closed 135.90, up 1.53%, still under its Rs 136 issue price (BSE's official bhavcopy)."
+          }
+        ]
+      },
+      {
+        "heading": "Top movers - Wednesday's board",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Wednesday's verdicts, from the official prints: Hindalco +1.04% to 921.25 and Bajaj Auto +0.10% to 10,275.00 were the only tracked names to rise. TCS -3.46% to 2,525.00 fell hardest - it was also the index's biggest drag - with JSW Steel -1.56% to 1,318.05 and Asian Paints -0.87% to 2,561.50 behind it (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261202_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "chart",
+            "svg": "<svg viewBox=\"0 0 760 456\" role=\"img\" aria-label=\"Leaders and laggards among the large names this paper tracks, Wednesday 2 Dec (%% vs Tuesday close), BSE official prints\"><text x=\"8\" y=\"47\" font-size=\"21\" fill=\"#334155\">Hindalco</text><rect x=\"440\" y=\"30\" width=\"41.6\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"481.6\" y=\"49\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+1.04%</text><text x=\"8\" y=\"95\" font-size=\"21\" fill=\"#334155\">Bajaj Auto</text><rect x=\"440\" y=\"78\" width=\"4.0\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"444.0\" y=\"97\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+0.10%</text><text x=\"8\" y=\"143\" font-size=\"21\" fill=\"#334155\">Shriram Fin</text><rect x=\"426.4\" y=\"126\" width=\"13.6\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"419.4\" y=\"145\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-0.34%</text><text x=\"8\" y=\"191\" font-size=\"21\" fill=\"#334155\">Kotak Bank</text><rect x=\"424.8\" y=\"174\" width=\"15.2\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"417.8\" y=\"193\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-0.38%</text><text x=\"8\" y=\"239\" font-size=\"21\" fill=\"#334155\">Voltas</text><rect x=\"416.4\" y=\"222\" width=\"23.6\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"409.4\" y=\"241\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-0.59%</text><text x=\"8\" y=\"287\" font-size=\"21\" fill=\"#334155\">Bharat Elec</text><rect x=\"416.0\" y=\"270\" width=\"24.0\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"409.0\" y=\"289\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-0.60%</text><text x=\"8\" y=\"335\" font-size=\"21\" fill=\"#334155\">Asian Paints</text><rect x=\"405.2\" y=\"318\" width=\"34.8\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"398.2\" y=\"337\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-0.87%</text><text x=\"8\" y=\"383\" font-size=\"21\" fill=\"#334155\">JSW Steel</text><rect x=\"377.6\" y=\"366\" width=\"62.4\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"370.6\" y=\"385\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-1.56%</text><text x=\"8\" y=\"431\" font-size=\"21\" fill=\"#334155\">TCS</text><rect x=\"301.6\" y=\"414\" width=\"138.4\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"294.6\" y=\"433\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-3.46%</text><line x1=\"440\" y1=\"14\" x2=\"440\" y2=\"436\" stroke=\"#94a3b8\" stroke-width=\"1\"/></svg>"
+          },
+          {
+            "t": "p",
+            "html": "The paper's own names: Asian Paints 2,561.50 (-0.87%), Bharat Electronics 417.00 (-0.60%), ONGC 221.20 (-1.25%) and Hindalco 921.25 (+1.04%). Tech Mahindra closed 906.50 (-1.89%), a normal post-bonus quote. All are BSE official closes (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261202_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Corporate actions",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "BSE's new derivatives line. The exchange received SEBI approval to launch derivative contracts on the MSCI BSE India Index - 165 constituents representing around 85% of the Indian equity market - as cash-settled monthly futures and options expiring the last Thursday of each month. Separately, Jio Platforms and Accenture agreed a 50:50 joint venture to build autonomous products for enterprises globally, with an initial commitment of about Rs 4,460 crore ($480 million), Rs 2,230 crore from each; it targets US and European customers first and expects to be operational by mid-to-late 2027, with Senthil Ramani as CEO (<a href=\"https://www.cnbctv18.com/photos/market/stocks-to-watch-for-december-3-bse-jio-platforms-indigo-fortis-healthcare-share-price-20046660.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's stocks-to-watch</a>; <a href=\"https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-3-12409252\" target=\"_blank\" rel=\"noopener\">NDTV Profit's morning brief</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Buybacks, mergers and a twin. Supriya Lifescience's board approved a buyback of up to Rs 85 crore at a maximum Rs 835 a share - up to 10.17 lakh shares, 1.26% of capital - through the open market, a day after the consideration was flagged. The Competition Commission cleared ITC Infotech's acquisition of a 22.106% stake in Happiest Minds, followed by Happiest Minds' merger into ITC Infotech. L&T Technology Services unveiled an Nvidia-powered platform that builds patient-specific digital twins of the lung, brain, liver and heart, shown at RSNA 2026 in Chicago. And the DGCA fined IndiGo Rs 3.75 lakh over maintenance-related lapses; the airline said it expects no significant financial impact, and the stock fell 2.96% (<a href=\"https://www.cnbctv18.com/photos/market/stocks-to-watch-for-december-3-bse-jio-platforms-indigo-fortis-healthcare-share-price-20046660.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's stocks-to-watch</a>; <a href=\"https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-3-12409252\" target=\"_blank\" rel=\"noopener\">NDTV Profit's morning brief</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261202_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Finance Goldmine",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Term of the day: the bhavcopy. The exchanges publish an end-of-day file of official prints - every open, high, low and close, security by security. Every Indian price in this paper comes from BSE's bhavcopy rather than a vendor screen, which is why the numbers here match the exchange's record even when a ticker shows a different tick (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261202_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Order book, in one paragraph. An engineering firm's order book is work it has won but not yet executed - revenue contracted, not yet earned. L&T's stood at a record Rs 8.5 lakh crore after a quarter in which new orders rose 28% to Rs 1.48 lakh crore; the chairman says it gives multi-year revenue visibility. It is the single number that separates a construction company's past from its pipeline (<a href=\"https://www.financialexpress.com/business/industry-lampt-q2-results-net-profit-jumps-32-to-rs-5202-crore-order-inflows-rise-28-4370653/\" target=\"_blank\" rel=\"noopener\">Financial Express' results report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Lattice encryption, in one paragraph. The post-quantum standards designed to survive quantum computers rest on lattice mathematics - problems believed to stay hard even for such machines. Anthropic says one of its models found theoretical weaknesses in that mathematics; the company stresses, and the BBC repeats, that today's systems face no practical threat. The NSA's answer, reported Wednesday, is to accelerate the upgrade anyway (<a href=\"https://www.bbc.com/news/articles/c6y80vl349zko\" target=\"_blank\" rel=\"noopener\">the BBC's report</a>; <a href=\"https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning\" target=\"_blank\" rel=\"noopener\">Axios' report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "AI Race",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The NSA's response. The National Security Agency on Wednesday called for an immediate acceleration in efforts to upgrade modern encryption, saying AI companies have privately disclosed discoveries that put existing systems at risk (<a href=\"https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning\" target=\"_blank\" rel=\"noopener\">Axios' report</a>). It follows Anthropic's Monday papers claiming theoretical weaknesses in the lattice cryptography behind post-quantum standards - a claim the company says carries no practical threat to today's systems (<a href=\"https://www.bbc.com/news/articles/c6y80vl349zko\" target=\"_blank\" rel=\"noopener\">the BBC's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Nvidia's delayed filing. Finance chief Colette Kress said the quarterly 10-Q is delayed for 'more diligence' on risk disclosures, amid a reported SEC examination of Nvidia's accounting (<a href=\"https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/\" target=\"_blank\" rel=\"noopener\">CFO Dive's report</a>; <a href=\"https://www.reuters.com/3fec1b0a85a0/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/\" target=\"_blank\" rel=\"noopener\">Reuters' investigation report</a>). Jensen Huang's public Senate Banking testimony - 'Protecting America's AI Advantage: Oversight of U.S. Export Controls' - is today at 10:00 AM Eastern, after this paper's deadline; it is printed as the day's schedule, nothing more (<a href=\"https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\" target=\"_blank\" rel=\"noopener\">the committee's page</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Salesforce's after-hours drop. The stock fell 10% in extended trading after its fourth-quarter revenue and profit guidance missed estimates; the third quarter itself beat, with revenue of $11.63 billion, up 13%, and adjusted earnings of $4.14 a share, and the company raised its full-year revenue midpoint by $75 million. Dow Jones reports a stronger dollar weighing on the current quarter. Extended-hours moves are market pricing, printed as such (<a href=\"https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html\" target=\"_blank\" rel=\"noopener\">CNBC's report</a>; <a href=\"https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/\" target=\"_blank\" rel=\"noopener\">Salesforce's own release</a>; <a href=\"https://www.morningstar.com/news/dow-jones/202612028365/salesforce-stock-slumps-as-stronger-dollar-will-weigh-on-4q-2nd-update\" target=\"_blank\" rel=\"noopener\">Dow Jones' report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "One concept: the employee trust",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "An employee trust can be a fortress. L&T has had no promoter since its founders stepped back, which made it a target: between 1987 and 2004 it lived under what its former chairman calls the constant threat of takeover, including runs by the Ambani and Birla groups. The defense ended in an unusual ownership structure - the L&T Employees' Trust is today the company's largest shareholder with 14.18%, and the chairman credits employee ownership with ring-fencing the company. The same structure, plus stock options and five bonus issues between 2006 and 2019, made what he estimates are 6,000 employee millionaires (<a href=\"https://www.forbesindia.com/article/leadership/lampt-and-the-growth-of-a-selfdependent-india-after-1947/93894/1\" target=\"_blank\" rel=\"noopener\">Forbes India's profile</a>). The long read tells the whole story."
+          }
+        ]
+      },
+      {
+        "heading": "Setup board",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Wednesday resolved nothing. All four open lines stay on the watchlist: Kotak's trigger holds a twenty-sixth session, ONGC's coil floor a fourteenth, JSW Steel's 1,370 target untested, and Hindalco back above its zone - the close at 921.25 recovered the 911-912 band after an intraday dip to 906.40. No stop was published on the Hindalco line, so the dip ends nothing; the close is the print, and it is stated without inference (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261202_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Tech Mahindra remains a normal quote: 906.50, down 1.89%%, and the shelved line stays shelved unless it clears the published screen afresh. Cash-only swing setups under Rs 1,500 a share; research, not advice. The vocabulary: a trigger is the price that would activate a line, the coil floor its lower bound, the breakout line the level above which a move resumes, and the zone the band a close must hold."
+          },
+          {
+            "t": "chart",
+            "svg": "<p style=\"color:#64748b;font-size:13px\">Open lines, BSE official closes, Wednesday 2 December: <b>Kotak Mahindra Bank</b> 519.00 (-0.38%) - trigger holds, twenty-sixth session above 437.55 (day's low 512.60); stop far away at 420. <b>ONGC</b> 221.20 (-1.25%) - fourteenth session below the 228 breakout line (high 225.85); coil floor 218.50 intact (low 220.80). <b>JSW Steel</b> 1,318.05 (-1.56%) - target 1,370 untouched (high 1,338.65); floor 1,158.95 far. <b>Hindalco</b> 921.25 (+1.04%) - closed back above the 911-912 zone after dipping to 906.40 intraday; no stop was published, so the dip ends nothing. Ledger: <b>HCLTech</b> 1,394.30 (-2.75%), resolved earlier at the 1,468.00 exit; <b>Infosys</b> 1,156.00 (-1.83%). Shelved: <b>Voltas</b> 1,181.00 (-0.59%); <b>Tech Mahindra</b> 906.50 (-1.89%), a normal post-bonus quote.</p>"
+          },
+          {
+            "t": "chart",
+            "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"ONGC: coil floor to coil top, Wednesday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">ONGC</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"256.0\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 218.50</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">coil top 238.75</text><text x=\"256.0\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Wed close 221.20</text><text x=\"386.0\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">breakout line 228</text></svg>"
+          }
+        ]
+      },
+      {
+        "heading": "How the board scores",
+        "blocks": [
+          {
+            "t": "rows",
+            "items": [
+              {
+                "n": "1",
+                "title": "No prior-day stop trade",
+                "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+              },
+              {
+                "n": "2",
+                "title": "Worst fill in the zone",
+                "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+              },
+              {
+                "n": "3",
+                "title": "R:R on the worst fill",
+                "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+              },
+              {
+                "n": "4",
+                "title": "Resolution only",
+                "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The week ahead",
+        "blocks": [
+          {
+            "t": "rows",
+            "items": [
+              {
+                "n": "1",
+                "title": "Thu 3 Dec",
+                "detail": "The Reserve Bank's meeting continues, decision Friday. Matangi Rubber's issue closes; Vishwas Refoils opens on the BSE SME board; Monomark Engineering and Swara Baby Products trade their second day. Bank unions strike at PNB, IDBI Bank and Indian Bank (NDTV Profit). Jensen Huang appears publicly before the US Senate Banking Committee at 10:00 AM Eastern."
+              },
+              {
+                "n": "2",
+                "title": "Fri 4 Dec",
+                "detail": "The Reserve Bank's rate decision lands, with the repo rate at 5.50% since the October rise (the Reserve Bank's October statement: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742). Monomark and Swara close; Integris Medtech opens; US November jobs data arrives."
+              },
+              {
+                "n": "3",
+                "title": "Next week",
+                "detail": "The NYSE and Nasdaq move to 23-hour trading from 6 December; Monomark's allotment is expected 7 December; Matangi's listing is tentatively 8 December; the Federal Reserve decides on 9 December."
+              },
+              {
+                "n": "4",
+                "title": "After that",
+                "detail": "OpenAI's gpt-5 line and o3 retire on 11 December, the same day Tata Sons' compliance response is due to the Reserve Bank - Fortune India reports the plan goes by 10 December. The European Central Bank decides on 17 December."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Notes on this edition",
+        "blocks": [
+          {
+            "t": "bullets",
+            "items": [
+              "Sources read for this edition: Anadolu and Reuters via Al Arabiya for Iran's claims; the UK Maritime Trade Operations centre's own warning for the confirmed incident; CNBC for oil, the region and the rhetoric; The Hindu BusinessLine, India Today and Reuters for the India close; PTI and Moneycontrol for the rupee; The Hindu BusinessLine's preview for the policy calls; CNBC-TV18 for flows and corporate filings; NDTV Profit for the day-one IPO tallies and morning corporate brief; Stooq for the dollar index; Dow Jones for gold; Sharecast for the US close; Nikkei's own market data for Tokyo; SquawkNews for the ten-year yield; Axios for the NSA; the BBC for Anthropic's claim; CFO Dive and Reuters for Nvidia's filing; the Senate committee's own page for the testimony; CNBC, Salesforce's own release and Dow Jones for earnings; PTI and ET for the IPOs; BSE's official bhavcopy for every Indian price.",
+              "Iran's tanker claims are printed as claims, alongside the UK watchdog's confirmed incident, each worded as the source worded it - 'mines' and 'unknown projectile' are not the same sentence, and this paper does not merge them. The rupee is printed on the market-close series; the news wires disagree on the exact paise move, so the paper prints the close, not the gap. FII and DII figures are provisional, compiled by the exchanges and reported by CNBC-TV18. After-hours moves are market pricing, printed as such. Rate calls cited in market reports are market calls, not forecasts; no predictions are printed.",
+              "This paper reports and explains; it does not predict."
+            ]
+          },
+          {
+            "t": "closing",
+            "html": "See you tomorrow."
+          }
+        ]
+      }
+    ]
+  }
+}
