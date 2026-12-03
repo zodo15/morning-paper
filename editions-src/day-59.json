@@ -302,5 +302,66 @@
         ]
       }
     ]
+  },
+  "audio": {
+    "quick": "audio/d59-quick.m4a",
+    "durations": {
+      "full": 1554.475,
+      "quick": 195.328,
+      "segment1": 259.2,
+      "segment2": 120.704,
+      "segment3": 117.461,
+      "segment4": 374.272,
+      "segment5": 215.253,
+      "segment6": 139.52,
+      "segment7": 106.709,
+      "segment8": 221.355
+    },
+    "segments": [
+      {
+        "key": "segment1",
+        "label": "Opening and the five-minute lead route"
+      },
+      {
+        "key": "segment2",
+        "label": "Front page: what Iran claimed day two, what the UK watchdog confirmed, and the rhetoric"
+      },
+      {
+        "key": "segment3",
+        "label": "Front page: the market's answer, Saudi Arabia the same night, India's session, the rupee, and the RBI setup"
+      },
+      {
+        "key": "segment4",
+        "label": "Markets, IPOs, and the top movers"
+      },
+      {
+        "key": "segment5",
+        "label": "Corporate actions and Finance Goldmine"
+      },
+      {
+        "key": "segment6",
+        "label": "AI Race and one concept"
+      },
+      {
+        "key": "segment7",
+        "label": "The setup board and how the board scores"
+      },
+      {
+        "key": "segment8",
+        "label": "The week ahead and the notes on this edition"
+      }
+    ],
+    "segment1": "audio/d59-segment1.m4a",
+    "segment2": "audio/d59-segment2.m4a",
+    "segment3": "audio/d59-segment3.m4a",
+    "segment4": "audio/d59-segment4.m4a",
+    "segment5": "audio/d59-segment5.m4a",
+    "segment6": "audio/d59-segment6.m4a",
+    "segment7": "audio/d59-segment7.m4a",
+    "segment8": "audio/d59-segment8.m4a",
+    "full": "audio/d59-full.m4a"
+  },
+  "times": {
+    "full": "audio/d59-full.times.json"
   }
 }

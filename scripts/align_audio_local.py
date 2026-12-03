@@ -118,6 +118,11 @@ ONES = {'zero':0,'one':1,'two':2,'three':3,'four':4,'five':5,'six':6,'seven':7,'
 TENS = {'twenty':20,'thirty':30,'forty':40,'fifty':50,'sixty':60,'seventy':70,'eighty':80,'ninety':90}
 MULT = {'hundred':100,'thousand':1000,'lakh':100000,'lac':100000,'crore':10000000}
 SKIP = {'percent'}
+ORD = {'first':1,'second':2,'third':3,'fourth':4,'fifth':5,'sixth':6,'seventh':7,'eighth':8,'ninth':9,'tenth':10,
+       'eleventh':11,'twelfth':12,'thirteenth':13,'fourteenth':14,'fifteenth':15,'sixteenth':16,'seventeenth':17,
+       'eighteenth':18,'nineteenth':19,'twentieth':20,'twenty-first':21,'twenty-second':22,'twenty-third':23,
+       'twenty-fourth':24,'twenty-fifth':25,'twenty-sixth':26,'twenty-seventh':27,'twenty-eighth':28,
+       'twenty-ninth':29,'thirtieth':30,'thirty-first':31}
 
 def norm(t):
     """Normalize for matching: spoken number words become digits on both sides,
@@ -132,13 +137,19 @@ def norm(t):
             i += 1; continue
         if w in ('a', 'an') and i + 1 < len(toks) and toks[i+1] in MULT:
             toks[i] = 'one'; w = 'one'
+        if w in ORD:
+            out.append(str(ORD[w])); i += 1; continue
         if w in ('nineteen','twenty') and i + 1 < len(toks) and (toks[i+1] in ONES or toks[i+1] in TENS):
             # year form: 'nineteen seventy' -> 1970, 'twenty twenty six' -> 2026
             base = 1900 if w == 'nineteen' else 2000
             val, j = 0, i + 1
             while j < len(toks) and (toks[j] in ONES or toks[j] in TENS):
                 val += ONES.get(toks[j], TENS.get(toks[j], 0)); j += 1
-            out.append(str(base + val)); i = j; continue
+            if j < len(toks) and toks[j] == 'hour':
+                out.append(str(val))  # 'twenty three hour' = 23-hour, not a year
+            else:
+                out.append(str(base + val))
+            i = j; continue
         if w in ONES or w in TENS:
             total, cur, j = 0, 0, i
             while j < len(toks) and (toks[j] in ONES or toks[j] in TENS or toks[j] in MULT):
@@ -150,10 +161,10 @@ def norm(t):
                     total += max(cur, 1) * MULT[wj]; cur = 0
                 j += 1
             val = total + cur
-            if j + 1 < len(toks) and toks[j] == 'point' and toks[j+1] in ONES:
+            if j + 1 < len(toks) and toks[j] == 'point' and (toks[j+1] in ONES or toks[j+1] == 'oh'):
                 j += 1; dec = ''
-                while j < len(toks) and toks[j] in ONES:
-                    dec += str(ONES[toks[j]]); j += 1
+                while j < len(toks) and (toks[j] in ONES or toks[j] == 'oh'):
+                    dec += str(0 if toks[j] == 'oh' else ONES[toks[j]]); j += 1
                 out.append(f"{val}.{dec}" if dec else str(val))
             else:
                 out.append(str(val))

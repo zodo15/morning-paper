@@ -8875,6 +8875,14 @@
         ]
       }
     ],
-    "audio": {}
+    "audio": {
+      "full": "audio/lr59-full.m4a",
+      "durations": {
+        "full": 661.291
+      },
+      "times": {
+        "full": "audio/lr59-full.times.json"
+      }
+    }
   }
 }

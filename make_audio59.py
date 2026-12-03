@@ -380,7 +380,7 @@ def group_text(g):
     return ' '.join(block_text(b) for b in g['blocks'] if block_text(b))
 
 fact_clean = re.sub(r"This edition runs (?:[0-9,]+|WORDCOUNT) words\.", "", ed['fact'])
-fact_clean = re.sub(r"^Edition 58\. [^.]+\. ", "", fact_clean)
+fact_clean = re.sub(r"^Edition 59\. [^.]+\. ", "", fact_clean)
 opening = respell("Slow Burn, Thursday the third of December twenty twenty-six, edition fifty-nine. " + fact_clean + " " + ed['intro'])
 
 segs = [
@@ -430,6 +430,7 @@ for g in lr['groups']:
     h = re.sub(r"^(\d)\. ", r"Chapter \1. ", g['heading'])
     lr_parts.append(h + '. ' + group_text(g))
 texts['lr-full'] = respell(' '.join(lr_parts))
+texts['lr-full'] = texts['lr-full'].replace('in one thousand nine hundred eighty-nine to ninety', 'in nineteen eighty-nine to ninety')
 
 import os
 os.makedirs('/downloads/ed59audio', exist_ok=True)
