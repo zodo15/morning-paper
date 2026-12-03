@@ -6,7 +6,7 @@
     "longread": "59"
   },
   "edition": {
-    "fact": "Edition 59. Thursday 3 December 2026. This edition runs 3,144 words. Iran's Revolutionary Guards claimed two more tankers struck mines in the Strait of Hormuz on Tuesday night, while the UK's maritime watchdog confirmed an LNG tanker struck by an 'unknown projectile', crew safe; the Sensex fell 852 points into the Reserve Bank's decision window and the rupee slid to a provisional 92.97; the NSA called for urgent encryption upgrades after private AI warnings; and Jensen Huang testifies publicly in Washington today. The long read: L&T - two Danes, a desk too small for both, and the firm that built India's refineries, reactors and a submarine hull.",
+    "fact": "Edition 59. Thursday 3 December 2026. This edition runs 3,148 words. Iran's Revolutionary Guards claimed two more tankers struck mines in the Strait of Hormuz on Tuesday night, while the UK's maritime watchdog confirmed an LNG tanker struck by an 'unknown projectile', crew safe; the Sensex fell 852 points into the Reserve Bank's decision window and the rupee slid to a provisional 92.97; the NSA called for urgent encryption upgrades after private AI warnings; and Jensen Huang testifies publicly in Washington today. The long read: L&T - two Danes, a desk too small for both, and the firm that built India's refineries, reactors and a submarine hull.",
     "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The long read: how a two-man Danish agency in wartime Bombay became L&T - the company with no promoter that outbuilt the licence raj, fought off two of India's biggest business houses, and fabricated the hull of INS Arihant.",
     "groups": [
       {
@@ -273,12 +273,12 @@
               {
                 "n": "4",
                 "title": "After that",
-                "detail": "OpenAI's gpt-5 line and o3 retire on 11 December (<a href=\"https://platform.openai.com/docs/deprecations\" target=\"_blank\" rel=\"noopener\">OpenAI's deprecations page</a>). The European Central Bank decides on 17 December."
+                "detail": "OpenAI's gpt-5 line and o3 retire on 11 December (OpenAI's deprecations page: https://platform.openai.com/docs/deprecations). The European Central Bank decides on 17 December."
               },
               {
                 "n": "5",
                 "title": "After that",
-                "detail": "Tata Sons' written response to the Reserve Bank is due on 11 December - the regulator's letter was dated 11 September with a three-month window (<a href=\"https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>); Fortune India reports the listing plan itself goes to the RBI by 10 December (<a href=\"https://www.fortuneindia.com/business-news/tata-sons-to-send-ipo-plan-to-rbi-by-december-10/173228\" target=\"_blank\" rel=\"noopener\">Fortune India's report</a>)."
+                "detail": "Tata Sons' written response to the Reserve Bank is due on 11 December - the regulator's letter was dated 11 September with a three-month window; Fortune India reports the listing plan itself goes to the RBI by 10 December (Fortune India's report: https://www.fortuneindia.com/business-news/tata-sons-to-send-ipo-plan-to-rbi-by-december-10/173228)."
               }
             ]
           }
