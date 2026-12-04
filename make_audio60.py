@@ -80,6 +80,9 @@ def respell(t):
     t = htmlmod.unescape(t)
     t = t.replace('\u2019', "'").replace('\u2018', "'").replace('\u201c','"').replace('\u201d','"')
     t = t.replace('\u2013','-').replace('\u2014',' - ')
+    # audio: drop bare URLs inside citations BEFORE any number respelling (Ed60 fix: late strip leaked URL digits)
+    t = re.sub(r":\s*https?://[^\s)]+", "", t)
+    t = re.sub(r"https?://\S+", "", t)
     t = re.sub(r"\bFY(\d{4})-(\d{2})\b", lambda m: 'F Y ' + year_say(m.group(1)) + ' to ' + w99(int(m.group(2))), t)
     t = re.sub(r"\bFY(\d{4})\b", lambda m: 'F Y ' + year_say(m.group(1)), t)
     t = re.sub(r"\bEd(\d{2})\b", lambda m: 'Ed ' + w99(int(m.group(1))), t)
@@ -353,7 +356,6 @@ def respell(t):
     # acronym-letter glued to word via hyphen (A I-infrastructure)
     t = re.sub(r"\b((?:[A-Z] )+[A-Z])-([a-z])", r"\1 \2", t)
     t = re.sub(r"\b(the|its|a|an|this|on|of|for|to|by) the (?=(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|thirteenth|fourteenth|fifteenth|sixteenth|seventeenth|eighteenth|nineteenth|twentieth|twenty-first|twenty-second|twenty-third|twenty-fourth|twenty-fifth|twenty-sixth|twenty-seventh|twenty-eighth|twenty-ninth|thirtieth|thirty-first) of )", r"\1 ", t)
-    t = re.sub(r": https?://[^\s)]+", "", t)  # audio: drop bare URLs inside citations
     t = re.sub(r"\bRs\.?(?= )", "rupees", t)
     t = re.sub(r"\s+([.,;:!?])", r"\1", t)
     t = re.sub(r"\s+", " ", t).strip()
