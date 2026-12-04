@@ -8890,9 +8890,9 @@
   "fact": "A Slow Burn long read, Friday 4 December 2026. Salesforce fell 4.8% on Thursday, the day after it reported the highest revenue in its history and a forecast the Street did not want to hear. The company that sells software as a service began in a rented one-bedroom apartment on Telegraph Hill in 1999 - four founders, a dog named Koa, and a strategy drafted on the back of an envelope.",
   "thumb": "photos/lr60-hero.jpg",
   "hero": {
-   "src": "photos/lr60-hero.jpg",
-   "alt": "Abstract plate for the Salesforce long read.",
-   "caption": "Abstract plate for the Salesforce long read."
+   "img": "photos/lr60-hero.jpg",
+   "alt": "Abstract plate: a tiny 1999 Telegraph Hill apartment office, four figures around one desk with a CRT monitor, a sleeping dog and an envelope pinned to the wall",
+   "caption": "Montgomery Street, 1999: four founders, one desk, one dog."
   },
   "groups": [
    {
@@ -8917,7 +8917,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "The product launched on 7 February 2000 at San Francisco's Regency Theater, an event themed 'The End of Software' with 1,500 guests and a concert by The B-52s. The enemy was the licensed CD-ROM - and its king was Siebel Systems, the dominant seller of sales software and the company where Benioff's old boss Larry Ellison was an investor (<a href=\"https://www.salesforce.com/news/stories/the-history-of-salesforce/\" target=\"_blank\" rel=\"noopener\">the company's own history</a>; <a href=\"https://www.businessinsider.com/marc-benioff-salesforcecom-chief-has-pulled-some-crazy-stunts-2012-3\" target=\"_blank\" rel=\"noopener\">Business Insider's catalogue of the stunts</a>)."
+      "html": "The product launched on 7 February 2000 at San Francisco's Regency Theater, an event themed 'The End of Software' with 1,500 guests and a concert by The B-52s. The enemy was the licensed CD-ROM - and its king was Siebel Systems, the dominant seller of sales software (<a href=\"https://www.salesforce.com/news/stories/the-history-of-salesforce/\" target=\"_blank\" rel=\"noopener\">the company's own history</a>; <a href=\"https://www.businessinsider.com/marc-benioff-salesforcecom-chief-has-pulled-some-crazy-stunts-2012-3\" target=\"_blank\" rel=\"noopener\">Business Insider's catalogue of the stunts</a>)."
      },
      {
       "t": "p",
@@ -8929,13 +8929,19 @@
      },
      {
       "t": "p",
-      "html": "Underneath the theatre sat a serious wager. Business software was sold as a licence - a large cheque, a long installation, an upgrade sale years on. Salesforce rented its product by the month, per user, over the internet. The customer could leave; the vendor had to keep deserving the renewal. And in 2000 the company also wrote the cheque that defined its public face: the 1-1-1 model, pledging 1% of equity, product and employee time to communities (<a href=\"https://www.salesforce.com/news/stories/the-history-of-salesforce/\" target=\"_blank\" rel=\"noopener\">the company's own history</a>; <a href=\"https://techcrunch.com/2019/03/08/salesforce-at-20-offers-lessons-for-startup-success/\" target=\"_blank\" rel=\"noopener\">TechCrunch's twenty-year retrospective</a>)."
+      "html": "Underneath the theatre sat a serious wager. Business software was sold as a licence - a large cheque, a long installation, an upgrade sale years on. Salesforce rented its product by the month, per user, over the internet. The customer could leave; the vendor had to keep deserving the renewal. The company also wrote the cheque that defined its public face: the 1-1-1 model, pledging 1% of equity, product and employee time to communities (<a href=\"https://www.salesforce.com/news/stories/the-history-of-salesforce/\" target=\"_blank\" rel=\"noopener\">the company's own history</a>; <a href=\"https://techcrunch.com/2019/03/08/salesforce-at-20-offers-lessons-for-startup-success/\" target=\"_blank\" rel=\"noopener\">TechCrunch's twenty-year retrospective</a>)."
      }
     ]
    },
    {
     "heading": "3. The bust, then the build",
     "blocks": [
+     {
+      "t": "figure",
+      "img": "photos/lr60-int1.jpg",
+      "alt": "Abstract plate: a staged protest outside a 1990s software conference, blank picket signs, a vintage TV camera filming, a police officer arriving",
+      "caption": "The ambush that built the brand: actors, a fake TV crew, and a police report that became the first big story."
+     },
      {
       "t": "p",
       "html": "The dot-com crash nearly killed it. In 2000 Salesforce laid off 20% of its staff, and the subscription model - monthly money, no licence cheques - suddenly looked like the reason it might survive: revenue that arrived every month, from customers who stayed because the product worked. Revenue was $5.4 million for the year ending January 2001 and $22.4 million the year after; in November 2001 Benioff was named chairman and chief executive (<a href=\"https://www.salesforce.com/news/stories/the-history-of-salesforce/\" target=\"_blank\" rel=\"noopener\">the company's own history</a>)."
@@ -8997,11 +9003,17 @@
      },
      {
       "t": "p",
-      "html": "Which brings the story to Wednesday. Third-quarter revenue came in at $11.63 billion, up 13%, the highest in the company's history, with the full-year forecast raised; but the fourth-quarter guide - $12.14 to $12.29 billion - sat below the $12.34 billion analysts expected, about $50 million of it a stronger dollar. The stock fell 10% after hours and closed Thursday down 4.8% (<a href=\"https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/\" target=\"_blank\" rel=\"noopener\">this week's earnings release</a>; <a href=\"https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html\" target=\"_blank\" rel=\"noopener\">CNBC's earnings report</a>)."
+      "html": "Which brings the story to Wednesday. Third-quarter revenue came in at $11.63 billion, up 13%, the highest in the company's history, with the full-year forecast raised; but the fourth-quarter guide - $12.14 to $12.29 billion - sat below the $12.34 billion analysts expected, about $50 million of it a stronger dollar. The stock fell 10% in Thursday's premarket and closed down 4.8% (<a href=\"https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/\" target=\"_blank\" rel=\"noopener\">this week's earnings release</a>; <a href=\"https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html\" target=\"_blank\" rel=\"noopener\">CNBC's earnings report</a>)."
      },
      {
       "t": "p",
       "html": "On the earnings call, Benioff told analysts the company had extended contract duration across every segment and called the moment the biggest opportunity in its history - the same certainty, twenty-seven years on, that launched a protest outside somebody else's conference. The envelope worked once. The bet now is that 'the end of software' was only the first chapter: the next is the end of the task (<a href=\"https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html\" target=\"_blank\" rel=\"noopener\">CNBC's earnings report</a>; <a href=\"https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/\" target=\"_blank\" rel=\"noopener\">this week's earnings release</a>)."
+     },
+     {
+      "t": "figure",
+      "img": "photos/lr60-int2.jpg",
+      "alt": "Abstract plate: a glass tower shaped like an envelope opening at the top, small robot figures marching into a cloud",
+      "caption": "Twenty-seven years on: the envelope opens, and the agents march out."
      }
     ]
    }

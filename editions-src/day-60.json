@@ -6,7 +6,7 @@
   "longread": "60"
  },
  "edition": {
-  "fact": "Edition 60. Friday 4 December 2026. This edition runs 3,293 words. The Reserve Bank's three-day meeting ends this morning, with Governor Sanjay Malhotra announcing the policy decision at 10:00 AM after three straight sessions of market losses and the rupee near 93; the NSA's post-quantum advisory broke bitcoin to a two-year low and lifted cyber-security stocks and gold; Jensen Huang conceded one known instance of chip diversion in a combative Senate hearing; and Brent settled $2.39 lower at $92.94. The long read: Salesforce - four founders, a one-bedroom apartment on Telegraph Hill, and the company that declared the end of software.",
+  "fact": "Edition 60. Friday 4 December 2026. This edition runs 3,313 words. The Reserve Bank's three-day meeting ends this morning, with Governor Sanjay Malhotra announcing the policy decision at 10:00 AM after three straight sessions of market losses and the rupee near 93; the NSA's post-quantum advisory broke bitcoin to a two-year low and lifted cyber-security stocks and gold; Jensen Huang conceded one known instance of chip diversion in a combative Senate hearing; and Brent settled $2.39 lower at $92.94. The long read: Salesforce - four founders, a one-bedroom apartment on Telegraph Hill, and the company that declared the end of software.",
   "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The long read: how a rented apartment, a fake protest and an envelope became Salesforce - the first billion-dollar cloud company, the target of a two-activist siege, and now the biggest bet on digital labor in enterprise software.",
   "groups": [
    {
@@ -30,7 +30,7 @@
      },
      {
       "t": "p",
-      "html": "Oil gives back a third of the war premium. Brent settled at $92.94, down $2.39, and WTI at $84.36, down $2.63, as a fourth straight rise in US inventories and record output outweighed the Gulf tanker attacks; no new incident was confirmed overnight (<a href=\"https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-263-lower-at-usd-8436bbl-brent-g7-settles-usd-239-lower-at-usd-9294bbl\" target=\"_blank\" rel=\"noopener\">Newsquawk's crude wrap</a>; <a href=\"https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084\" target=\"_blank\" rel=\"noopener\">Reuters' oil report</a>)."
+      "html": "Oil gives back ground. Brent settled at $92.94, down $2.39, and WTI at $84.36, down $2.63, as a fourth straight rise in US inventories and record output outweighed the Gulf tanker attacks; no new incident was confirmed overnight (<a href=\"https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-263-lower-at-usd-8436bbl-brent-g7-settles-usd-239-lower-at-usd-9294bbl\" target=\"_blank\" rel=\"noopener\">Newsquawk's crude wrap</a>; <a href=\"https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084\" target=\"_blank\" rel=\"noopener\">Reuters' oil report</a>)."
      },
      {
       "t": "p",
@@ -67,7 +67,7 @@
      },
      {
       "t": "p",
-      "html": "What the NSA actually said. The agency's Tuesday release tells owners, operators and vendors of national-security systems to 'immediately accelerate' the transition to post-quantum cryptography, disclosing that 'frontier SI companies' have privately reported discoveries that affect some cryptographic systems now in use; it warns that adversaries are already collecting encrypted data to decrypt later, and prescribes an inventory of cryptographic dependencies and the CNSA 2.0 algorithm suite in new acquisitions. US officials said separately there is no immediate and widespread threat (<a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\" target=\"_blank\" rel=\"noopener\">the NSA's own release</a>; <a href=\"https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/\" target=\"_blank\" rel=\"noopener\">CyberScoop's report</a>)."
+      "html": "What the NSA actually said. The agency's Tuesday release tells owners, operators and vendors of national-security systems to 'immediately accelerate' the transition to post-quantum cryptography, disclosing that frontier AI companies have privately reported discoveries that affect some cryptographic systems now in use; it warns that adversaries are already collecting encrypted data to decrypt later, and prescribes an inventory of cryptographic dependencies and the CNSA 2.0 algorithm suite in new acquisitions. US officials said separately there is no immediate and widespread threat (<a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\" target=\"_blank\" rel=\"noopener\">the NSA's own release</a>; <a href=\"https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/\" target=\"_blank\" rel=\"noopener\">CyberScoop's report</a>)."
      },
      {
       "t": "p",
@@ -181,11 +181,11 @@
      },
      {
       "t": "p",
-      "html": "Huang under oath-adjacent lights. The hearing's verified moments: the Nvidia chief's one known instance of diversion, unnamed; Chairman Scott's preservation letter covering records to January 2023, including communications involving Megaspeed and Supermicro; the authorized subpoena for Commerce Secretary Lutnick's 17 December appearance; and Republican Senator John Kennedy's public bafflement at the answers. Huang's written testimony defended the export-control record (<a href=\"https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's hearing liveblog</a>; <a href=\"https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf\" target=\"_blank\" rel=\"noopener\">Huang's written testimony</a>)."
+      "html": "The hearing, in verified moments. the Nvidia chief's one known instance of diversion, unnamed; Chairman Scott's preservation letter covering records to January 2023, including communications involving Megaspeed and Supermicro; the authorized subpoena for Commerce Secretary Lutnick's 17 December appearance; and Republican Senator John Kennedy's public bafflement at the answers. Huang's written testimony defended the export-control record (<a href=\"https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's hearing liveblog</a>; <a href=\"https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf\" target=\"_blank\" rel=\"noopener\">Huang's written testimony</a>)."
      },
      {
       "t": "p",
-      "html": "Salesforce's two-sided quarter. The company behind today's long read reported record third-quarter revenue of $11.63 billion, up 13%, and raised its full-year midpoint by $75 million - then guided the current quarter to $12.14-12.29 billion against the $12.34 billion the Street expected, and the stock fell 10% after hours before closing Thursday down 4.8%. It also announced ChatGPTforce, a plugin wiring ChatGPT - and OpenAI's Dots agents, with voice mode - into sales and marketing data (<a href=\"https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/\" target=\"_blank\" rel=\"noopener\">Salesforce's own release</a>; <a href=\"https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html\" target=\"_blank\" rel=\"noopener\">CNBC's earnings report</a>)."
+      "html": "Salesforce's two-sided quarter. The company behind today's long read reported record third-quarter revenue of $11.63 billion, up 13%, and raised its full-year midpoint by $75 million - then guided the current quarter to $12.14-12.29 billion against the $12.34 billion the Street expected, and the stock fell 10% in Thursday's premarket and closed down 4.8%. It also announced ChatGPTforce, a plugin wiring ChatGPT - and OpenAI's Dots agents, with voice mode - into sales and marketing data (<a href=\"https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/\" target=\"_blank\" rel=\"noopener\">Salesforce's own release</a>; <a href=\"https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html\" target=\"_blank\" rel=\"noopener\">CNBC's earnings report</a>)."
      }
     ]
    },
@@ -194,7 +194,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Selling the rain, not the cloud. Before Salesforce, business software was a licence: a big cheque up front, a CD in a box, and an upgrade sale years later. Benioff's bet in 1999 was to rent CRM by the month per user - the customer pays to keep using it, so the vendor has to keep earning it. Every 'as a service' business since, including the AI agents the company now sells by the work unit, runs on that inversion (<a href=\"https://www.salesforce.com/news/stories/the-history-of-salesforce/\" target=\"_blank\" rel=\"noopener\">Salesforce's own history</a>). The long read tells the whole story."
+      "html": "Sold by the month. A subscription turns a sale into a relationship with a renewal date: the money arrives only while the customer stays, and the customer stays only while the product keeps working. That inversion - the vendor re-earning the customer instead of the buyer carrying the risk - is what lets investors count contracted backlog at all, and every 'as a service' business since, from streaming to the AI agents now sold by the work unit, runs on it. Salesforce wrote that playbook in 1999 (<a href=\"https://www.salesforce.com/news/stories/the-history-of-salesforce/\" target=\"_blank\" rel=\"noopener\">Salesforce's own history</a>). The long read tells the whole story."
      }
     ]
    },
@@ -203,7 +203,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Thursday resolved nothing. All four open lines stay on the watchlist: Kotak's trigger holds a twenty-seventh session, ONGC's coil floor a fifteenth, JSW Steel's 1,370 target untested, and Hindalco still above its zone - the close at 913.10 held the 911-912 band after an intraday dip to 908.40. No stop was published on the Hindalco line, so the dip ends nothing; the close is the print, and it is stated without inference (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261203_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+      "html": "All four open lines stay on the watchlist after Thursday: Kotak's trigger is unhit for a twenty-seventh session - the close has stayed above the price that would activate the line every session since it published; ONGC's coil floor holds a fifteenth; JSW Steel's 1,370 target stays untested; and Hindalco is still above its zone - the close at 913.10 sits above the 911-912 band after an intraday dip to 908.40. No stop was published on the Hindalco line, so the dip ends nothing; the close is the print, and it is stated without inference (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261203_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
      },
      {
       "t": "p",
