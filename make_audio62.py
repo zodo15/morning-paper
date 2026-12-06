@@ -404,10 +404,10 @@ opening = respell("Slow Burn, Sunday the sixth of December twenty twenty-six, ed
 
 segs = [
     ("Opening and the five-minute lead route", [0]),
-    ("Front page: the Reserve Bank hike, the flows, and the rupee", None),
-    ("Front page: Nvidia, OpenAI, jobs, the Gulf, and bitcoin", None),
+    ("Front page: the delimitation package and the ratification race", None),
+    ("Front page: the Huang transcript, the tankers, and the F-16", None),
     ("Markets, IPOs, and the top movers", [2,3,4]),
-    ("Corporate actions and the funding item", [5,6]),
+    ("Corporate actions and the Finance Goldmine", [5,6]),
     ("AI Race and one concept", [7,8]),
     ("The setup board and how the board scores", [9,10]),
     ("The week ahead and the notes on this edition", [11,12]),
@@ -421,6 +421,10 @@ texts['segment2'] = ' '.join(fp_texts[:5])
 texts['segment3'] = ' '.join(fp_texts[5:])
 for n, (key, idxs) in enumerate(segs[3:], start=4):
     texts[f'segment{n}'] = ' '.join(respell(group_text(groups[i])) for i in idxs)
+# TTS substituted a famous cryptographer for the scripted name; drop the name in audio only
+_trap = "Turing Award cryptographer Shafi Goldwasser, quoted in the statement, said this week"
+texts['segment6'] = texts['segment6'].replace(_trap, "A Turing Award-winning cryptographer quoted in the statement said this week")
+assert 'Goldwasser' not in texts['segment6']
 
 texts['full'] = ' '.join(texts[f'segment{i}'] for i in range(1,9))
 

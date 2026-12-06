@@ -9272,6 +9272,14 @@
         ]
       }
     ],
-    "audio": {}
+    "audio": {
+      "full": "audio/lr62-full.mp3",
+      "durations": {
+        "full": 537.48
+      },
+      "times": {
+        "full": "audio/lr62-full.times.json"
+      }
+    }
   }
 }
