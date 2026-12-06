@@ -1,6 +1,6 @@
 import json,subprocess,re
 R='/downloads/morning-paper/editions-src/'
-FACT="Edition 62. Sunday 6 December 2026. This edition runs %s words. Parliament passed the delimitation and women's-quota package, with Manipur's assembly sitting Monday morning to ratify it, the first of the fourteen states required; the transcript of Jensen Huang's closed-door testimony records 138 'I do not recall' answers; an Indian tanker was struck by an unidentified projectile off Fujairah with all 33 crew safe; and OpenAI and Anthropic said their unreleased models found weaknesses in some of the cryptography that protects the internet. The long read: HDFC - the company that went home."
+FACT="Edition 62. Sunday 6 December 2026. This edition runs %s words. Parliament passed the delimitation and women's-quota package, with Manipur's assembly sitting Monday morning to ratify it, among the first of the fourteen states required; the transcript of Jensen Huang's closed-door testimony records 138 'I do not recall' answers; an Indian tanker was struck by an unidentified projectile off Fujairah with all 33 crew safe; and OpenAI and Anthropic said their unreleased models found weaknesses in some of the cryptography that protects the internet. The long read: HDFC - the company that went home."
 p=R+'day-62.json'
 subprocess.run(['python3','/downloads/morning-paper/build_day62.py'],check=True)
 d=json.load(open(p)); d['edition']['fact']=FACT%'0'; json.dump(d,open(p,'w'),ensure_ascii=False,indent=2)
