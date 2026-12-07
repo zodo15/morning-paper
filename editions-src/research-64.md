@@ -42,7 +42,7 @@ Compiled 04:10-04:20 IST. Ed63 live (editions.js today=63). No predictions; sche
 - Do NOT use any Nifty outlook/trade-setup (CNBC-TV18, ET Ahead of Market, NDTV Profit, Gift Nifty): forecasts.
 
 ## IPOs
-- Gujarat Victory Forgings day 1 (Capital Market, READ https://www.capitalmarket.com/markets/news/ipo-news/gujarat-victory-forgings-ipo-subscribed-0-68-times-on-day-1/1753588 ): bids for 87,92,168 shares vs 1,29,50,000 on offer at 17:00 IST Dec 7, 0.68 times; issue Dec 7-9, Rs 142-152, min lot 98 shares; Rs 281.20 crore (fresh Rs 98.80 crore + OFS Rs 182.40 crore by promoter Vijendrakumar Bishamber Gupta). Exchange data per Capital Market.
+- Gujarat Victory Forgings day 1 (Capital Market, READ https://www.capitalmarket.com/markets/news/ipo-news/gujarat-victory-forgings-ipo-subscribed-0-68-times-on-day-1/1753588 ): bids for 87,92,168 shares vs 1,29,50,000 on offer at 17:00 IST Dec 7, 0.68 times; issue Dec 7-9, Rs 142-152; Rs 281.20 crore (fresh Rs 98.80 crore + OFS Rs 182.40 crore by promoter Vijendrakumar Bishamber Gupta). Exchange data per Capital Market.
 - Opening today Dec 8: Mehta Hitech Industries (Rs 225-240; Rs 153.50 crore; anchor Rs 45.19 crore from 8 anchors per ipoguru, headline only) and Milestone Gears (Rs 211-222; Rs 975 crore) - from Upstox calendar in Ed63; confirm at ETNow https://www.etnownews.com/markets/ipo/ipos-opening-today-mehta-hitech-industries-milestone-gears-issues-to-open-on-december-8-check-price-band-lot-size-and-other-details-article-156631080 (headline only).
 - GMP (standing ask: Investorgain cross-checked with Chittorgarh): NOT done this run. Search hits are ipodekho/gmpwatch (not the pair). Build leg: try investorgain + chittorgarh; omit if not both readable.
 
