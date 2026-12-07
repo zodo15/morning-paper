@@ -9281,5 +9281,154 @@
         "full": "audio/lr62-full.times.json"
       }
     }
+  },
+  "63": {
+    "title": "The company that made the glue",
+    "fact": "A Slow Burn long read, Monday 7 December 2026. A law graduate who never practised set up as a chemicals trader in South Mumbai, started Pidilite with his brother, sold a glue to carpenters before shops, and let a tug-of-war film written for the wrong product become the face of Fevicol. By 2025-26 the company's annual report shows profit after tax of Rs 2,384 crore.",
+    "thumb": "photos/lr63-hero.jpg",
+    "hero": {
+      "img": "photos/lr63-hero.jpg",
+      "alt": "Abstract plate: a 1950s Mumbai chemical trader's office at Jacob Circle, a man in shirtsleeves at a desk with jars of white glue and pigment emulsion, ledgers, monsoon light",
+      "caption": "Mumbai, 1954: a trader at Jacob Circle."
+    },
+    "groups": [
+      {
+        "heading": "1. The trader, 1954",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Balvant Parekh was born in Mahuva, a small town in Gujarat's Bhavnagar district, and took a law degree at Government Law College in Mumbai. He never practised. He went to work in a dyeing and printing press, then a wood-trading firm, and set himself up as a chemicals trader around Jacob Circle in South Mumbai (<a href=\"https://www.livemint.com/companies/balvantray-parekh-lifelong-marketing-masterclass-with-fevicol-pidilite-mseal-adhesives-ad-campaigns-11739516609321.html\" target=\"_blank\" rel=\"noopener\">Mint's 2025 profile</a>; <a href=\"https://www.forbesindia.com/article/india-rich-list-2014/madhukar-parekh-of-pidilite-is-moving-from-strength-to-strength/38917/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2014 profile of Madhukar Parekh</a>)."
+          },
+          {
+            "t": "p",
+            "html": "A chance meeting with a distributor of Hoechst products, the German chemical group, drew him into the distributorship, where he became second-in-command and learned a wider range of products than a trader sees. Then Hoechst decided to manufacture in India itself, which ended the distributorship. In 1954, with his brother Sushil, he set up Parekh Dyechem Industries at Jacob Circle (<a href=\"https://www.livemint.com/companies/balvantray-parekh-lifelong-marketing-masterclass-with-fevicol-pidilite-mseal-adhesives-ad-campaigns-11739516609321.html\" target=\"_blank\" rel=\"noopener\">Mint's 2025 profile</a>; <a href=\"https://www.forbesindia.com/article/india-rich-list-2014/madhukar-parekh-of-pidilite-is-moving-from-strength-to-strength/38917/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2014 profile of Madhukar Parekh</a>; <a href=\"https://www.forbesindia.com/article/india-rich-list-2013/balvant-parekh-a-legacy-that-sticks/36497/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2013 obituary</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The first products were pigment emulsions for textile printing, in the boom years of Indian textiles, and a synthetic glue. The emulsions needed a kneading process and a complex set of machines, so Parekh built the kneaders himself, his son Madhukar told Forbes India. The dates differ by source: Forbes India and Outlook Business date Pidilite itself to 1954; Mint says Parekh Dyechem was renamed Pidilite in 1990; and Pidilite's own key-dates table gives 1959, the year it was established to make Fevicol and an Acron pigment emulsion (<a href=\"https://www.forbesindia.com/article/india-rich-list-2014/madhukar-parekh-of-pidilite-is-moving-from-strength-to-strength/38917/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2014 profile of Madhukar Parekh</a>; <a href=\"https://www.outlookbusiness.com/strategy/feature/can-pidilite-keep-blowing-its-trumpet-1625\" target=\"_blank\" rel=\"noopener\">Outlook Business</a>; <a href=\"https://www.livemint.com/companies/balvantray-parekh-lifelong-marketing-masterclass-with-fevicol-pidilite-mseal-adhesives-ad-campaigns-11739516609321.html\" target=\"_blank\" rel=\"noopener\">Mint's 2025 profile</a>; <a href=\"https://pidilitemea.com/about/key-dates\" target=\"_blank\" rel=\"noopener\">Pidilite's key-dates table</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "2. A glue nobody asked for",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "In 1959, Fevicol's own history says, the two brothers created a synthetic alternative to animal glue. Carpenters then worked with glues made from animal matter or starch, which had to be melted first, and synthetic adhesives were not widely known. The brothers chose an unusual way in: promoting Fevicol directly to carpenters, not to retail stores, which was the norm. The first plant opened in 1963 at Kondivita village in Mumbai, where the corporate head office stands today (<a href=\"https://fevicol.in/about/\" target=\"_blank\" rel=\"noopener\">Fevicol's own history</a>; <a href=\"https://www.forbesindia.com/article/india-rich-list-2014/madhukar-parekh-of-pidilite-is-moving-from-strength-to-strength/38917/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2014 profile of Madhukar Parekh</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The habit was built on the ground. Outlook Business reports that the team explained to carpenters and furniture makers why the product was better, and that the practice of sharing a product first with the people who use it has lasted. Madhukar went on a tour of the market and saw that carpenters carried catalogues of their furniture designs to impress customers. He offered them a book of designs, Fevicol Design Ideas, and from 1971-72 gave it away free; carpenters took it in large numbers. Around then Fevicol sales crossed Rs 1 crore, Forbes India says, and the glue appeared in small tubes as well as large packs (<a href=\"https://www.outlookbusiness.com/strategy/feature/can-pidilite-keep-blowing-its-trumpet-1625\" target=\"_blank\" rel=\"noopener\">Outlook Business</a>; <a href=\"https://www.forbesindia.com/article/india-rich-list-2014/madhukar-parekh-of-pidilite-is-moving-from-strength-to-strength/38917/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2014 profile of Madhukar Parekh</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "3. Two elephants",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Fevicol was a name written in English, and most carpenters could not read English and often mispronounced it. In the 1970s Pidilite went to the advertising agency Ogilvy & Mather, and the brand got a symbol that needed no reading: two elephants, denoting strength. Business Standard dates the agency's logo work to 1970. Forbes India's 2014 and 2016 profiles credit different people at the agency for the idea, so this paper names the agency and not the individual. The 2016 profile adds that the early work was trade advertising, aimed at the trade, not the household (<a href=\"https://www.business-standard.com/article/management/fevicol-seeks-to-make-the-bond-stronger-111091400034_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard's 2011 report</a>; <a href=\"https://www.forbesindia.com/article/india-rich-list-2014/madhukar-parekh-of-pidilite-is-moving-from-strength-to-strength/38917/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2014 profile of Madhukar Parekh</a>; <a href=\"https://www.forbesindia.com/article/super-50-companies-2016/by-sticking-to-basics-pidilite-continues-to-dominate-the-adhesives-market/43949/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2016 profile</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Piyush Pandey, who joined the story in the 1980s as a young copywriter, pushed the message into Hindi, in an agency world dominated by English. Years later he told Outlook Business that a multinational executive once asked how Pidilite could afford to spend Rs 20 crore on advertising; the budget, he said, was Rs 3 crore. The ads simply worked (<a href=\"https://www.forbesindia.com/article/india-rich-list-2014/madhukar-parekh-of-pidilite-is-moving-from-strength-to-strength/38917/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2014 profile of Madhukar Parekh</a>; <a href=\"https://www.outlookbusiness.com/strategy/feature/can-pidilite-keep-blowing-its-trumpet-1625\" target=\"_blank\" rel=\"noopener\">Outlook Business</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "4. The line for the wrong product",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Pidilite's own annual report tells the story of the line that defined Fevicol. It was not written for Fevicol. The film was made for a small, low-budget sub-brand, Fevitite Rapid, and showed two huge groups of villagers in a tug-of-war, pulling with all their might to the rhythm of a chant heard across India: 'Dum laga ke haisha! Zor laga ke haisha!' The camera then revealed that they were not pulling a rope but a simple piece of wood bonded with the adhesive (<a href=\"https://www.pidilite.com/content/dam/pidilitecorporatewebsite/financial/annual-reports/annual-report-2025-26.pdf\" target=\"_blank\" rel=\"noopener\">Pidilite's 2025-26 annual report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Pandey presented the film to the Parekh family. They rejected it for Fevitite, and, the report says, it was not really a rejection: the idea was too big for a small sub-brand, and they decided to make it the face of the flagship, Fevicol. With the budget tight after the change, Pandey cast a struggling film-institute graduate who was trying to find work in Mumbai, Rajkumar Hirani, to lead the tug-of-war. Business Standard quotes Madhukar Parekh admitting that building an iconic brand was never a plan; it was, for all practical purposes, an accident (<a href=\"https://www.pidilite.com/content/dam/pidilitecorporatewebsite/financial/annual-reports/annual-report-2025-26.pdf\" target=\"_blank\" rel=\"noopener\">Pidilite's 2025-26 annual report</a>; <a href=\"https://www.business-standard.com/article/management/fevicol-seeks-to-make-the-bond-stronger-111091400034_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard's 2011 report</a>)."
+          },
+          {
+            "t": "figure",
+            "img": "photos/lr63-int1.jpg",
+            "alt": "Abstract plate: two rows of villagers in a tug-of-war on a dusty lane, the rope revealed at the last frame to be a single plank of wood, 1990s film still in faded tones",
+            "caption": "The tug-of-war was filmed for one product and given to another."
+          }
+        ]
+      },
+      {
+        "heading": "5. Buying the plumbers",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Pidilite listed in 1993 and, Forbes India says, was worth Rs 60 crore when it did; its annual report puts the market capitalisation at Rs 1,30,859 crore on 31 March 2026. In 1999 it made its first acquisition, paying Rs 4 crore for the Ranipal brand from Indian Dyestuff Industries. In 2000 it bought M-Seal and Dr Fixit from a Mahindra subsidiary, Mahindra Engineering and Chemical Products (<a href=\"https://www.forbesindia.com/article/india-rich-list-2014/madhukar-parekh-of-pidilite-is-moving-from-strength-to-strength/38917/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2014 profile of Madhukar Parekh</a>; <a href=\"https://www.pidilite.com/content/dam/pidilitecorporatewebsite/financial/annual-reports/annual-report-2025-26.pdf\" target=\"_blank\" rel=\"noopener\">Pidilite's 2025-26 annual report</a>; <a href=\"https://www.outlookbusiness.com/strategy/feature/can-pidilite-keep-blowing-its-trumpet-1625\" target=\"_blank\" rel=\"noopener\">Outlook Business</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Equitymaster noted at the time that the price was not disclosed; Forbes India later put the M-Seal purchase at Rs 10 crore and said the brand had grown fifteen-fold. Pidilite's route was the same for both: carpenters recommend Fevicol, plumbers and masons recommend M-Seal and Dr Fixit, so the company works with the people who recommend, which Outlook Business called the prescription route. It also let Pandey make a seventy-second film for M-Seal (<a href=\"https://www.equitymaster.com/detail.asp?date=04%2F04%2F2000&story=3&title=M-seal-sticks-to-Pidilite\" target=\"_blank\" rel=\"noopener\">Equitymaster's 2000 note</a>; <a href=\"https://www.forbesindia.com/article/super-50-companies-2016/by-sticking-to-basics-pidilite-continues-to-dominate-the-adhesives-market/43949/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2016 profile</a>; <a href=\"https://www.outlookbusiness.com/strategy/feature/can-pidilite-keep-blowing-its-trumpet-1625\" target=\"_blank\" rel=\"noopener\">Outlook Business</a>)."
+          },
+          {
+            "t": "p",
+            "html": "A smaller story: a pack of the instant glue Fevikwik cost Rs 20, but once opened the rest hardened and was lost. In the early 2000s Pidilite went back to the drawing board and made a plastic packaging that did not absorb moisture, then sold the glue in half-gram packs at Rs 5, Forbes India reports (<a href=\"https://www.forbesindia.com/article/india-rich-list-2014/madhukar-parekh-of-pidilite-is-moving-from-strength-to-strength/38917/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2014 profile of Madhukar Parekh</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "6. What went wrong",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Outlook Business's 2013 feature records two costly misses. A 20,000-tonne-a-year synthetic-elastomer plant planned at Dahej, at a capital cost of Rs 500 crore and due to go on stream by FY10, was put on hold in 2012 after repeated delays, with over Rs 360 crore already spent (<a href=\"https://www.outlookbusiness.com/strategy/feature/can-pidilite-keep-blowing-its-trumpet-1625\" target=\"_blank\" rel=\"noopener\">Outlook Business</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The overseas push fared no better. Pidilite had 14 subsidiaries with factories and selling operations abroad, but apart from five ventures the rest had been loss-making for years; overseas subsidiaries lost Rs 44 crore in FY13, against Rs 25.4 crore the year before, and Pidilite had invested Rs 303 crore in them in total. The finance director conceded the company had made no acquisition outside India since 2007 because it first had to integrate those it had bought (<a href=\"https://www.outlookbusiness.com/strategy/feature/can-pidilite-keep-blowing-its-trumpet-1625\" target=\"_blank\" rel=\"noopener\">Outlook Business</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "7. The handover",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Madhukar took over as managing director in 1992 and brought in a stronger management team; by 2014 Forbes India counted 13 of 15 departments run by professional managers recruited from firms such as Hindustan Unilever and Asian Paints. Balvant Parekh died on 25 January 2013, aged 88, and by then had handed over to his sons, Mint records, in a rare smooth family transition (<a href=\"https://www.forbesindia.com/article/india-rich-list-2014/madhukar-parekh-of-pidilite-is-moving-from-strength-to-strength/38917/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2014 profile of Madhukar Parekh</a>; <a href=\"https://www.forbesindia.com/article/india-rich-list-2013/balvant-parekh-a-legacy-that-sticks/36497/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2013 obituary</a>; <a href=\"https://www.livemint.com/companies/balvantray-parekh-lifelong-marketing-masterclass-with-fevicol-pidilite-mseal-adhesives-ad-campaigns-11739516609321.html\" target=\"_blank\" rel=\"noopener\">Mint's 2025 profile</a>)."
+          },
+          {
+            "t": "p",
+            "html": "In April 2015 Bharat Puri, a former head of Cadbury India, became the first non-family managing director, and held it for a decade. From 10 April 2025, the board's filing says, Sudhanshu Vats is managing director and Kavinder Singh joint managing director, with M.B. Parekh, Madhukar, as executive chairman (<a href=\"https://www.forbesindia.com/article/super-50-companies-2016/by-sticking-to-basics-pidilite-continues-to-dominate-the-adhesives-market/43949/1\" target=\"_blank\" rel=\"noopener\">Forbes India's 2016 profile</a>; <a href=\"https://www.pidilite.com/content/dam/pidilitecorporatewebsite/listing-information/stock-exchange-announcements/intimation-and-updates/fy-2025-26/se-intimation-press-release-01.04.2025.pdf\" target=\"_blank\" rel=\"noopener\">Pidilite's April 2025 exchange filing</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The annual report's ten-year table puts profit after tax at Rs 774 crore in 2016-17 and Rs 2,384 crore in 2025-26; sales and other income went from Rs 5,409 crore to Rs 13,766 crore (<a href=\"https://www.pidilite.com/content/dam/pidilitecorporatewebsite/financial/annual-reports/annual-report-2025-26.pdf\" target=\"_blank\" rel=\"noopener\">Pidilite's 2025-26 annual report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "8. The last script",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Piyush Pandey died in Mumbai on 24 October 2025, aged 70 (<a href=\"https://www.thehindu.com/news/national/advertising-world-doyen-piyush-pandey-passes-away/article70196749.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>). Pidilite's 2025-26 annual report carries M.B. Parekh's tribute. He writes that he, 'personally, and Pidilite as a company, were quite illiterate in the art and science of brand building and marketing campaigns.' Fevicol, he says, was transformed from somewhat of an industrial brand into a lovable one (<a href=\"https://www.pidilite.com/content/dam/pidilitecorporatewebsite/financial/annual-reports/annual-report-2025-26.pdf\" target=\"_blank\" rel=\"noopener\">Pidilite's 2025-26 annual report</a>; <a href=\"https://www.pidilite.com/content/dam/pidilitecorporatewebsite/financial/annual-reports/annual-report-2025-26.pdf\" target=\"_blank\" rel=\"noopener\">Pidilite's 2025-26 annual report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Pandey's last Fevicol script, a film called Kursi, arrived as a poem; the report says he had already written it. After his death the people who shared his vision made it with Ogilvy's creative leaders, changed the narrator to a carpenter, and recorded a Banarasi folk singer partly from a studio in Banaras. Another film, on a sofa that saw sixty years of a changing India, came with a note from Madhukar, in the annual report's telling: 'We turn 60 only once.' (<a href=\"https://www.pidilite.com/content/dam/pidilitecorporatewebsite/financial/annual-reports/annual-report-2025-26.pdf\" target=\"_blank\" rel=\"noopener\">Pidilite's 2025-26 annual report</a>)"
+          },
+          {
+            "t": "figure",
+            "img": "photos/lr63-int2.jpg",
+            "alt": "Abstract plate: a carpenter in a small workshop looking at a finished chair, two painted elephants on a tin of glue in the foreground, warm evening light",
+            "caption": "The brand began with a glue and a carpenter."
+          }
+        ]
+      }
+    ],
+    "audio": {
+      "full": "audio/lr63-full.mp3",
+      "durations": {
+        "full": 744.88
+      },
+      "times": {
+        "full": "audio/lr63-full.times.json"
+      }
+    }
   }
 }
