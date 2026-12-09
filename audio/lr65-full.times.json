@@ -1,0 +1,504 @@
+{
+ "version": 1,
+ "audio": "audio/lr65-full.m4a",
+ "blocks": [
+  {
+   "s": 36.03,
+   "e": 61.81,
+   "sentences": [
+    {
+     "t": "Nilkanthrao Kalyani was a farmer before he was an industrialist.",
+     "s": 36.03,
+     "e": 40.85
+    },
+    {
+     "t": "Forbes says he owned about 60 acres of sugarcane land in western Maharashtra, a midsize farm by Indian standards, and in the 1960s he decided to venture into manufacturing.",
+     "s": 40.85,
+     "e": 52.72
+    },
+    {
+     "t": "The unit he set up forged parts for diesel engine makers, mostly for tractors and agricultural pump sets (Forbes' 2005 profile).",
+     "s": 52.72,
+     "e": 61.81
+    }
+   ]
+  },
+  {
+   "s": 61.81,
+   "e": 100.8,
+   "sentences": [
+    {
+     "t": "Bharat Forge was incorporated on 19 June 1961 in Mumbai, in collaboration with Steel Improvement and Forge Company of the United States, and its shares listed on the Bombay Stock Exchange in 1964.",
+     "s": 61.81,
+     "e": 76.76
+    },
+    {
+     "t": "Commercial production began in 1966 at Mundhwa, near Pune, where the company still has its registered office.",
+     "s": 76.76,
+     "e": 84.15
+    },
+    {
+     "t": "It was the first company promoted by what became the Kalyani Group, and it remains the flagship (The Economic Times' company history; Bharat Forge's own milestones page; the company's entry, checked against the others).",
+     "s": 84.15,
+     "e": 100.8
+    }
+   ]
+  },
+  {
+   "s": 100.8,
+   "e": 138.59,
+   "sentences": [
+    {
+     "t": "The boy who would inherit it watched from a distance.",
+     "s": 100.8,
+     "e": 107.96
+    },
+    {
+     "t": "Baba Kalyani, the founder's son, was away at boarding school and spent summer vacations watching the family business grow.",
+     "s": 107.96,
+     "e": 116.78
+    },
+    {
+     "t": "He took an engineering degree from the Birla Institute of Technology and Science at Pilani and a master's in mechanical engineering from MIT in Boston.",
+     "s": 116.78,
+     "e": 126.61
+    },
+    {
+     "t": "'It taught me to look at the broader picture,' he told Forbes.",
+     "s": 126.61,
+     "e": 130.52
+    },
+    {
+     "t": "'I was struck by the openness in the US economy.' (Forbes' 2005 profile)",
+     "s": 130.52,
+     "e": 138.59
+    }
+   ]
+  },
+  {
+   "s": 141.03,
+   "e": 169.99,
+   "sentences": [
+    {
+     "t": "In 1972, at the age of 23, Baba Kalyani came home and plunged into the business of selling engine and chassis parts.",
+     "s": 141.03,
+     "e": 154.03
+    },
+    {
+     "t": "The Economic Times says the company was a $1.3 million enterprise when he joined; Forbes records that he helped upgrade his father's plant and made the unit profitable within his first year (The Economic Times' 2012 profile; Forbes' 2005 profile).",
+     "s": 154.03,
+     "e": 169.99
+    }
+   ]
+  },
+  {
+   "s": 169.99,
+   "e": 223.44,
+   "sentences": [
+    {
+     "t": "His bet, made in the 1980s, was that cheap labour was not a strategy.",
+     "s": 169.99,
+     "e": 176.53
+    },
+    {
+     "t": "'We had this notion that we could be very competitive doing that,' he told Forbes.",
+     "s": 176.53,
+     "e": 185.02
+    },
+    {
+     "t": "'But nobody in the world has really been able to get a sustained advantage because of low-cost labor.",
+     "s": 185.02,
+     "e": 191.61
+    },
+    {
+     "t": "If it is just low-cost labor, ten other guys can do it.",
+     "s": 191.61,
+     "e": 198.2
+    },
+    {
+     "t": "But if you have innovation and technology, it is not so easy.' The company put money into forging technology instead, commissioning a 16,000-tonne press line in 1990 and winning customers in Japan, Britain and the United States by 1991, after a first export order to Europe in 1985 (Forbes' 2005 profile; Bharat Forge's own milestones page).",
+     "s": 198.2,
+     "e": 223.44
+    }
+   ]
+  },
+  {
+   "s": 229.9,
+   "e": 252.96,
+   "sentences": [
+    {
+     "t": "In the late 1980s and early 1990s Bharat Forge invested about $55 million to modernise the Pune plant, at a time when the company's annual sales were $120 million and interest rates in India ran above 20 per cent.",
+     "s": 229.9,
+     "e": 241.2
+    },
+    {
+     "t": "Critics were aghast, Forbes wrote.",
+     "s": 241.2,
+     "e": 250.61
+    },
+    {
+     "t": "Kalyani built a new, largely automated plant alongside the old one rather than patching what existed (Forbes' 2005 profile).",
+     "s": 250.61,
+     "e": 252.96
+    }
+   ]
+  },
+  {
+   "s": 252.96,
+   "e": 279.93,
+   "sentences": [
+    {
+     "t": "The payoff was a visit.",
+     "s": 252.96,
+     "e": 259.43
+    },
+    {
+     "t": "In 1993 ArvinMeritor of Troy, Michigan placed Bharat Forge's first big American order, $5 million of front axle beams, after its people toured the new factory.",
+     "s": 259.43,
+     "e": 272.69
+    },
+    {
+     "t": "Orders from elsewhere in the United States followed, and the company became a major supplier to the heavy-truck industry (Forbes' 2005 profile).",
+     "s": 272.69,
+     "e": 279.93
+    }
+   ]
+  },
+  {
+   "s": 279.93,
+   "e": 330.04,
+   "sentences": [
+    {
+     "t": "The rejection he remembers came two years later.",
+     "s": 279.93,
+     "e": 286.11
+    },
+    {
+     "t": "'It was 1995 and I was visiting one of the auto companies in Europe,' he told the Economic Times.",
+     "s": 286.11,
+     "e": 291.88
+    },
+    {
+     "t": "'I introduced myself and said we make auto components and would like to supply engine parts to you.",
+     "s": 291.88,
+     "e": 303.07
+    },
+    {
+     "t": "The person just stopped short of grabbing me by the collar and throwing me out of his office.",
+     "s": 303.07,
+     "e": 306.95
+    },
+    {
+     "t": "\"This is high-tech manufacturing and there is no way I am letting an Indian company do it.\" Somewhere that lit a fire in me.' Twelve years after that meeting, he said, Bharat Forge had all of that customer's business (The Economic Times' 2012 profile).",
+     "s": 306.95,
+     "e": 330.04
+    }
+   ]
+  },
+  {
+   "s": 333.22,
+   "e": 366.82,
+   "sentences": [
+    {
+     "t": "The first test of the new plant was a collapse at home.",
+     "s": 333.22,
+     "e": 342.15
+    },
+    {
+     "t": "India's commercial-vehicle market tanked in the mid-1990s after a false start during liberalisation, and Kalyani decided to accelerate the global push instead: about $140 million went into Pune capacity over the following decade, ahead of the orders to fill it.",
+     "s": 342.15,
+     "e": 353.45
+    },
+    {
+     "t": "'The company took the entrepreneurial risk of putting in place capacity ahead of the orders,' the president of the Indian auto-parts makers' association told Forbes (Forbes' 2005 profile).",
+     "s": 353.45,
+     "e": 366.82
+    }
+   ]
+  },
+  {
+   "s": 366.82,
+   "e": 392.86,
+   "sentences": [
+    {
+     "t": "Then 2001 hit both ends at once.",
+     "s": 366.82,
+     "e": 376.71
+    },
+    {
+     "t": "The Economic Times' record of that year reads like an obituary draft: revenue fell 16 per cent, net profit fell 81 per cent, and the company retrenched about 800 people, close to a quarter of its manufacturing workforce (The Economic Times' company history).",
+     "s": 376.71,
+     "e": 392.86
+    }
+   ]
+  },
+  {
+   "s": 392.86,
+   "e": 434.66,
+   "sentences": [
+    {
+     "t": "The recovery was won abroad.",
+     "s": 392.86,
+     "e": 395.08
+    },
+    {
+     "t": "In 2002 the company signed a supply contract with Dana Corporation's European unit and a $20 million engine-components order from a Chinese maker; in 2003 Ford and DaimlerChrysler chose it as a supplier for their global passenger-car programmes.",
+     "s": 395.08,
+     "e": 411.19
+    },
+    {
+     "t": "By fiscal 2005 sales had more than doubled to $460 million, overseas revenue had gone from $13.3 million in 1996-97 to $295 million, and Forbes called Bharat Forge the second-largest forging combine in the world, behind ThyssenKrupp (The Economic Times' company history; Forbes' 2005 profile).",
+     "s": 411.19,
+     "e": 434.66
+    }
+   ]
+  },
+  {
+   "s": 436.88,
+   "e": 467.85,
+   "sentences": [
+    {
+     "t": "Kalyani's endgame, as he told Forbes, was 'technology front ends in the developed world and manufacturing front ends in low-cost destinations'.",
+     "s": 436.88,
+     "e": 447.28
+    },
+    {
+     "t": "The prize catch was Carl Dan Peddinghaus, Germany's second-largest forging company, situated near the industry's world leader, ThyssenKrupp, headquartered in Dusseldorf.",
+     "s": 447.28,
+     "e": 457.24
+    },
+    {
+     "t": "'We waited for one and a half years from the time we first spoke to them till we actually made the acquisition,' for 29 million euros, he said (Forbes' 2005 profile).",
+     "s": 457.24,
+     "e": 467.85
+    }
+   ]
+  },
+  {
+   "s": 467.85,
+   "e": 508.94,
+   "sentences": [
+    {
+     "t": "The company's own milestones page reads like an atlas: Imatra Kilsta in Sweden and Scottish Stampings in 2005, a joint venture with China's FAW the same year, India's largest commercial open forging press in 2008 alongside acquisitions in Europe and North America, a crankshaft machining facility for rail, marine and oil and gas in 2009, and Walker Forge in Tennessee in 2017.",
+     "s": 467.85,
+     "e": 496.03
+    },
+    {
+     "t": "By 2005 the acquisitions had given it eight manufacturing locations across Asia, Europe and the United States (Bharat Forge's own milestones page; The Economic Times' company history; Forbes' 2005 profile).",
+     "s": 496.03,
+     "e": 508.94
+    }
+   ]
+  },
+  {
+   "s": 508.94,
+   "e": 543.16,
+   "sentences": [
+    {
+     "t": "The workforce was retooled too.",
+     "s": 508.94,
+     "e": 519.27
+    },
+    {
+     "t": "Forbes counted 1,500 engineers among 3,500 employees in 2005, and the company sponsored workers through engineering degrees at BITS Pilani, Kalyani's own college.",
+     "s": 519.27,
+     "e": 528.39
+    },
+    {
+     "t": "'We want to use the ability of our people to do the same level of work as a guy sitting in Michigan or Dusseldorf,' he said (Forbes' 2005 profile; The Economic Times' company history).",
+     "s": 528.39,
+     "e": 543.16
+    }
+   ]
+  },
+  {
+   "s": 545.04,
+   "e": 579.16,
+   "sentences": [
+    {
+     "t": "Not everything it tried became the core.",
+     "s": 545.04,
+     "e": 550.9
+    },
+    {
+     "t": "In 1983 the company agreed to make colour television sets with Maharashtra Electronics Corporation, and the venture became Kalyani Sharp India, selling Optonica televisions and VCRs; Sharp took 40 per cent in 1990 and the company later became Sharp India.",
+     "s": 550.9,
+     "e": 559.81
+    },
+    {
+     "t": "A financial-services division opened in 1992 and diversified into real estate.",
+     "s": 559.81,
+     "e": 576.09
+    },
+    {
+     "t": "A wheel-rim division went to a German joint venture in 1996 (The Economic Times' company history; the company's entry, checked against the others).",
+     "s": 576.09,
+     "e": 579.16
+    }
+   ]
+  },
+  {
+   "s": 579.16,
+   "e": 599.47,
+   "sentences": [
+    {
+     "t": "In 2000 the investment and windmill divisions were demerged into a separate company, BF Utilities, leaving the forge business to be the forge business (the company's entry, checked against the others).",
+     "s": 579.16,
+     "e": 599.47
+    }
+   ]
+  },
+  {
+   "s": 599.47,
+   "e": 637.43,
+   "sentences": [
+    {
+     "t": "The biggest detour was power.",
+     "s": 599.47,
+     "e": 600.2
+    },
+    {
+     "t": "In 2008 Bharat Forge signed up with Alstom to build supercritical power-plant equipment, and the joint venture won turbine orders worth Rs 1,570 crore in 2012 and Rs 2,251 crore in 2013 from NTPC.",
+     "s": 600.2,
+     "e": 613.77
+    },
+    {
+     "t": "It never became the business the forge was.",
+     "s": 613.77,
+     "e": 620.03
+    },
+    {
+     "t": "Bharat Forge approved its exit in 2016, sold 23 per cent to General Electric, which had bought Alstom's energy business, in 2017, and completed its exit in February 2018 (The Economic Times' company history; the company's entry, checked against the others).",
+     "s": 620.03,
+     "e": 637.43
+    }
+   ]
+  },
+  {
+   "s": 641.27,
+   "e": 670.92,
+   "sentences": [
+    {
+     "t": "The defence business began quietly in 2013, 'through initial investments', as the company's milestones page puts it, the same year Bharat Forge became the first indigenous supplier of crankshafts to the Indian Railways.",
+     "s": 641.27,
+     "e": 656.06
+    },
+    {
+     "t": "The vehicle for it became Kalyani Strategic Systems, which Bharat Forge took from 51 per cent to full ownership in 2021 (Bharat Forge's own milestones page; the company's entry, checked against the others).",
+     "s": 656.06,
+     "e": 670.92
+    }
+   ]
+  },
+  {
+   "s": 670.92,
+   "e": 729.03,
+   "sentences": [
+    {
+     "t": "The artillery came through a public programme.",
+     "s": 670.92,
+     "e": 674.17
+    },
+    {
+     "t": "The Advanced Towed Artillery Gun System is a Defence Research and Development Organisation programme, and in 2025 the Army placed its first ATAGS production order: contracts worth about Rs 6,900 crore for 307 guns shared between Bharat Forge and Tata, Bharat Forge's share being 184 guns over four years, with deliveries scheduled to begin in the first quarter of financial year 2027-28.",
+     "s": 674.17,
+     "e": 703.0
+    },
+    {
+     "t": "Moneycontrol notes Bharat Forge will be the first private-sector company to supply a towed artillery gun to the Army; its capacity across mounted, wheeled and towed platforms is 120 to 150 guns a year (the Ministry of Defence's ATAGS page; DRDO's ATAGS page; Moneycontrol's November report; Bharat Forge's own milestones page; Kalyani Strategic Systems' artillery page).",
+     "s": 703.0,
+     "e": 729.03
+    }
+   ]
+  },
+  {
+   "s": 729.03,
+   "e": 786.6,
+   "sentences": [
+    {
+     "t": "Then the floodgates.",
+     "s": 729.03,
+     "e": 731.18
+    },
+    {
+     "t": "In December 2025 the Army signed for 255,128 close-quarter-battle carbines from KSSL for about Rs 1,700 crore, the company's largest small-arms contract; in January 2026 came a Rs 300 crore emergency-procurement order for drones and loitering munitions; in June a Rs 425 crore contract for marine gas turbine generators for the Navy; and in September Thales signed an alliance to co-produce 70-millimetre rockets in India.",
+     "s": 731.18,
+     "e": 777.92
+    },
+    {
+     "t": "KSSL had already exported 100 artillery guns in 2024, including to Armenia.",
+     "s": 777.92,
+     "e": 786.54
+    },
+    {
+     "t": "The company's unexecuted defence order book stood at about Rs 10,950 crore at the end of September 2026 (the company's entry, checked against the others; Moneycontrol's November report).",
+     "s": 786.54,
+     "e": 786.6
+    }
+   ]
+  },
+  {
+   "s": 786.6,
+   "e": 822.11,
+   "sentences": [
+    {
+     "t": "The forge is still growing the old business too: a Rs 1,300 crore brownfield expansion at Baramati will add about 100,000 tonnes of forging capacity, and this year the company won a long-term Embraer contract for landing-gear forgings and opened a landing-gear machining facility with Liebherr-Aerospace in Pune.",
+     "s": 786.6,
+     "e": 808.64
+    },
+    {
+     "t": "Revenue for the year to March 2026 was Rs 16,811 crore, up 11 per cent, with consolidated net profit of Rs 1,079 crore (Business Standard's report of the FY26 results).",
+     "s": 808.64,
+     "e": 822.11
+    }
+   ]
+  },
+  {
+   "s": 822.11,
+   "e": 851.79,
+   "sentences": [
+    {
+     "t": "Which brings the story to Tuesday.",
+     "s": 822.11,
+     "e": 824.36
+    },
+    {
+     "t": "On 8 December 2026, the Hindu BusinessLine reported that a consortium of Bharat Forge, Data Patterns and BEML had emerged as the lowest bidder for the Rs 15,000-crore Advanced Medium Combat Aircraft programme, India's next fighter jet.",
+     "s": 824.36,
+     "e": 842.17
+    },
+    {
+     "t": "The market's verdict was immediate: Data Patterns closed up 9.26 per cent and Bharat Forge up 6.98 per cent, at 1,969.50 after touching 2,043.75 in the session (The Hindu BusinessLine's report; BSE's official bhavcopy).",
+     "s": 842.17,
+     "e": 851.79
+    }
+   ]
+  },
+  {
+   "s": 851.79,
+   "e": 900.0,
+   "sentences": [
+    {
+     "t": "Sixty-five years earlier, the company was founded to bend steel for farm tractors.",
+     "s": 851.79,
+     "e": 860.05
+    },
+    {
+     "t": "The bid it is now part of is the reported lowest offer for India's next fighter aircraft programme.",
+     "s": 860.05,
+     "e": 866.95
+    },
+    {
+     "t": "Baba Kalyani, 23 when he came home to a $1.3 million forge, still chairs it.",
+     "s": 866.95,
+     "e": 874.03
+    },
+    {
+     "t": "The interview answer that explains the whole arc was given twenty years ago, about the plant the critics said he could not afford: 'If it is just low-cost labor, ten other guys can do it.' (Forbes' 2005 profile; The Economic Times' 2012 profile).",
+     "s": 874.03,
+     "e": 900.0
+    }
+   ]
+  }
+ ]
+}
