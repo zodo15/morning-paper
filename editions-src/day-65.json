@@ -1,0 +1,370 @@
+{
+  "day": 65,
+  "meta": {
+    "date": "Wednesday 9 December 2026",
+    "short": "Wed 9 Dec",
+    "longread": "65"
+  },
+  "edition": {
+    "fact": "Edition 65. Wednesday 9 December 2026. This edition runs 3,688 words. Maharashtra ratified the delimitation and women's-reservation amendment, the sixth NDA-ruled state to do so; Nvidia's extended window to file its delayed quarterly report ends today, with some directors reported hesitant; Iran's navy says another tanker struck a mine east of the Strait of Hormuz; and Anthropic barred Claude from research into vulnerabilities in widely used encryption standards. The long read: Bharat Forge.",
+    "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The long read: Bharat Forge - a sugarcane farmer's son who bet on technology over cheap labour, a $55 million gamble at 20 per cent interest, the German forge courted for a year and a half, and a company that now builds artillery for the Army.",
+    "groups": [
+      {
+        "heading": "The 5-minute lead route",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Maharashtra ratified. Both Houses of the Maharashtra Legislature passed the ratification resolution by voice vote on Tuesday, making it the sixth NDA-ruled state to ratify the delimitation and women's-reservation amendment; at least 14 state Assemblies must ratify (<a href=\"https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-ratifies-constitution-132nd-amendment-bill/article71791314.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>; <a href=\"https://newsonair.gov.in/maharashtra-ratifies-132nd-constitutional-amendment-bill-linked-to-delimitation-and-womens-reservation/\" target=\"_blank\" rel=\"noopener\">All India Radio's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Nvidia's deadline ends today. The five-day extension in Nvidia's Form 12b-25 runs out on 9 December; Semafor reports some directors would rather take more time, while the finance team still expects to file today, and Reuters could not verify the report (<a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm\" target=\"_blank\" rel=\"noopener\">Nvidia's Form 12b-25 filing</a>; <a href=\"https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356\" target=\"_blank\" rel=\"noopener\">Reuters' report of the Semafor story</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Iran says another tanker hit a mine. Iran's navy said an oil tanker caught fire after striking a mine east of the Strait of Hormuz early Tuesday and repeated that the strait will stay closed until its demands are met; the claim is not confirmed by any maritime authority. Brent settled at $90.75, up 0.96% (<a href=\"https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-east-of-strait-of-hormuz/4151423\" target=\"_blank\" rel=\"noopener\">Anadolu's report of the Iranian statement</a>; <a href=\"https://www.morningstar.com/news/dow-jones/202612086945/front-month-ice-brent-crude-rose-096-to-settle-at-9075-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' settlement data via Morningstar</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The Fed decides tonight. The Federal Reserve's policy decision is due at 12:30 am IST on 10 December, after its two-day meeting (<a href=\"https://www.thehindubusinessline.com/markets/nifty-ends-flat-on-expiry-day-as-investors-await-fed-decision/article71791345.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's close report</a>; <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" target=\"_blank\" rel=\"noopener\">the Federal Reserve's calendar</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Markets. The Sensex closed at 84,406.94 (-0.08%) and the Nifty at 25,935.35 (+0.05%) on the first weekly expiry under the new settlement window; the S&P 500 rose 0.5%, the Dow 0.6% and the Nasdaq 0.8% (<a href=\"https://www.thehindubusinessline.com/markets/nifty-ends-flat-on-expiry-day-as-investors-await-fed-decision/article71791345.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's close report</a>; <a href=\"https://www.rttnews.com/3721507/u-s-stocks-close-mostly-higher-following-early-volatility.aspx\" target=\"_blank\" rel=\"noopener\">RTTNews' close report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Anthropic barred encryption-breaking research. Claude can no longer be used to research vulnerabilities in widely used encryption standards; separately, the New York Times reported that both Anthropic and OpenAI had identified a vulnerability in elliptic curve cryptography (<a href=\"https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/\" target=\"_blank\" rel=\"noopener\">TechCrunch's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The week ahead. Today: InCred Holdings and Veritas Finance open their IPOs, Gujarat Victory Forgings closes, and Rajasthan and Meghalaya are listed to hold ratification sessions. Thursday: the Fed outcome, US inflation data, and Jensen Huang's classified testimony. The long read: Bharat Forge, from a sugarcane farm to the lowest bid for a fighter jet."
+          }
+        ]
+      },
+      {
+        "heading": "Front page",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "1. The sixth state. Maharashtra ratified the Constitution (132nd Amendment) Bill, 2026 on Tuesday, with both Houses of its legislature passing the resolution by voice vote after a two-day discussion in the Nagpur winter session. It is the sixth NDA-ruled state to ratify, after Andhra Pradesh, Assam, Bihar, Madhya Pradesh and Manipur on Monday; the amendment needs ratification by at least half of the 28 state legislatures (<a href=\"https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-ratifies-constitution-132nd-amendment-bill/article71791314.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>; <a href=\"https://newsonair.gov.in/maharashtra-ratifies-132nd-constitutional-amendment-bill-linked-to-delimitation-and-womens-reservation/\" target=\"_blank\" rel=\"noopener\">All India Radio's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "2. What the House was told. Chief Minister Devendra Fadnavis said the changes would provide over 275 additional seats for women in the Lok Sabha and that Scheduled Caste and Scheduled Tribe representation would increase by more than 50 per cent, All India Radio reports; the state's assembly strength is slated to rise from 288 to 432 under delimitation. He thanked Sharad Pawar and his party for their support and attacked the Congress and Shiv Sena (UBT) for opposing the bill. The winter session runs to 18 December (<a href=\"https://newsonair.gov.in/maharashtra-ratifies-132nd-constitutional-amendment-bill-linked-to-delimitation-and-womens-reservation/\" target=\"_blank\" rel=\"noopener\">All India Radio's report</a>; <a href=\"https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-ratifies-constitution-132nd-amendment-bill/article71791314.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "3. The calendar after Maharashtra. ETV Bharat's listing has Rajasthan and Meghalaya holding their sessions today, Gujarat and Odisha on 10 December, and Delhi, Sikkim, Tripura and Nagaland on 11 December, with West Bengal a 'may' for 10 December and Goa reported earlier for 11 December. These are announced dates, not a tally (<a href=\"https://www.etvbharat.com/en/bharat/live-blog--special-assembly-session-live-updates-december-7-bihar-assam-andhra-pradesh-chhattisgarh-constitution-amendment-bill-womens-reservation-nda-states-non-nda-states-enn26120702044\" target=\"_blank\" rel=\"noopener\">ETV Bharat's live blog</a>)."
+          },
+          {
+            "t": "p",
+            "html": "4. Deadline day. Nvidia's Form 12b-25, filed on 4 December, commits it to filing its delayed quarterly report on or before the fifth calendar day after the prescribed due date; that is 9 December. Semafor reports, citing people familiar with the matter, that some board members are wary of rushing to meet the deadline and would prefer more time on the financial-reporting and internal-control questions, while Nvidia's finance team still expects to complete the filing on Wednesday; Reuters could not verify the report and Nvidia did not comment. Falling behind on SEC filing requirements can affect access to capital markets and complicate share repurchases, including Nvidia's $150 billion buyback authorisation; the stock closed at $129.86, down 0.77% (<a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm\" target=\"_blank\" rel=\"noopener\">Nvidia's Form 12b-25 filing</a>; <a href=\"https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356\" target=\"_blank\" rel=\"noopener\">Reuters' report of the Semafor story</a>)."
+          },
+          {
+            "t": "p",
+            "html": "5. What the filing already said. The 12b-25 says the board began an independent investigation on 8 November into chief executive Jensen Huang's relationship with a former Megaspeed International executive, covering also his relationships with employees, a former executive vice president's relationship with a former Super Micro sales leader, and a re-evaluation of shipments of controlled products in Taiwan. Nvidia identified material weaknesses in internal control, said they caused no misstatement of past statements, and withdrew reliance on its 2026 10-K control conclusion and its auditor's related report. Huang is separately scheduled to appear at a closed-door classified hearing of the House Intelligence Committee on Thursday (<a href=\"https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html\" target=\"_blank\" rel=\"noopener\">CNBC's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "6. Another mine claim. Iran's navy said, via the semi-official Tasnim agency, that an oil tanker caught fire after striking a naval mine east of the Strait of Hormuz early on Tuesday; it said the vessel entered a 'prohibited' area with its communications and positioning systems switched off, and it did not name the tanker or report casualties. The navy said the strait 'will never reopen until Iran's objectives and demands are met'. Iranian state media also claimed two further tankers struck mines; Straits' monitor notes no maritime authority has attributed those claims. On Monday, UKMTO had reported two separate projectile strikes on tankers in the strait, one leaving an LNG carrier on fire off Oman; the crews were reported safe (<a href=\"https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-east-of-strait-of-hormuz/4151423\" target=\"_blank\" rel=\"noopener\">Anadolu's report of the Iranian statement</a>; <a href=\"https://straits.live/briefs/2026-12-08\" target=\"_blank\" rel=\"noopener\">Straits' daily brief</a>; <a href=\"http://english.news.cn/20261208/0b9c59ab6b5c4908a2a08f9135fe8d51/c.html\" target=\"_blank\" rel=\"noopener\">Xinhua's report of the UKMTO warnings</a>)."
+          },
+          {
+            "t": "p",
+            "html": "7. IndiGo pulls two Gulf routes. IndiGo has suspended flights to and from Riyadh and Dammam until 31 December, citing security concerns amid the Middle East tensions, the Times of India reports (<a href=\"https://timesofindia.indiatimes.com/india/indigo-suspends-riyadh-dammam-flights-until-december-31-cites-security-concerns/articleshow/136532433.cms\" target=\"_blank\" rel=\"noopener\">The Times of India's report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Markets",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "India, Tuesday: Sensex 84,406.94, down 71.19 points (-0.08%), and Nifty 25,935.35, up 14.15 (+0.05%), against Monday's closes of 84,478.13 and 25,921.20. The Nifty touched 26,142.05 intraday and failed to hold 26,000. It was the first weekly derivatives expiry settled on the 3:00 to 3:30 pm volume-weighted average price under SEBI's revised rules. India VIX fell 4.17% to 14.43; the Midcap 100 rose 0.82% and the Smallcap 100 slipped 0.18% (<a href=\"https://www.thehindubusinessline.com/markets/nifty-ends-flat-on-expiry-day-as-investors-await-fed-decision/article71791345.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's close report</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261208_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The defence bid. The Hindu BusinessLine reports that a consortium of Bharat Forge, Data Patterns and BEML emerged as the lowest bidder for the Rs 15,000-crore Advanced Medium Combat Aircraft programme. Data Patterns closed +9.26% at 4,806.40, Bharat Forge +6.98% at 1,969.50 after trading at 2,043.75 intraday, and BEML +1.35% at 2,469.35, by the official prints (<a href=\"https://www.thehindubusinessline.com/markets/nifty-ends-flat-on-expiry-day-as-investors-await-fed-decision/article71791345.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's close report</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261208_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The Adani Power block. CNBC-TV18 reported that GQG Partners sold about 56 crore shares of Adani Power, for roughly Rs 10,153 crore in a block deal shortly after the open, with domestic mutual funds the likely buyers. CNBC-TV18 put the stake at 2.91 per cent; BusinessLine put the block at about 3.8 per cent of equity; the stock was the most traded by value on the NSE and closed -5.08% at 187.00. The exchange flow data give totals only, not stock-level trades (<a href=\"https://eqmint.com/fii-dii-data-8-december-2026/\" target=\"_blank\" rel=\"noopener\">Eqmint's flows report</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261208_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Flows, provisional: foreign investors sold a net Rs 10,230.39 crore on Tuesday, the largest daily net sale this month, and domestic institutions bought a net Rs 14,879.40 crore, their largest single-day purchase of December, by Eqmint's count of provisional exchange data. DIIs have now bought for five straight sessions; for December so far, FIIs are net sellers of Rs 9,206.68 crore and DIIs net buyers of Rs 21,133.89 crore. The block deal above is close in size to the full FII net figure, but the report does not say how the deal splits between FII and DII codes (<a href=\"https://eqmint.com/fii-dii-data-8-december-2026/\" target=\"_blank\" rel=\"noopener\">Eqmint's flows report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Rupee: the rupee closed at 92.54 against the dollar, its strongest close in a week, helped by easing crude, a softer dollar and foreign inflows, PTI and Business Standard report; Monday's close was 92.72 (<a href=\"https://newsonair.gov.in/rupee-appreciates-by-19-paise-against-us-dollar/\" target=\"_blank\" rel=\"noopener\">PTI's report via All India Radio</a>; <a href=\"https://www.business-standard.com/economy/news/rupee-hits-one-week-closing-high-of-92-54-on-inflows-lower-crude-prices-126120801121_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "US, Tuesday: S&P 500 7,257.08 (+0.5%), Dow 50,738.80 (+0.6%), Nasdaq 24,026.10 (+0.8%). Technology stocks rebounded from a two-day sell-off, with Microsoft up 4%, though slightly more stocks in the S&P 500 fell than rose (<a href=\"https://www.rttnews.com/3721507/u-s-stocks-close-mostly-higher-following-early-volatility.aspx\" target=\"_blank\" rel=\"noopener\">RTTNews' close report</a>; <a href=\"https://apnews.com/article/stock-markets-ai-earnings-oil-nvidia-b144145fdb7bc332a6b5bb1b7820dd50\" target=\"_blank\" rel=\"noopener\">The Associated Press' market report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Oil: Brent settled at $90.75, up 0.96%, by Dow Jones' settlement data, after Monday's $89.89; the strait monitor recorded two transits on 6 December against a pre-crisis baseline of about 85 a day (<a href=\"https://www.morningstar.com/news/dow-jones/202612086945/front-month-ice-brent-crude-rose-096-to-settle-at-9075-data-talk\" target=\"_blank\" rel=\"noopener\">Dow Jones' settlement data via Morningstar</a>; <a href=\"https://straits.live/briefs/2026-12-08\" target=\"_blank\" rel=\"noopener\">Straits' daily brief</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "IPOs",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Closed Tuesday: TMC Transformers (India) finished at 3.32 times subscribed (retail 5.05, NII 5.07, QIB 1.88, employee 2.37), Integris Medtech at 1.95 times and Travelstack Tech at 0.96 times, its NII book only 0.12 times covered. All three are scheduled to list on 11 December (<a href=\"https://www.thehindubusinessline.com/markets/3-ipos-close-today-tmc-transformers-fully-subscribed-integris-medtech-and-travelstack-tech-see-weak-demand/article71790584.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's closing-day report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Closing today: Gujarat Victory Forgings' Rs 281.20 crore issue was fully subscribed on day two, at 1.25 times by the trackers' relay of exchange data. Closing tomorrow: Mehta Hitech Industries, subscribed 1.31 times on day one, a Rs 153.50 crore issue at Rs 225 to 240; and Milestone Gears, subscribed 0.17 times on day one with no NII bids, a Rs 975 crore issue at Rs 211 to 222 whose anchor book raised Rs 292.50 crore on Monday (<a href=\"https://www.ptinews.com/story/business/gujarat-victory-forgings-ipo-fully-subscribed-on-day-2/4335651\" target=\"_blank\" rel=\"noopener\">PTI's day-two report</a>; <a href=\"https://gmptoday.in/ipo/mehta-hitech/subscription/\" target=\"_blank\" rel=\"noopener\">GMP Today's relay of exchange data</a>; <a href=\"https://www.moneycontrol.com/news/business/ipo/mehta-hitech-industries-fixes-price-band-at-rs-225-240-rs-153-crore-ipo-opens-on-december-8-14094746.html\" target=\"_blank\" rel=\"noopener\">Moneycontrol's report</a>; <a href=\"https://dhan.co/blog/ipo/milestone-gears-ipo-day-1/\" target=\"_blank\" rel=\"noopener\">Dhan's day-one report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Opening today: InCred Holdings, a Rs 1,494 crore issue at Rs 123 to 130, and Veritas Finance, a Rs 1,184 crore issue at Rs 333 to 351, both non-banking lenders, both closing on 11 December. Their anchor books raised Rs 445.2 crore and Rs 355 crore respectively on Tuesday, from investors including SBI Mutual Fund, BlackRock, Goldman Sachs and Abu Dhabi Investment Authority at InCred, and ICICI Prudential, WhiteOak and Abakkus at Veritas, per the exchange circulars (<a href=\"https://www.etnownews.com/markets/ipo/ipos-opening-tomorrow-incred-holdings-veritas-finance-raise-rs-800-crore-from-anchor-investors-check-price-band-and-other-details-article-156636730\" target=\"_blank\" rel=\"noopener\">ET Now's report of the exchange circulars</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Top movers - Tuesday's board",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Tuesday's verdicts from the official prints: Voltas +3.49% to 1,243.60 led the nine tracked names, with Asian Paints +1.41% to 2,591.55 and Shriram Finance +1.33% to 911.00 behind it. Bharat Electronics -2.75% to 409.00 fell hardest, with Kotak Mahindra Bank -0.96% to 518.00 the only other tracked name down (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261208_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "chart",
+            "svg": "<svg viewBox=\"0 0 760 456\" role=\"img\" aria-label=\"Leaders and laggards among the large names this paper tracks, Tuesday 8 Dec (%% vs Monday close), BSE official prints\"><text x=\"8\" y=\"47\" font-size=\"21\" fill=\"#334155\">Voltas</text><rect x=\"440\" y=\"30\" width=\"139.6\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"585.6\" y=\"49\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+3.49%</text><text x=\"8\" y=\"95\" font-size=\"21\" fill=\"#334155\">Asian Paints</text><rect x=\"440\" y=\"78\" width=\"56.4\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"502.4\" y=\"97\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+1.41%</text><text x=\"8\" y=\"143\" font-size=\"21\" fill=\"#334155\">Shriram Fin</text><rect x=\"440\" y=\"126\" width=\"53.2\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"499.2\" y=\"145\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+1.33%</text><text x=\"8\" y=\"191\" font-size=\"21\" fill=\"#334155\">Bajaj Auto</text><rect x=\"440\" y=\"174\" width=\"33.6\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"479.6\" y=\"193\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+0.84%</text><text x=\"8\" y=\"239\" font-size=\"21\" fill=\"#334155\">Hindalco</text><rect x=\"440\" y=\"222\" width=\"12.8\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"458.8\" y=\"241\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+0.32%</text><text x=\"8\" y=\"287\" font-size=\"21\" fill=\"#334155\">JSW Steel</text><rect x=\"440\" y=\"270\" width=\"12.0\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"458.0\" y=\"289\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+0.30%</text><text x=\"8\" y=\"335\" font-size=\"21\" fill=\"#334155\">TCS</text><rect x=\"440\" y=\"318\" width=\"10.0\" height=\"26\" fill=\"#15803d\" rx=\"3\"/><text x=\"456.0\" y=\"337\" text-anchor=\"start\" font-size=\"20\" fill=\"#15803d\">+0.25%</text><text x=\"8\" y=\"383\" font-size=\"21\" fill=\"#334155\">Kotak Bank</text><rect x=\"401.6\" y=\"366\" width=\"38.4\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"394.6\" y=\"385\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-0.96%</text><text x=\"8\" y=\"431\" font-size=\"21\" fill=\"#334155\">Bharat Elec</text><rect x=\"330.0\" y=\"414\" width=\"110.0\" height=\"26\" fill=\"#b91c1c\" rx=\"3\"/><text x=\"323.0\" y=\"433\" text-anchor=\"end\" font-size=\"20\" fill=\"#b91c1c\">-2.75%</text><line x1=\"440\" y1=\"14\" x2=\"440\" y2=\"436\" stroke=\"#94a3b8\" stroke-width=\"1\"/></svg>"
+          },
+          {
+            "t": "p",
+            "html": "The wider board, Tuesday: Data Patterns +9.26% to 4,806.40 and Bharat Forge +6.98% to 1,969.50 on the defence report, Titan +3.66% to 4,820.10 and HCLTech +2.66% to 1,550.10 on the gain side; Adani Power -5.08% to 187.00 on the block deal and Trent -1.28% to 3,277.35 on the loss side. These are large names checked against the full file, not a ranking of every stock (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261208_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Corporate actions",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Record dates this week, by Mint's calendar of announced dates: Steel City Securities' second interim dividend of Rs 1 goes ex today, 9 December; S.P. Apparels' 1:5 split, taking Rs 10 shares to five of Rs 2, goes ex on 10 December, the date Kapston Services' 1:5 split has its record date; and on 11 December JOJO's 1:5 split, Patanjali Foods' second interim dividend of Rs 1.25 and Hindware Home Innovation's demerger and merger scheme have their record dates (<a href=\"https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html\" target=\"_blank\" rel=\"noopener\">Mint's record-date calendar</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Listings: TMC Transformers (India), Integris Medtech and Travelstack Tech list on 11 December after closing Tuesday; Mehta Hitech Industries and Milestone Gears are scheduled to list on 15 December (<a href=\"https://www.thehindubusinessline.com/markets/3-ipos-close-today-tmc-transformers-fully-subscribed-integris-medtech-and-travelstack-tech-see-weak-demand/article71790584.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's closing-day report</a>; <a href=\"https://dhan.co/blog/ipo/milestone-gears-ipo-day-1/\" target=\"_blank\" rel=\"noopener\">Dhan's day-one report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Finance Goldmine",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "A voice vote. Maharashtra's ratification passed 'by voice vote': the Speaker puts the question, members answer aye or no aloud, and the chair judges which side is louder, so no count is recorded. It suits resolutions where the house is broadly agreed; a member can demand a division, a recorded vote, instead (<a href=\"https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-ratifies-constitution-132nd-amendment-bill/article71791314.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report</a>; <a href=\"https://newsonair.gov.in/maharashtra-ratifies-132nd-constitutional-amendment-bill-linked-to-delimitation-and-womens-reservation/\" target=\"_blank\" rel=\"noopener\">All India Radio's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The anchor book. InCred and Veritas allotted shares to anchor investors on Tuesday, the day before their issues open: Rs 445.2 crore and Rs 355 crore at the top of their price bands. Anchors are institutions given a guaranteed allocation a day early in exchange for a lock-in; their names signal the book to everyone else (<a href=\"https://www.etnownews.com/markets/ipo/ipos-opening-tomorrow-incred-holdings-veritas-finance-raise-rs-800-crore-from-anchor-investors-check-price-band-and-other-details-article-156636730\" target=\"_blank\" rel=\"noopener\">ET Now's report of the exchange circulars</a>)."
+          },
+          {
+            "t": "p",
+            "html": "L1. The AMCA bidder is reported as the 'lowest bidder', L1 in tender vocabulary: the bidder quoting the lowest price among those who pass the technical stage. Being L1 starts the award process; it is not the award itself (<a href=\"https://www.thehindubusinessline.com/markets/nifty-ends-flat-on-expiry-day-as-investors-await-fed-decision/article71791345.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's close report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "AI Race",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The ban. Anthropic said on Tuesday that Claude can no longer be used to research vulnerabilities in widely used encryption standards, in effect in its Mythos 5.2, Opus 5.5 and Fable 5.2 models for all users, including the verified security professionals in its Cyber Verification Program. The restriction covers attacks on today's standard algorithms, their post-quantum replacements and the design of secure communication protocols; Anthropic warned it may block some non-violative work, including mathematical research that overlaps with cryptography (<a href=\"https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/\" target=\"_blank\" rel=\"noopener\">TechCrunch's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The backdrop. The National Security Agency urged companies on 2 December to adopt post-quantum algorithms; Anthropic and OpenAI said in a joint statement on 5 December that cryptography research with their models had alarmed federal agencies; and the New York Times reported on Tuesday that both companies had identified a vulnerability in elliptic curve cryptography, found by Anthropic in October and reproduced by OpenAI in November. Elliptic curve cryptography underpins much of today's public-key security (<a href=\"https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/\" target=\"_blank\" rel=\"noopener\">TechCrunch's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The speedometers. Agence France-Presse reports that OpenAI and Anthropic have published speedometer-like data on their models' progress for the first time, Anthropic on Friday and OpenAI through its chief scientist in MIT Technology Review; the two disagree on the unit of measurement and on the threshold at which to slow down, and Google has disclosed no metrics. On Monday, California lawmakers proposed several bills, including one giving independent evaluators authority to suspend the training or release of certain models (<a href=\"https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes\" target=\"_blank\" rel=\"noopener\">Agence France-Presse's report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "One concept: post-quantum cryptography",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The problem. The public-key systems that protect today's email, banking and messaging, such as RSA and elliptic curve schemes, rest on mathematical problems conventional computers cannot solve in useful time. A sufficiently capable quantum computer running Shor's algorithm could solve them quickly. 'Harvest now, decrypt later' is the worry: traffic recorded today could be read by a future machine (<a href=\"https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards\" target=\"_blank\" rel=\"noopener\">NIST's 2024 announcement</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The replacement. In August 2024, after an eight-year public competition that assessed 82 algorithms from 25 countries, the US National Institute of Standards and Technology finalized the first three post-quantum standards, for general encryption and digital signatures, built on mathematical problems meant to stymie conventional and quantum computers alike. NIST's advice was to start switching immediately, because full integration takes time; its transition schedule deprecates the quantum-vulnerable algorithm families after 2030 and disallows them after 2035 (<a href=\"https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards\" target=\"_blank\" rel=\"noopener\">NIST's 2024 announcement</a>; <a href=\"https://csrc.nist.gov/pubs/ir/8547/final\" target=\"_blank\" rel=\"noopener\">NIST's transition report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "This week's hook. The NSA urged companies on 2 December to move to post-quantum algorithms, and days later the two leading AI labs said their models' cryptography research had alarmed federal agencies; the reported elliptic curve vulnerability sits in one of the public-key families the migration is meant to retire (<a href=\"https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/\" target=\"_blank\" rel=\"noopener\">TechCrunch's report</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Setup board",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Tuesday's closes against the open lines; nothing resolved, no target or stop hit, and no new setup published. Kotak's trigger is unhit for a thirtieth session: the close has stayed above the price that would activate the line every session since it published, and Tuesday's 518.00 is 18.4% above the 437.55 trigger (day's low equal to the close). ONGC closed 224.00, an eighteenth session below the 228 breakout line, with the 218.50 coil floor intact (range 223.70 to 226.20). JSW Steel closed 1,350.00, its 1,370 target untouched (high 1,354.90). Hindalco closed 927.15, above the 911-912 zone (range 920.45 to 932.10); it is a watchlist line with no published stop, so nothing ends, and the close is stated without inference (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261208_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Ledger and shelved lines: HCLTech closed 1,550.10 (+2.66%) and Infosys 1,230.00 (+0.78%); Voltas, shelved, 1,243.60 (+3.49%); Tech Mahindra, shelved, 956.35 (-0.79%). Voltas and Tech Mahindra were not re-scored. Cash-only swing setups under Rs 1,500 a share; research, not advice. The vocabulary: a trigger is the price that would activate a line, the coil floor its lower bound, the breakout line the level above which a move resumes, and the zone the band a close must hold."
+          },
+          {
+            "t": "chart",
+            "svg": "<p style=\"color:#64748b;font-size:13px\">Open lines, BSE official closes, Tuesday 8 December: <b>Kotak Mahindra Bank</b> 518.00 (-0.96%) - trigger holds, thirtieth session above 437.55; the close is 18.4% above it and the line has not triggered (day's low 518.00); stop far away at 420. <b>ONGC</b> 224.00 (-0.80%) - eighteenth session below the 228 breakout line (high 226.20); coil floor 218.50 intact (low 223.70). <b>JSW Steel</b> 1,350.00 (+0.30%) - target 1,370 untouched (high 1,354.90); floor 1,158.95 far. <b>Hindalco</b> 927.15 (+0.32%) - closed above the 911-912 zone (range 920.45 to 932.10); no stop was published, so nothing ends. Ledger: <b>HCLTech</b> 1,550.10 (+2.66%), resolved earlier at the 1,468.00 exit; <b>Infosys</b> 1,230.00 (+0.78%). Shelved: <b>Voltas</b> 1,243.60 (+3.49%); <b>Tech Mahindra</b> 956.35 (-0.79%).</p>"
+          },
+          {
+            "t": "chart",
+            "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"ONGC: coil floor to coil top, Tuesday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">ONGC</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"309.6\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 218.50</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">coil top 238.75</text><text x=\"309.6\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Tue close 224.00</text><text x=\"386.0\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">breakout line 228</text></svg>"
+          }
+        ]
+      },
+      {
+        "heading": "How the board scores",
+        "blocks": [
+          {
+            "t": "rows",
+            "items": [
+              {
+                "n": "1",
+                "title": "No prior-day stop trade",
+                "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+              },
+              {
+                "n": "2",
+                "title": "Worst fill in the zone",
+                "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+              },
+              {
+                "n": "3",
+                "title": "R:R on the worst fill",
+                "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+              },
+              {
+                "n": "4",
+                "title": "Resolution only",
+                "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The week ahead",
+        "blocks": [
+          {
+            "t": "rows",
+            "items": [
+              {
+                "n": "1",
+                "title": "Wed 9 Dec",
+                "detail": "InCred Holdings and Veritas Finance open their IPOs and Gujarat Victory Forgings closes (ET Now: https://www.etnownews.com/markets/ipo/ipos-opening-tomorrow-incred-holdings-veritas-finance-raise-rs-800-crore-from-anchor-investors-check-price-band-and-other-details-article-156636730). Rajasthan and Meghalaya are listed to hold their ratification sessions (ETV Bharat: https://www.etvbharat.com/en/bharat/live-blog--special-assembly-session-live-updates-december-7-bihar-assam-andhra-pradesh-chhattisgarh-constitution-amendment-bill-womens-reservation-nda-states-non-nda-states-enn26120702044). Nvidia's extended window to file its delayed quarterly report ends under the rule printed in its Form 12b-25 (Nvidia's filing: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm); that is the rule as printed, not a forecast of the filing. The Federal Reserve's policy decision is due at 12:30 am IST on 10 December (The Hindu BusinessLine: https://www.thehindubusinessline.com/markets/nifty-ends-flat-on-expiry-day-as-investors-await-fed-decision/article71791345.ece; the Federal Reserve's calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)."
+              },
+              {
+                "n": "2",
+                "title": "Thu 10 Dec",
+                "detail": "US November consumer price data at 8:30 AM Eastern, 7:00 PM IST (BLS release schedule: https://www.bls.gov/schedule/news_release/cpi.htm). Jensen Huang appears before the House Intelligence Committee in a classified session (CNBC: https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html). Gujarat and Odisha sessions are listed for the day (ETV Bharat, as above). Mehta Hitech Industries and Milestone Gears close their IPOs; S.P. Apparels trades ex-split and Kapston Services has its split record date (Mint: https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html)."
+              },
+              {
+                "n": "3",
+                "title": "Fri 11 Dec",
+                "detail": "TMC Transformers (India), Integris Medtech and Travelstack Tech list (The Hindu BusinessLine: https://www.thehindubusinessline.com/markets/3-ipos-close-today-tmc-transformers-fully-subscribed-integris-medtech-and-travelstack-tech-see-weak-demand/article71790584.ece). InCred Holdings and Veritas Finance close their IPOs (ET Now, as above). Delhi, Sikkim, Tripura and Nagaland are listed for ratification sessions (ETV Bharat, as above). Record dates for JOJO, Patanjali Foods and Hindware Home Innovation (Mint, as above)."
+              },
+              {
+                "n": "4",
+                "title": "After that",
+                "detail": "Mehta Hitech Industries and Milestone Gears are scheduled to list on 15 December (Dhan: https://dhan.co/blog/ipo/milestone-gears-ipo-day-1/). The Reserve Bank publishes the minutes of its monetary policy meeting on 18 December, and Maharashtra's winter session runs to 18 December (the Reserve Bank's statement: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116; All India Radio: https://newsonair.gov.in/maharashtra-ratifies-132nd-constitutional-amendment-bill-linked-to-delimitation-and-womens-reservation/)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Notes on this edition",
+        "blocks": [
+          {
+            "t": "bullets",
+            "items": [
+              "Sources read for this edition: The Hindu and All India Radio for the Maharashtra ratification; Nvidia's own Form 12b-25 and Reuters' report of the Semafor story for the filing items; Anadolu's report of the Tasnim statement, Xinhua's report of the UKMTO warnings and the Straits monitor for the strait; the Times of India for IndiGo; The Hindu BusinessLine, BSE's official bhavcopy, Eqmint, PTI, Business Standard, RTTNews, the Associated Press and Dow Jones for markets; The Hindu BusinessLine, Dhan, Moneycontrol, PTI, GMP Today and ET Now for the IPOs; TechCrunch and Agence France-Presse for the AI items; NIST for post-quantum cryptography; and Mint for the record-date calendar.",
+              "The Sensex's points change is printed as -71.19, from BusinessLine's close and Monday's official close; The Hindu BusinessLine's copy says 71.59. The rupee is printed as a level, 92.54, because PTI's paise count and Monday's printed close differ by one paise. Data Patterns' close is printed from the official bhavcopy (+9.26%); The Hindu BusinessLine's intraday report said about 10%. Iran's mine claims are printed as Iranian claims; the further two-tanker claim is unattributed to any maritime authority. IPO subscription figures are the trackers' relay of exchange data and vary slightly between trackers, so only totals are printed. The ratification-session dates after 9 December are ETV Bharat's listing and may change.",
+              "This paper reports and explains; it does not predict."
+            ]
+          },
+          {
+            "t": "p",
+            "html": "See you tomorrow."
+          }
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "quick": "audio/d65-quick.mp3",
+    "durations": {
+      "full": 1844.52,
+      "quick": 181.16,
+      "segment1": 238.64,
+      "segment2": 177.28,
+      "segment3": 127.28,
+      "segment4": 533.52,
+      "segment5": 129.96,
+      "segment6": 216.84,
+      "segment7": 178.44,
+      "segment8": 242.56
+    },
+    "segments": [
+      {
+        "key": "segment1",
+        "label": "Opening and the five-minute lead route"
+      },
+      {
+        "key": "segment2",
+        "label": "Front page: the ratification race and Nvidia's deadline"
+      },
+      {
+        "key": "segment3",
+        "label": "Front page: what the filing said, the mine claim, and IndiGo's Gulf routes"
+      },
+      {
+        "key": "segment4",
+        "label": "Markets, IPOs, and the top movers"
+      },
+      {
+        "key": "segment5",
+        "label": "Corporate actions and the Finance Goldmine"
+      },
+      {
+        "key": "segment6",
+        "label": "AI Race and one concept"
+      },
+      {
+        "key": "segment7",
+        "label": "The setup board and how the board scores"
+      },
+      {
+        "key": "segment8",
+        "label": "The week ahead and the notes on this edition"
+      }
+    ],
+    "segment1": "audio/d65-segment1.mp3",
+    "segment2": "audio/d65-segment2.mp3",
+    "segment3": "audio/d65-segment3.mp3",
+    "segment4": "audio/d65-segment4.mp3",
+    "segment5": "audio/d65-segment5.mp3",
+    "segment6": "audio/d65-segment6.mp3",
+    "segment7": "audio/d65-segment7.mp3",
+    "segment8": "audio/d65-segment8.mp3",
+    "full": "audio/d65-full.mp3"
+  },
+  "times": {
+    "full": "audio/d65-full.times.json"
+  }
+}
