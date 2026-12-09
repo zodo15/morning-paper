@@ -32,7 +32,7 @@ def main():
     os.makedirs(os.path.join(WT, 'audio'), exist_ok=True)
     copied = 0
     for f in sorted(os.listdir(os.path.join(ROOT, 'audio'))):
-        if f.endswith('.m4a') or f.endswith('.times.json'):
+        if f.endswith('.m4a') or f.endswith('.mp3') or f.endswith('.times.json'):
             shutil.copy2(os.path.join(ROOT, 'audio', f), os.path.join(WT, 'audio', f))
             copied += 1
     print(f'copied {copied} audio files into gh-pages worktree')

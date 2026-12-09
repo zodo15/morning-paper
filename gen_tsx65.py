@@ -41,7 +41,7 @@ for gi,g in enumerate(d['groups']):
                 body.append('                <Paragraph><strong>%s</strong>%s</Paragraph>'%(esc(m.group(1)),inline(m.group(2))))
             else: body.append('                <Paragraph>%s</Paragraph>'%inline(h))
         elif t=='chart' and g['heading'].startswith('Top movers'):
-            data=[('Voltas',3.49),('Asian Paints',1.41),('Shriram Fin',1.33),('Hindalco',0.32),('JSW Steel',0.30),('ONGC',-0.80),('Kotak Bank',-0.96),('Trent',-1.28),('Bharat Elec',-2.75)]
+            data=[('Voltas',3.49),('Asian Paints',1.41),('Shriram Fin',1.33),('Bajaj Auto',0.84),('Hindalco',0.32),('JSW Steel',0.30),('TCS',0.25),('Kotak Bank',-0.96),('Bharat Elec',-2.75)]
             body.append('                <BarChart label="Leaders and laggards among the large names this paper tracks, Tuesday 8 Dec - % vs Monday close, BSE official prints" orientation="bars" data={[\n'+'\n'.join("                    { label: '%s', value: %.2f },"%x for x in data)+'\n                ]} />')
         elif t=='chart' and g['heading']=='Setup board':
             if b['svg'].startswith('<p'):
@@ -131,7 +131,7 @@ export function App() {
 
 '''%(attr(lr['title']),lr['fact'].replace('`','\\`'),attr(lr['hero']['alt']),attr(lr['hero']['caption']))+'\n'.join(lb)+'''
 
-        <Closing>Sources read for this piece: Forbes' 2005 profile; the Economic Times' 2012 profile and its company history; Bharat Forge's own milestones page; Moneycontrol's November 2026 report on the ATAGS deliveries; Kalyani Strategic Systems' artillery page; DRDO's ATAGS page; The Hindu BusinessLine's report of the AMCA bid; BSE's official bhavcopy; Business Standard's report of the FY26 results; and the company's Wikipedia entry, checked against the others. Where sources differ, this piece names both.</Closing>
+        <Closing>Sources read for this piece: Forbes' 2005 profile; the Economic Times' 2012 profile and its company history; Bharat Forge's own milestones page; Moneycontrol's November 2026 report on the ATAGS deliveries; Kalyani Strategic Systems' artillery page; the Ministry of Defence's ATAGS page and DRDO's ATAGS page; The Hindu BusinessLine's report of the AMCA bid; BSE's official bhavcopy; Business Standard's report of the FY26 results; and the company's Wikipedia entry, checked against the others. Where sources differ, this piece names both.</Closing>
     </FileCard>;
 }
 ''')

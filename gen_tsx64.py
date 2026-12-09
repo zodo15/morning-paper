@@ -41,12 +41,12 @@ for gi,g in enumerate(d['groups']):
                 body.append('                <Paragraph><strong>%s</strong>%s</Paragraph>'%(esc(m.group(1)),inline(m.group(2))))
             else: body.append('                <Paragraph>%s</Paragraph>'%inline(h))
         elif t=='chart' and g['heading'].startswith('Top movers'):
-            data=[('Kotak Bank',2.71),('TCS',1.84),('Asian Paints',0.04),('Hindalco',-0.44),('JSW Steel',-0.46),('Bharat Elec',-0.66),('Bajaj Auto',-1.28),('Shriram Fin',-1.33),('Voltas',-1.49)]
-            body.append('                <BarChart label="Leaders and laggards among the large names this paper tracks, Friday 4 Dec - % vs Thursday close, BSE official prints" orientation="bars" data={[\n'+'\n'.join("                    { label: '%s', value: %.2f },"%x for x in data)+'\n                ]} />')
+            data=[('TCS',4.48),('JSW Steel',3.13),('Hindalco',1.66),('Bajaj Auto',1.59),('Voltas',0.80),('Bharat Elec',0.08),('Shriram Fin',-0.44),('Asian Paints',-0.95),('Kotak Bank',-1.32)]
+            body.append('                <BarChart label="Leaders and laggards among the large names this paper tracks, Monday 7 Dec - % vs Friday close, BSE official prints" orientation="bars" data={[\n'+'\n'.join("                    { label: '%s', value: %.2f },"%x for x in data)+'\n                ]} />')
         elif t=='chart' and g['heading']=='Setup board':
             if b['svg'].startswith('<p'):
                 body.append('''                <Table
-                    caption="Open lines, BSE official closes, Friday 4 December - carried through the weekend"
+                    caption="Open lines, BSE official closes, Monday 7 December"
                     options={[
                         { number: 1, name: 'Kotak Mahindra Bank' },
                         { number: 2, name: 'ONGC' },
@@ -54,19 +54,19 @@ for gi,g in enumerate(d['groups']):
                         { number: 4, name: 'Hindalco' },
                     ]}
                     rows={[
-                        { label: 'Status', values: ['Watchlist - trigger held', 'Watchlist - inside coil, breakout leg not re-established', 'Watchlist - R:R fails screen', 'Watchlist - below the zone'], best: 0 },
-                        { label: 'Entry / trigger', values: ['Rs 437.55 is the price that would activate the line - held for a twenty-eighth session without triggering; close Rs 530.00 (+2.71%) sits 21.1% above it; day low 514.20', 'Breakout above 228 with crude holding - close Rs 222.00 (-0.52%), a sixteenth session under the line; day high 223.45', 'Hold 1,158.95, then reclaim 1,218.90-1,222.30 - close Rs 1,305.10 (-0.46%), the 1,370 target untouched; day high 1,318.65', 'No verified entry zone yet - close Rs 909.10 (-0.44%), below the 911-912 zone; day range 900.25 to 914.10'], },
-                        { label: 'Stop / invalidation', values: ['Below Rs 420 shelves it', 'Coil floor Rs 218.50 (day low 220.70)', 'Under 1,158.95 breaks the floor', 'n/a (not a setup)'], },
+                        { label: 'Status', values: ['Watchlist - trigger held', 'Watchlist - inside coil, breakout leg not re-established', 'Watchlist - R:R fails screen', 'Watchlist - closed above the zone'], best: 0 },
+                        { label: 'Entry / trigger', values: ['Rs 437.55 is the price that would activate the line - held for a twenty-ninth session without triggering; close Rs 523.00 (-1.32%) sits 19.5% above it; day low 517.00', 'Breakout above 228 with crude holding - close Rs 225.80 (+1.71%), a seventeenth session under the line; day high 225.80', 'Hold 1,158.95, then reclaim 1,218.90-1,222.30 - close Rs 1,345.90 (+3.13%), the 1,370 target untouched; day high 1,345.90', 'No verified entry zone yet - close Rs 924.20 (+1.66%), above the 911-912 zone; day range 901.10 to 924.20'], },
+                        { label: 'Stop / invalidation', values: ['Below Rs 420 shelves it', 'Coil floor Rs 218.50 (day low 221.70)', 'Under 1,158.95 breaks the floor', 'n/a (not a setup)'], },
                         { label: 'Target / objective', values: ['Structured-setup candidate', 'Coil top Rs 238.75', '5 November swing high near Rs 1,370', 'n/a'], },
                         { label: 'R:R at worst fill', values: ['n/a (not a setup)', 'below the screen', 'below the screen at current levels', 'n/a'], },
-                        { label: 'Reference price', values: ['Rs 530.00 (Fri close)', 'Rs 222.00 (Fri close)', 'Rs 1,305.10 (Fri close)', 'Rs 909.10 (Fri close)'], },
+                        { label: 'Reference price', values: ['Rs 523.00 (Mon close)', 'Rs 225.80 (Mon close)', 'Rs 1,345.90 (Mon close)', 'Rs 924.20 (Mon close)'], },
                     ]}
                 />''')
             else:
                 body.append('''                <RangeChart
-                    label="ONGC in rupees: coil floor to coil top, marker at Friday&#39;s close"
+                    label="ONGC in rupees: coil floor to coil top, marker at Monday&#39;s close"
                     rows={[
-                        { label: 'ONGC', low: 218.50, now: 222.00, high: 238.75, highlight: true },
+                        { label: 'ONGC', low: 218.50, now: 225.80, high: 238.75, highlight: true },
                     ]}
                     range={[218.50, 238.75]}
                     scaleLabels={['218.50', '238.75']}
@@ -91,7 +91,7 @@ export function App() {
         <Header title="Five states ratify on Monday"
             fact={`%s`}
             intro=%s />
-        <Figure src={d64hero} alt="Abstract plate: a state assembly hall at dawn with an illuminated tally board on the back wall, half its lamps lit, and empty wooden benches in the foreground" caption="Abstract plate for edition 64." fit="cover" />
+        <Figure src={d64hero} alt="Abstract plate: a grand wood-panelled hall at dawn, rows of empty wooden benches facing a large half-lit board of lamps on the back wall" caption="Abstract plate for edition 64." fit="cover" />
 
 '''%(d['fact'].replace('`','\\`'),attr(d['intro']))+'\n'.join(body)+'''    </FileCard>
 }
@@ -131,7 +131,7 @@ export function App() {
 
 '''%(attr(lr['title']),lr['fact'].replace('`','\\`'),attr(lr['hero']['alt']),attr(lr['hero']['caption']))+'\n'.join(lb)+'''
 
-        <Closing>Sources read for this piece: Fevicol's own About page; Forbes India's 2013, 2014 and 2016 profiles; Mint's 2025 profile of Balvant Parekh; Outlook Business's 2013 feature; Business Standard's 2011 report; Equitymaster's 2000 note on the M-Seal and Dr Fixit deal; Pidilite's 2025-26 annual report; Pidilite's key-dates page; the April 2025 exchange filing; and The Hindu's report on Piyush Pandey. Where sources differ, this piece names both.</Closing>
+        <Closing>Sources read for this piece: Forbes' 2015 feature; Forbes India's 2015 profile of Siddhartha Lal, its 2015 company feature and its 2024 profile; Royal Enfield's own history; The Hindu's 2015 essay; Business Standard's 2014 feature; Business Today's 2011 case study; Fortune India's 2025 report; and Autocar Professional's report of Eicher's results. Where sources differ, this piece names both.</Closing>
     </FileCard>;
 }
 ''')
