@@ -149,7 +149,7 @@ E["groups"].append(g("How the board scores", [
 # ---------------- 12. The week ahead
 E["groups"].append(g("The week ahead", [
  rows([
-  {"n": "1", "title": "Fri 11 Dec", "detail": "The International Energy Agency publishes its monthly oil market report at 09:00 GMT (" + L(EDGE_ASIA, "the IEA's schedule via The Edge") + "). InCred Holdings and Veritas Finance close their IPOs (" + L(CM_CLOSE, "Capital Market's subscription data") + "). Milkfood and Patanjali Foods trade ex-dividend, JOJO splits and Avenique's bonus issue has its record date (" + L(ETNOW_CA, "ET Now Swadesh's calendar") + ")."},
+  {"n": "1", "title": "Fri 11 Dec", "detail": "The International Energy Agency publishes its monthly oil market report at 09:00 GMT (" + L(EDGE_ASIA, "the IEA's schedule via The Edge") + "). On the corporate calendar Milkfood and Patanjali Foods trade ex-dividend for an interim dividend of Rs 1.25 a share, JOJO splits each Rs 5 share into five of Rs 1, and Avenique's 6:1 bonus issue has its record date (" + L(ETNOW_CA, "ET Now Swadesh's calendar") + ")."},
   {"n": "2", "title": "Sat 12 Dec", "detail": "The Ministry of Statistics' advance release calendar lists the November consumer price index for 12 December (" + L("https://mospi.gov.in/release-calendar", "MoSPI's advance release calendar") + ")."},
   {"n": "3", "title": "Mon 14 Dec", "detail": "Social Worth Technologies and Lalbaba Engineering close their IPOs (" + L(CM_CLOSE, "Capital Market's subscription data") + ")."},
   {"n": "4", "title": "Wed 16 Dec", "detail": "The EU-India free trade agreement is scheduled to be signed in Brussels; the European Parliament's consent and the Council's decision on conclusion follow (" + L(COUNCIL, "the Council's release") + ")."},
