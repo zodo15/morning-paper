@@ -51,8 +51,8 @@ function validFeed(cards) {
   if (!Array.isArray(cards) || cards.length === 0 || cards.some(c => !c.id || !c.headline || !c.publishedAt) || new Set(cards.map(c => c.id)).size !== cards.length) throw new Error('Cards state unavailable or invalid');
   return cards;
 }
-export async function loadFeed({ strict = false } = {}) {
-  if (!strict && feedCache && Date.now() - feedCache.at < 30000) return { cards: structuredClone(feedCache.cards), sha: feedCache.sha, source: 'github-cache' };
+export async function loadFeed({ strict = false, maxAge = 30000 } = {}) {
+  if (!strict && maxAge > 0 && feedCache && Date.now() - feedCache.at < maxAge) return { cards: structuredClone(feedCache.cards), sha: feedCache.sha, source: 'github-cache' };
   try {
     const r = await getJSON('morning-paper', 'cards/feed.json', 'cards-data');
     validFeed(r.value); feedCache = { cards: r.value, sha: r.sha, at: Date.now() };

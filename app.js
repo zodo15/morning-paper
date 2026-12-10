@@ -803,8 +803,21 @@
 
   /* ---------- cards: short news cards, newest first ---------- */
   var LANE_NAMES = { unread: 'Unread', all: 'All', markets: 'Markets', insurance: 'Insurance', fintech: 'Fintech', ai: 'AI', startups: 'Startups' };
-  var CARDS = { list: null, lane: 'all', i: 0, loading: false, unreadSnap: null, seenT: null };
-  function cardsCache() { try { return JSON.parse(localStorage.getItem('mp-cards') || 'null'); } catch (e) { return null; } }
+  var CARDS = { list: null, v: null, pending: null, lane: 'all', i: 0, loading: false, unreadSnap: null, seenT: null };
+  /* The stored list is only a placeholder for the first paint. It is saved together
+     with the server's version token so a card published since the last visit still
+     forces a re-render, and a deep link to a card that is not in the stored copy
+     waits for the server list instead of showing the previous card. */
+  function cardsCache() {
+    try {
+      var raw = JSON.parse(localStorage.getItem('mp-cards') || 'null');
+      if (!raw) return null;
+      if (Array.isArray(raw)) return raw.length ? { v: null, list: raw } : null;
+      return (raw.list && raw.list.length) ? { v: raw.v || null, list: raw.list } : null;
+    } catch (e) { return null; }
+  }
+  function saveCardsCache(v, list) { try { localStorage.setItem('mp-cards', JSON.stringify({ v: v || null, list: list })); } catch (e) {} }
+  function cardsSig() { return (CARDS.v || '') + '|' + JSON.stringify((CARDS.list || []).map(function (c) { return c.id; })); }
   function seenSet() { try { return JSON.parse(localStorage.getItem('mp-seen') || '[]'); } catch (e) { return []; } }
   function markSeen(id) { var s = seenSet(); if (s.indexOf(id) < 0) { s.push(id); try { localStorage.setItem('mp-seen', JSON.stringify(s.slice(-300))); } catch (e) {} } }
   function unseenCards() { var s = seenSet(); return (CARDS.list || []).filter(function (c) { return s.indexOf(c.id) < 0; }); }
@@ -912,7 +925,8 @@
       return '<button class="lane' + (CARDS.lane === l ? ' on' : '') + '" data-lane="' + l + '">' + LANE_NAMES[l] + cnt + '</button>';
     }).join('');
     var panels;
-    if (CARDS.list === null) panels = '<section class="pg"><div class="pg-in cards-empty">Loading cards...</div></section>';
+    if (CARDS.pending) panels = '<section class="pg"><div class="pg-in cards-empty">Opening this card...</div></section>';
+    else if (CARDS.list === null) panels = '<section class="pg"><div class="pg-in cards-empty">Loading cards...</div></section>';
     else if (!n) panels = '<section class="pg"><div class="pg-in cards-empty">' + (CARDS.lane === 'unread' ? 'No unread cards. You\'re all caught up for today.' : CARDS.list.length ? 'No cards in this lane yet.' : 'No cards yet. They appear here as the day\'s news lands.') + '</div></section>';
     else panels = list.map(cardHTML).join('') + endHTML();
     app.innerHTML = '<div class="cfs">' +
@@ -959,25 +973,30 @@
     var seen = seenSet(); d.hidden = !CARDS.list.some(function (c) { return seen.indexOf(c.id) < 0; });
   }
   function loadCards(cb) {
-    var cached = cardsCache(); if (cached && CARDS.list === null) CARDS.list = cached;
+    var cached = cardsCache(); if (cached && CARDS.list === null) { CARDS.list = cached.list; CARDS.v = cached.v; }
     fetch('api/cards', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
       if (!Array.isArray(j.cards) || !j.cards.length) throw new Error("Cards unavailable");
-      CARDS.list = j.cards; try { localStorage.setItem('mp-cards', JSON.stringify(CARDS.list)); } catch (e) {}
+      CARDS.list = j.cards; CARDS.v = j.v || null; saveCardsCache(CARDS.v, CARDS.list);
       cb(true);
     }).catch(function () { if (CARDS.list === null) CARDS.list = []; cb(false); });
   }
   function renderCards(id) {
     var first = CARDS.list === null;
-    if (first) { var cc = cardsCache(); if (cc) { CARDS.list = cc; first = false; } }
+    if (first) { var cc = cardsCache(); if (cc) { CARDS.list = cc.list; CARDS.v = cc.v; first = false; } }
     function place() {
-      if (id) { var l = (CARDS.list || []); var ix = l.findIndex(function (c) { return c.id === id; }); CARDS.lane = 'all'; CARDS.i = ix >= 0 ? ix : 0; }
+      if (!id) { CARDS.pending = null; return; }
+      var l = (CARDS.list || []); var ix = l.findIndex(function (c) { return c.id === id; });
+      CARDS.lane = 'all'; CARDS.i = ix >= 0 ? ix : 0;
+      /* Not in the stored copy yet: hold the deep link open rather than falling
+         back to the top of an older list. The fetch below fills it in. */
+      CARDS.pending = ix >= 0 ? null : id;
     }
     place(); renderCardsView();
-    var sig0 = JSON.stringify((CARDS.list || []).map(function (c) { return c.id; }));
+    var sig0 = cardsSig();
     loadCards(function () {
       if (location.hash.indexOf('#/cards') !== 0) return;
-      var sig1 = JSON.stringify((CARDS.list || []).map(function (c) { return c.id; }));
-      if (sig1 === sig0) return;
+      var sig1 = cardsSig();
+      if (sig1 === sig0 && !CARDS.pending) return;
       var cur = filteredCards()[CARDS.i]; if (id) place(); else if (cur) { var ix2 = filteredCards().findIndex(function (c) { return c.id === cur.id; }); if (ix2 >= 0) CARDS.i = ix2; }
       renderCardsView();
     });
