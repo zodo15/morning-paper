@@ -17,6 +17,6 @@ lst='/tmp/d66full.lst'; open(lst,'w').write(''.join(f"file '{f}'\n" for f in seg
 sh('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lst,'-c','copy',f'{OUT}/d67-full.mp3')
 D['full']=round(dur(f'{OUT}/d67-full.mp3'),3)
 norm(SRC['quick'],f'{OUT}/d67-quick.mp3'); D['quick']=round(dur(f'{OUT}/d67-quick.mp3'),3)
-norm(SRC['lr-full'],f'{OUT}/lr66-full.mp3'); D['lrfull']=round(dur(f'{OUT}/lr66-full.mp3'),3)
+norm(SRC['lr-full'],f'{OUT}/lr67-full.mp3'); D['lrfull']=round(dur(f'{OUT}/lr67-full.mp3'),3)
 assert abs(D['full']-sum(D[f'segment{i}'] for i in range(1,9)))<0.5
 json.dump(D,open('/downloads/ed67units/durations.json','w'),indent=1); print(json.dumps(D))
