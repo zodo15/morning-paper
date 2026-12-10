@@ -2,6 +2,9 @@
 Session covered: Wednesday 9 December 2026. Prepared 04:15-05:00 IST, 10 Dec 2026.
 Price standard: BSE official bhavcopy BhavCopy_BSE_CM_0_0_0_20261209_F_0000.CSV (TradDt 2026-12-09), saved /tmp/b9.csv.
 
+## 0. Run order fixed by main (10 Dec, 05:35 IST)
+Fed decision is the lead: the 9:15 open reacts to it, so it is read first. The EU-India FTA is second, at the top of the India block, above the ratification count and above the Eternal move. Keep the 16 December signing in the week ahead. Do not reorder these without asking main.
+
 ## 1. India, Wednesday 9 December (closes)
 - Sensex 84,512.45, +105.51 (+0.13%). Nifty 50 25,963.35, +28.00 (+0.11%). Bank Nifty 64,295.95 (+0.22%).
   Arithmetic check: 84,406.94 (Tuesday) + 105.51 = 84,512.45. Correct.
