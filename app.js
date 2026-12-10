@@ -993,11 +993,19 @@
     }
     place(); renderCardsView();
     var sig0 = cardsSig();
-    loadCards(function () {
+    loadCards(function (ok) {
       if (location.hash.indexOf('#/cards') !== 0) return;
-      var sig1 = cardsSig();
-      if (sig1 === sig0 && !CARDS.pending) return;
-      var cur = filteredCards()[CARDS.i]; if (id) place(); else if (cur) { var ix2 = filteredCards().findIndex(function (c) { return c.id === cur.id; }); if (ix2 >= 0) CARDS.i = ix2; }
+      var sig1 = cardsSig(), changed = sig1 !== sig0, wasPending = !!CARDS.pending;
+      if (id) {
+        place();
+        /* The server answered and the id is not on the feed at all (removed, or a
+           typo): show the newest card instead of holding the placeholder open. */
+        if (CARDS.pending && ok) { CARDS.pending = null; CARDS.i = 0; }
+      } else if (changed) {
+        var cur = filteredCards()[CARDS.i];
+        if (cur) { var ix2 = filteredCards().findIndex(function (c) { return c.id === cur.id; }); if (ix2 >= 0) CARDS.i = ix2; }
+      }
+      if (!changed && !wasPending) return;
       renderCardsView();
     });
   }
