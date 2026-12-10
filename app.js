@@ -803,7 +803,7 @@
 
   /* ---------- cards: short news cards, newest first ---------- */
   var LANE_NAMES = { unread: 'Unread', all: 'All', markets: 'Markets', insurance: 'Insurance', fintech: 'Fintech', ai: 'AI', startups: 'Startups' };
-  var CARDS = { list: null, v: null, pending: null, lane: 'all', i: 0, loading: false, unreadSnap: null, seenT: null };
+  var CARDS = { list: null, v: null, pending: null, pendingFailed: false, lane: 'all', i: 0, loading: false, unreadSnap: null, seenT: null };
   /* The stored list is only a placeholder for the first paint. It is saved together
      with the server's version token so a card published since the last visit still
      forces a re-render, and a deep link to a card that is not in the stored copy
@@ -925,7 +925,7 @@
       return '<button class="lane' + (CARDS.lane === l ? ' on' : '') + '" data-lane="' + l + '">' + LANE_NAMES[l] + cnt + '</button>';
     }).join('');
     var panels;
-    if (CARDS.pending) panels = '<section class="pg"><div class="pg-in cards-empty">Opening this card...</div></section>';
+    if (CARDS.pending) panels = '<section class="pg"><div class="pg-in cards-empty">Opening this card...<div id="pending-note"' + (CARDS.pendingFailed ? '' : ' hidden') + ' style="margin-top:10px"><small>Couldn\'t reach the feed.</small><br><button class="cbtn" data-act="retrycards" style="margin-top:10px">Try again</button></div></div></section>';
     else if (CARDS.list === null) panels = '<section class="pg"><div class="pg-in cards-empty">Loading cards...</div></section>';
     else if (!n) panels = '<section class="pg"><div class="pg-in cards-empty">' + (CARDS.lane === 'unread' ? 'No unread cards. You\'re all caught up for today.' : CARDS.list.length ? 'No cards in this lane yet.' : 'No cards yet. They appear here as the day\'s news lands.') + '</div></section>';
     else panels = list.map(cardHTML).join('') + endHTML();
@@ -994,6 +994,7 @@
     var first = CARDS.list === null;
     if (first) { var cc = cardsCache(); if (cc) { CARDS.list = cc.list; CARDS.v = cc.v; first = false; } }
     function place() {
+      CARDS.pendingFailed = false;
       if (!id) { CARDS.pending = null; return; }
       var l = (CARDS.list || []); var ix = l.findIndex(function (c) { return c.id === id; });
       CARDS.lane = 'all'; CARDS.i = ix >= 0 ? ix : 0;
@@ -1014,6 +1015,9 @@
           CARDS.pending = null; CARDS.i = 0;
           /* Keep the address bar honest: it named a card that is no longer on the feed. */
           try { history.replaceState(null, '', '#/cards'); } catch (e) {}
+        } else if (CARDS.pending) {
+          /* Both attempts failed: say so and offer a way out instead of a dead placeholder. */
+          CARDS.pendingFailed = true;
         }
       } else if (changed) {
         var cur = filteredCards()[CARDS.i];
@@ -1035,6 +1039,7 @@
     else if (a === 'gear') { var g = document.getElementById('cfs-set'); if (g) g.hidden = !g.hidden; }
     else if (a === 'more') { var c = filteredCards()[CARDS.i]; var s = document.getElementById('cfs-sheet'); if (c && s) { document.getElementById('cfs-sheet-p').innerHTML = moreHTML(c); s.hidden = false; } }
     else if (a === 'closemore') closeSheet();
+    else if (a === 'retrycards') { var pid = CARDS.pending; renderCards(pid); }
   });
   document.addEventListener('click', function (e) { if (e.target && e.target.id === 'cfs-sheet') closeSheet(); });
   document.addEventListener('change', function (e) {
