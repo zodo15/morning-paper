@@ -974,8 +974,18 @@
   }
   function loadCards(cb) {
     var cached = cardsCache(); if (cached && CARDS.list === null) { CARDS.list = cached.list; CARDS.v = cached.v; }
-    fetch('api/cards', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
-      if (!Array.isArray(j.cards) || !j.cards.length) throw new Error("Cards unavailable");
+    function once() {
+      return fetch('api/cards', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
+        if (!Array.isArray(j.cards) || !j.cards.length) throw new Error("Cards unavailable");
+        return j;
+      });
+    }
+    /* One retry a couple of seconds later: a single failed request must not leave an
+       older list on screen, which is how a tapped push ends up on the previous card.
+       If the retry fails too, keep whatever list we already have rather than blanking. */
+    once().catch(function () {
+      return new Promise(function (res) { setTimeout(res, 2000); }).then(once);
+    }).then(function (j) {
       CARDS.list = j.cards; CARDS.v = j.v || null; saveCardsCache(CARDS.v, CARDS.list);
       cb(true);
     }).catch(function () { if (CARDS.list === null) CARDS.list = []; cb(false); });
