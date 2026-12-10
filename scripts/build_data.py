@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate data/editions.js from editions-src/. Source of truth is the
 per-day JSON files; never edit data/editions.js by hand."""
-import json, glob, os, sys
+import json, glob, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -16,7 +16,20 @@ def load():
         longreads = json.load(f)
     return days, longreads
 
+def photo_gate():
+    """Hard gate: refuse to regenerate the bundle if any edition references a
+    photo that is not in the repo. A missing image is a broken page, and the
+    publish path always runs this, so it cannot be skipped."""
+    r = subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'check_photos.py'), '--all'],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        print(r.stdout.strip())
+        sys.exit('REFUSING to build data/editions.js: photo check failed. '
+                 'Commit the missing image or repoint the reference at a generated plate '
+                 '(see scripts/check_photos.py).')
+
 def build():
+    photo_gate()
     days, longreads = load()
     today = max(int(d) for d in days)
     data = {
