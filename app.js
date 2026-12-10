@@ -1000,7 +1000,11 @@
         place();
         /* The server answered and the id is not on the feed at all (removed, or a
            typo): show the newest card instead of holding the placeholder open. */
-        if (CARDS.pending && ok) { CARDS.pending = null; CARDS.i = 0; }
+        if (CARDS.pending && ok) {
+          CARDS.pending = null; CARDS.i = 0;
+          /* Keep the address bar honest: it named a card that is no longer on the feed. */
+          try { history.replaceState(null, '', '#/cards'); } catch (e) {}
+        }
       } else if (changed) {
         var cur = filteredCards()[CARDS.i];
         if (cur) { var ix2 = filteredCards().findIndex(function (c) { return c.id === cur.id; }); if (ix2 >= 0) CARDS.i = ix2; }
