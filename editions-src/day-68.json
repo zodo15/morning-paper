@@ -1,376 +1,315 @@
 {
-  "day": 68,
-  "meta": {
-    "date": "Saturday 12 December 2026",
-    "short": "Sat 12 Dec",
-    "longread": "68"
-  },
-  "edition": {
-    "fact": "Edition 68. Saturday 12 December 2026. This edition runs 4,765 words. Oil had its worst session since August, with Brent settling at $84.77 a barrel and West Texas Intermediate at $77.20, both down about 6 per cent, after the House passed another resolution to constrain action against Iran and Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister; the Nifty rose 202.35 points to 25,921.80 and the Sensex 765.42 points to 84,605.19 on a day when more BSE shares fell than rose; Wall Street closed mixed but lost 3.2 per cent on the S&P 500 over the week; foreign investors sold Rs 444.45 crore of Indian shares and domestic institutions bought Rs 1,272.32 crore; the rupee closed at 92.42; three companies listed, with TMC Transformers closing at its upper circuit and Travelstack Tech below its issue price, and InCred Holdings and Veritas Finance closed their books at 4.41 and 1.06 times. The long read: Infosys, and the January 1990 lunch at which its founders turned down two crore rupees.",
-    "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The long read: Infosys - seven men who started in a Bombay room in July 1981 with about two hundred and fifty dollars, a joint venture that collapsed in 1989 and left the company close to winding up, a two-crore-rupee offer in January 1990 that most of the founders wanted to accept, an issue that the Controller of Capital Issues had capped at a one-rupee premium, a Nasdaq listing at thirty-four dollars a share in 1999, and a Friday close of 1,205 rupees with growth guided to 1 to 2 per cent.",
-    "groups": [
-      {
-        "heading": "The 5-minute lead route",
-        "blocks": [
-          {
-            "t": "p",
-            "html": "Oil had its worst session in months and took the risk out of everything else. Brent settled at $84.77 a barrel and West Texas Intermediate at $77.20, both down about 6 per cent and both at their lowest since August, after the United States House passed another resolution to constrain military action against Iran and Gadi Eisenkot was sworn in as Israel's prime minister, both on Thursday. Neither event changes a single barrel of supply. Both change what traders will pay for the chance that a barrel is lost (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's settlement report</a>; <a href=\"https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/\" target=\"_blank\" rel=\"noopener\">the Times of Israel's report</a>; <a href=\"https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/\" target=\"_blank\" rel=\"noopener\">CBS News' report of the vote</a>)."
-          },
-          {
-            "t": "p",
-            "html": "India rose because oil fell. The Nifty 50 gained 202.35 points, or 0.79 per cent, to 25,921.80, after touching 25,550 early in the session, and the Sensex gained 765.42 points to 84,605.19. Autos, private banks and property led; information technology, metals and chemicals fell. The week closed with the Nifty up 0.87 per cent (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's session report</a>; <a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's close</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Underneath the index the day was narrow. Thirty-six of the fifty Nifty companies closed higher, but on the BSE more shares fell than rose, with an advance-decline ratio of 0.83, and the smallcap index lost 0.40 per cent while the Nifty gained. Foreign investors sold Rs 444.45 crore of Indian shares on a provisional basis and domestic institutions bought Rs 1,272.32 crore. The rupee closed at 92.42 a dollar, up 0.4 per cent on the day and 0.6 per cent on the week (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's report</a>; <a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's flow data</a>; <a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/article71803600.ece\" target=\"_blank\" rel=\"noopener\">Reuters' rupee report via The Hindu BusinessLine</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Wall Street's Friday was a partial bounce after Thursday's rout. The Dow fell 154.71 points, or 0.31 per cent, to 48,993.88, the S&amp;P 500 rose 19.60 points, or 0.28 per cent, to 7,066.17 and the Nasdaq Composite rose 253.62 points, or 1.09 per cent, to 23,587.96. All three still lost between 2.5 and 3.5 per cent over the week (<a href=\"https://www.thestar.com.my/news/world/2026/12/12/us-stocks-close-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua's close report</a>; <a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive's closing levels</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Asia took the other side of the same trade. South Korea's Kospi fell 5.36 per cent and Taiwan's Taiex 5.31 per cent, with the Nikkei down 3.76 per cent, as money left the markets most exposed to the artificial-intelligence build-out. The Nifty was the only one of ten Asian indexes to close higher (<a href=\"https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/\" target=\"_blank\" rel=\"noopener\">The Edge's Asia wrap, from the exchanges' own pages</a>)."
-          },
-          {
-            "t": "p",
-            "html": "The next scheduled event in the AI trade is a piece of paperwork. The banks that underwrote Anthropic's 119.5 billion dollar listing come out of their quiet period on Monday and will publish their first research on the company, which closed Thursday about 40 per cent above its offer price. Goldman Sachs, one of the two leads, told investors before the listing that it expects no positive free cash flow until 2030 (<a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Next week brings United States producer prices and retail sales, and policy decisions from the European Central Bank, the Bank of England and the Bank of Japan. The European Union and India are due to sign their trade agreement in Brussels on 16 December, and InCred Holdings and Veritas Finance list on the same day (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>; <a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report</a>; <a href=\"https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/\" target=\"_blank\" rel=\"noopener\">the Council's release</a>)."
-          }
-        ]
-      },
-      {
-        "heading": "Front page",
-        "blocks": [
-          {
-            "t": "p",
-            "html": "1. Oil, and the price of a probability. Brent settled at $84.77 a barrel, down about 6 per cent, and West Texas Intermediate at $77.20, also down about 6 per cent, their lowest settlements since August. The trigger was political: the House passed a war-powers resolution on Thursday that would constrain military action against Iran, which is non-binding and does not end anything, and Israel's Knesset swore in Gadi Eisenkot as prime minister the same day, ending Benjamin Netanyahu's term. The International Energy Agency's latest assessment of an oversupplied market through 2027 pointed the same way. What moved was the premium, not the oil (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's settlement report</a>; <a href=\"https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/\" target=\"_blank\" rel=\"noopener\">CBS News</a>; <a href=\"https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/\" target=\"_blank\" rel=\"noopener\">the Times of Israel</a>)."
-          },
-          {
-            "t": "p",
-            "html": "2. India's session. The Nifty 50 closed at 25,921.80, up 202.35 points or 0.79 per cent, having traded as low as 25,550, and the Sensex at 84,605.19, up 765.42 points. The Nifty Bank index gained 683 points to 64,553. Autos led, with the Nifty Auto index up 1.64 per cent to 28,700.35; information technology, metals and chemicals fell. For the week the Nifty added 0.87 per cent and the Sensex 826 points, the second consecutive weekly gain (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine</a>; <a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
-          },
-          {
-            "t": "p",
-            "html": "3. The narrowness. Thirty-six of the fifty Nifty constituents rose, but the BSE's advance-decline ratio was 0.83, meaning more shares fell than rose, and the Nifty Smallcap 100 index lost 0.40 per cent against the benchmark's gain. The Nifty Midcap 100 added 0.13 per cent. The buying was in the largest companies, which is where the foreign money that came in for the index goes first (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's breadth data</a>; <a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
-          },
-          {
-            "t": "p",
-            "html": "4. The flows and the rupee. Foreign portfolio investors sold Rs 444.45 crore of shares on a provisional basis, having bought Rs 13,120.61 crore and sold Rs 13,565.06 crore, and domestic institutions bought a net Rs 1,272.32 crore, having bought Rs 15,314.10 crore and sold Rs 14,041.78 crore. That reverses Thursday, when both were buyers. The rupee closed at 92.42 a dollar, 0.4 per cent stronger on the day and 0.6 per cent on the week, helped by oil's fall and by dollar sales from foreign banks that traders linked to custodial inflows (<a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's provisional data</a>; <a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/article71803600.ece\" target=\"_blank\" rel=\"noopener\">Reuters' rupee report</a>)."
-          },
-          {
-            "t": "p",
-            "html": "5. Wall Street's week. The Dow closed at 48,993.88, down 154.71 points or 0.31 per cent, the S&amp;P 500 at 7,066.17, up 19.60 points or 0.28 per cent, and the Nasdaq Composite at 23,587.96, up 253.62 points or 1.09 per cent. The Russell 2000 fell 0.26 per cent to 2,646.16. For the week the Dow lost 3.47 per cent, the S&amp;P 500 3.16 per cent, the Nasdaq 2.48 per cent and the Russell 2000 4.57 per cent. Six of the eleven S&amp;P sectors rose, technology and communication services leading; energy fell 4.85 per cent and utilities 2.56 per cent (<a href=\"https://www.thestar.com.my/news/world/2026/12/12/us-stocks-close-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua's close report</a>; <a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive's weekly table</a>)."
-          },
-          {
-            "t": "p",
-            "html": "6. The chip rebound and the split underneath it. Broadcom rose 8.72 per cent, Micron 6.62 per cent and ASML 5.30 per cent, and Meta gained 5.85 per cent, while Nvidia added 1.56 per cent. The companies that borrow to build data centres did not join in: CoreWeave fell 7.24 per cent and Nebius 6.58 per cent, three days after Nscale said it would pause work on the West Virginia campus behind a 45 billion dollar Anthropic commitment (<a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive's movers</a>)."
-          },
-          {
-            "t": "p",
-            "html": "7. Anthropic's quiet period ends Monday. The banks that led the 119.5 billion dollar initial public offering, Goldman Sachs and Morgan Stanley among them, will publish their first research on the company on Monday, when the post-listing quiet period lifts. The shares closed Thursday about 40 per cent above the offer price, having slipped below it in the first week. Goldman told investors before the listing that it expected no positive free cash flow until 2030 and revenue of about 685 billion dollars that year (<a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report</a>)."
-          }
-        ]
-      },
-      {
-        "heading": "Markets",
-        "blocks": [
-          {
-            "t": "p",
-            "html": "India, Friday: the Nifty 50 closed at 25,921.80, up 202.35 points or 0.79 per cent, and the Sensex at 84,605.19, up 765.42 points, after an early fall to 25,550 that the market reversed over the afternoon. The Nifty Bank index rose 683 points to 64,553 and the Nifty Midcap index 79 points to 62,361. The Nifty Auto index rose 1.64 per cent to 28,700.35, with TVS Motor up 3.70 per cent, Tata Motors Passenger Vehicles 3.35 per cent and Samvardhana Motherson 2.58 per cent (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's session report</a>; <a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>; <a href=\"https://www.capitalmarket.com/markets/news/post-session-news/quick-wrap-nifty-auto-index-records-a-surge-of-1-64/1754236\" target=\"_blank\" rel=\"noopener\">Capital Market's index wrap</a>)."
-          },
-          {
-            "t": "p",
-            "html": "The sector board. Autos, private banks and property led the gains; information technology, metals and chemicals ended lower. Breadth did not follow the index: 36 of the 50 Nifty constituents closed higher, but the BSE advance-decline ratio was 0.83 and the smallcap index fell 0.40 per cent while the benchmark rose. Market participants quoted by the BusinessLine put the recovery down to crude and to buying in the largest banks and auto names (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine</a>; <a href=\"https://www.capitalmarket.com/markets/news/post-session-news/quick-wrap-nifty-auto-index-records-a-surge-of-1-64/1754236\" target=\"_blank\" rel=\"noopener\">Capital Market</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Flows, provisional: foreign investors sold a net Rs 444.45 crore, having bought Rs 13,120.61 crore and sold Rs 13,565.06 crore; domestic institutions bought a net Rs 1,272.32 crore, having bought Rs 15,314.10 crore and sold Rs 14,041.78 crore. On Thursday both had been net buyers, foreign investors to the tune of Rs 4,985.56 crore (<a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's provisional data</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Rupee: the rupee closed at 92.42 a dollar, up 0.4 per cent from 92.75 on Thursday and 0.6 per cent over the week. Traders cited dollar sales by foreign banks, probably tied to custodial inflows, and a dollar index that fell 0.5 per cent on the day while remaining on course for a seventh consecutive weekly gain, near a 21-month high (<a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/article71803600.ece\" target=\"_blank\" rel=\"noopener\">Reuters' rupee report via The Hindu BusinessLine</a>)."
-          },
-          {
-            "t": "p",
-            "html": "United States, Friday: the Dow closed at 48,993.88, down 154.71 points or 0.31 per cent, the S&amp;P 500 at 7,066.17, up 19.60 points or 0.28 per cent, the Nasdaq Composite at 23,587.96, up 253.62 points or 1.09 per cent and the Russell 2000 at 2,646.16, down 6.87 points or 0.26 per cent. Six of the eleven S&amp;P sectors rose: technology added 1.21 per cent and communication services 1.04 per cent, while energy lost 4.85 per cent and utilities 2.56 per cent (<a href=\"https://www.thestar.com.my/news/world/2026/12/12/us-stocks-close-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua's close report</a>; <a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Asia and Europe, Friday: Seoul's Kospi fell 5.36 per cent to 5,064.32, Taipei's Taiex 5.31 per cent to 36,814.39, Tokyo's Nikkei 225 3.76 per cent to 57,564.61 and the Topix 2.96 per cent to 3,779.24; Singapore's Straits Times fell 2.69 per cent and Sydney's ASX 200 2.44 per cent. Hong Kong's Hang Seng lost 0.88 per cent to 22,227.41 and Shanghai 0.65 per cent to 3,629.10. In Europe every main index fell, the DAX 1.13 per cent to 25,315.60, the FTSE MIB 1.11 per cent, the IBEX 1.04 per cent, the FTSE 100 0.79 per cent to 10,790.92 and the Stoxx Europe 600 0.64 per cent to 643.67. Oil and gas shares lost 4.34 per cent and banks 2.05 per cent; autos and parts gained 1.82 per cent (<a href=\"https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/\" target=\"_blank\" rel=\"noopener\">The Edge's Asia wrap</a>; <a href=\"https://edgeconsultancykw.com/europe-market-wrap-11-december-2026/\" target=\"_blank\" rel=\"noopener\">The Edge's Europe wrap</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Commodities: West Texas Intermediate for January settled at $77.20 a barrel and Brent for February at $84.77, both about 6 per cent lower and both their lowest settlements since August. Spot gold traded at $3,727.10 an ounce late on Friday, up $44.90 or 1.22 per cent, recovering part of Thursday's fall as crude eased inflation concern and Treasury yields slipped; spot silver was $43.67, up 1.52 per cent (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>)."
-          }
-        ]
-      },
-      {
-        "heading": "IPOs",
-        "blocks": [
-          {
-            "t": "p",
-            "html": "Three mainboard issues listed and three verdicts came back. TMC Transformers, sold at Rs 642, opened at Rs 700 on the NSE and finished at its upper circuit of Rs 770, with the BSE line at Rs 753.60, up to 20 per cent over the issue price. Integris Medtech, sold at Rs 473, opened at Rs 480 and closed at Rs 503.55, a gain of more than 6 per cent. Travelstack Tech, sold at Rs 175, opened at Rs 175.05 on the BSE and closed at Rs 169.09 on the NSE, below its issue price. Tieramet, the demerged Bhagyanagar India entity, opened at Rs 299 on the NSE and Rs 348 on the BSE and settled at Rs 285.30 on both (<a href=\"https://www.thehindubusinessline.com/markets/ipo-listings-today-tmc-transformers-integris-medtech-and-travelstack-tech-make-contrasting-stock-market-debuts/article71802808.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's listing report</a>)."
-          },
-          {
-            "t": "p",
-            "html": "The books that closed on Friday. InCred Holdings' Rs 1,494 crore issue was subscribed 4.41 times, with the institutional portion 13.05 times and the retail portion 0.88 times, short of a full subscription. Veritas Finance's issue sailed through at 1.06 times, with institutions 3.07 times, non-institutional investors 0.53 times and retail 0.16 times. Both list on 16 December (<a href=\"https://www.thehindubusinessline.com/markets/incred-holdings-ipo-subscribed-over-2x-veritas-finance-booked-73-so-far-on-final-day/article71803508.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's subscription report</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Two small and medium issues also listed on the NSE Emerge platform: Shree Balajee Tapes and Packaging ended at its upper circuit of Rs 119.70 after opening at Rs 114, its issue price, and Shri Keshav Cements closed at the upper circuit of Rs 89.94 after opening at Rs 76 against an offer price of Rs 74.95 (<a href=\"https://www.thehindubusinessline.com/markets/ipo-listings-today-tmc-transformers-integris-medtech-and-travelstack-tech-make-contrasting-stock-market-debuts/article71802808.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's listing report</a>)."
-          }
-        ]
-      },
-      {
-        "heading": "Top movers - Friday's board",
-        "blocks": [
-          {
-            "t": "p",
-            "html": "Friday's verdicts from the official prints: Swiggy led the tracked names with an 11.40 per cent gain to 215.00, with TVS Motor at 4,482.00 (+3.71 per cent), Mahindra &amp; Mahindra at 3,480.40 (+2.42 per cent), Asian Paints at 2,623.60 (+2.31 per cent) and Kotak Mahindra Bank at 520.90 (+2.10 per cent) behind it. Infosys fell hardest, 1.63 per cent to 1,205.00, with HCLTech at 1,535.00 (-1.57 per cent) and Wipro at 197.50 (-1.25 per cent) next (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261211_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
-          },
-          {
-            "t": "chart",
-            "svg": "Swiggy+11.40%TVS Motor+3.71%M&M+2.42%Asian Paints+2.31%Kotak Bank+2.10%Bajaj Auto+1.68%Wipro-1.25%HCLTech-1.57%Infosys-1.63%"
-          },
-          {
-            "t": "p",
-            "html": "The wider board, Friday: Eicher Motors touched a record 8,402.10 during the session and closed at 8,308.00, up 0.58 per cent, having set its previous high of 8,360 on 25 November; Maruti Suzuki closed at 13,750.05 (+0.78 per cent), Titan at 4,813.00 (+0.46 per cent), Eternal at 407.50 (+0.34 per cent) and Reliance at 1,282.20 (+0.35 per cent). Trent slipped 0.19 per cent to 3,228.75 and Adani Power 0.63 per cent to 188.60."
-          }
-        ]
-      },
-      {
-        "heading": "Corporate actions",
-        "blocks": [
-          {
-            "t": "p",
-            "html": "The record-date calendar is nearly empty for the year. Shreeji Global FMCG trades ex-bonus on Monday 14 December, in the ratio of one new share for every one held. Bosch's 3:1 bonus and its stock split from Rs 10 to Rs 2 both have a record date of 23 December, and Bambino Agro Industries' final dividend of Rs 1.60 a share has the same record date (<a href=\"https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html\" target=\"_blank\" rel=\"noopener\">Livemint's corporate-action calendar</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Only those three corporate-action record dates remain in December, which is why the diary looks thin in the last three weeks of the year. Bosch is the one that changes a quoted price by arithmetic rather than by value: a 3:1 bonus turns one share into four, and the split from Rs 10 to Rs 2 turns those four into twenty, so the price on the morning it goes ex is about a twentieth of the price the day before (<a href=\"https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html\" target=\"_blank\" rel=\"noopener\">Livemint's corporate-action calendar</a>)."
-          }
-        ]
-      },
-      {
-        "heading": "Finance Goldmine",
-        "blocks": [
-          {
-            "t": "p",
-            "html": "Advance-decline. An index tells you what happened to the largest companies in it, weighted by size. Breadth tells you what happened to the rest. On Friday the Nifty rose 0.79 per cent while the BSE's advance-decline ratio, which counts how many shares rose against how many fell, was 0.83: for every 83 gainers there were 100 losers. Both numbers are true at once because the index is dominated by a few dozen large companies and the ratio counts thousands. A market where the index rises and breadth falls is one where money is going into the largest names, often because it is arriving through an index product or a foreign allocation rather than being spread by stock pickers (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's breadth data</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Constant currency. Infosys reports its guidance in constant currency, which means the growth it would have reported if the rupee had not moved against the dollar. Almost all of the company's revenue is billed in dollars and its costs are mostly in rupees, so a rupee that weakens turns the same work into more rupees and flatters the reported number without any extra business being won. Stripping the currency out is the only way to compare one quarter with another honestly, and it is why a company reports growth in constant currency alongside the reported rupee and dollar numbers rather than instead of them (<a href=\"https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/ifrs-usd-press-release.pdf\" target=\"_blank\" rel=\"noopener\">Infosys's September-quarter release</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Free cash flow. Revenue is what a company bills; free cash flow is what is left after the cost of running the business and the money spent on buildings, equipment and software. A company can grow revenue quickly and have negative free cash flow for years if every new customer requires a large investment first, which is the normal condition of a business building data centres or a network. Goldman's pre-listing view of Anthropic, as reported, was revenue of about 685 billion dollars in 2030 and no positive free cash flow until that year: a company can be enormous and still be consuming cash on the way there (<a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report of Goldman's pre-listing forecast</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Settlement and the quote. The Brent price a wire reports at 3:30 in the afternoon in Mumbai is not the price the market settles at. Futures settle in a short window at the end of the London session, and Friday's settlement of $84.77 came hours after a Reuters report put Brent at $85.86, when it had fallen nearly 5 per cent. Both numbers were right when they were written. The settlement is the one that goes into the accounts, and it is the one this paper uses for a day's move (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>; <a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/article71803600.ece\" target=\"_blank\" rel=\"noopener\">Reuters' report of the intraday quote</a>)."
-          }
-        ]
-      },
-      {
-        "heading": "AI Race",
-        "blocks": [
-          {
-            "t": "p",
-            "html": "Anthropic faces its first round of sell-side research on Monday, when the quiet period that follows a listing lifts and the underwriting banks publish. Goldman Sachs and Morgan Stanley led the 119.5 billion dollar offering. The stock opened 17 per cent above its issue price, spent three sessions below the 83 dollar offer price, and closed Thursday about 40 per cent above it. The question the research has to answer is the one the prospectus could not: what the company earns, and when (<a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report</a>)."
-          },
-          {
-            "t": "p",
-            "html": "The chips were the trade on Friday. Broadcom closed 8.72 per cent higher, a day after a quarter in which revenue rose 97 per cent to 35.4 billion dollars and AI semiconductor revenue more than tripled to 22.3 billion; Micron added 6.62 per cent and ASML 5.30 per cent. Meta rose 5.85 per cent. Nvidia added 1.56 per cent, a small move for a company that fell 6.04 per cent on Thursday (<a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive's movers</a>)."
-          },
-          {
-            "t": "p",
-            "html": "The neoclouds were not part of it. CoreWeave fell 7.24 per cent and Nebius 6.58 per cent even as the chipmakers rallied, three days after Nscale said it would wind down and eventually pause work on the West Virginia campus that anchors a 45 billion dollar, six-year Anthropic commitment, because full financing is not yet secured. Dario Amodei, Anthropic's chief executive, was named Time's person of the year on Thursday (<a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive</a>; <a href=\"https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html\" target=\"_blank\" rel=\"noopener\">GuruFocus' report of the Nscale delay via Yahoo Finance</a>; <a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times</a>)."
-          }
-        ]
-      },
-      {
-        "heading": "One concept: the risk premium",
-        "blocks": [
-          {
-            "t": "p",
-            "html": "A barrel of oil has two prices inside it. One is what the oil costs to produce, ship and store. The other is what a buyer will pay to be sure of getting it, and that second part is the risk premium: a payment for the chance that supply is interrupted between the contract and the delivery. It is not a fact about how much oil exists. It is a price for a probability, set by people who do not know the probability (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>; <a href=\"https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/\" target=\"_blank\" rel=\"noopener\">CBS News</a>; <a href=\"https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu\" target=\"_blank\" rel=\"noopener\">The Guardian</a>)."
-          },
-          {
-            "t": "p",
-            "html": "Friday's move was almost entirely the second part. Brent settled 6 per cent lower after the House passed a resolution that would constrain military action against Iran, which is non-binding and changes no policy on its own, and after Israel's parliament replaced its prime minister. Neither event removed a barrel from the market or added one. What they did was make an interruption look less likely, and the price fell by the amount the market had been paying for the insurance (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>; <a href=\"https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu\" target=\"_blank\" rel=\"noopener\">The Guardian's report</a>)."
-          },
-          {
-            "t": "p",
-            "html": "The reason to understand it is that a risk premium can come back in a session, and it is the part of a commodity price that behaves nothing like the rest of the market. The same logic runs through other prices: a corporate bond yields more than a government bond of the same maturity because of the chance of default, and a stock with a lawsuit over it trades below what its earnings alone would justify. When a price moves and nothing about the underlying business has changed, the question to ask is which of the two prices moved (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>)."
-          }
-        ]
-      },
-      {
-        "heading": "Setup board",
-        "blocks": [
-          {
-            "t": "p",
-            "html": "Friday's closes against the open lines; nothing resolved, no target or stop hit, and no new setup published. Kotak Mahindra Bank closed at 520.90, up 2.10 per cent, with the trigger at 437.55 unhit for a thirty-third session: the day's low of 504.05 stayed 15.2 per cent above it, and the stop at 420 is 19.4 per cent below the close. ONGC closed at 220.30, down 0.45 per cent, and its 218.50 coil floor was pierced during the session for the first time, the low of 218.00 sitting 0.23 per cent below it before the close recovered to 0.82 per cent above; the 228 breakout line is still 3.4 per cent away and the line stays on the watchlist, not the board (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261211_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
-          },
-          {
-            "t": "p",
-            "html": "JSW Steel closed at 1,312.20, down 0.33 per cent, with the close equal to the day's high and the 1,370 target now 4.4 per cent away; the day's low of 1,296.15 held 11.8 per cent above the 1,158.95 floor and the published worst-fill ratio is unchanged at 2.33:1. Hindalco closed at 908.00, down 0.38 per cent, which is 0.33 per cent below the 911 to 912 zone after the day's high of 911.00 only touched its lower edge; it is a watchlist line with no published stop, so nothing ends, and the close is stated without inference. Ledger and shelved lines: HCLTech closed 1,535.00 (-1.57 per cent) and Infosys 1,205.00 (-1.63 per cent); Voltas, shelved, 1,237.25 (+1.05 per cent); Tech Mahindra, shelved, 955.00 (+0.74 per cent). Voltas and Tech Mahindra were not re-scored. Cash-only swing setups under Rs 1,500 a share; research, not advice. The vocabulary: a trigger is the price that would activate a line, the coil floor its lower bound, the breakout line the level above which a move resumes, and the zone the band a close must hold."
-          },
-          {
-            "t": "chart",
-            "svg": "Open lines, BSE official closes, Friday 11 December: <b>Kotak Mahindra Bank</b> 520.90 (+2.10%) - trigger holds, thirty-third session above 437.55; the close is 19.1% above it (day's low 504.05, 15.2% above); stop far away at 420, 19.4% below the close. <b>ONGC</b> 220.30 (-0.45%) - twenty-first session below the 228 breakout line (high 221.50, 3.4% short of it); the 218.50 coil floor was pierced intraday for the first time, the low of 218.00 sitting 0.23% below it before the close recovered to 0.82% above. <b>JSW Steel</b> 1,312.20 (-0.33%) - target 1,370 untouched and 4.4% away (close equals the day's high); the low of 1,296.15 held 11.8% above the 1,158.95 floor, and the published worst-fill ratio is unchanged at 2.33:1. <b>Hindalco</b> 908.00 (-0.38%) - the close has slipped below the 911-912 zone, 0.33% under its lower edge, and the day's high of 911.00 only touched it; no stop was published, so nothing ends. Ledger: <b>HCLTech</b> 1,535.00 (-1.57%); <b>Infosys</b> 1,205.00 (-1.63%). Shelved: <b>Voltas</b> 1,237.25 (+1.05%); <b>Tech Mahindra</b> 955.00 (+0.74%)."
-          },
-          {
-            "t": "chart",
-            "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"JSW Steel: floor to target, Friday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">JSW Steel</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"512.6\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 1,158.95</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">target 1,370</text><text x=\"512.6\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Fri close 1,312.20</text><text x=\"397.9\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">4.4% to the target</text></svg>"
-          }
-        ]
-      },
-      {
-        "heading": "How the board scores",
-        "blocks": [
-          {
-            "t": "rows",
-            "items": [
-              {
-                "n": "1",
-                "title": "No prior-day stop trade",
-                "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
-              },
-              {
-                "n": "2",
-                "title": "Worst fill in the zone",
-                "detail": "Entry is assumed at the worst price inside the published zone, not the best."
-              },
-              {
-                "n": "3",
-                "title": "R:R on the worst fill",
-                "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
-              },
-              {
-                "n": "4",
-                "title": "Resolution only",
-                "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The week ahead",
-        "blocks": [
-          {
-            "t": "rows",
-            "items": [
-              {
-                "n": "1",
-                "title": "Mon 14 Dec",
-                "detail": "Shreeji Global FMCG trades ex-bonus in the ratio of one new share for every one held (<a href=\"https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html\" target=\"_blank\" rel=\"noopener\">Livemint's corporate-action calendar</a>), and the banks that led Anthropic's listing come out of their research quiet period and publish their first reports on the company (<a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report</a>)."
-              },
-              {
-                "n": "2",
-                "title": "Wed 16 Dec",
-                "detail": "The EU-India free trade agreement is due to be signed in Brussels (<a href=\"https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/\" target=\"_blank\" rel=\"noopener\">the Council's release</a>), and InCred Holdings and Veritas Finance list on the exchanges (<a href=\"https://www.thehindubusinessline.com/markets/incred-holdings-ipo-subscribed-over-2x-veritas-finance-booked-73-so-far-on-final-day/article71803508.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's subscription report</a>)."
-              },
-              {
-                "n": "3",
-                "title": "Thu 17 - Fri 18 Dec",
-                "detail": "The Bank of Japan meets on 17 and 18 December, and the European Central Bank and the Bank of England also decide policy next week (<a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive's calendar note</a>; <a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>)."
-              },
-              {
-                "n": "4",
-                "title": "Next week",
-                "detail": "United States producer prices and retail sales are due (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>), and Bosch's 3:1 bonus and its split from Rs 10 to Rs 2, with Bambino Agro Industries' final dividend of Rs 1.60 a share, have a record date of 23 December (<a href=\"https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html\" target=\"_blank\" rel=\"noopener\">Livemint's corporate-action calendar</a>)."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Notes on this edition",
-        "blocks": [
-          {
-            "t": "bullets",
-            "items": [
-              "Sources read for this edition: The Hindu BusinessLine's session, forex and IPO reports; CNBC-TV18 for the provisional flows and the Nifty constituents; Capital Market for the Nifty Auto close; the BSE bhavcopy for every individual stock print and percentage in this paper; Xinhua via The Star, Kitco's PM report and investinglive for the United States close and its sector detail; Kitco for the gold, silver and crude settlements; The Edge's Asia and Europe wraps, taken from the exchanges' own pages; the Times of Israel, The Guardian and the Associated Press for the change of prime minister in Israel, and CBS News and the House's roll call 354 for Thursday's war-powers vote; The Business Times for Anthropic's quiet period and the pre-listing research forecasts; Livemint for what is left of the corporate-action calendar; Business Standard for the auto session and the Connected Vehicle Security Act; and The Hindu BusinessLine's subscription report for InCred Holdings and Veritas Finance.",
-              "Where sources disagreed, this is what was used. The Dow close is printed at 48,993.88, down 154.71 points, the figure in Xinhua's and Kitco's reports; one wire has 48,998.91 and 155.02, which does not reconcile with the same day's other figures, and is not used. The rupee is printed at 92.42, up 0.4 per cent, the Reuters figure carried by The Hindu BusinessLine; a domestic agency's 92.64 and 92.9850 do not reconcile with Thursday's 92.75 and are not used. Gold is printed as the spot price late on Friday, $3,727.10, and not as a Comex settlement, because the two available settlement tables disagree; the word spot is used wherever the figure appears. Friday's Brent is printed as the settlement of $84.77 rather than the intraday quote of $85.86 that a wire carried at 3:30 in the afternoon in Mumbai, and the difference is explained in Finance Goldmine.",
-              "Breadth is printed as the BSE's advance-decline ratio of 0.83 alongside 36 of 50 Nifty constituents higher, because the two measure different universes: the index counts its largest companies, the ratio counts every share that traded on the BSE. The smallcap index is printed at -0.40 per cent from the same report. No NSE surface was fetched for this edition; every price is the BSE's own print.",
-              "The setup board's reference prices are unchanged from the edition that published them and are re-scored against Friday's official closes only. ONGC remains a watchlist line and not a board line because at a 228 fill it pays 1.13:1, under the 1:2 screen. Hindalco has no published stop, so its close is stated and nothing is inferred from it.",
-              "This paper reports and explains; it does not predict. No forecast, target or outlook from any analyst or agency is presented as a fact about the future."
-            ]
-          },
-          {
-            "t": "p",
-            "html": "See you tomorrow."
-          }
-        ]
-      }
+ "day": 68,
+ "meta": {
+  "date": "Saturday 12 December 2026",
+  "short": "Sat 12 Dec",
+  "longread": "68"
+ },
+ "edition": {
+  "fact": "Edition 68. Saturday 12 December 2026. This edition runs 4,827 words. Oil had its worst session since August, with Brent settling at $84.77 a barrel and West Texas Intermediate at $77.20, both down about 6 per cent, after the House passed another resolution to constrain action against Iran and Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister; the Nifty rose 202.35 points to 25,921.80 and the Sensex 765.42 points to 84,605.19 on a day when more BSE shares fell than rose; Wall Street closed mixed but lost 3.2 per cent on the S&P 500 over the week; foreign investors sold Rs 444.45 crore of Indian shares and domestic institutions bought Rs 1,272.32 crore; the rupee closed at 92.42; three companies listed, with TMC Transformers closing at its upper circuit and Travelstack Tech below its issue price, and InCred Holdings and Veritas Finance closed their books at 4.41 and 1.06 times. The long read: Infosys, and the January 1990 lunch at which its founders turned down two crore rupees.",
+  "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The long read: Infosys - seven men who started in a Bombay room in July 1981 with about two hundred and fifty dollars, a joint venture that collapsed in 1989 and left the company close to winding up, a two-crore-rupee offer in January 1990 that most of the founders wanted to accept, an issue that the Controller of Capital Issues had capped at a one-rupee premium, a Nasdaq listing at thirty-four dollars a share in 1999, and a Friday close of 1,205 rupees with growth guided to 1 to 2 per cent.",
+  "groups": [
+   {
+    "heading": "The 5-minute lead route",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Oil had its worst session in months and took the risk out of everything else. Brent settled at $84.77 a barrel and West Texas Intermediate at $77.20, both down about 6 per cent and both at their lowest since August, after the United States House passed another resolution to constrain military action against Iran and Gadi Eisenkot was sworn in as Israel's prime minister, both on Thursday. Neither event changes a single barrel of supply. Both change what traders will pay for the chance that a barrel is lost (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's settlement report</a>; <a href=\"https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/\" target=\"_blank\" rel=\"noopener\">the Times of Israel's report</a>; <a href=\"https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/\" target=\"_blank\" rel=\"noopener\">CBS News' report of the vote</a>)."
+     },
+     {
+      "t": "p",
+      "html": "India rose because oil fell. The Nifty 50 gained 202.35 points, or 0.79 per cent, to 25,921.80, after touching 25,550 early in the session, and the Sensex gained 765.42 points to 84,605.19. Autos, private banks and property led; information technology, metals and chemicals fell. The week closed with the Nifty up 0.87 per cent (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's session report</a>; <a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's close</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Underneath the index the day was narrow. Thirty-six of the fifty Nifty companies closed higher, but on the BSE more shares fell than rose, with an advance-decline ratio of 0.83, and the smallcap index lost 0.40 per cent while the Nifty gained. Foreign investors sold Rs 444.45 crore of Indian shares on a provisional basis and domestic institutions bought Rs 1,272.32 crore. The rupee closed at 92.42 a dollar, up 0.4 per cent on the day and 0.6 per cent on the week (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's report</a>; <a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's flow data</a>; <a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/article71803600.ece\" target=\"_blank\" rel=\"noopener\">Reuters' rupee report via The Hindu BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Wall Street's Friday was a partial bounce after Thursday's rout. The Dow fell 154.71 points, or 0.31 per cent, to 48,993.88, the S&amp;P 500 rose 19.60 points, or 0.28 per cent, to 7,066.17 and the Nasdaq Composite rose 253.62 points, or 1.09 per cent, to 23,587.96. All three still lost between 2.4 and 3.5 per cent over the week (<a href=\"https://www.thestar.com.my/news/world/2026/12/12/us-stocks-close-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua's close report</a>; <a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive's closing levels</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Asia took the other side of the same trade. South Korea's Kospi fell 5.36 per cent and Taiwan's Taiex 5.31 per cent, with the Nikkei down 3.76 per cent, as money left the markets most exposed to the artificial-intelligence build-out. The Nifty was the only one of ten Asian indexes to close higher (<a href=\"https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/\" target=\"_blank\" rel=\"noopener\">The Edge's Asia wrap, from the exchanges' own pages</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The next scheduled event in the AI trade is a piece of paperwork. The banks that underwrote Anthropic's 119.5 billion dollar listing come out of their quiet period on Monday and will publish their first research on the company, which closed Thursday about 40 per cent above its offer price. Goldman Sachs, one of the two leads, told investors before the listing that it expects no positive free cash flow until 2030 (<a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Next week brings United States producer prices and retail sales, and policy decisions from the European Central Bank, the Bank of England and the Bank of Japan. The European Union and India are due to sign their trade agreement in Brussels on 16 December, and InCred Holdings and Veritas Finance list on the same day (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>; <a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report</a>; <a href=\"https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/\" target=\"_blank\" rel=\"noopener\">the Council's release</a>)."
+     }
     ]
-  },
-  "audio": {
-    "quick": "audio/d68-quick.mp3",
-    "durations": {
-      "full": 2310.216,
-      "quick": 262.76,
-      "segment1": 400.16,
-      "segment2": 203.64,
-      "segment3": 143.56,
-      "segment4": 604.44,
-      "segment5": 242.04,
-      "segment6": 208.6,
-      "segment7": 209.56,
-      "segment8": 297.84
-    },
-    "segments": [
-      {
-        "key": "segment1",
-        "label": "Opening and the five-minute lead route"
-      },
-      {
-        "key": "segment2",
-        "label": "Front page: oil, India's session, the narrowness and the flows"
-      },
-      {
-        "key": "segment3",
-        "label": "Front page: Wall Street's bounce, the chips and Anthropic"
-      },
-      {
-        "key": "segment4",
-        "label": "Markets, IPOs, and the top movers"
-      },
-      {
-        "key": "segment5",
-        "label": "Corporate actions and the Finance Goldmine"
-      },
-      {
-        "key": "segment6",
-        "label": "AI Race and one concept"
-      },
-      {
-        "key": "segment7",
-        "label": "The setup board and how the board scores"
-      },
-      {
-        "key": "segment8",
-        "label": "The week ahead and the notes on this edition"
-      }
-    ],
-    "segment1": "audio/d68-segment1.mp3",
-    "segment2": "audio/d68-segment2.mp3",
-    "segment3": "audio/d68-segment3.mp3",
-    "segment4": "audio/d68-segment4.mp3",
-    "segment5": "audio/d68-segment5.mp3",
-    "segment6": "audio/d68-segment6.mp3",
-    "segment7": "audio/d68-segment7.mp3",
-    "segment8": "audio/d68-segment8.mp3",
-    "full": "audio/d68-full.mp3"
-  },
-  "times": {
-    "full": "audio/d68-full.times.json"
-  }
+   },
+   {
+    "heading": "Front page",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "1. Oil, and the price of a probability. Brent settled at $84.77 a barrel, down about 6 per cent, and West Texas Intermediate at $77.20, also down about 6 per cent, their lowest settlements since August. Two forces met. The House passed a war-powers resolution on Thursday that would constrain military action against Iran, which is non-binding and does not end anything, and Israel's Knesset swore in Gadi Eisenkot as prime minister the same day, ending Benjamin Netanyahu's term; both removed the fear of an interruption. The International Energy Agency's latest assessment of an oversupplied market through 2027 pointed the same way, at the physical side. What moved was the premium, not the oil (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's settlement report</a>; <a href=\"https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/\" target=\"_blank\" rel=\"noopener\">CBS News</a>; <a href=\"https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/\" target=\"_blank\" rel=\"noopener\">the Times of Israel</a>)."
+     },
+     {
+      "t": "p",
+      "html": "2. India's session. The Nifty 50 closed at 25,921.80, up 202.35 points or 0.79 per cent, having traded as low as 25,550, and the Sensex at 84,605.19, up 765.42 points. The Nifty Bank index gained 683 points to 64,553. Autos led, with the Nifty Auto index up 1.64 per cent to 28,700.35; information technology, metals and chemicals fell. For the week the Nifty added 0.87 per cent and the Sensex 826 points, the second consecutive weekly gain (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine</a>; <a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
+     },
+     {
+      "t": "p",
+      "html": "3. The narrowness. Thirty-six of the fifty Nifty constituents rose, but the BSE's advance-decline ratio was 0.83, meaning more shares fell than rose, and the Nifty Smallcap 100 index lost 0.40 per cent against the benchmark's gain. The Nifty Midcap 100 added 0.13 per cent. The buying was in the largest companies, which is where the foreign money that came in for the index goes first (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's breadth data</a>; <a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
+     },
+     {
+      "t": "p",
+      "html": "4. The flows and the rupee. Foreign portfolio investors sold Rs 444.45 crore of shares on a provisional basis, having bought Rs 13,120.61 crore and sold Rs 13,565.06 crore, and domestic institutions bought a net Rs 1,272.32 crore, having bought Rs 15,314.10 crore and sold Rs 14,041.78 crore. That reverses Thursday, when both were buyers. The rupee closed at 92.42 a dollar, 0.4 per cent stronger on the day and 0.6 per cent on the week, helped by oil's fall and by dollar sales from foreign banks that traders linked to custodial inflows (<a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's provisional data</a>; <a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/article71803600.ece\" target=\"_blank\" rel=\"noopener\">Reuters' rupee report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "5. Wall Street's week. The Dow closed at 48,993.88, down 154.71 points or 0.31 per cent, the S&amp;P 500 at 7,066.17, up 19.60 points or 0.28 per cent, and the Nasdaq Composite at 23,587.96, up 253.62 points or 1.09 per cent. The Russell 2000 fell 0.26 per cent to 2,646.16. For the week the Dow lost 3.47 per cent, the S&amp;P 500 3.16 per cent, the Nasdaq 2.48 per cent and the Russell 2000 4.57 per cent. Six of the eleven S&amp;P sectors rose, technology and communication services leading; energy fell 4.85 per cent and utilities 2.56 per cent (<a href=\"https://www.thestar.com.my/news/world/2026/12/12/us-stocks-close-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua's close report</a>; <a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive's weekly table</a>)."
+     },
+     {
+      "t": "p",
+      "html": "6. The chip rebound and the split underneath it. Broadcom rose 8.72 per cent, Micron 6.62 per cent and ASML 5.30 per cent, and Meta gained 5.85 per cent, while Nvidia added 1.56 per cent. The companies that borrow to build data centres did not join in: CoreWeave fell 7.24 per cent and Nebius 6.58 per cent, three days after Nscale said it would pause work on the West Virginia campus behind a 45 billion dollar Anthropic commitment (<a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive's movers</a>)."
+     },
+     {
+      "t": "p",
+      "html": "7. Anthropic's quiet period ends Monday. The banks that led the 119.5 billion dollar listing, Goldman Sachs and Morgan Stanley among them, will publish their first research on the company on Monday, when the post-listing quiet period lifts. The shares opened at 111.50 dollars, 34 per cent above the 83 dollar offer price, and closed the first day at 97.17, up 17.1 per cent; they slipped below the offer price later in the first week before recovering to about 40 per cent above it by Thursday. Goldman told investors before the listing that it expected no positive free cash flow until 2030 and revenue of about 685 billion dollars that year (<a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Markets",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "India, Friday: the Nifty 50 closed at 25,921.80, up 202.35 points or 0.79 per cent, and the Sensex at 84,605.19, up 765.42 points, after an early fall to 25,550 that the market reversed over the afternoon. The Nifty Bank index rose 683 points to 64,553 and the Nifty Midcap index 79 points to 62,361. The Nifty Auto index rose 1.64 per cent to 28,700.35, with TVS Motor up 3.71 per cent, Tata Motors Passenger Vehicles 3.35 per cent and Samvardhana Motherson 2.58 per cent (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's session report</a>; <a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>; <a href=\"https://www.capitalmarket.com/markets/news/post-session-news/quick-wrap-nifty-auto-index-records-a-surge-of-1-64/1754236\" target=\"_blank\" rel=\"noopener\">Capital Market's index wrap</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The sector board. Autos, private banks and property led the gains; information technology, metals and chemicals ended lower. Breadth did not follow the index: 36 of the 50 Nifty constituents closed higher, but the BSE advance-decline ratio was 0.83 and the smallcap index fell 0.40 per cent while the benchmark rose. Market participants quoted by the BusinessLine put the recovery down to crude and to buying in the largest banks and auto names (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine</a>; <a href=\"https://www.capitalmarket.com/markets/news/post-session-news/quick-wrap-nifty-auto-index-records-a-surge-of-1-64/1754236\" target=\"_blank\" rel=\"noopener\">Capital Market</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Flows, provisional: foreign investors sold a net Rs 444.45 crore, having bought Rs 13,120.61 crore and sold Rs 13,565.06 crore; domestic institutions bought a net Rs 1,272.32 crore, having bought Rs 15,314.10 crore and sold Rs 14,041.78 crore. On Thursday both had been net buyers, foreign investors to the tune of Rs 4,985.56 crore (<a href=\"https://www.cnbctv18.com/market/fiis-turn-net-sellers-at-%E2%82%B9444-crore-on-december-11-diis-buy-%E2%82%B91272-crore-20053072.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's provisional data</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Rupee: the rupee closed at 92.42 a dollar, up 0.4 per cent from 92.75 on Thursday and 0.6 per cent over the week. Traders cited dollar sales by foreign banks, probably tied to custodial inflows, and a dollar index that fell 0.5 per cent on the day while remaining on course for a seventh consecutive weekly gain, near a 21-month high (<a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/article71803600.ece\" target=\"_blank\" rel=\"noopener\">Reuters' rupee report via The Hindu BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "United States, Friday: the Dow closed at 48,993.88, down 154.71 points or 0.31 per cent, the S&amp;P 500 at 7,066.17, up 19.60 points or 0.28 per cent, the Nasdaq Composite at 23,587.96, up 253.62 points or 1.09 per cent and the Russell 2000 at 2,646.16, down 6.87 points or 0.26 per cent. Six of the eleven S&amp;P sectors rose: technology added 1.21 per cent and communication services 1.04 per cent, while energy lost 4.85 per cent and utilities 2.56 per cent (<a href=\"https://www.thestar.com.my/news/world/2026/12/12/us-stocks-close-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua's close report</a>; <a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Asia and Europe, Friday: Seoul's Kospi fell 5.36 per cent to 5,064.32, Taipei's Taiex 5.31 per cent to 36,814.39, Tokyo's Nikkei 225 3.76 per cent to 57,564.61 and the Topix 2.96 per cent to 3,779.24; Singapore's Straits Times fell 2.69 per cent and Sydney's ASX 200 2.44 per cent. Hong Kong's Hang Seng lost 0.88 per cent to 22,227.41 and Shanghai 0.65 per cent to 3,629.10. In Europe every main index fell, the DAX 1.13 per cent to 25,315.60, the FTSE MIB 1.11 per cent, the IBEX 1.04 per cent, the FTSE 100 0.79 per cent to 10,790.92 and the Stoxx Europe 600 0.64 per cent to 643.67. Oil and gas shares lost 4.34 per cent and banks 2.05 per cent; autos and parts gained 1.82 per cent (<a href=\"https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/\" target=\"_blank\" rel=\"noopener\">The Edge's Asia wrap</a>; <a href=\"https://edgeconsultancykw.com/europe-market-wrap-11-december-2026/\" target=\"_blank\" rel=\"noopener\">The Edge's Europe wrap</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Commodities: West Texas Intermediate for January settled at $77.20 a barrel and Brent for February at $84.77, both about 6 per cent lower and both their lowest settlements since August. Spot gold traded at $3,727.10 an ounce late on Friday, up $44.90 or 1.22 per cent, recovering part of Thursday's fall as crude eased inflation concern and Treasury yields slipped; spot silver was $43.67, up 1.52 per cent (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "IPOs",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Three mainboard issues listed and three verdicts came back. TMC Transformers, sold at Rs 642, opened at Rs 700 on the NSE and finished at its upper circuit of Rs 770, with the BSE line at Rs 753.60, up to 20 per cent over the issue price. Integris Medtech, sold at Rs 473, opened at Rs 480 and closed at Rs 503.55, a gain of more than 6 per cent. Travelstack Tech, sold at Rs 175, opened at Rs 175.05 on the BSE and closed at Rs 169.09 on the NSE, below its issue price. Tieramet, the demerged Bhagyanagar India entity, opened at Rs 299 on the NSE and Rs 348 on the BSE and settled at Rs 285.30 on both (<a href=\"https://www.thehindubusinessline.com/markets/ipo-listings-today-tmc-transformers-integris-medtech-and-travelstack-tech-make-contrasting-stock-market-debuts/article71802808.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's listing report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The books that closed on Friday. InCred Holdings' Rs 1,494 crore issue was subscribed 4.41 times, with the institutional portion 13.05 times and the retail portion 0.88 times, short of a full subscription. Veritas Finance's issue sailed through at 1.06 times, with institutions 3.07 times, non-institutional investors 0.53 times and retail 0.16 times. Both list on 16 December (<a href=\"https://www.thehindubusinessline.com/markets/incred-holdings-ipo-subscribed-over-2x-veritas-finance-booked-73-so-far-on-final-day/article71803508.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's subscription report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Two small and medium issues also listed on the NSE Emerge platform: Shree Balajee Tapes and Packaging ended at its upper circuit of Rs 119.70 after opening at Rs 114, its issue price, and Shri Keshav Cements closed at the upper circuit of Rs 89.94 after opening at Rs 76 against an offer price of Rs 74.95 (<a href=\"https://www.thehindubusinessline.com/markets/ipo-listings-today-tmc-transformers-integris-medtech-and-travelstack-tech-make-contrasting-stock-market-debuts/article71802808.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's listing report</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Top movers - Friday's board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Friday's verdicts from the official prints: Swiggy led the tracked names with an 11.40 per cent gain to 215.00, with TVS Motor at 4,482.00 (+3.71 per cent), Mahindra &amp; Mahindra at 3,480.40 (+2.42 per cent), Asian Paints at 2,623.60 (+2.31 per cent) and Kotak Mahindra Bank at 520.90 (+2.10 per cent) behind it. Infosys fell hardest, 1.63 per cent to 1,205.00, with HCLTech at 1,535.00 (-1.57 per cent) and Wipro at 197.50 (-1.25 per cent) next (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261211_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Swiggy+11.40%TVS Motor+3.71%M&M+2.42%Asian Paints+2.31%Kotak Bank+2.10%Bajaj Auto+1.68%Wipro-1.25%HCLTech-1.57%Infosys-1.63%"
+     },
+     {
+      "t": "p",
+      "html": "The wider board, Friday: Eicher Motors touched a record 8,402.10 during the session and closed at 8,308.00, up 0.58 per cent, having set its previous high of 8,360 on 25 November; Maruti Suzuki closed at 13,750.05 (+0.78 per cent), Titan at 4,813.00 (+0.46 per cent), Eternal at 407.50 (+0.34 per cent) and Reliance at 1,282.20 (+0.35 per cent). Trent slipped 0.19 per cent to 3,228.75 and Adani Power 0.63 per cent to 188.60."
+     }
+    ]
+   },
+   {
+    "heading": "Corporate actions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The record-date calendar is nearly empty for the year. Shreeji Global FMCG trades ex-bonus on Monday 14 December, in the ratio of one new share for every one held. Bosch's 3:1 bonus and its stock split from Rs 10 to Rs 2 both have a record date of 23 December, and Bambino Agro Industries' final dividend of Rs 1.60 a share has the same record date (<a href=\"https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html\" target=\"_blank\" rel=\"noopener\">Livemint's corporate-action calendar</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Only those three corporate-action record dates remain in December, which is why the diary looks thin in the last three weeks of the year. Bosch is the one that changes a quoted price by arithmetic rather than by value: a 3:1 bonus turns one share into four, and the split from Rs 10 to Rs 2 turns those four into twenty, so the price on the morning it goes ex is about a twentieth of the price the day before (<a href=\"https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html\" target=\"_blank\" rel=\"noopener\">Livemint's corporate-action calendar</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Finance Goldmine",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Advance-decline. An index tells you what happened to the largest companies in it, weighted by size. Breadth tells you what happened to the rest. On Friday the Nifty rose 0.79 per cent while the BSE's advance-decline ratio, which counts how many shares rose against how many fell, was 0.83: for every 83 gainers there were 100 losers. Both numbers are true at once because the index is dominated by a few dozen large companies and the ratio counts thousands. A market where the index rises and breadth falls is one where money is going into the largest names, often because it is arriving through an index product or a foreign allocation rather than being spread by stock pickers (<a href=\"https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's breadth data</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Constant currency. Infosys reports its guidance in constant currency, which means the growth it would have reported if the rupee had not moved against the dollar. Almost all of the company's revenue is billed in dollars and its costs are mostly in rupees, so a rupee that weakens turns the same work into more rupees and flatters the reported number without any extra business being won. Stripping the currency out is the only way to compare one quarter with another honestly, and it is why a company reports growth in constant currency alongside the reported rupee and dollar numbers rather than instead of them (<a href=\"https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/ifrs-usd-press-release.pdf\" target=\"_blank\" rel=\"noopener\">Infosys's September-quarter release</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Free cash flow. Revenue is what a company bills; free cash flow is what is left after the cost of running the business and the money spent on buildings, equipment and software. A company can grow revenue quickly and have negative free cash flow for years if every new customer requires a large investment first, which is the normal condition of a business building data centres or a network. Goldman's pre-listing view of Anthropic, as reported, was revenue of about 685 billion dollars in 2030 and no positive free cash flow until that year: a company can be enormous and still be consuming cash on the way there (<a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report of Goldman's pre-listing forecast</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Settlement and the quote. The Brent price a wire reports at 3:30 in the afternoon in Mumbai is not the price the market settles at. Futures settle in a short window at the end of the London session, and Friday's settlement of $84.77 came hours after a Reuters report put Brent at $85.86, when it had fallen nearly 5 per cent. Both numbers were right when they were written. The settlement is the one that goes into the accounts, and it is the one this paper uses for a day's move (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>; <a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/article71803600.ece\" target=\"_blank\" rel=\"noopener\">Reuters' report of the intraday quote</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "AI Race",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Anthropic faces its first round of sell-side research on Monday, when the quiet period that follows a listing lifts and the underwriting banks publish. Goldman Sachs and Morgan Stanley led the 119.5 billion dollar listing. The stock opened at 111.50 dollars, 34 per cent above the 83 dollar offer price, closed its first day at 97.17, up 17.1 per cent, slipped below the offer price later that week, and closed Thursday about 40 per cent above it. The question the research has to answer is the one the prospectus could not: what the company earns, and when (<a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report</a>; <a href=\"https://leverageshares.com/us/anthropic-stock-news/anthropic-stock-price-day-one/\" target=\"_blank\" rel=\"noopener\">Leverage Shares' day-one table</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The chips were the trade on Friday. Broadcom closed 8.72 per cent higher, a day after a quarter in which revenue rose 97 per cent to 35.4 billion dollars and AI semiconductor revenue more than tripled to 22.3 billion; Micron added 6.62 per cent and ASML 5.30 per cent. Meta rose 5.85 per cent. Nvidia added 1.56 per cent, a small move for a company that fell 6.04 per cent on Thursday (<a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive's movers</a>; <a href=\"https://leverageshares.com/us/anthropic-stock-news/anthropic-stock-price-day-one/\" target=\"_blank\" rel=\"noopener\">Leverage Shares' day-one table</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The neoclouds were not part of it. CoreWeave fell 7.24 per cent and Nebius 6.58 per cent even as the chipmakers rallied, three days after Nscale said it would wind down and eventually pause work on the West Virginia campus that anchors a 45 billion dollar, six-year Anthropic commitment, because full financing is not yet secured. Dario Amodei, Anthropic's chief executive, was named Time's person of the year on Thursday (<a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive</a>; <a href=\"https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html\" target=\"_blank\" rel=\"noopener\">GuruFocus' report of the Nscale delay via Yahoo Finance</a>; <a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "One concept: the risk premium",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A barrel of oil has two prices inside it. One is what the oil costs to produce, ship and store. The other is what a buyer will pay to be sure of getting it, and that second part is the risk premium: a payment for the chance that supply is interrupted between the contract and the delivery. It is not a fact about how much oil exists. It is a price for a probability, set by people who do not know the probability (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>; <a href=\"https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/\" target=\"_blank\" rel=\"noopener\">CBS News</a>; <a href=\"https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu\" target=\"_blank\" rel=\"noopener\">The Guardian</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Friday's move was almost entirely the second part. Brent settled 6 per cent lower after the House passed a resolution that would constrain military action against Iran, which is non-binding and changes no policy on its own, and after Israel's parliament replaced its prime minister. Neither event removed a barrel from the market or added one. What they did was make an interruption look less likely, and the price fell by the amount the market had been paying for the insurance (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>; <a href=\"https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu\" target=\"_blank\" rel=\"noopener\">The Guardian's report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The reason to understand it is that a risk premium can come back in a session, and it is the part of a commodity price that behaves nothing like the rest of the market. The same logic runs through other prices: a corporate bond yields more than a government bond of the same maturity because of the chance of default, and a stock with a lawsuit over it trades below what its earnings alone would justify. When a price moves and nothing about the underlying business has changed, the question to ask is which of the two prices moved (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Setup board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Friday's closes against the open lines; nothing resolved, no target or stop hit, and no new setup published. Kotak Mahindra Bank closed at 520.90, up 2.10 per cent, with the trigger at 437.55 unhit for a thirty-third session: the day's low of 504.05 stayed 15.2 per cent above it, and the stop at 420 is 19.4 per cent below the close. ONGC closed at 220.30, down 0.45 per cent, and its 218.50 coil floor was pierced during the session for the first time, the low of 218.00 sitting 0.23 per cent below it before the close recovered to 0.82 per cent above; the 228 breakout line is still 3.5 per cent away and the line stays on the watchlist, not the board (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261211_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy</a>)."
+     },
+     {
+      "t": "p",
+      "html": "JSW Steel closed at 1,312.20, down 0.33 per cent, with the close equal to the day's high and the 1,370 target now 4.4 per cent away; the day's low of 1,296.15 held 11.8 per cent above the 1,158.95 floor and the published worst-fill ratio is unchanged at 2.33:1. Hindalco closed at 908.00, down 0.38 per cent, which is 0.33 per cent below the 911 to 912 zone after the day's high of 911.00 only touched its lower edge; it is a watchlist line with no published stop, so nothing ends, and the close is stated without inference. Ledger and shelved lines: HCLTech closed 1,535.00 (-1.57 per cent) and Infosys 1,205.00 (-1.63 per cent); Voltas, shelved, 1,237.25 (+1.05 per cent); Tech Mahindra, shelved, 955.00 (+0.74 per cent). Voltas and Tech Mahindra were not re-scored. Cash-only swing setups under Rs 1,500 a share; research, not advice. The vocabulary: a trigger is the price that would activate a line, the coil floor its lower bound, the breakout line the level above which a move resumes, and the zone the band a close must hold."
+     },
+     {
+      "t": "chart",
+      "svg": "Open lines, BSE official closes, Friday 11 December: <b>Kotak Mahindra Bank</b> 520.90 (+2.10%) - trigger holds, thirty-third session above 437.55; the close is 19.1% above it (day's low 504.05, 15.2% above); stop far away at 420, 19.4% below the close. <b>ONGC</b> 220.30 (-0.45%) - twenty-first session below the 228 breakout line (high 221.50, 3.5% short of it); the 218.50 coil floor was pierced intraday for the first time, the low of 218.00 sitting 0.23% below it before the close recovered to 0.82% above. <b>JSW Steel</b> 1,312.20 (-0.33%) - target 1,370 untouched and 4.4% away (close equals the day's high); the low of 1,296.15 held 11.8% above the 1,158.95 floor, and the published worst-fill ratio is unchanged at 2.33:1. <b>Hindalco</b> 908.00 (-0.38%) - the close has slipped below the 911-912 zone, 0.33% under its lower edge, and the day's high of 911.00 only touched it; no stop was published, so nothing ends. Ledger: <b>HCLTech</b> 1,535.00 (-1.57%); <b>Infosys</b> 1,205.00 (-1.63%). Shelved: <b>Voltas</b> 1,237.25 (+1.05%); <b>Tech Mahindra</b> 955.00 (+0.74%)."
+     },
+     {
+      "t": "chart",
+      "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"JSW Steel: floor to target, Friday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">JSW Steel</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"512.6\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 1,158.95</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">target 1,370</text><text x=\"512.6\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Fri close 1,312.20</text><text x=\"397.9\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">4.4% to the target</text></svg>"
+     }
+    ]
+   },
+   {
+    "heading": "How the board scores",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "No prior-day stop trade",
+        "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+       },
+       {
+        "n": "2",
+        "title": "Worst fill in the zone",
+        "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+       },
+       {
+        "n": "3",
+        "title": "R:R on the worst fill",
+        "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+       },
+       {
+        "n": "4",
+        "title": "Resolution only",
+        "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The week ahead",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "Mon 14 Dec",
+        "detail": "Shreeji Global FMCG trades ex-bonus in the ratio of one new share for every one held (<a href=\"https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html\" target=\"_blank\" rel=\"noopener\">Livemint's corporate-action calendar</a>), and the banks that led Anthropic's listing come out of their research quiet period and publish their first reports on the company (<a href=\"https://www.businesstimes.com.sg/companies-markets/anthropic-set-wall-streets-verdict-post-ipo-doubts-fade\" target=\"_blank\" rel=\"noopener\">The Business Times' report</a>)."
+       },
+       {
+        "n": "2",
+        "title": "Wed 16 Dec",
+        "detail": "The EU-India free trade agreement is due to be signed in Brussels (<a href=\"https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/\" target=\"_blank\" rel=\"noopener\">the Council's release</a>), and InCred Holdings and Veritas Finance list on the exchanges (<a href=\"https://www.thehindubusinessline.com/markets/incred-holdings-ipo-subscribed-over-2x-veritas-finance-booked-73-so-far-on-final-day/article71803508.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's subscription report</a>)."
+       },
+       {
+        "n": "3",
+        "title": "Thu 17 - Fri 18 Dec",
+        "detail": "The Bank of Japan meets on 17 and 18 December, and the European Central Bank and the Bank of England also decide policy next week (<a href=\"https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/\" target=\"_blank\" rel=\"noopener\">investinglive's calendar note</a>; <a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>)."
+       },
+       {
+        "n": "4",
+        "title": "Next week",
+        "detail": "United States producer prices and retail sales are due (<a href=\"https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation\" target=\"_blank\" rel=\"noopener\">Kitco's PM report</a>), and Bosch's 3:1 bonus and its split from Rs 10 to Rs 2, with Bambino Agro Industries' final dividend of Rs 1.60 a share, have a record date of 23 December (<a href=\"https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html\" target=\"_blank\" rel=\"noopener\">Livemint's corporate-action calendar</a>)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Notes on this edition",
+    "blocks": [
+     {
+      "t": "bullets",
+      "items": [
+       "Sources read for this edition: The Hindu BusinessLine's session, forex and IPO reports; CNBC-TV18 for the provisional flows and the Nifty constituents; Capital Market for the Nifty Auto close; the BSE bhavcopy for every individual stock print and percentage in this paper; Xinhua via The Star, Kitco's PM report and investinglive for the United States close and its sector detail; Kitco for the gold, silver and crude settlements; The Edge's Asia and Europe wraps, taken from the exchanges' own pages; the Times of Israel, The Guardian and the Associated Press for the change of prime minister in Israel, and CBS News and the House's roll call 354 for Thursday's war-powers vote; The Business Times for Anthropic's quiet period and the pre-listing research forecasts; Livemint for what is left of the corporate-action calendar; Business Standard for the auto session and the Connected Vehicle Security Act; and The Hindu BusinessLine's subscription report for InCred Holdings and Veritas Finance.",
+       "Where sources disagreed, this is what was used. The Dow close is printed at 48,993.88, down 154.71 points, the figure in Xinhua's and Kitco's reports; one wire has 48,998.91 and 155.02, which does not reconcile with the same day's other figures, and is not used. The rupee is printed at 92.42, up 0.4 per cent, the Reuters figure carried by The Hindu BusinessLine; a domestic agency's 92.64 and 92.9850 do not reconcile with Thursday's 92.75 and are not used. Gold is printed as the spot price late on Friday, $3,727.10, and not as a Comex settlement, because the two available settlement tables disagree; the word spot is used wherever the figure appears. Friday's Brent is printed as the settlement of $84.77 rather than the intraday quote of $85.86 that a wire carried at 3:30 in the afternoon in Mumbai, and the difference is explained in Finance Goldmine.",
+       "Breadth is printed as the BSE's advance-decline ratio of 0.83 alongside 36 of 50 Nifty constituents higher, because the two measure different universes: the index counts its largest companies, the ratio counts every share that traded on the BSE. The smallcap index is printed at -0.40 per cent from the same report. No NSE surface was fetched for this edition; every price is the BSE's own print.",
+       "The setup board's reference prices are unchanged from the edition that published them and are re-scored against Friday's official closes only. ONGC remains a watchlist line and not a board line because at a 228 fill it pays 1.13:1, under the 1:2 screen. Hindalco has no published stop, so its close is stated and nothing is inferred from it.",
+       "This paper reports and explains; it does not predict. No forecast, target or outlook from any analyst or agency is presented as a fact about the future."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "See you tomorrow."
+     }
+    ]
+   }
+  ]
+ }
 }

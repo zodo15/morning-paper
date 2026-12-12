@@ -17,6 +17,8 @@ SRC = {
  "BL_GUID": "https://www.thehindubusinessline.com/info-tech/infosys-cuts-fy27-growth-guidance-to-12-amid-weak-demand-environment/article71616396.ece",
  "HISTORY": "https://www.infosys.com/about/history.html",
  "BHAV": "https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261211_F_0000.CSV",
+ "CALL": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/transcripts/press-conference.pdf",
+ "BS_PX": "https://www.business-standard.com/markets/infosys-ltd-share-price-2806.html",
 }
 
 # source links appended to the paragraphs they support, in the paper's style
@@ -30,8 +32,8 @@ LINKS = [
  (6, " (" + L(SRC["FIFTYTWO"], "FiftyTwo's account of the Texas Instruments link and the Software Technology Parks") + "; " + L(SRC["HISTORY"], "Infosys's own history") + ")."),
  (7, " (" + L(SRC["HISTORY"], "Infosys's own history") + "; " + L(SRC["FIFTYTWO"], "FiftyTwo's account") + ")."),
  (8, " (" + L(SRC["AR99"], "Infosys's 1999 annual report") + "; " + L(SRC["ADR99"], "the listing press release") + "; " + L(SRC["FORBES"], "Forbes' report of 8 March 1999") + ")."),
- (9, " (" + L(SRC["Q2FY27"], "Infosys's September-quarter release") + "; " + L(SRC["BL_GUID"], "The Hindu BusinessLine's report of the guidance cut") + "; " + L(SRC["HISTORY"], "the company's own history page") + ")."),
- (10, " (" + L(SRC["BHAV"], "BSE's official bhavcopy") + ")."),
+ (9, " (" + L(SRC["Q2FY27"], "Infosys's September-quarter release") + "; " + L(SRC["CALL"], "the transcript of its 23 October media conference call") + "; " + L(SRC["BL_GUID"], "The Hindu BusinessLine's report of the guidance cut") + "; " + L(SRC["BS_PX"], "Business Standard's market-capitalisation figure") + ")."),
+ (10, " (" + L(SRC["BHAV"], "BSE's official bhavcopy") + "; " + L(SRC["BS_PX"], "Business Standard's market-capitalisation figure") + ")."),
 ]
 
 def para(text, n=None):

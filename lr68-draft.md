@@ -60,15 +60,15 @@ Forbes, writing three days before the listing, put the previous decade in two nu
 
 ## 9. The marathon at forty-five
 
-The company that refused two crore rupees is now described by its own website in numbers that would have been absurd in that Jayanagar restaurant: more than 332,000 employees, revenue of 20.4 billion dollars over the last twelve months, a market value of about 42 billion dollars. It is one of the two largest software exporters in the country.
+The company that refused two crore rupees is now described by its own website in numbers that would have been absurd in that Jayanagar restaurant: more than 332,000 employees, revenue of 20.4 billion dollars over the last twelve months, a market value of about Rs 4.89 lakh crore, some 53 billion dollars. It is one of the two largest software exporters in the country.
 
 Its growth is the interesting part now, because there is not much of it. In the quarter to September 2026, reported on 23 October, revenue was 5,145 million dollars, up 1.5 per cent from a year earlier and 1.2 per cent from the previous quarter in constant currency. Operating margin was 21 per cent. Large deals signed in the quarter were worth 5.2 billion dollars, 62 per cent of it work the company did not already have. Revenue from artificial intelligence was 10.5 per cent of the total and grew 29 per cent from the quarter before.
 
-And the company cut its own guidance for the year to 1 to 2 per cent growth in constant currency, from 1.5 to 3 per cent. Jayesh Sanghrajka, the finance chief, gave the reason in plain terms: "Q2 has been softer, and our volume continues to remain soft. We have also seen pricing pressure due to competitive intensity and higher asks on productivity."
+And the company cut its own guidance for the year to 1 to 2 per cent growth in constant currency, from 1.5 to 3 per cent. Jayesh Sanghrajka, the finance chief, put it plainly on the quarter's media conference call of 23 October: "Our Q2 has been softer and our volume continues to remain softer. We have also seen pricing pressure on the back of competitive intensity and higher ask on productivity."
 
 ## 10. The refusal, priced
 
-Infosys closed on Friday at 1,205 rupees a share, down 1.63 per cent, on a day when the IT index fell and the rest of the market rose. Thirty-six years after the lunch at Shalini, the company is worth about 42 billion dollars on the market, and it is telling its shareholders that the coming year will be close to flat.
+Infosys closed on Friday at 1,205 rupees a share, down 1.63 per cent, on a day when the IT index fell and the rest of the market rose. Thirty-six years after the lunch at Shalini, the company is worth about Rs 4.89 lakh crore on the market, some 53 billion dollars, and it is telling its shareholders that the coming year will be close to flat.
 
 Both of those facts come from the same decision, and the decision was not about the size of the offer. Six men who had just chosen to build a campus they could not afford had to decide whether the thing they were building was worth more than the price in front of them. They decided it was, and then spent three and a half decades finding out how right they were, which is a thing nobody can know at the time. What they could know in January 1990 was simpler: that they were being offered a way out of a business they had just decided to stay in, and that taking it would have ended the argument rather than settled it.
 

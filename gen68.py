@@ -28,6 +28,7 @@ SRC = {
  "BHAV": "https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261211_F_0000.CSV",
  "COUNCIL": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
  "NSCALE": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html",
+ "ANTHDAY1": "https://leverageshares.com/us/anthropic-stock-news/anthropic-stock-price-day-one/",
  "Q2FY27": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/ifrs-usd-press-release.pdf",
 }
 
@@ -51,7 +52,7 @@ def bullets(items): return {"t": "bullets", "items": items}
 MOVERS = "Swiggy+11.40%TVS Motor+3.71%M&M+2.42%Asian Paints+2.31%Kotak Bank+2.10%Bajaj Auto+1.68%Wipro-1.25%HCLTech-1.57%Infosys-1.63%"
 
 SB_TEXT = ("Open lines, BSE official closes, Friday 11 December: <b>Kotak Mahindra Bank</b> 520.90 (+2.10%) - trigger holds, thirty-third session above 437.55; the close is 19.1% above it (day's low 504.05, 15.2% above); stop far away at 420, 19.4% below the close. "
- "<b>ONGC</b> 220.30 (-0.45%) - twenty-first session below the 228 breakout line (high 221.50, 3.4% short of it); the 218.50 coil floor was pierced intraday for the first time, the low of 218.00 sitting 0.23% below it before the close recovered to 0.82% above. "
+ "<b>ONGC</b> 220.30 (-0.45%) - twenty-first session below the 228 breakout line (high 221.50, 3.5% short of it); the 218.50 coil floor was pierced intraday for the first time, the low of 218.00 sitting 0.23% below it before the close recovered to 0.82% above. "
  "<b>JSW Steel</b> 1,312.20 (-0.33%) - target 1,370 untouched and 4.4% away (close equals the day's high); the low of 1,296.15 held 11.8% above the 1,158.95 floor, and the published worst-fill ratio is unchanged at 2.33:1. "
  "<b>Hindalco</b> 908.00 (-0.38%) - the close has slipped below the 911-912 zone, 0.33% under its lower edge, and the day's high of 911.00 only touched it; no stop was published, so nothing ends. "
  "Ledger: <b>HCLTech</b> 1,535.00 (-1.57%); <b>Infosys</b> 1,205.00 (-1.63%). Shelved: <b>Voltas</b> 1,237.25 (+1.05%); <b>Tech Mahindra</b> 955.00 (+0.74%).")
@@ -152,8 +153,8 @@ SUFFIX = {
  (6,1): S(("Q2FY27","Infosys's September-quarter release")),
  (6,2): S(("BT_ANTH","The Business Times' report of Goldman's pre-listing forecast")),
  (6,3): S(("KITCO","Kitco's PM report"),("BL_FX","Reuters' report of the intraday quote")),
- (7,0): S(("BT_ANTH","The Business Times' report")),
- (7,1): S(("INVLIVE","investinglive's movers")),
+ (7,0): S(("BT_ANTH","The Business Times' report"),("ANTHDAY1","Leverage Shares' day-one table")),
+ (7,1): S(("INVLIVE","investinglive's movers"),("ANTHDAY1","Leverage Shares' day-one table")),
  (7,2): S(("INVLIVE","investinglive"),("NSCALE","GuruFocus' report of the Nscale delay via Yahoo Finance"),("BT_ANTH","The Business Times")),
  (8,0): S(("KITCO","Kitco's PM report"),("HOUSE","CBS News"),("GUARD_PM","The Guardian")),
  (8,1): S(("KITCO","Kitco's PM report"),("GUARD_PM","The Guardian's report")),
