@@ -28,9 +28,9 @@ LINKS = [
  (5, " (" + L(SRC["REDIFF"], "Premji's account of 1977") + "; " + L(SRC["IISC"], "the IISc account of the Series-86") + ")."),
  (6, " (" + L(SRC["IISC"], "the IISc account, which quotes Premji's 2019 convocation address") + ")."),
  (7, " (" + L(SRC["BT_PROFILE"], "Business Today's 2019 profile, hosted by Wipro") + ")."),
- (8, " (" + L(SRC["NYSE"], "CNBC-TV18's account of the listing") + ")."),
- (9, " (" + L(SRC["FORBES19"], "Forbes' report of March 2019") + "; " + L(SRC["BL19"], "The Hindu BusinessLine's") + "; " + L(SRC["MINT_TRUST"], "Livemint on the voting rights") + ")."),
- (10, " (" + L(SRC["SUCC"], "Wipro's release") + "; " + L(SRC["REUT_RETIRE"], "Reuters") + "; " + L(SRC["Q2"], "the September-quarter release") + "; " + L(SRC["BHAV"], "BSE's official bhavcopy") + ")."),
+ (8, " (" + L(SRC["NYSE"], "CNBC-TV18's account of the listing") + "; " + L(SRC["FORBES19"], "Forbes' report of March 2019") + "; " + L(SRC["BL19"], "The Hindu BusinessLine's") + "; " + L(SRC["MINT_TRUST"], "Livemint on the voting rights") + ")."),
+ (9, " (" + L(SRC["SUCC"], "Wipro's release of 6 June 2019") + "; " + L(SRC["REUT_RETIRE"], "Reuters on the retirement") + ")."),
+ (10, " (" + L(SRC["Q2"], "the September-quarter release") + "; " + L(SRC["BHAV"], "BSE's official bhavcopy") + ")."),
 ]
 
 def para(text, n=None):

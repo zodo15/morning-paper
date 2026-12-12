@@ -5,6 +5,7 @@ def L(href, label):
     return '<a href="' + href + '" ' + A + '>' + label + '</a>'
 
 SRC = {
+ "FED": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
  "AP_FTA": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade",
  "HINDU_MODI": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
  "PIB_ACTS": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161045&lang=1&reg=3",
@@ -99,7 +100,7 @@ def S(*pairs):
 SUFFIX = {
  (0,0): S(("AP_FTA","the Associated Press report"),("HINDU_MODI","The Hindu's live file")),
  (0,1): S(("PIB_ACTS","PIB's note on the three Acts"),("HINDU_ASSENT","The Hindu's report")),
- (0,2): S(("DJ_BRENT","Dow Jones Market Data via Morningstar"),("REUT_OIL","the Reuters-fed report")),
+ (0,2): S(("DJ_BRENT","Dow Jones Market Data via Morningstar"),("REUT_OIL","the Reuters-fed report"),("FED","the Fed's statement of 9 December")),
  (0,3): S(("BL_CLOSE","The Hindu BusinessLine"),("CNBC_FLOWS","CNBC-TV18")),
  (0,4): S(("STAR_US","Xinhua's close report"),("INVLIVE","investinglive")),
  (0,5): S(("BT_ANTH","The Business Times"),("INVLIVE","investinglive")),
@@ -115,7 +116,7 @@ SUFFIX = {
  (2,1): S(("BL_CLOSE","The Hindu BusinessLine"),("CM_AUTO","Capital Market")),
  (2,2): S(("CNBC_FLOWS","CNBC-TV18's provisional data")),
  (2,3): S(("BL_FX","Reuters' rupee report via The Hindu BusinessLine")),
- (2,4): S(("STAR_US","Xinhua's close report"),("INVLIVE","investinglive")),
+ (2,4): S(("STAR_US","Xinhua's close report"),("INVLIVE","investinglive"),("FED","the Fed's statement of 9 December")),
  (2,5): S(("EDGE_ASIA","The Edge's Asia wrap"),("EDGE_EU","The Edge's Europe wrap")),
  (2,6): S(("DJ_BRENT","Dow Jones Market Data"),("KITCO","Kitco's PM report")),
  (3,0): S(("BL_IPO_SUB","The Hindu BusinessLine's subscription report")),
