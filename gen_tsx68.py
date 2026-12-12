@@ -130,8 +130,15 @@ export function App() {
 
 '''%(attr(lr['title']),lr['fact'].replace('`','\\`'),attr(lr['hero']['alt']),attr(lr['hero']['caption']))+'\n'.join(lb)+'''
 
-        <Closing>Sources read for this piece: N.R. Narayana Murthy's 2001 Wharton address, published by Infosys; Infosys's list of its founders; the company's 1999 annual report, which carries the Nasdaq listing at 34 dollars per depositary share; its 10 March 1999 listing press release; Forbes' report of 8 March 1999; the company's September-quarter fiscal 2027 release and The Hindu BusinessLine's report of the guidance cut; the company's own history page; Business Today's 2006 oral history of the first twenty-five years, which quotes Dinesh and Gopalakrishnan on 1989; FiftyTwo's 2021 account, which quotes Murthy on the lunch at Shalini and Pai on the share options; and Murthy's 2021 interview with Moneycontrol on the two-crore-rupee offer. Where the accounts of the 1981 seed capital differ, both are printed: two hundred and fifty dollars in Murthy's Wharton address, ten thousand rupees in FiftyTwo's account.</Closing>
+        <Closing>Sources read for this piece: N.R. Narayana Murthy's 2001 Wharton address, published by Infosys; Infosys's list of its founders; the company's 1999 annual report, which carries the Nasdaq listing at 34 dollars per depositary share; its 10 March 1999 listing press release; Forbes' report of 8 March 1999; the company's September-quarter fiscal 2027 release and The Hindu BusinessLine's report of the guidance cut; the company's own history page; Business Today's 2006 oral history of the first twenty-five years, which quotes Dinesh and Gopalakrishnan on 1989; FiftyTwo's 2021 account, which quotes Murthy on the lunch at Shalini and Pai on the share options; and Murthy's 2021 interview with Moneycontrol on the two-crore-rupee offer, and BSE's official bhavcopy for the closing price of 11 December 2026. Where the accounts of the 1981 seed capital differ, both are printed: two hundred and fifty dollars in Murthy's Wharton address, ten thousand rupees in FiftyTwo's account.</Closing>
     </FileCard>;
 }
 ''')
 print('lr urls',len(urls))
+
+# guard: collapse a doubled quote before the self-closing tag
+for _p in ('/downloads/ed68file/src/App.tsx', '/downloads/ed68lrfile/src/App.tsx'):
+    _s = open(_p).read()
+    if '"" />' in _s:
+        open(_p, 'w').write(_s.replace('"" />', '" />'))
+        print('fixed doubled quote in', _p)
