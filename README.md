@@ -73,3 +73,23 @@ Script ground rules for the highlight to stay real:
   blocks that do not match simply get no highlight, never wrong highlight.
 - No timestamps are ever invented: sentence times come from the audio's own
   speech/pause structure mapped to the script.
+
+### Re-synthesis: never replace part of a set at a different pace
+
+Rule added after Edition 68 (12 Dec 2026). A late correction to the script means
+some pieces get re-synthesised and the rest do not, and the new render can come
+back at a different speed: on Ed68 segment6 arrived at 2.54 words a second
+against 2.67-2.71 for the segments around it, about 6 per cent slower, because
+the provider's pacing is not fixed between calls.
+
+So when only some chunks are re-synthesised:
+
+- Measure the pace of the new pieces (words / duration) against the pieces they
+  will sit beside, and say so in the report before publishing. A seam inside a
+  read-along is audible at a chapter boundary.
+- If the pieces belong to one long read or one segment set, either redo the whole
+  set at the new pace or accept the seam knowingly. Do not swap a subset in and
+  call it uniform.
+- Once the paper has been delivered, do not re-render the rest to even out the
+  pace. Swapping audio under an edition the reader has already heard is worse
+  than the seam itself. Leave it and carry the measurement into the next edition.
