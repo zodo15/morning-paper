@@ -827,7 +827,13 @@
     CARDS.seenT = setTimeout(function () {
       CARDS.seenT = null;
       markSeen(id); updateCardsDot(); updateUnreadLabel();
-      var b = document.querySelector('[data-new="' + id + '"]'); if (b) b.classList.add('off');
+      var b = document.querySelector('[data-new="' + id + '"]');
+      if (b) {
+        b.classList.add('off'); b.setAttribute('aria-hidden', 'true');
+        var drop = function () { if (b.parentNode) b.parentNode.removeChild(b); };
+        b.addEventListener('transitionend', drop);
+        setTimeout(drop, 700);
+      }
     }, 1200);
   }
   function updateUnreadLabel() {
