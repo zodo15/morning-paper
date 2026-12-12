@@ -137,6 +137,12 @@ export function App() {
 ''')
 print('lr urls',len(urls))
 
+# restore the PIB query separator that html.unescape turned into a registered-mark glyph
+for _p in ('/downloads/ed69file/src/App.tsx', '/downloads/ed69lrfile/src/App.tsx'):
+    _s = open(_p).read()
+    if '®' in _s:
+        open(_p, 'w').write(_s.replace('®', '&reg'))
+
 # guard: collapse a doubled quote before the self-closing tag
 for _p in ('/downloads/ed69file/src/App.tsx', '/downloads/ed69lrfile/src/App.tsx'):
     _s = open(_p).read()
