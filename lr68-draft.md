@@ -36,7 +36,7 @@ That is the sequence worth holding on to. The offer of two crore rupees arrived 
 
 The listing nearly did not happen, for a reason that dates the story precisely. Until the early 1990s, an Indian company could not set its own issue price: the Controller of Capital Issues fixed it. The controller looked at Infosys and allowed a premium of one rupee a share, an issue price of eleven. The company refused to go at that price and waited. Then Manmohan Singh abolished the controller's office in the first wave of the 1991 reforms, and Infosys went to the market in February 1993 at a premium of eighty-six rupees a share.
 
-The reception was poor. The issue was covered about 1.06 times, and it survived because Enam, the lead manager alongside SBI Capital Markets, worked the book. Mumbai brokers, one consultant involved in the issue remembered, were certain that a little-known company asking a premium must have promoters who were "certain to be thieves". Murthy's own attempt at the friends-and-family portion went nowhere: "Most of the upper-middle-class friends and relatives I went to sell to were sceptical. They asked umpteen questions and even guarantees of return. In the end, none of them invested."
+The reception was poor. The issue was covered about 1.06 times, and it survived because Enam, the lead manager alongside SBI Capital Markets, worked the book. Mumbai brokers, one consultant involved in the issue remembered, were certain that a little-known company asking a premium must have promoters who were "certain to be thieves". Murthy's own attempt at the friends-and-family portion went nowhere, as he told FiftyTwo: "Most of the upper-middle-class friends and relatives I went to sell to were sceptical. They asked umpteen questions and even guarantees of return. In the end, none of them invested."
 
 The shares listed in June 1993. A large part of what the issue raised went into the campus the founders had committed to in 1989.
 
@@ -54,7 +54,7 @@ The stories that circulated were not all about senior people. T.V. Mohandas Pai,
 
 ## 8. Thirty-four dollars a share
 
-On 11 March 1999 Infosys became the first Indian-registered company to list on a stock exchange in the United States. It sold American Depositary Shares on Nasdaq at thirty-four dollars each, two of them for one equity share, which put the Indian share at 2,890 rupees and the offering at a 9.72 per cent discount to the closing price on the National Stock Exchange that day. The company raised 70.38 million dollars, about 296.86 crore rupees, on 2.07 million depositary shares.
+On 11 March 1999 Infosys became the first Indian-registered company to list on a stock exchange in the United States. It sold American Depositary Shares on Nasdaq at thirty-four dollars each, two of them for one equity share, which put the Indian share at 2,890 rupees and the offering at a 9.72 per cent discount to the domestic closing price of 3,201 rupees. The company raised 70.38 million dollars, about 296.86 crore rupees, on 2.07 million depositary shares.
 
 Forbes, writing three days before the listing, put the previous decade in two numbers: revenue of 86 million dollars in the nine months to December 1998 against 48 million a year earlier, and net income of 20.5 million dollars against 8.51 million. In its first ten years the company had grown from nothing to about ninety million rupees of revenue. It was seventeen years old on the day it reached New York.
 
