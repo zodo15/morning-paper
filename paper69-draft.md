@@ -6,7 +6,7 @@ Canada and India concluded negotiations on a free trade agreement in Ottawa on S
 
 In Delhi the constitutional process closed. President Droupadi Murmu gave assent on Saturday to the three-act package on delimitation and women's reservation, so the Constitution (132nd Amendment) Bill is now the Constitution (One Hundred and Seventh Amendment) Act, 2026. Seats in the Lok Sabha and the state assemblies rise by half, a third of them are reserved for women, and a Delimitation Commission chaired by a serving or retired Supreme Court judge will redraw the map on the latest published census figures, which are the 2011 figures.
 
-Oil had its worst week since the summer. Brent settled at $84.77 a barrel on Friday, down 7.49 per cent over the week, with West Texas Intermediate at $77.20. Two things did it: a political de-escalation that took the fear of an interruption out of the price, and a physical picture of rising inventories and a slowing American economy that the same reports put beside it.
+Oil had its largest one-week decline since the week ending 6 November 2026. Brent settled at $84.77 a barrel on Friday, down 7.49 per cent over the week, with West Texas Intermediate at $77.20. Two things did it: a political de-escalation that took the fear of an interruption out of the price, and a physical picture of rising inventories and a slowing American economy that the same reports put beside it.
 
 The exchanges were shut on Saturday, so the last prints are Friday's. The Nifty 50 closed at 25,921.80, up 202.35 points or 0.79 per cent, and the Sensex at 84,605.19, up 765.42 points, with the Nifty 0.87 per cent higher over the week. Foreign investors sold Rs 444.45 crore of Indian shares on a provisional basis and domestic institutions bought Rs 1,272.32 crore; the rupee closed at 92.42 a dollar.
 
@@ -30,7 +30,7 @@ Next week is crowded. The G20 leaders meet in Miami on 14 and 15 December; the E
 
 6. Wall Street's Friday and its week. The Dow closed at 48,993.88, down 154.71 points or 0.31 per cent, the S&P 500 at 7,066.17, up 19.60 points or 0.28 per cent, the Nasdaq Composite at 23,587.96, up 253.62 points or 1.09 per cent, and the Russell 2000 at 2,646.16, down 0.26 per cent. Over the week the Dow lost 3.47 per cent, the S&P 500 3.16, the Nasdaq 2.48 and the Russell 2000 4.57. Six of the eleven S&P sectors rose on Friday, technology and communication services leading; energy fell 4.85 per cent.
 
-7. The AI trade splits. Broadcom closed 8.72 per cent higher on Friday after a quarter in which revenue rose 97 per cent to 35.4 billion dollars and AI semiconductor revenue more than tripled to 22.3 billion; Micron added 6.62 per cent and ASML 5.30. The companies that borrow to build the capacity did not join in: CoreWeave fell 7.24 per cent and Nebius 6.58, three days after Nscale said it would pause work on the West Virginia campus behind a 45 billion dollar Anthropic commitment.
+7. The AI trade splits. Broadcom closed 8.72 per cent higher on Friday after a quarter in which revenue rose 97 per cent to 35.4 billion dollars and AI semiconductor revenue more than tripled to 22.3 billion; Micron added 6.62 per cent and ASML 5.30. The companies that borrow to build the capacity did not join in: CoreWeave fell 7.24 per cent and Nebius 6.58, two days after Nscale said it would pause work on the West Virginia campus behind a 45 billion dollar Anthropic commitment.
 
 ## Markets
 
@@ -68,7 +68,7 @@ The week's board is computed from BSE's official closes on 4 December and 11 Dec
 
 Monday's ex-date is Shreeji Global FMCG, which trades ex-bonus in the ratio of one new share for every one held. On Saturday the board of Prime Focus approved a 3:1 bonus issue and a capital increase, which puts another name on the diary for later in the month.
 
-The rest of the year's calendar is thin: Bosch's 3:1 bonus and its stock split from Rs 10 to Rs 2, and Bambino Agro Industries' final dividend of Rs 1.60 a share, both have a record date of 23 December. Those three are the only corporate-action record dates left in 2026.
+The rest of the year's calendar is thin: Bosch's 3:1 bonus and its stock split from Rs 10 to Rs 2, and Bambino Agro Industries' final dividend of Rs 1.60 a share, both have a record date of 23 December. Those, with Mittal Life Style's 10:1 reverse split on a record date of Tuesday 15 December, are the corporate-action record dates left in 2026; Prime Focus's bonus, approved on Saturday, becomes another once its record date is fixed.
 
 ## Finance Goldmine
 
@@ -86,13 +86,13 @@ Anthropic faces its first round of sell-side research on Monday, when the quiet 
 
 The chips were Friday's trade. Broadcom closed 8.72 per cent higher after a quarter in which revenue rose 97 per cent to 35.4 billion dollars and AI semiconductor revenue more than tripled to 22.3 billion; Micron added 6.62 per cent and ASML 5.30. Meta rose 5.85 per cent and Nvidia 1.56.
 
-The neoclouds were not part of it. CoreWeave fell 7.24 per cent and Nebius 6.58 even as the chipmakers rallied, three days after Nscale said it would wind down and eventually pause work on the West Virginia campus that anchors a 45 billion dollar, six-year Anthropic commitment, because full financing is not yet secured.
+The neoclouds were not part of it. CoreWeave fell 7.24 per cent and Nebius 6.58 even as the chipmakers rallied, two days after Nscale said it would wind down and eventually pause work on the West Virginia campus that anchors a 45 billion dollar Anthropic commitment, because full financing is not yet secured.
 
 ## One concept: the census that is not there
 
 The new delimitation law is unusually precise about its data. It tells the Delimitation Commission to redraw constituencies using "the latest published census figures available on the date of the commencement of the Act". That phrase sounds like a technicality and is in fact the most consequential line in the package, because the latest published census figures are the 2011 figures.
 
-The next count has not happened. The government's schedule sets a reference date of 1 March 2027 for the Population Census, with caste enumeration, and an earlier reference date of 1 October 2026 for Ladakh and the snow-bound districts of Jammu and Kashmir, Himachal Pradesh and Uttarakhand. No census has been published since 2011, and the count now scheduled for 2027 has not yet been taken.
+The next count has not happened. The government's schedule sets a reference date of 1 March 2027 for the Population Census, with caste enumeration, and an earlier reference date of 1 October 2026 for Ladakh and the snow-bound districts of Jammu and Kashmir, Himachal Pradesh and Uttarakhand. No census has been published since 2011. The count has begun in Ladakh and the snow-bound districts, where the reference date of 1 October 2026 has passed; the 1 March 2027 count for the rest of the country has not yet been taken.
 
 What that means in practice is that the map will be redrawn on a picture of the country taken at least fifteen years earlier, and then frozen until 2051. Seats will be allocated on 2011 shares of population even though those shares have moved since, which is exactly the argument that has kept delimitation on the shelf since the 1970s. The law does not resolve that argument; it sets a date on which it stops being avoidable.
 
