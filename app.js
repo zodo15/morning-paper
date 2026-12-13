@@ -836,9 +836,22 @@
   }
   function cardTime(c) {
     var d = new Date(c.at || c.publishedAt); if (isNaN(d)) return '';
+    var today = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
+    var src = c.published_at_source ? String(c.published_at_source) : '';
+    if (src) {
+      var dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(src);
+      var sd = new Date(dateOnly ? src + 'T00:00:00+05:30' : src);
+      if (!isNaN(sd)) {
+        var sday = sd.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
+        if (sday !== today) {
+          if (dateOnly) return sday;
+          var st = sd.toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' });
+          return sday + ' &middot; ' + st.toUpperCase().replace(' ', '&nbsp;') + ' IST';
+        }
+      }
+    }
     var t = d.toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' });
     var day = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
-    var today = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
     return (day === today ? 'Today' : day) + ' &middot; ' + t.toUpperCase().replace(' ', '&nbsp;') + ' IST';
   }
   function filteredCards() {
