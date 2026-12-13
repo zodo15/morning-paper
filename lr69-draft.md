@@ -2,7 +2,7 @@
 
 ## 1. The shareholder
 
-At one of the first annual general meetings Azim Premji attended as chairman, a shareholder stood up and told him to resign. The company, the man said, was far too complex a business for a 21-year-old. Premji was 21. He had been chairman for a matter of months, and the company had been listed since 1946, which meant the man in the hall owned part of it, and had owned it since before Premji was born.
+At one of the first annual general meetings Azim Premji attended as chairman, a shareholder stood up and told him to resign. The company, the man said, was far too complex a business for a 21-year-old. Premji was 21. He had been chairman for a matter of months, and the company had been listed in 1946, nine months or so after its incorporation, which meant the man in the hall owned part of it.
 
 He has told the story often, and always the same way: it strengthened his resolve. What is worth noticing is not the rudeness but the arithmetic behind it. In 1966 the company Premji inherited made hydrogenated vegetable oil in a small town in Maharashtra, sold a commodity whose price moved with the harvest, and had a market value that a single bad season could halve. A shareholder looking at that business and at a boy who had been studying electrical engineering in California had a reasonable case.
 
