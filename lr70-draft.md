@@ -1,8 +1,8 @@
-# The oil that became a computer - placeholder replaced below
+# The forge that bet the house
 
 ## 1. The house on the hill
 
-The Bharat Forge plant sits at Mundhwa, on the eastern edge of Pune, on ground that was farmland when the company was registered in Mumbai on 19 June 1961. The company's object clause was narrow and physical: to manufacture forgings and finished crankshafts. Its first customers were not car companies. They were the makers of diesel engines that farmers used to lift water, and a domestic vehicle industry that in those years meant buses and trucks.
+The Bharat Forge plant sits at Mundhwa, on the eastern edge of Pune. The company was registered in Mumbai on 19 June 1961. The company's object clause was narrow and physical: to manufacture forgings and finished crankshafts. Its first customers were not car companies. They were the makers of diesel engines that farmers used to lift water, and a domestic vehicle industry that in those years meant buses and trucks.
 
 The company was founded by Neelkanthrao Kalyani, and it was set up in the middle of a planned economy. India in 1961 ran on import substitution and licences; the private sector was allowed to exist but not to expand without permission. Bharat Forge arranged technical assistance from a firm in Cleveland, Ohio, and it helped that the family had ties to the region's older industrial houses: two of them, the Kirloskars and the Tatas, became among its first customers.
 
