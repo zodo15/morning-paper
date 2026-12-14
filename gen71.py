@@ -6,6 +6,11 @@ def L(href, label):
 
 SRC = {
  "MOSPI": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10748_20261214_15531201.pdf",
+ "RBI_DEC": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+ "RBI_OCT": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+ "IE_BASE": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/knowledge-nugget-consumer-price-index-cpi-base-year-2024-upsc-10530122/",
+ "REUT_ANTH": "https://www.investing.com/news/stock-market-news/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-5084729",
+ "YAHOO_CITI": "https://finance.yahoo.com/markets/stocks/articles/anthropic-rises-5-banks-initiate-161004840.html",
  "PIB_CPI": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349348&lang=2&reg=48",
  "HINDU_CPI": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
  "BS_CPI": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html",
@@ -34,11 +39,11 @@ SUFFIX = {
  (0,2): [("CNBC_FLOWS","CNBC-TV18 on the flows"),("BS_RUPEE","Business Standard on the rupee")],
  (0,3): [("INVEST_US","Investing.com's close report"),("AP_US","the Associated Press account")],
  (0,4): [("STAR_OIL","Xinhua's oil settle"),("CNBC_GOLD","the Reuters-fed gold report")],
- (0,5): [("ANTH","StockAnalysis on the initiations")],
+ (0,5): [("ANTH","StockAnalysis on the initiations"),("REUT_ANTH","Reuters' survey of them"),("YAHOO_CITI","Yahoo Finance on Citi's target")],
  (0,6): [("COUNCIL","the EU Council's release"),("FXST_WEEK","FXStreet's week-ahead note")],
  (1,0): [("MOSPI","the statistics ministry's release"),("PIB_CPI","the PIB page carrying it")],
- (1,1): [("MOSPI","the same release, whose title carries the base")],
- (1,2): [("MOSPI","the release's index table"),("BS_RUPEE","Business Standard on the December decision")],
+ (1,1): [("MOSPI","the release, whose title carries the base"),("IE_BASE","The Indian Express on the revised basket and the linking factor")],
+ (1,2): [("MOSPI","the release's index table"),("RBI_DEC","the Governor's statement of 4 December"),("RBI_OCT","October's statement")],
  (1,3): [("MOSPI","the release's rural and urban table")],
  (1,4): [("BL_CLOSE","The Hindu BusinessLine on the sector board")],
  (1,5): [("BS_RUPEE","Business Standard's currency report")],
@@ -61,9 +66,9 @@ SUFFIX = {
  (6,1): [("CNBC_GOLD","the same report")],
  (6,2): [("BS_RUPEE","Business Standard")],
  (6,3): [("BS_RUPEE","Business Standard"),("CNBC_GOLD","CNBC")],
- (7,0): [("ANTH","StockAnalysis' table of initiations"),("CNBC_ANTH","CNBC")],
+ (7,0): [("ANTH","StockAnalysis' table of initiations"),("REUT_ANTH","Reuters"),("YAHOO_CITI","Yahoo Finance on Citi")],
  (7,1): [("ANTH","StockAnalysis"),("INVEST_US","Investing.com's close table")],
- (7,2): [("ANTH","StockAnalysis on the lockup")],
+ (7,2): [("REUT_ANTH","Reuters on the lockup and the staged expiries")],
  (8,0): [("STRAT","Thompson's post")],
  (8,1): [("STRAT","the same post")],
  (8,2): [("STRAT","the same post")],
@@ -119,7 +124,7 @@ WEEK_ROWS = rows([
   {"n": "4", "title": "Fri 18 Dec", "detail": "The Bank of Japan decides policy (" + L(SRC["FXST_WEEK"], "FXSTreet's week-ahead note") + "), closing a week in which three central banks and one trade agreement carry the calendar."},
 ])
 NOTES = bullets([
- "Sources read for this edition: the statistics ministry's National Statistical Office release of 14 December for every inflation figure, on its own 2024=100 base, with the PIB page that carries it; The Hindu BusinessLine and Marketcalls for Monday's Indian session and its sector board; CNBC-TV18 for the provisional flows; Business Standard for the rupee, the trade deficit and the Reserve Bank's December decision; Investing.com and the Associated Press for the United States close; Xinhua's oil settle and CNBC's metals report for oil and gold; StockAnalysis and CNBC for Anthropic's initiations and its lockup; The Economic Times and Livemint for the IPO books and the corporate-action calendar; the Council of the European Union's release and FXStreet's week-ahead note for the scheduled week; Ben Thompson's Stratechery post for the One Concept; and the BSE bhavcopy for 14 December for every individual stock print in this paper.",
+ "Sources read for this edition: the statistics ministry's National Statistical Office release of 14 December for every inflation figure, on its own 2024=100 base, with the PIB page that carries it; The Hindu BusinessLine and Marketcalls for Monday's Indian session and its sector board; CNBC-TV18 for the provisional flows; Business Standard for the rupee and the trade deficit and the Reserve Bank's own statements of 4 December and 7 October for the rate decisions; The Indian Express for the revised basket and the linking factor; Reuters and Yahoo Finance for Anthropic's initiations, Citigroup's target and the lockup; Investing.com and the Associated Press for the United States close; Xinhua's oil settle and CNBC's metals report for oil and gold; StockAnalysis and CNBC for Anthropic's initiations and its lockup; The Economic Times and Livemint for the IPO books and the corporate-action calendar; the Council of the European Union's release and FXStreet's week-ahead note for the scheduled week; Ben Thompson's Stratechery post for the One Concept; and the BSE bhavcopy for 14 December for every individual stock print in this paper.",
  "This edition is built on a new statistical base. The consumer price index series published on Monday is on base 2024=100, which the release states in its own title and tables, and every inflation number here comes from that release. Because the base changed, the new series is not the old one continued at a different level, so the paper makes no comparison with numbers a reader may remember from the previous base, and prints no claim about records, highs or longest runs. The October figure quoted beside November is the release's own final October reading on the same base.",
  "Where sources disagreed, this is what was used. The silver price is absent from this edition: two reports on Monday's session gave moves of 2.01 and 5.60 per cent for the same metal on the same day, and no owning source was read to settle it, so no number is printed. Gold is printed from the wire report as a spot move of 1.8 per cent to 3,661 dollars and a February futures settle of 3,689.60 dollars; a separate data line carried a different Comex settle for a different contract, and it is not used. The rupee is printed at 92.19, the closing figure both Business Standard and CNBC-TV18 carry, with the paise move taken from Business Standard's account.",
  "The Anthropic items are kept apart on purpose. The analyst initiations are opinion published on the first day the quiet period allowed it; the end of the lockup is a supply event with a date. They happened on adjacent days and this paper does not join them into a single story.",
@@ -172,12 +177,12 @@ for grp in groups:
 words = len(" ".join(txt).split())
 
 fact = ("Edition 71. Tuesday 15 December 2026. This edition runs {:,} words. "
- "India's retail inflation was 6.17 per cent in November against 6.09 per cent in October, with food inflation at 9.04 per cent against 8.94, published at four in the afternoon on Monday on a series with a new base year, 2024=100, which the statistics ministry's own release names in its title; "
+ "India's retail inflation was 6.17 per cent in November against 6.09 per cent in October, with food inflation at 9.04 per cent against 8.94, published at four in the afternoon on Monday on a series with a new base year, 2024=100, whose basket has grown from 299 items to 358; "
  "the session that preceded the release was flat, the Sensex at 84,602.55 down 2.64 points and the Nifty at 25,931.50 down 9.70 points, with the PSU Bank index the worst sector at 2.59 per cent lower and realty and healthcare each up about 1.5 per cent; "
  "foreign investors bought Rs 1,742 crore and domestic institutions Rs 812 crore, and the rupee closed at 92.19 to the dollar, its highest since 11 March, even after a record November trade deficit of 49.63 billion dollars; "
  "in the United States the S&P 500 fell 1.16 per cent, the Dow 1.01 per cent and the Nasdaq 1.18 per cent; "
  "West Texas Intermediate settled at 77.52 dollars and Brent at 84.78, while spot gold fell 1.8 per cent to 3,661 dollars an ounce; "
- "Anthropic's quiet period ended with at least eight firms starting at buy and targets of 145 to 175 dollars against a 121.64 dollar close, and a lockup on up to 303 million of its shares ends today. "
+ "Anthropic's quiet period ended with buy ratings from the banks that sold its listing, targets from 145 dollars at Mizuho to 185 at Citigroup against a 121.64 dollar close, and a lockup on up to 303 million of its shares ends today. "
  "The long read: Britannia.").format(words)
 
 intro = ("The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. "
