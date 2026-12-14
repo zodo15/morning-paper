@@ -10881,8 +10881,12 @@
   ],
   "audio": {
    "full": "audio/lr71-full.mp3",
-   "durations": {},
-   "times": {}
+   "durations": {
+    "full": 1186.96
+   },
+   "times": {
+    "full": "audio/lr71-full.times.json"
+   }
   }
  }
 }

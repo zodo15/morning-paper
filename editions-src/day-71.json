@@ -311,5 +311,57 @@
     ]
    }
   ]
+ },
+ "audio": {
+  "quick": "audio/d71-quick.mp3",
+  "durations": {
+   "full": 1801.68,
+   "quick": 233.48,
+   "segment1": 389.56,
+   "segment2": 188.0,
+   "segment3": 105.84,
+   "segment4": 359.24,
+   "segment5": 142.44,
+   "segment6": 261.04,
+   "segment7": 137.72,
+   "segment8": 248.72
+  },
+  "segments": [
+   {
+    "key": "segment1",
+    "label": "Opening and the five-minute lead route"
+   },
+   {
+    "key": "segment2",
+    "label": "Front page: inflation on a new base"
+   },
+   {
+    "key": "segment3",
+    "label": "Front page: the session before the print"
+   },
+   {
+    "key": "segment4",
+    "label": "Markets, IPOs and the CPI tape"
+   },
+   {
+    "key": "segment5",
+    "label": "Corporate actions and the Finance Goldmine"
+   },
+   {
+    "key": "segment6",
+    "label": "AI Race and one concept"
+   },
+   {
+    "key": "segment7",
+    "label": "The setup board and how the board scores"
+   },
+   {
+    "key": "segment8",
+    "label": "The week ahead and the notes on this edition"
+   }
+  ],
+  "times": {
+   "full": "audio/d71-full.times.json"
+  }
  }
 }
