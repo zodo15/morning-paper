@@ -16,8 +16,10 @@ def norm(src,dst):
 D={}; segs=[]
 for k in [f'segment{i}' for i in range(1,9)]:
     dst=f'{OUT}/d70-{k}.mp3'; norm(SRC[k],dst); segs.append(dst); D[k]=round(dur(dst),3)
-lst='/tmp/d70full.lst'; open(lst,'w').write(''.join(f"file '{f}'\n" for f in segs))
-sh('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lst,'-c','copy',f'{OUT}/d70-full.mp3')
+args=['ffmpeg','-v','error','-y']
+for f in segs: args += ['-i', f]
+args += ['-filter_complex', ''.join('[%d:a]'%i for i in range(len(segs))) + 'concat=n=%d:v=0:a=1[out]'%len(segs), '-map', '[out]', '-ac','1','-ar','24000','-c:a','libmp3lame','-b:a','64k', f'{OUT}/d70-full.mp3']
+sh(*args)
 D['full']=round(dur(f'{OUT}/d70-full.mp3'),3)
 norm(SRC['quick'],f'{OUT}/d70-quick.mp3'); D['quick']=round(dur(f'{OUT}/d70-quick.mp3'),3)
 norm(SRC['lr-full'],f'{OUT}/lr70-full.mp3'); D['lrfull']=round(dur(f'{OUT}/lr70-full.mp3'),3)
