@@ -835,24 +835,17 @@
     var n = unseenCards().length; el.textContent = n ? n : ''; el.hidden = !n;
   }
   function cardTime(c) {
-    var d = new Date(c.at || c.publishedAt); if (isNaN(d)) return '';
-    var today = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
+    /* One clock on a card: the source's own stamp and its age, never the moment the card landed.
+       A source that gives a date and no time shows a date and no time. */
     var src = c.published_at_source ? String(c.published_at_source) : '';
-    if (src) {
-      var dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(src);
-      var sd = new Date(dateOnly ? src + 'T00:00:00+05:30' : src);
-      if (!isNaN(sd)) {
-        var sday = sd.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
-        if (sday !== today) {
-          if (dateOnly) return sday;
-          var st = sd.toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' });
-          return sday + ' &middot; ' + st.toUpperCase().replace(' ', '&nbsp;') + ' IST';
-        }
-      }
-    }
-    var t = d.toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' });
+    var dateOnly = src ? /^\d{4}-\d{2}-\d{2}$/.test(src) : false;
+    var d = src ? new Date(dateOnly ? src + 'T00:00:00+05:30' : src) : null;
+    if (!d || isNaN(d)) { d = new Date(c.at || c.publishedAt); dateOnly = false; }
+    if (!d || isNaN(d)) return '';
     var day = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
-    return (day === today ? 'Today' : day) + ' &middot; ' + t.toUpperCase().replace(' ', '&nbsp;') + ' IST';
+    if (dateOnly) return day;
+    var t = d.toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }).toUpperCase().replace(' ', '&nbsp;');
+    return day + ' &middot; ' + t + ' IST &middot; ' + ageOf(d);
   }
   function filteredCards() {
     if (CARDS.lane === 'unread') return CARDS.unreadSnap || unseenCards();
@@ -871,6 +864,7 @@
   function pubLine(c) {
     var v = c.published_at_source; if (!v) return '';
     var dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(v);
+    if (!dateOnly) return ''; /* the header clock already carries the source stamp and age */
     var d = new Date(dateOnly ? v + 'T00:00:00+05:30' : v); if (isNaN(d)) return '';
     var day = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
     var out = 'Source published ' + day;
