@@ -1,0 +1,315 @@
+{
+ "day": 71,
+ "meta": {
+  "date": "Tuesday 15 December 2026",
+  "short": "Tue 15 Dec",
+  "longread": "71"
+ },
+ "edition": {
+  "fact": "Edition 71. Tuesday 15 December 2026. This edition runs 4,555 words. India's retail inflation was 6.17 per cent in November against 6.09 per cent in October, with food inflation at 9.04 per cent against 8.94, published at four in the afternoon on Monday on a series with a new base year, 2024=100, which the statistics ministry's own release names in its title; the session that preceded the release was flat, the Sensex at 84,602.55 down 2.64 points and the Nifty at 25,931.50 down 9.70 points, with the PSU Bank index the worst sector at 2.59 per cent lower and realty and healthcare each up about 1.5 per cent; foreign investors bought Rs 1,742 crore and domestic institutions Rs 812 crore, and the rupee closed at 92.19 to the dollar, its highest since 11 March, even after a record November trade deficit of 49.63 billion dollars; in the United States the S&P 500 fell 1.16 per cent, the Dow 1.01 per cent and the Nasdaq 1.18 per cent; West Texas Intermediate settled at 77.52 dollars and Brent at 84.78, while spot gold fell 1.8 per cent to 3,661 dollars an ounce; Anthropic's quiet period ended with at least eight firms starting at buy and targets of 145 to 175 dollars against a 121.64 dollar close, and a lockup on up to 303 million of its shares ends today. The long read: Britannia.",
+  "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The story this morning is a number with a footnote: retail inflation at 6.17 per cent on a series the statistics ministry has rebased to 2024=100, which makes the print comparable with October and not with the numbers a reader remembers. The long read: Britannia - founded in Calcutta in 1892 on 295 rupees, taken to the edge of losing its own Tiger brand in a French joint venture, then turned for twelve years into a machine for taking cost out of everything, a machine whose architect resigned in a week in November 2025, on the morning after food inflation printed 9.04 per cent.",
+  "groups": [
+   {
+    "heading": "The 5-minute lead route",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "India's retail inflation came in at 6.17 per cent for November, up from 6.09 per cent in October, and food inflation at 9.04 per cent, up from 8.94 per cent. The numbers were released by the statistics ministry at four in the afternoon on Monday, after the exchanges had closed, and they arrive on a series with a new base year: the release is titled, in its own words, the Consumer Price Index on Base 2024=100. That detail matters more than any single decimal in it, and the front page explains why (<a href=\"https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10748_20261214_15531201.pdf\" target=\"_blank\" rel=\"noopener\">the statistics ministry's release</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The session that preceded the release was flat to the point of indifference. The Sensex closed at 84,602.55, down 2.64 points, and the Nifty 50 at 25,931.50, down 9.70 points or 0.04 per cent, after both benchmarks gave up morning gains and the Nifty failed to hold above 26,000. Underneath the flat index, the PSU Bank index fell 2.59 per cent, the day's worst sector, while realty and healthcare each gained about 1.5 per cent (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty-end-flat-as-retail-inflation-rises-over-6-in-november/article71813777.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's report of the session</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Foreign investors bought a net Rs 1,742 crore of Indian equities on Monday and domestic institutions bought Rs 812 crore, a combined Rs 2,554 crore, provisional. The rupee was the best-performing Asian currency, closing at 92.19 to the dollar, up 0.27 per cent and its strongest level since 11 March 2026, even after the commerce ministry reported a record November merchandise trade deficit of 49.63 billion dollars (<a href=\"https://www.cnbctv18.com/market/fiis-diis-data-buy-rs-2554-crore-worth-of-indian-equities-on-monday-20054374.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18 on the flows</a>; <a href=\"https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard on the rupee</a>)."
+     },
+     {
+      "t": "p",
+      "html": "In the United States the rally did not hold either. The S&amp;P 500 fell 1.16 per cent after erasing a morning gain of nearly 1 per cent, the Dow 1.01 per cent and the Nasdaq 1.18 per cent, with Boeing down 5.44 per cent, Nvidia 3.07 per cent and JPMorgan 2.91 per cent, and only a handful of defensive names up. The wire explanation is the one the tape has given for a month: concern about what artificial intelligence spending is worth (<a href=\"https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935\" target=\"_blank\" rel=\"noopener\">Investing.com's close report</a>; <a href=\"https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e\" target=\"_blank\" rel=\"noopener\">the Associated Press account</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Oil barely moved. West Texas Intermediate for January settled at 77.52 dollars a barrel, up 32 cents or 0.41 per cent, and Brent for February at 84.78 dollars, up a cent. Gold fell 1.8 per cent to 3,661 dollars an ounce in the spot market, with the dollar index near a 21-month high (<a href=\"https://www.thestar.com.my/news/world/2026/12/15/crude-futures-settle-higher\" target=\"_blank\" rel=\"noopener\">Xinhua's oil settle</a>; <a href=\"https://www.cnbc.com/2026/12/14/gold-price-today-metals-federal-reserve.html\" target=\"_blank\" rel=\"noopener\">the Reuters-fed gold report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Anthropic's post-listing quiet period ended on Monday, and at least eight firms began coverage with buy ratings, with price targets from 145 dollars at Mizuho to 175 dollars at TD Cowen and Morgan Stanley, against Friday's close of 121.64 dollars. Separately, and on a different clock, a lockup on up to 303 million Anthropic shares ends today. The AI Race section keeps those two facts apart on purpose (<a href=\"https://stockanalysis.com/news/anthropic-ipo-underwriters-start-coverage-buy-ratings/\" target=\"_blank\" rel=\"noopener\">StockAnalysis on the initiations</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The week is front-loaded with scheduled events rather than scheduled answers: the European Union and India are due to sign their free trade agreement in Brussels on Wednesday, InCred Holdings and Veritas Finance list in Mumbai the same day, the Bank of England and the European Central Bank decide policy on Thursday and the Bank of Japan on Friday. The long read this morning is Britannia, a company whose entire identity for a decade has been taking cost out, read against a food inflation number of 9.04 per cent (<a href=\"https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/\" target=\"_blank\" rel=\"noopener\">the EU Council's release</a>; <a href=\"https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905\" target=\"_blank\" rel=\"noopener\">FXStreet's week-ahead note</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Front page",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Start with the document rather than the commentary. The National Statistical Office's release for November 2026 is headed \"Consumer Price Index on Base 2024=100\", and every table in it is computed on that base. Year-on-year inflation on the all-India CPI was 6.17 per cent, provisional, against 6.09 per cent for October, which is now final. Rural inflation was 6.74 per cent against 6.63 per cent, and urban 5.46 per cent against 5.42 per cent. The Consumer Food Price Index was 9.04 per cent against 8.94 per cent, with rural food at 9.20 per cent and urban food at 8.75 per cent (<a href=\"https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10748_20261214_15531201.pdf\" target=\"_blank\" rel=\"noopener\">the statistics ministry's release</a>; <a href=\"https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349348&lang=2&reg=48\" target=\"_blank\" rel=\"noopener\">the PIB page carrying it</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The base is the part a reader needs to hold on to. A price index is only meaningful against the basket it was built from, and when the base year changes, the weights change with it, so the new series is not a continuation of the old one at a different level. Comparisons inside the new series, October to November, are sound because both months are computed the same way. Comparisons with numbers a reader remembers from the previous base are not, and this paper will not make them. The release makes no claim about records or highs, and neither does this paper (<a href=\"https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10748_20261214_15531201.pdf\" target=\"_blank\" rel=\"noopener\">the same release, whose title carries the base</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The index levels say something the percentages cannot. The combined CPI rose from 110.06 in October to 110.43 in November, a monthly move of about a third of a per cent, while the food index rose from 113.23 to 113.89, about 0.58 per cent in a single month. A year-on-year rate of 6.17 per cent is the accumulation of monthly moves of that size, and the food index is climbing roughly twice as fast each month as the headline. This is not inflation arriving into a policy vacuum. The Reserve Bank of India's rate-setting panel raised the repo rate by 50 basis points to 6 per cent at its December meeting, the second increase in this cycle after October's, as Business Standard reported alongside Monday's currency move. The November print is therefore the first inflation reading after the second hike, and it lands above the 6 per cent handle the repo rate now carries (<a href=\"https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10748_20261214_15531201.pdf\" target=\"_blank\" rel=\"noopener\">the release's index table</a>; <a href=\"https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard on the December decision</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Food is also where the rural and urban readings separate. Rural food inflation at 9.20 per cent is running half a point above urban food at 8.75 per cent, and rural headline inflation at 6.74 per cent is 1.28 points above urban at 5.46 per cent. The gap is not new, but on a month when the food index moved more than the general index, it widens (<a href=\"https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10748_20261214_15531201.pdf\" target=\"_blank\" rel=\"noopener\">the release's rural and urban table</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The market's own reading of the day was visible before the numbers were. PSU banks fell 2.59 per cent, the worst sector on the tape, with Union Bank of India down 4.81 per cent, PNB 3.72 per cent and Canara Bank 3.25 per cent on BSE prints. Lenders that hold government bonds carry the mark-to-market risk when the rate path turns, and a market that expects more tightening sells them first. Realty and healthcare, each up about 1.5 per cent, are the other side of the same trade: rate-sensitive sectors that had already been sold hard (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty-end-flat-as-retail-inflation-rises-over-6-in-november/article71813777.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine on the sector board</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The rupee complicates the picture in a way that is worth stating plainly, because it cuts against the inflation story. The currency rose to 92.19 to the dollar, its highest since 11 March, and Business Standard reports it was the best-performing Asian currency on the day, helped by easing commodity prices, expectations of dollar inflows and the central bank's front-loaded tightening. The same session brought a record November merchandise trade deficit of 49.63 billion dollars from the commerce ministry, and the rupee gave up part of its gain after touching 92 to the dollar during the session (<a href=\"https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard's currency report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What is scheduled next is concrete. The European Union's Council authorised the signature of the India free trade agreement on 9 December and the signing is set for Wednesday in Brussels; InCred Holdings and Veritas Finance list the same day; the Bank of England and the European Central Bank decide on Thursday and the Bank of Japan on Friday. The paper will report those as events, with the numbers they produce, and not as expectations (<a href=\"https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/\" target=\"_blank\" rel=\"noopener\">the Council's release</a>; <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times on the two listings</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Markets",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "India, Monday: the Sensex closed at 84,602.55, down 2.64 points, and the Nifty 50 at 25,931.50, down 9.70 points or 0.04 per cent. The Nifty's day high took it above 26,000 and the close did not hold it. The Nifty Midcap 100 fell 0.02 per cent and the Smallcap 100 0.05 per cent, so the session was flat across sizes rather than concentrated in the large caps (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty-end-flat-as-retail-inflation-rises-over-6-in-november/article71813777.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The sector board. Realty and healthcare gained about 1.5 per cent each, with pharma outperforming inside healthcare. PSU Bank was the worst sector at 2.59 per cent down, followed by information technology and fast-moving consumer goods. Sun Pharmaceutical was the standout large-cap gainer at 3.06 per cent on BSE prints, and Hindalco rose 1.79 per cent (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty-end-flat-as-retail-inflation-rises-over-6-in-november/article71813777.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine</a>; <a href=\"https://www.marketcalls.in/futures-and-options/post-market-report-14-december-2026.html\" target=\"_blank\" rel=\"noopener\">Marketcalls' post-market report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Flows, provisional: foreign investors bought a net Rs 1,742 crore on Monday and domestic institutions bought Rs 812 crore, a combined Rs 2,554 crore, according to CNBC-TV18's reading of the exchange data. Monday's buying follows a week in which foreign investors were net sellers of Rs 1,590 crore and domestic institutions bought Rs 22,790 crore (<a href=\"https://www.cnbctv18.com/market/fiis-diis-data-buy-rs-2554-crore-worth-of-indian-equities-on-monday-20054374.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Rupee: the rupee closed at 92.19 to the dollar, up 0.27 per cent from 92.43 and its highest since 11 March 2026. It touched 92 during the session and gave back part of the gain after the trade deficit print. The move was the largest among Asian currencies on the day (<a href=\"https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard</a>)."
+     },
+     {
+      "t": "p",
+      "html": "United States, Monday: the Dow closed 1.01 per cent lower, the S&amp;P 500 1.16 per cent and the Nasdaq Composite 1.18 per cent. The Associated Press's account is that the S&amp;P 500 erased a morning gain of nearly 1 per cent and finished 1.2 per cent down in a wobbly session, with artificial intelligence concerns the standing explanation (<a href=\"https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935\" target=\"_blank\" rel=\"noopener\">Investing.com</a>; <a href=\"https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The internals were narrow in both directions. Three Dow names rose: McDonald's 1.32 per cent to 287.52 dollars, Verizon 1.27 per cent to 48.54 and Cisco 1.22 per cent to 119.01. Three fell hard: Boeing 5.44 per cent to 151.17, Nvidia 3.07 per cent to 123.62 and JPMorgan 2.91 per cent to 294.09. Basic materials, technology and industrials led the decline (<a href=\"https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935\" target=\"_blank\" rel=\"noopener\">Investing.com's close table</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Oil and metals: West Texas Intermediate for January settled at 77.52 dollars a barrel, up 32 cents or 0.41 per cent, and Brent for February at 84.78 dollars, up one cent. Spot gold fell 1.8 per cent to 3,661 dollars an ounce after touching a one-week low on Friday, and United States gold futures for February delivery settled at 3,689.60 dollars, down 1.5 per cent. The dollar index was near a 21-month high, which the wire reports give as the pressure on bullion (<a href=\"https://www.thestar.com.my/news/world/2026/12/15/crude-futures-settle-higher\" target=\"_blank\" rel=\"noopener\">Xinhua</a>; <a href=\"https://www.cnbc.com/2026/12/14/gold-price-today-metals-federal-reserve.html\" target=\"_blank\" rel=\"noopener\">CNBC's metals report</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "IPOs",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Bidding closed on Monday for the season's last three mainboard issues. InCred Holdings set a band of Rs 123 to Rs 130 a share to raise Rs 1,494 crore through a fresh issue of 5.77 crore shares and an offer for sale of 5.72 crore shares, with KKR India and Moore Strategic Ventures among the selling shareholders. Veritas Finance offered shares at Rs 333 to Rs 351 to raise Rs 1,184 crore, and Social Worth Technologies at Rs 170 to Rs 179 to raise Rs 1,418 crore (<a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Through Friday, the third day of bidding for the two financial issuers, InCred was subscribed 1.86 times and Veritas 0.62 times, while Social Worth was booked 0.33 times on its second day. In both financial issues the qualified institutional portion carried the book: 7.96 times for InCred and 1.96 times for Veritas, against retail portions of 0.29 and 0.11 times (<a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times' subscription table</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Allotment was finalised on Monday, and InCred Holdings and Veritas Finance are scheduled to list on Wednesday 16 December. The third, Social Worth Technologies, has a later listing date. The Economic Times' subscription and band detail is the source for the figures above (<a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Top movers - the CPI tape",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Monday's dispersion was small at the index level and sharp underneath, and it divided along the line the inflation print draws. The public sector banks were sold: Union Bank of India 4.81 per cent lower at 202.75 rupees, PNB 3.72 per cent lower at 145.00, Canara Bank 3.25 per cent lower at 131.05 and Bank of Baroda 1.39 per cent lower at 294.90, all on BSE official prints. The consumer names that carry food in their cost line were sold too, more gently: Britannia 1.55 per cent lower at 4,893.00 and ITC 1.48 per cent lower at 300.50 (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261214_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 14 December</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Union Bank of India-4.81%Punjab National Bank-3.72%Canara Bank-3.25%ITC-1.48%Britannia-1.55%Bank of Baroda-1.39%HDFC Bank+0.75%Hindalco+1.79%Sun Pharmaceutical+3.06%Patanjali+5.73%"
+     },
+     {
+      "t": "p",
+      "html": "The gainers were elsewhere and they were not a food story: Patanjali Ayurved's listed arm rose 5.73 per cent to 354.00, Sun Pharmaceutical 3.06 per cent to 1,991.00 and Hindalco 1.79 per cent to 924.25. Read the whole tape as one line and it says what the inflation print said after the close: the market marked down the lenders that carry the rate risk and the companies that buy food, and it did not mark down the market as a whole (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261214_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 14 December</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Corporate actions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The week's record-date list is short and the market has known all of it for weeks. Mittal Life Style's 10:1 reverse split has its record date today, Tuesday 15 December. Bosch's 3:1 bonus and stock split and Bambino Agro's final dividend both have record dates on 23 December. Prime Focus's bonus was approved and its record date has not yet been fixed (<a href=\"https://economictimes.indiatimes.com/markets/stocks/news/bonus-issues-and-reverse-stock-split-3-stocks-with-record-dates-this-week/articleshow/136694059.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times' corporate-action list</a>; <a href=\"https://www.livemint.com/market/stock-market-news/upcoming-bonus-issue-and-reverse-stock-split-record-dates-next-week-dec-14-18-shreeji-global-and-mittal-lifestyle-11797047874651.html\" target=\"_blank\" rel=\"noopener\">Livemint's record-date list</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Nothing on that list is a surprise and none of it changes a company's value: a reverse split consolidates shares, a bonus issue divides the same value into more of them. The list is printed because a reader holding any of these names needs to know which morning the share count changes (<a href=\"https://economictimes.indiatimes.com/markets/stocks/news/bonus-issues-and-reverse-stock-split-3-stocks-with-record-dates-this-week/articleshow/136694059.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Finance Goldmine",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Gold fell 1.8 per cent to 3,661 dollars an ounce in the spot market on Monday, after touching a one-week low on Friday, and United States futures for February delivery settled 1.5 per cent lower at 3,689.60 dollars. The pressure came from the currency: the dollar index sat near a 21-month high, which makes greenback-priced bullion more expensive for everyone holding something else (<a href=\"https://www.cnbc.com/2026/12/14/gold-price-today-metals-federal-reserve.html\" target=\"_blank\" rel=\"noopener\">CNBC's metals report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The metal's problem this month is the same one the equity market has: the rate path. A higher dollar and expectations that the Federal Reserve keeps rates elevated both work against an asset that pays nothing, and Monday's move was small enough to be a repricing rather than a repudiation. This paper is not printing a silver number today: two reports on the same session disagree by more than three percentage points on the day's move, and no owning source was read to settle it, so the line stays out (<a href=\"https://www.cnbc.com/2026/12/14/gold-price-today-metals-federal-reserve.html\" target=\"_blank\" rel=\"noopener\">the same report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The rupee's move is the piece that matters most to an Indian reader. The currency closed at 92.19 to the dollar, its strongest since 11 March, so the dollar price of gold fell 1.8 per cent while the rupee price fell by more than that, because each dollar bought fewer rupees at the close than it did the day before (<a href=\"https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Put the three together and Monday was a session in which oil was flat, gold fell, the dollar was strong and the rupee was stronger. For an importer, that is the good version of a bad week: crude did not add to the import bill and the currency did not subtract from the reserves. It is also why the record trade deficit of 49.63 billion dollars for November did not knock the rupee off its nine-month high (<a href=\"https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard</a>; <a href=\"https://www.cnbc.com/2026/12/14/gold-price-today-metals-federal-reserve.html\" target=\"_blank\" rel=\"noopener\">CNBC</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "AI Race",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Anthropic's quiet period ended on Monday and the banks that sold its offering published at once. At least eight firms began at buy or the equivalent: TD Cowen at 175 dollars, Jefferies at 165, Cantor Fitzgerald and UBS at 160, BMO and Wells Fargo at 150, Barclays at 148 and Mizuho at 145. Morgan Stanley matched the top target and named the stock its top pick, and Jefferies' Brent Thill wrote that \"AI is the defining tech wave of our lifetime\". Against Friday's close of 121.64 dollars, the targets imply gains of 19 to 44 per cent, and Friday's close was already 47 per cent above the 83 dollar IPO price set in November (<a href=\"https://stockanalysis.com/news/anthropic-ipo-underwriters-start-coverage-buy-ratings/\" target=\"_blank\" rel=\"noopener\">StockAnalysis' table of initiations</a>; <a href=\"https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html\" target=\"_blank\" rel=\"noopener\">CNBC</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The caution came from the same club. Barclays started at overweight but flagged risks to profit if businesses adopt AI more slowly than expected, if new data-centre capacity arrives late, if competition intensifies, and from the sheer size of Anthropic's infrastructure commitments. That is analyst opinion, dated Monday, and it is worth exactly what an initiation is worth: a house view published the day the rules allowed it. Elsewhere in the complex the tape gave its own verdict: Nvidia fell 3.07 per cent to 123.62 dollars on a day when the S&amp;P 500 lost 1.16 per cent, so the largest pure play on AI hardware fell about twice as much as the index it sits in (<a href=\"https://stockanalysis.com/news/anthropic-ipo-underwriters-start-coverage-buy-ratings/\" target=\"_blank\" rel=\"noopener\">StockAnalysis</a>; <a href=\"https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935\" target=\"_blank\" rel=\"noopener\">Investing.com's close table</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The lockup is a different kind of fact and belongs on a different line. A lockup covering up to 303 million Anthropic shares ends today, Tuesday 15 December, which is a supply event with a date, not an opinion with a target. If the shares fall today it will not be because eight analysts liked them on Monday, and the two should not be read as one story (<a href=\"https://stockanalysis.com/news/anthropic-ipo-underwriters-start-coverage-buy-ratings/\" target=\"_blank\" rel=\"noopener\">StockAnalysis on the lockup</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "One concept: what counts as an AI computer",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Ben Thompson's Monday post on Stratechery describes a purchase that went the wrong way. He bought the new MacBook Pro, with the M5 Pro and Max chips, an OLED touch screen and less weight than its predecessor, and then found that his newest computer has terrible performance, no keyboard or mouse, and weighs 231 pounds. It is a workbench: a Raspberry Pi 5 with a microphone, a camera, a screen and three pedals, bolted to the bench where he actually makes things (<a href=\"https://stratechery.com/2026/ai-computers/\" target=\"_blank\" rel=\"noopener\">Thompson's post</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The design is the argument. The camera is the agent's eyes, and he takes a picture by pressing the left pedal, or the agent takes one itself. The microphone is live while the middle pedal is held down, which is how he talks to it. The right pedal advances to the next step when the two of them are working through a job. Thompson's point is not that the bench is clever hardware; it is that the workbench became an extension of the agent, so the machine is where the work is instead of somewhere he has to walk to (<a href=\"https://stratechery.com/2026/ai-computers/\" target=\"_blank\" rel=\"noopener\">the same post</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The problem it solves is the one every phone user knows: find the phone, unlock it, open the app, five taps for a photograph, and then try to follow instructions in a chat window that is busy with other jobs. He had already tried the cheaper fix, a Mac mini behind the pegboard, and found that measuring something with two hands and then walking to a keyboard to say the number is exactly the kind of small friction that stops people using a tool. Where this bites is the incumbent's story. Thompson calls the iPhone \"the best AI computer ever made\" because the answer to input on a small screen is to talk to it, and then says the software fails: too many taps, and Apple's transcription is poor enough that he runs his own. He quotes Apple's John Ternus describing the iPhone as the \"intelligent personal hub\" and calls that framing deeply wrong, in the way an incumbent with a stake in the status quo gets things wrong, comparing it to how Microsoft thought about mobile. The concept worth keeping: the computer did not get smaller this year, it got attached to the work, and the test of an AI computer is how few taps and how little walking it takes to get a thought to the agent (<a href=\"https://stratechery.com/2026/ai-computers/\" target=\"_blank\" rel=\"noopener\">the same post</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Setup board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The board was scored on Monday's session and nothing on it resolved. Kotak Mahindra Bank closed at 522.50 rupees, up 0.31 per cent, with the 437.55 trigger now held for a thirty-fourth session without activating and the close 19.4 per cent above it; the day's low was 515.60, still 17.9 per cent above the trigger. ONGC closed at 220.25, down 0.02 per cent, after a low of 218.35 pierced the 218.50 coil floor by 0.07 per cent and the close recovered to 0.80 per cent above it; the 228 breakout line is 3.52 per cent away (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261214_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 14 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "JSW Steel closed at 1,309.90, down 0.18 per cent, with the 1,370 target 4.59 per cent away and the 1,158.95 floor 11.52 per cent below the close. Hindalco closed at 924.25, up 1.79 per cent, 1.40 per cent above the 911-912 zone after a low of 908.20 traded inside it; the line still has no published stop, so it stays a watchlist name and not a setup. Ledger closes, BSE official prints: HCLTech 1,521.00, Infosys 1,189.45, Voltas 1,235.00 and Tech Mahindra 950.25. No target and no stop was hit on any published line, nothing moved to the ledger, and no new setup was added; Tuesday's scoring runs after the close (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261214_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 14 December</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Open lines, BSE official closes, Monday 14 December: <b>Kotak Mahindra Bank</b> 522.50 (+0.31%) - trigger holds, thirty-fourth session above 437.55; the close is 19.4% above it (day's low 515.60, 17.9% above); stop far away at 420, 19.4% below the close. <b>ONGC</b> 220.25 (-0.02%) - Monday's low of 218.35 pierced the 218.50 coil floor by 0.07% and the close recovered 0.80% above it; the 228 breakout line is 3.52% away. <b>JSW Steel</b> 1,309.90 (-0.18%) - the 1,370 target 4.59% away, the 1,158.95 floor 11.52% below the close. <b>Hindalco</b> 924.25 (+1.79%) - 1.40% above the 911-912 zone after a 908.20 low inside it, a watchlist line with no published stop. Ledger and shelved lines: HCLTech 1,521.00, Infosys 1,189.45, Voltas 1,235.00, Tech Mahindra 950.25. Nothing resolved and nothing re-scored."
+     },
+     {
+      "t": "chart",
+      "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"JSW Steel: floor to target, Monday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">JSW Steel</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"481.2\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 1,158.95</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">target 1,370</text><text x=\"481.2\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Mon close 1,309.90</text><text x=\"397.9\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">4.59% to the target</text></svg>"
+     }
+    ]
+   },
+   {
+    "heading": "How the board scores",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "No prior-day stop trade",
+        "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+       },
+       {
+        "n": "2",
+        "title": "Worst fill in the zone",
+        "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+       },
+       {
+        "n": "3",
+        "title": "R:R on the worst fill",
+        "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+       },
+       {
+        "n": "4",
+        "title": "Resolution only",
+        "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The week ahead",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "Tue 15 Dec",
+        "detail": "Mittal Life Style's 10:1 reverse split has its record date (<a href=\"https://economictimes.indiatimes.com/markets/stocks/news/bonus-issues-and-reverse-stock-split-3-stocks-with-record-dates-this-week/articleshow/136694059.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times' corporate-action list</a>); the Anthropic lockup on up to 303 million shares ends (<a href=\"https://stockanalysis.com/news/anthropic-ipo-underwriters-start-coverage-buy-ratings/\" target=\"_blank\" rel=\"noopener\">StockAnalysis' account of the offering</a>)."
+       },
+       {
+        "n": "2",
+        "title": "Wed 16 Dec",
+        "detail": "The European Union and India are due to sign their free trade agreement in Brussels; the Council authorised the signature on 9 December (<a href=\"https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/\" target=\"_blank\" rel=\"noopener\">the Council's release</a>). InCred Holdings and Veritas Finance list in Mumbai the same day (<a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times' IPO note</a>)."
+       },
+       {
+        "n": "3",
+        "title": "Thu 17 Dec",
+        "detail": "The Bank of England and the European Central Bank decide policy (<a href=\"https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905\" target=\"_blank\" rel=\"noopener\">FXStreet's week-ahead note</a>), and United States producer prices and retail sales are due in the same stretch."
+       },
+       {
+        "n": "4",
+        "title": "Fri 18 Dec",
+        "detail": "The Bank of Japan decides policy (<a href=\"https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905\" target=\"_blank\" rel=\"noopener\">FXSTreet's week-ahead note</a>), closing a week in which three central banks and one trade agreement carry the calendar."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Notes on this edition",
+    "blocks": [
+     {
+      "t": "bullets",
+      "items": [
+       "Sources read for this edition: the statistics ministry's National Statistical Office release of 14 December for every inflation figure, on its own 2024=100 base, with the PIB page that carries it; The Hindu BusinessLine and Marketcalls for Monday's Indian session and its sector board; CNBC-TV18 for the provisional flows; Business Standard for the rupee, the trade deficit and the Reserve Bank's December decision; Investing.com and the Associated Press for the United States close; Xinhua's oil settle and CNBC's metals report for oil and gold; StockAnalysis and CNBC for Anthropic's initiations and its lockup; The Economic Times and Livemint for the IPO books and the corporate-action calendar; the Council of the European Union's release and FXStreet's week-ahead note for the scheduled week; Ben Thompson's Stratechery post for the One Concept; and the BSE bhavcopy for 14 December for every individual stock print in this paper.",
+       "This edition is built on a new statistical base. The consumer price index series published on Monday is on base 2024=100, which the release states in its own title and tables, and every inflation number here comes from that release. Because the base changed, the new series is not the old one continued at a different level, so the paper makes no comparison with numbers a reader may remember from the previous base, and prints no claim about records, highs or longest runs. The October figure quoted beside November is the release's own final October reading on the same base.",
+       "Where sources disagreed, this is what was used. The silver price is absent from this edition: two reports on Monday's session gave moves of 2.01 and 5.60 per cent for the same metal on the same day, and no owning source was read to settle it, so no number is printed. Gold is printed from the wire report as a spot move of 1.8 per cent to 3,661 dollars and a February futures settle of 3,689.60 dollars; a separate data line carried a different Comex settle for a different contract, and it is not used. The rupee is printed at 92.19, the closing figure both Business Standard and CNBC-TV18 carry, with the paise move taken from Business Standard's account.",
+       "The Anthropic items are kept apart on purpose. The analyst initiations are opinion published on the first day the quiet period allowed it; the end of the lockup is a supply event with a date. They happened on adjacent days and this paper does not join them into a single story.",
+       "This paper reports and explains; it does not predict. No price target, listing price, ratings outcome or policy decision beyond the ones already published is printed, and where a company states its own expectation it is printed as the company's expectation."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The rule that shaped this edition is the base year. When a statistical series changes its base, the new numbers are not the old numbers continued, and the temptation to compare them anyway is exactly how a plausible-but-wrong figure gets printed. A reader who remembers a different headline for a different month is remembering a different index, and this paper will not bridge the two for them."
+     }
+    ]
+   }
+  ]
+ }
+}
