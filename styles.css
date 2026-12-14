@@ -321,7 +321,9 @@ html.cards-fs, html.cards-fs body { overflow: hidden; height: 100%; overscroll-b
 .arw[disabled] { opacity: .25; }
 .cfs-sheet { position: absolute; inset: 0; background: rgba(25,23,19,.4); z-index: 10; display: flex; align-items: flex-end; }
 .cfs-sheet[hidden] { display: none; }
-.cfs-sheet-in { background: var(--card); width: 100%; padding: 18px 22px calc(env(safe-area-inset-bottom, 0px) + 20px); border-radius: 16px 16px 0 0; font-size: 16px; line-height: 1.55; }
+.cfs-sheet-in { background: var(--card); width: 100%; padding: 18px 22px calc(env(safe-area-inset-bottom, 0px) + 76px); border-radius: 16px 16px 0 0; font-size: 16px; line-height: 1.55; }
+/* Close sits inside the sheet so the panel keeps the full viewport width; bottom padding above reserves its room. */
+.cfs-sheet > .cbtn { position: absolute; right: 22px; bottom: calc(env(safe-area-inset-bottom, 0px) + 18px); margin: 0; }
 .cfs-sheet-in b { font-family: 'PS Meta', sans-serif; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--red); }
 .cfs-sheet-in p { margin: 8px 0 14px; }
 
