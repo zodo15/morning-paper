@@ -152,11 +152,11 @@ words = len(" ".join(txt).split())
 
 fact = ("Edition 70. Monday 14 December 2026. This edition runs {:,} words. "
  "Canada and India concluded negotiations on a comprehensive economic partnership agreement, with Canada to eliminate tariffs on 97.77 per cent of tariff lines covering 99.64 per cent of trade value once it is in force, and both sides saying they will work towards signing in 2027; "
- "the Constitution (One Hundred and Seventh Amendment) Act, 2026 was brought into force on 12 December, putting the one-third reservation for women on a statutory footing and leaving the seat count to a delimitation that has not happened; "
+ "the Constitution (One Hundred and Seventh Amendment) Act, 2026 was brought into force on 12 December, the same day the President assented to it, an Act that PIB describes as building on Parliament's 2023 reservation amendment by providing the mechanism for it through a fresh delimitation that has not happened; "
  "the exchanges were shut at the weekend, so Friday's prints stand: the Nifty at 25,921.80, the Sensex at 84,605.19 and the rupee at 92.42; "
  "foreign investors sold Rs 1,590 crore of Indian equities in the week to 11 December while domestic institutions bought Rs 22,790 crore; "
  "Brent settled the week at $84.77, down 7.49 per cent, its largest one-week decline since the week ending 6 November, while gold fell 0.95 per cent to $3,720.60 and silver 5.23 per cent to $43.292; "
- "and Anthropic's post-listing quiet period ends on Monday. "
+ "and Anthropic's post-listing quiet period ends on Monday, when the banks that sold its 119.5 billion dollar offering and concurrent private placement can publish ratings. "
  "The long read: Bharat Forge.").format(words)
 intro = ("The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. "
  "The long read: Bharat Forge - a forging shop registered in 1961 to make crankshafts for irrigation pumps and bus engines, a son who came back from MIT and spent two-thirds of a year's turnover on a German press, an export turn forced by a domestic slump, a crisis quarter that pushed the company out of auto parts and into artillery and landing gear, read against a September quarter where revenue rose 21 per cent and the American business ran a loss.")
