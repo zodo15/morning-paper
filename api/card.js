@@ -54,6 +54,15 @@ async function handler(req, res) {
   var b = req.body && (typeof req.body === 'string' ? JSON.parse(req.body) : req.body) || {};
   var state = await loadFeed({ strict: true });
   var feed = state.cards;
+  /* Trim deletes every card older than the three-day feed window in one commit.
+     The index of what was published lives in cards/index.csv, not here. */
+  if (b.trim === true) {
+    var cut = Date.now() - 3 * 24 * 60 * 60 * 1000;
+    var old = feed.filter(function (c) { return Date.parse(c.publishedAt) < cut; });
+    var keep = feed.filter(function (c) { return Date.parse(c.publishedAt) >= cut; });
+    if (old.length) await writeFeed(keep, state.sha);
+    return res.status(200).json({ trimmed: old.length, kept: keep.length, removed: old.map(function (c) { return c.id; }) });
+  }
   if (b.remove) {
     var n0 = feed.length; feed = feed.filter(function (c) { return c.id !== b.remove; }); await writeFeed(feed, state.sha);
     return res.status(200).json({ removed: n0 - feed.length });
