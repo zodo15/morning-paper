@@ -188,6 +188,77 @@ def prune_audio(wt, newest_day, keep_days=KEEP_DAYS, dry_run=False):
         print('  ... and %d more' % (len(removed) - 15))
     return removed
 
+def _indent_of(path, data):
+    """Match a JSON file's existing formatting so the diff stays readable."""
+    try:
+        with open(path) as f:
+            original = f.read()
+    except OSError:
+        return 1
+    for indent in (1, 2):
+        if json.dumps(data, indent=indent, ensure_ascii=False) in (original, original.rstrip('\n')):
+            return indent
+    return 1
+
+def prune_metadata(newest_day, keep_days=KEEP_DAYS, dry_run=False):
+    """Drop the audio records for the editions whose files the retention pass removed.
+
+    Files and references have to go together: a record whose file is gone puts
+    a player on the page that 404s. Edits editions-src (day JSON + longreads)
+    and rebuilds data/editions.js, then commits it to the site branch.
+    Returns the day numbers whose records changed."""
+    if not newest_day:
+        print('retention: newest edition unknown - leaving audio records alone')
+        return []
+    floor = newest_day - keep_days + 1
+    changed = []
+    for path in sorted(glob.glob(os.path.join(ROOT, 'editions-src', 'day-*.json'))):
+        m = re.search(r'day-(\d+)\.json$', path)
+        if not m or int(m.group(1)) >= floor:
+            continue
+        with open(path) as f:
+            src = json.load(f)
+        hit = [k for k in ('audio', 'times') if k in src]
+        if not hit:
+            continue
+        changed.append(int(m.group(1)))
+        if dry_run:
+            continue
+        indent = _indent_of(path, src)   # before the keys come out
+        for k in hit:
+            src.pop(k)
+        with open(path, 'w') as f:
+            f.write(json.dumps(src, indent=indent, ensure_ascii=False))
+    lr_path = os.path.join(ROOT, 'editions-src', 'longreads.json')
+    if os.path.exists(lr_path):
+        with open(lr_path) as f:
+            lrs = json.load(f)
+        drop = [k for k in lrs if k.isdigit() and int(k) < floor and 'audio' in lrs[k]]
+        if drop:
+            print('retention: long-read audio records %s' % (', '.join(sorted(drop, key=int))))
+            if not dry_run:
+                indent = _indent_of(lr_path, lrs)   # before the keys come out
+                for k in drop:
+                    lrs[k].pop('audio')
+                with open(lr_path, 'w') as f:
+                    f.write(json.dumps(lrs, indent=indent, ensure_ascii=False))
+    if changed:
+        print('retention: %s audio records for editions %s'
+              % ('would drop' if dry_run else 'dropped', ', '.join(map(str, changed))))
+    return changed
+
+def rebuild_and_commit(dry_run=False):
+    """Rebuild data/editions.js after a metadata prune and commit it to the current branch."""
+    if dry_run:
+        return
+    run([sys.executable, os.path.join(ROOT, 'scripts', 'build_data.py')])
+    run(['git', 'add', 'editions-src', 'data/editions.js'], cwd=ROOT)
+    if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=ROOT).returncode == 0:
+        print('retention: nothing to commit on the site branch')
+        return
+    run(['git', 'commit', '-m', 'Audio retention: drop records for editions whose audio was pruned'], cwd=ROOT)
+    run(['git', 'push', 'origin', 'HEAD'], cwd=ROOT)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--push', action='store_true', help='push gh-pages to origin')
@@ -232,6 +303,7 @@ def main():
     newest = newest_edition_day()
     print('retention: newest edition in the repo is %d' % newest)
     prune_audio(WT, newest, a.keep_days, a.dry_run)
+    prune_metadata(newest, a.keep_days, a.dry_run)
     if a.dry_run:
         run(['git', 'worktree', 'remove', '--force', WT])
         print('dry run: nothing committed, nothing pushed')
@@ -261,6 +333,7 @@ def main():
         else:
             print('committed locally; rerun with --push to publish')
     run(['git', 'worktree', 'remove', '--force', WT])
+    rebuild_and_commit(a.dry_run)
 
     if not a.push or a.no_wait:
         return
