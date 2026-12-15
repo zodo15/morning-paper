@@ -93,3 +93,12 @@ Facts:
 
 ## 12. One concept candidate
 - The interface moved from the desk to the voice. Ed71 carried Ben Thompson's bench computer; the news since is OpenAI shipping a product that does exactly what that essay argued the machine should do, at 10x the speed of its own previous attempt and with the constraint named as latency across model, network and client. The concept: what a computer is for once talking to it is faster than clicking, and what that does to the software built for clicking.
+
+## 11. United States close, primary sources (read 16 December, after the critic pass)
+The wire figures in section 1 were replaced with index-provider data before publication.
+- S&P 500: 6,893.46, price return -1.30 per cent on 15 December 2026; YTD +0.70 per cent. Source: S&P Dow Jones Indices, https://www.spglobal.com/spdji/en/indices/equity/sp-500/ (level and one-day return read off the page, YTD read from its YTD tab, both as of Dec 15, 2026).
+- Dow Jones Industrial Average: 47,713.51, -1.62 per cent on the day, which is 786 points against a prior close of 48,499.51. Source: S&P Dow Jones Indices, https://www.spglobal.com/spdji/en/indices/equity/dow-jones-industrial-average/ (as of Dec 15, 2026).
+- Nasdaq Composite: 23,106.43, -0.87 per cent on the day. Source: Nasdaq's own index data, https://api.nasdaq.com/api/quote/COMP/info?assetclass=index (lastTradeTimestamp Dec 15, 2026).
+- Nasdaq year to date: 23,106.43 against 23,241.99 at the 31 December 2025 close, -0.58 per cent. Source: same Nasdaq endpoint, historical range, close for 12/31/2025.
+- Nasdaq second decline in a row: 23,587.96 on 11 December, 23,308.75 on 14 December, 23,106.43 on 15 December. Same historical endpoint.
+- Dropped for want of a primary source: the claim that more than 80 per cent of stocks fell, and the date of the S&P 500's all-time high.
