@@ -362,6 +362,15 @@
   ],
   "times": {
    "full": "audio/d71-full.times.json"
-  }
+  },
+  "full": "audio/d71-full.mp3",
+  "segment1": "audio/d71-segment1.mp3",
+  "segment2": "audio/d71-segment2.mp3",
+  "segment3": "audio/d71-segment3.mp3",
+  "segment4": "audio/d71-segment4.mp3",
+  "segment5": "audio/d71-segment5.mp3",
+  "segment6": "audio/d71-segment6.mp3",
+  "segment7": "audio/d71-segment7.mp3",
+  "segment8": "audio/d71-segment8.mp3"
  }
 }
