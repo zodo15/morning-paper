@@ -339,10 +339,5 @@
       "name": "Anchoring",
       "line": "The first number you hear quietly sets every number after it. Yesterday's CPI poll said 5.6% - watch how today's coverage treats anything near it as “expected”."
     }
-  },
-  "audio": {
-    "quick": "audio/d7-quick.m4a",
-    "full": null
-  },
-  "times": null
+  }
 }

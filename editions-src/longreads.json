@@ -2879,12 +2879,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr15-full.m4a",
-   "times": {
-    "full": "audio/lr15-full.times.json"
-   }
-  },
   "thumb": "photos/lr15-thumb.jpg"
  },
  "16": {
@@ -3071,12 +3065,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr16-full.m4a",
-   "times": {
-    "full": "audio/lr16-full.times.json"
-   }
-  },
   "thumb": "photos/lr16-thumb.jpg"
  },
  "17": {
@@ -3523,12 +3511,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr19-full.m4a",
-   "times": {
-    "full": "audio/lr19-full.times.json"
-   }
-  },
   "thumb": "photos/lr19-thumb.jpg"
  },
  "20": {
@@ -3660,12 +3642,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr20-full.m4a",
-   "times": {
-    "full": "audio/lr20-full.times.json"
-   }
-  },
   "thumb": "photos/lr20-thumb.jpg"
  },
  "21": {
@@ -3953,9 +3929,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr22.m4a"
-  },
   "thumb": "photos/lr22-thumb.jpg"
  },
  "23": {
@@ -4193,13 +4166,7 @@
    "alt": "Abstract illustration of a large navy arch collapsed on one side while small figures build a smaller ochre arch beside it",
    "caption": "The arch that fell, and the smaller one being built next to it."
   },
-  "thumb": "photos/lr23-thumb.jpg",
-  "audio": {
-   "full": "audio/lr23-full.m4a",
-   "times": {
-    "full": "audio/lr23-full.times.json"
-   }
-  }
+  "thumb": "photos/lr23-thumb.jpg"
  },
  "24": {
   "title": "The company that gave the internet away",
@@ -4402,13 +4369,7 @@
     ]
    }
   ],
-  "thumb": "photos/lr24-thumb.jpg",
-  "audio": {
-   "full": "audio/lr24-full.m4a",
-   "times": {
-    "full": "audio/lr24-full.times.json"
-   }
-  }
+  "thumb": "photos/lr24-thumb.jpg"
  },
  "25": {
   "title": "Reading Earth in a hundred colours",
@@ -4601,10 +4562,7 @@
     ]
    }
   ],
-  "thumb": "photos/lr25-thumb.png",
-  "audio": {
-   "full": "audio/lr25.m4a"
-  }
+  "thumb": "photos/lr25-thumb.png"
  },
  "26": {
   "groups": [
@@ -4748,10 +4706,7 @@
   "title": "The wind man's second life",
   "fact": "A Slow Burn long read, Saturday 31 October 2026. On Thursday, Suzlon Energy reported record quarterly deliveries and 26% revenue growth - and cut its margin guidance; on Friday the market took 8% off the stock. The company behind that split verdict is the most dramatic arc in Indian business: a Surat textile family that built the world's most valuable wind-turbine maker, lost it to leverage, sold the crown jewels, buried the founder, and came back debt-free.",
   "intro": "The story in one line: what carried Tulsi Tanti up - leverage and ambition - nearly killed his company; what brought it back - selling the jewels, a white knight, the family doubling down - was unglamorous. This week's guidance cut is the same discipline, applied early.",
-  "thumb": "photos/lr26-hero.png",
-  "audio": {
-   "full": "audio/lr26.m4a"
-  }
+  "thumb": "photos/lr26-hero.png"
  },
  "27": {
   "title": "The proudest father in finance",
@@ -4895,10 +4850,7 @@
     ]
    }
   ],
-  "thumb": "photos/lr27-thumb.png",
-  "audio": {
-   "full": "audio/lr27.m4a"
-  }
+  "thumb": "photos/lr27-thumb.png"
  },
  "28": {
   "groups": [
@@ -4999,42 +4951,7 @@
    "alt": "Editorial illustration of an abstract network of pipelines carrying glowing paper slips into a central hub",
    "caption": "Every trade in India ends in one of two depositories. The younger one now carries most of the country's investors."
   },
-  "thumb": "photos/lr28-thumb.jpg",
-  "audio": {
-   "full": "audio/lr28.ogg",
-   "segments": [
-    {
-     "key": "segment1",
-     "label": "Opening"
-    },
-    {
-     "key": "segment2",
-     "label": "The paper rot"
-    },
-    {
-     "key": "segment3",
-     "label": "The slow decade and listing"
-    },
-    {
-     "key": "segment4",
-     "label": "The flip"
-    },
-    {
-     "key": "segment5",
-     "label": "The machine wobbles"
-    },
-    {
-     "key": "segment6",
-     "label": "The next bet"
-    }
-   ],
-   "segment1": "audio/d28-segments/lr-001.ogg",
-   "segment2": "audio/d28-segments/lr-002.ogg",
-   "segment3": "audio/d28-segments/lr-003.ogg",
-   "segment4": "audio/d28-segments/lr-004.ogg",
-   "segment5": "audio/d28-segments/lr-005.ogg",
-   "segment6": "audio/d28-segments/lr-006.ogg"
-  }
+  "thumb": "photos/lr28-thumb.jpg"
  },
  "29": {
   "groups": [
@@ -5143,42 +5060,7 @@
    "alt": "Flat geometric editorial illustration of dark coal seams rising into a rangoli pattern of light",
    "caption": "Coal India's 2010 listing landed on Diwali eve. Its latest dividend record date falls on the same week, sixteen years on."
   },
-  "thumb": "./photos/lr29-thumb.jpg",
-  "audio": {
-   "full": "audio/lr29-full.m4a",
-   "segments": [
-    {
-     "key": "segment1",
-     "label": "The rot that made a monopoly"
-    },
-    {
-     "key": "segment2",
-     "label": "The record book"
-    },
-    {
-     "key": "segment3",
-     "label": "The Diwali debut"
-    },
-    {
-     "key": "segment4",
-     "label": "The billion-tonne mirage"
-    },
-    {
-     "key": "segment5",
-     "label": "Strong quarter, honest cracks"
-    },
-    {
-     "key": "segment6",
-     "label": "The reform year and what sixteen years settled"
-    }
-   ],
-   "segment1": "audio/lr29-segment1.m4a",
-   "segment2": "audio/lr29-segment2.m4a",
-   "segment3": "audio/lr29-segment3.m4a",
-   "segment4": "audio/lr29-segment4.m4a",
-   "segment5": "audio/lr29-segment5.m4a",
-   "segment6": "audio/lr29-segment6.m4a"
-  }
+  "thumb": "./photos/lr29-thumb.jpg"
  },
  "30": {
   "title": "The oil merchant's brands",
@@ -5190,44 +5072,6 @@
    "caption": "From fifteen-kilo commodity tins to branded bottles on a national shelf - the Marico transformation in one image."
   },
   "thumb": "./photos/lr30-thumb.jpg",
-  "audio": {
-   "full": "audio/lr30-full.m4a?v=20261104r2",
-   "segments": [
-    {
-     "key": "segment1",
-     "label": "The tin-can problem"
-    },
-    {
-     "key": "segment2",
-     "label": "The breakaway"
-    },
-    {
-     "key": "segment3",
-     "label": "Going public, buying brands"
-    },
-    {
-     "key": "segment4",
-     "label": "The machine today"
-    },
-    {
-     "key": "segment5",
-     "label": "What the story leaves you with"
-    }
-   ],
-   "durations": {
-    "full": 438.48,
-    "segment1": 103.2,
-    "segment2": 78.64,
-    "segment3": 110.72,
-    "segment4": 83.24,
-    "segment5": 62.68
-   },
-   "segment1": "audio/lr30-segment1.m4a",
-   "segment2": "audio/lr30-segment2.m4a?v=20261104r2",
-   "segment3": "audio/lr30-segment3.m4a",
-   "segment4": "audio/lr30-segment4.m4a",
-   "segment5": "audio/lr30-segment5.m4a"
-  },
   "groups": [
    {
     "heading": "1. The tin-can problem",
@@ -5412,45 +5256,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr31-full.m4a",
-   "segments": [
-    {
-     "key": "segment1",
-     "label": "The banyan tree"
-    },
-    {
-     "key": "segment2",
-     "label": "The index, the machine, and the long slide"
-    },
-    {
-     "key": "segment3",
-     "label": "Becoming a company"
-    },
-    {
-     "key": "segment4",
-     "label": "The comeback"
-    },
-    {
-     "key": "segment5",
-     "label": "The quarter, and the next test"
-    }
-   ],
-   "durations": {
-    "full": 599.96,
-    "segment1": 118.8,
-    "segment2": 107.92,
-    "segment3": 103.72,
-    "segment4": 114.32,
-    "segment5": 119.64
-   },
-   "segment1": "audio/lr31-segment1.m4a",
-   "segment2": "audio/lr31-segment2.m4a",
-   "segment3": "audio/lr31-segment3.m4a",
-   "segment4": "audio/lr31-segment4.m4a",
-   "segment5": "audio/lr31-segment5.m4a"
-  }
+  ]
  },
  "32": {
   "title": "The machine that weighed the gold",
@@ -5563,44 +5369,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr32-full.m4a",
-   "segments": [
-    {
-     "key": "segment1",
-     "label": "Watches, by accident"
-    },
-    {
-     "key": "segment2",
-     "label": "The detour that nearly sank the company"
-    },
-    {
-     "key": "segment3",
-     "label": "The machine"
-    },
-    {
-     "key": "segment4",
-     "label": "The company the machine built"
-    },
-    {
-     "key": "segment5",
-     "label": "The decision scene"
-    }
-   ],
-   "durations": {
-    "full": 717.96,
-    "segment1": 143.6,
-    "segment2": 155.48,
-    "segment3": 159.28,
-    "segment4": 141.28,
-    "segment5": 74.64
-   },
-   "segment1": "audio/lr32-segment1.m4a",
-   "segment2": "audio/lr32-segment2.m4a",
-   "segment3": "audio/lr32-segment3.m4a",
-   "segment4": "audio/lr32-segment4.m4a",
-   "segment5": "audio/lr32-segment5.m4a"
-  },
   "times": null
  },
  "33": {
@@ -5680,13 +5448,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr33-full.m4a",
-   "durations": {
-    "full": 595.4
-   }
-  }
+  ]
  },
  "34": {
   "title": "The bhujia that said no",
@@ -5762,13 +5524,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr34-full.m4a",
-   "durations": {
-    "full": 673.8
-   }
-  }
+  ]
  },
  "35": {
   "title": "The app that outgrew its name",
@@ -5861,13 +5617,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr35-full.m4a",
-   "durations": {
-    "full": 761.8
-   }
-  }
+  ]
  },
  "36": {
   "title": "The chemist's customer",
@@ -5956,13 +5706,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr36-full.m4a",
-   "durations": {
-    "full": 829.7
-   }
-  }
+  ]
  },
  "37": {
   "title": "The man who would not split",
@@ -6055,13 +5799,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr37-full.m4a",
-   "durations": {
-    "full": 654.6
-   }
-  }
+  ]
  },
  "38": {
   "title": "The cloud that began on a pool table",
@@ -6158,13 +5896,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr38-full.m4a",
-   "durations": {
-    "full": 698.9
-   }
-  }
+  ]
  },
  "39": {
   "title": "The booth that built the boom",
@@ -6261,13 +5993,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr39-full.m4a",
-   "durations": {
-    "full": 809.5
-   }
-  }
+  ]
  },
  "40": {
   "title": "The architecture everybody rents",
@@ -6360,13 +6086,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr40-full.m4a",
-   "durations": {
-    "full": 498.6
-   }
-  }
+  ]
  },
  "41": {
   "title": "The network America flies on",
@@ -6463,16 +6183,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr41-full.m4a",
-   "durations": {
-    "full": 974.4
-   },
-   "times": {
-    "full": "audio/lr41-full.times.json"
-   }
-  }
+  ]
  },
  "42": {
   "title": "The lab that left to be careful",
@@ -6569,16 +6280,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr42-full.m4a",
-   "durations": {
-    "full": 777.483
-   },
-   "times": {
-    "full": "audio/lr42-full.times.json"
-   }
-  }
+  ]
  },
  "43": {
   "title": "The purchase manager",
@@ -6675,16 +6377,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr43-full.m4a",
-   "durations": {
-    "full": 834.96
-   },
-   "times": {
-    "full": "audio/lr43-full.times.json"
-   }
-  }
+  ]
  },
  "44": {
   "title": "The company that only makes other people’s chips",
@@ -6800,15 +6493,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr44-full.m4a",
-   "durations": {
-    "full": 739.283
-   },
-   "times": {
-    "full": "audio/lr44-full.times.json"
-   }
-  },
   "thumb": "photos/lr44-hero.jpg",
   "hero": {
    "img": "photos/lr44-hero.jpg",
@@ -6935,16 +6619,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr45-full.m4a",
-   "durations": {
-    "full": 552.563
-   },
-   "times": {
-    "full": "audio/lr45-full.times.json"
-   }
-  }
+  ]
  },
  "46": {
   "title": "The market that was never a place",
@@ -7061,16 +6736,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr46-full.m4a",
-   "durations": {
-    "full": 624.68
-   },
-   "times": {
-    "full": "audio/lr46-full.times.json"
-   }
-  }
+  ]
  },
  "47": {
   "title": "The market under the banyan tree",
@@ -7183,16 +6849,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr47-full.m4a",
-   "durations": {
-    "full": 707.48
-   },
-   "times": {
-    "full": "audio/lr47-full.times.json"
-   }
-  }
+  ]
  },
  "48": {
   "title": "The company that bet on zero-billion-dollar markets",
@@ -7309,16 +6966,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr48-full.m4a",
-   "durations": {
-    "full": 704.77
-   },
-   "times": {
-    "full": "audio/lr48-full.times.json"
-   }
-  }
+  ]
  },
  "49": {
   "title": "Seven engineers and the model India exported",
@@ -7447,16 +7095,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr49-full.m4a",
-   "durations": {
-    "full": 573.16
-   },
-   "times": {
-    "full": "audio/lr49-full.times.json"
-   }
-  }
+  ]
  },
  "50": {
   "title": "The people's car that built an industry",
@@ -7589,16 +7228,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr50-full.m4a",
-   "durations": {
-    "full": 485.41
-   },
-   "times": {
-    "full": "audio/lr50-full.times.json"
-   }
-  }
+  ]
  },
  "51": {
   "title": "The factory behind the brands",
@@ -7731,16 +7361,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr51-full.m4a",
-   "durations": {
-    "full": 540.44
-   },
-   "times": {
-    "full": "audio/lr51-full.times.json"
-   }
-  }
+  ]
  },
  "52": {
   "title": "The brand in the pipe",
@@ -7873,16 +7494,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr52-full.m4a",
-   "durations": {
-    "full": 786.6
-   },
-   "times": {
-    "full": "audio/lr52-full.times.json"
-   }
-  }
+  ]
  },
  "53": {
   "title": "The company that outlasted its founders",
@@ -8031,16 +7643,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr53-full.m4a",
-   "durations": {
-    "full": 746.123
-   },
-   "times": {
-    "full": "audio/lr53-full.times.json"
-   }
-  }
+  ]
  },
  "54": {
   "title": "The Tata computer room that became an export industry",
@@ -8181,16 +7784,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr54-full.m4a",
-   "durations": {
-    "full": 729.9
-   },
-   "times": {
-    "full": "audio/lr54-full.times.json"
-   }
-  }
+  ]
  },
  "55": {
   "title": "The 937 mines that became one company",
@@ -8322,16 +7916,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr55-full.m4a",
-   "durations": {
-    "full": 758.6
-   },
-   "times": {
-    "full": "audio/lr55-full.times.json"
-   }
-  }
+  ]
  },
  "56": {
   "title": "The city that steel built",
@@ -8463,16 +8048,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr56-full.m4a",
-   "durations": {
-    "full": 606.24
-   },
-   "times": {
-    "full": "audio/lr56-full.times.json"
-   }
-  }
+  ]
  },
  "57": {
   "title": "The strike that became a brand",
@@ -8604,16 +8180,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr57-full.m4a",
-   "durations": {
-    "full": 531.603
-   },
-   "times": {
-    "full": "audio/lr57-full.times.json"
-   }
-  }
+  ]
  },
  "58": {
   "title": "The refinery in the desert",
@@ -8739,16 +8306,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr58-full.m4a",
-   "durations": {
-    "full": 579.603
-   },
-   "times": {
-    "full": "audio/lr58-full.times.json"
-   }
-  }
+  ]
  },
  "59": {
   "title": "The desk too small for two",
@@ -8874,16 +8432,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr59-full.m4a",
-   "durations": {
-    "full": 661.291
-   },
-   "times": {
-    "full": "audio/lr59-full.times.json"
-   }
-  }
+  ]
  },
  "60": {
   "title": "The end of software",
@@ -9017,16 +8566,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr60-full.m4a",
-   "durations": {
-    "full": 647.12
-   },
-   "times": {
-    "full": "audio/lr60-full.times.json"
-   }
-  }
+  ]
  },
  "61": {
   "title": "Putting our name on the line",
@@ -9152,16 +8692,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr61-full.mp3",
-   "durations": {
-    "full": 723.6
-   },
-   "times": {
-    "full": "audio/lr61-full.times.json"
-   }
-  }
+  ]
  },
  "62": {
   "title": "The company that went home",
@@ -9271,16 +8802,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr62-full.mp3",
-   "durations": {
-    "full": 537.48
-   },
-   "times": {
-    "full": "audio/lr62-full.times.json"
-   }
-  }
+  ]
  },
  "63": {
   "title": "The company that made the glue",
@@ -9420,16 +8942,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr63-full.mp3",
-   "durations": {
-    "full": 744.88
-   },
-   "times": {
-    "full": "audio/lr63-full.times.json"
-   }
-  }
+  ]
  },
  "64": {
   "title": "The company that revived the Bullet",
@@ -9581,16 +9094,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr64-full.mp3",
-   "durations": {
-    "full": 952.76
-   },
-   "times": {
-    "full": "audio/lr64-full.times.json"
-   }
-  }
+  ]
  },
  "65": {
   "title": "The forge that bid for a fighter",
@@ -9748,16 +9252,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr65-full.mp3",
-   "durations": {
-    "full": 900.0
-   },
-   "times": {
-    "full": "audio/lr65-full.times.json"
-   }
-  }
+  ]
  },
  "66": {
   "title": "The company that sold the box",
@@ -9943,16 +9438,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr66-full.mp3",
-   "durations": {
-    "full": 942.04
-   },
-   "times": {
-    "full": "audio/lr66-full.times.json"
-   }
-  }
+  ]
  },
  "67": {
   "title": "The creek behind the houses",
@@ -10134,16 +9620,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr67-full.mp3",
-   "durations": {
-    "full": 922.88
-   },
-   "times": {
-    "full": "audio/lr67-full.times.json"
-   }
-  }
+  ]
  },
  "68": {
   "title": "The company that refused two crore",

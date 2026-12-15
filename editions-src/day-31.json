@@ -332,14 +332,5 @@
       "name": "Prices aggregate information",
       "line": "A price is a signal that wraps up what millions of people separately know - and it often knows before any one of them does."
     }
-  },
-  "audio": {
-    "full": "audio/d31-full.m4a",
-    "quick": "audio/d31-quick.m4a",
-    "durations": {
-      "full": 2690.92,
-      "quick": 173.04
-    }
-  },
-  "times": null
+  }
 }

@@ -503,13 +503,5 @@
     ]
    }
   ]
- },
- "audio": {
-  "full": "audio/d14-full.m4a",
-  "quick": "audio/d14-quick.m4a"
- },
- "times": {
-  "full": "audio/d14-full.times.json",
-  "quick": "audio/d14-quick.times.json"
  }
 }

@@ -354,56 +354,5 @@
    "name": "Anchoring",
    "line": "An initial number can pull later judgments towards it, even when it is no longer relevant."
   }
- },
- "audio": {
-  "full": "audio/d28-full.ogg",
-  "quick": "audio/d28-quick.ogg",
-  "segments": [
-   {
-    "key": "segment1",
-    "label": "Opening"
-   },
-   {
-    "key": "segment2",
-    "label": "The mediator’s ship takes a hit"
-   },
-   {
-    "key": "segment3",
-    "label": "Oil and the talks"
-   },
-   {
-    "key": "segment4",
-    "label": "Binance’s stress test"
-   },
-   {
-    "key": "segment5",
-    "label": "Election eve"
-   },
-   {
-    "key": "segment6",
-    "label": "The festive economy"
-   },
-   {
-    "key": "segment7",
-    "label": "EAAA listing"
-   },
-   {
-    "key": "segment8",
-    "label": "Markets and the tape"
-   },
-   {
-    "key": "segment9",
-    "label": "The long read and close"
-   }
-  ],
-  "segment1": "audio/d28-segments/full-001.ogg",
-  "segment2": "audio/d28-segments/full-002.ogg",
-  "segment3": "audio/d28-segments/full-003.ogg",
-  "segment4": "audio/d28-segments/full-004.ogg",
-  "segment5": "audio/d28-segments/full-005.ogg",
-  "segment6": "audio/d28-segments/full-006.ogg",
-  "segment7": "audio/d28-segments/full-007.ogg",
-  "segment8": "audio/d28-segments/full-008.ogg",
-  "segment9": "audio/d28-segments/full-009.ogg"
  }
 }

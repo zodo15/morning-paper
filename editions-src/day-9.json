@@ -573,12 +573,5 @@
         ]
       }
     ]
-  },
-  "audio": {
-    "quick": "audio/d9-quick.m4a",
-    "full": "audio/d9-full.m4a"
-  },
-  "times": {
-    "full": "audio/d9-full.times.json"
   }
 }

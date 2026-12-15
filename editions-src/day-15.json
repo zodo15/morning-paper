@@ -515,13 +515,5 @@
     ]
    }
   ]
- },
- "audio": {
-  "full": "audio/d15-full.m4a",
-  "quick": "audio/d15-quick.m4a"
- },
- "times": {
-  "full": "audio/d15-full.times.json",
-  "quick": "audio/d15-quick.times.json"
  }
 }

@@ -360,13 +360,5 @@
       }
     ],
     "headline": "Jio pops 27%, the Fed leans toward a hike"
-  },
-  "audio": {
-    "full": "audio/d24-full.m4a",
-    "quick": "audio/d24-quick.m4a"
-  },
-  "times": {
-    "full": "audio/d24-full.times.json",
-    "quick": "audio/d24-quick.times.json"
   }
 }

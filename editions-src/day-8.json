@@ -426,12 +426,5 @@
       }
     ],
     "thumb": "photos/plate-d8.jpg"
-  },
-  "audio": {
-    "full": "audio/d8-full.m4a",
-    "quick": "audio/d8-quick.m4a"
-  },
-  "times": {
-    "full": "audio/d8-full.times.json"
   }
 }
