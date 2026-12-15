@@ -17,18 +17,22 @@ if it times out, or if any pushed file still 404s. GitHub Pages serves the
 whole branch from a published snapshot, so a push alone does not mean the new
 files are reachable; Edition 66 sat on a 12m30s build with dead audio buttons.
 
+  --dry-run           show what the retention pass would remove and stop
+  --keep-days 4       editions kept on the host, counting the newest
   --check-only 66     verify day 66's audio is serving, without pushing
   --day 66            narrow the post-push check to day 66's files
   --wait-timeout 900  seconds to wait for the build and the URLs
   --token-file P      GitHub token file for the Pages build API (else GITHUB_TOKEN)
   --push-url URL      push gh-pages to this URL instead of origin
 """
-import argparse, json, os, subprocess, sys, shutil, time, urllib.request, urllib.error
+import argparse, glob, json, os, re, subprocess, sys, shutil, time, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WT = '/tmp/morning-paper-gh-pages'
 BASE = 'https://zodo15.github.io/morning-paper/'
 REPO = 'zodo15/morning-paper'
+KEEP_DAYS = 4          # editions kept on the host, counting the newest one
+AUDIO_RE = re.compile(r'^(?:d|lr)(\d+)[-.]')
 
 def run(cmd, cwd=None):
     print('+', ' '.join(cmd))
@@ -137,6 +141,53 @@ def day_files(day):
             names.append(f)
     return names
 
+def newest_edition_day():
+    """The newest edition actually written, read from editions-src/.
+
+    Deliberately NOT the clock. If publishes fail for a week, the newest
+    edition stays where it was and the retention line stays with it, so a
+    run of failures can never walk the archive off the end. Returns 0 when
+    it cannot tell, which prunes nothing."""
+    days = []
+    for p in glob.glob(os.path.join(ROOT, 'editions-src', 'day-*.json')):
+        m = re.search(r'day-(\d+)\.json$', p)
+        if m:
+            days.append(int(m.group(1)))
+    return max(days) if days else 0
+
+def prune_audio(wt, newest_day, keep_days=KEEP_DAYS, dry_run=False):
+    """Drop audio for editions outside the retention window from the gh-pages worktree.
+
+    The window is measured from newest_day (the newest edition in the repo),
+    so editions newer_day-keep_days+1 .. newest_day stay. Returns the list of
+    paths removed, or that would be removed when dry_run is set."""
+    if not newest_day:
+        print('retention: newest edition unknown - pruning nothing')
+        return []
+    floor = newest_day - keep_days + 1
+    adir = os.path.join(wt, 'audio')
+    if not os.path.isdir(adir):
+        print('retention: no audio/ in the worktree - pruning nothing')
+        return []
+    removed, freed = [], 0
+    for f in sorted(os.listdir(adir)):
+        m = AUDIO_RE.match(f)
+        if not m or int(m.group(1)) >= floor:
+            continue
+        path = os.path.join(adir, f)
+        freed += os.path.getsize(path)
+        removed.append('audio/' + f)
+        if not dry_run:
+            os.remove(path)
+    verb = 'would remove' if dry_run else 'removed'
+    print('retention: keeping editions %d-%d, %s %d files (%.1f MB)'
+          % (floor, newest_day, verb, len(removed), freed / 1e6))
+    for n in removed[:15]:
+        print('  %s %s' % ('?' if dry_run else '-', n))
+    if len(removed) > 15:
+        print('  ... and %d more' % (len(removed) - 15))
+    return removed
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--push', action='store_true', help='push gh-pages to origin')
@@ -152,6 +203,10 @@ def main():
                          '(the vault copy path); falls back to GITHUB_TOKEN')
     ap.add_argument('--push-url',
                     help='push gh-pages to this URL instead of origin, for a token-inline push')
+    ap.add_argument('--keep-days', type=int, default=KEEP_DAYS,
+                    help='editions of audio kept on the host, counting the newest (default %d)' % KEEP_DAYS)
+    ap.add_argument('--dry-run', action='store_true',
+                    help='show what the retention pass would remove, then stop: no commit, no push')
     a = ap.parse_args()
 
     if a.check_only is not None:
@@ -174,7 +229,14 @@ def main():
             shutil.copy2(os.path.join(ROOT, 'audio', f), os.path.join(WT, 'audio', f))
             copied += 1
     print(f'copied {copied} audio files into gh-pages worktree')
-    run(['git', 'add', '-f', 'audio'], cwd=WT)
+    newest = newest_edition_day()
+    print('retention: newest edition in the repo is %d' % newest)
+    prune_audio(WT, newest, a.keep_days, a.dry_run)
+    if a.dry_run:
+        run(['git', 'worktree', 'remove', '--force', WT])
+        print('dry run: nothing committed, nothing pushed')
+        return
+    run(['git', 'add', '-A', '-f', 'audio'], cwd=WT)
     pushed_files, sha = [], ''
     if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=WT).returncode == 0:
         print('no audio changes on gh-pages')
@@ -182,10 +244,17 @@ def main():
             pushed_files = day_files(a.day)
     else:
         run(['git', 'commit', '-m', 'Publish audio to Pages host'], cwd=WT)
-        pushed_files = [n for n in out(['git', 'show', '--name-only', '--pretty=format:', 'HEAD'],
-                                       cwd=WT).split('\n')
-                        if n.strip().startswith('audio/') and
-                        (n.endswith('.mp3') or n.endswith('.m4a') or n.endswith('.times.json'))]
+        # added/modified only: a deleted file cannot be "serving"
+        pushed_files = []
+        for line in out(['git', 'show', '--name-status', '--pretty=format:', 'HEAD'],
+                        cwd=WT).split('\n'):
+            parts = line.split('\t')
+            if len(parts) < 2 or not parts[0] or parts[0][0] not in 'AM':
+                continue
+            n = parts[1].strip()
+            if n.startswith('audio/') and (n.endswith('.mp3') or n.endswith('.m4a')
+                                           or n.endswith('.times.json')):
+                pushed_files.append(n)
         if a.push:
             run(['git', 'push', a.push_url or 'origin', 'gh-pages'], cwd=WT)
             sha = out(['git', 'rev-parse', 'HEAD'], cwd=WT)

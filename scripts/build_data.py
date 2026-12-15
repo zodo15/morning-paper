@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate data/editions.js from editions-src/. Source of truth is the
 per-day JSON files; never edit data/editions.js by hand."""
-import json, glob, os, subprocess, sys
+import argparse, json, glob, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -28,7 +28,33 @@ def photo_gate():
                  'Commit the missing image or repoint the reference at a generated plate '
                  '(see scripts/check_photos.py).')
 
-def build():
+def audio_wiring_problems(data):
+    """Audio blocks that would render dead players on the live page.
+
+    An edition with an audio block but no full-read URL, or with chapter
+    entries and no chapter URL, shows greyed-out players while the files sit
+    on the host - that is exactly what shipped with Edition 71. Returns a list
+    of human-readable problems; empty means the wiring is complete."""
+    problems = []
+    for key, a in data['audio'].items():
+        if not isinstance(a, dict) or not a:
+            continue
+        if key.startswith('lr'):
+            if a.get('durations') and not a.get('full'):
+                problems.append('%s: has durations but no full-read URL' % key)
+            continue
+        if not (a.get('quick') or a.get('durations') or a.get('segments')):
+            continue
+        if not a.get('full'):
+            problems.append('%s: no full-read URL' % key)
+        if a.get('durations') and not a.get('quick'):
+            problems.append('%s: has durations but no quick-listen URL' % key)
+        missing = [s.get('key') for s in (a.get('segments') or []) if not a.get(s.get('key'))]
+        if missing:
+            problems.append('%s: chapter players with no URL: %s' % (key, ', '.join(missing)))
+    return problems
+
+def build(allow_incomplete_audio=False):
     photo_gate()
     days, longreads = load()
     today = max(int(d) for d in days)
@@ -51,6 +77,15 @@ def build():
             if data['audio'][d] is None:
                 data['audio'][d] = {}
             data['audio'][d]['times'] = t
+    problems = audio_wiring_problems(data)
+    if problems:
+        print('AUDIO WIRING INCOMPLETE - these players would be dead on the page:')
+        for p in problems:
+            print('  ' + p)
+        if not allow_incomplete_audio:
+            sys.exit('REFUSING to build data/editions.js: fix the audio block with '
+                     'scripts/wire_audio.py, or pass --allow-incomplete-audio if the '
+                     'edition is deliberately shipping without a recording.')
     out = 'window.PAPER_DATA=' + json.dumps(data, ensure_ascii=False) + ';\n'
     path = os.path.join(ROOT, 'data', 'editions.js')
     with open(path, 'w') as f:
@@ -58,4 +93,7 @@ def build():
     print(f'wrote {path} ({len(out)//1024} KB), today={today}')
 
 if __name__ == '__main__':
-    build()
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--allow-incomplete-audio', action='store_true',
+                    help='build even when an edition has an audio block with missing URLs')
+    build(ap.parse_args().allow_incomplete_audio)
