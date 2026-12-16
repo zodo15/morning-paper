@@ -9790,16 +9790,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr68-full.mp3",
-   "durations": {
-    "full": 1008.28
-   },
-   "times": {
-    "full": "audio/lr68-full.times.json"
-   }
-  }
+  ]
  },
  "69": {
   "title": "The oil that became a computer",
