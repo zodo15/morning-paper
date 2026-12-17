@@ -10547,5 +10547,192 @@
     "full": "audio/lr72-full.times.json"
    }
   }
+ },
+ "73": {
+  "title": "Forty years of paying for it",
+  "fact": "A Slow Burn long read, Thursday 17 December 2026. Hindalco and Rio Tinto signed a memorandum of understanding on 16 December to explore a joint venture adding about 375,000 tonnes a year of aluminium smelting capacity at Hindalco's Mahan plant. The memorandum is small and commits nobody. The company behind it is the story: G.D. Birla's 1958 smelter at Renukoot, a 6 billion dollar purchase in 2007 that was larger than the buyer, a refinancing negotiated in the wreckage of 2008, a rights issue the founders had to cover, a second acquisition in 2020 at a seventh of the multiple, a fire year, and last month the best quarter in its history.",
+  "thumb": "photos/lr73-hero.jpg",
+  "hero": {
+   "img": "photos/lr73-hero.jpg",
+   "alt": "Abstract plate: a smelter potline at night, rows of cells under amber light with a cooling tower behind",
+   "caption": "Hindalco's Mahan smelter in Singrauli runs 371,000 tonnes a year on Aluminium Pechiney's AP-36 technology and 900 megawatts of captive power."
+  },
+  "groups": [
+   {
+    "heading": "1. The memorandum, and the plant it lands on",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "On 16 December, in London and Mumbai, two companies signed a memorandum of understanding that does not commit either of them to anything. Hindalco Industries, the metals flagship of the Aditya Birla Group, and Rio Tinto said they would explore a joint venture to expand aluminium smelting capacity at Hindalco's Mahan plant in Singrauli district, Madhya Pradesh, by about 375,000 tonnes a year. Rio Tinto would hold a minority stake and license its smelting technology. Hindalco would bring the integrated manufacturing and the shared infrastructure. The two also left the door open to technology exclusivity and co-investment in later Indian projects. (<a href=\"https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india\" target=\"_blank\" rel=\"noopener\">Rio Tinto's release</a>; <a href=\"https://www.hindalco.com/about-us/manufacturing/mahan\" target=\"_blank\" rel=\"noopener\">Hindalco's page for the plant</a>)."
+     },
+     {
+      "t": "p",
+      "html": "It is worth understanding what the Mahan plant already is before understanding what the memorandum adds. It sits on 3,000 acres in Bargawan, runs 371,000 tonnes a year of smelting capacity on Aluminium Pechiney's AP-36 technology, and is powered by a 900 megawatt captive plant, with alumina coming from Hindalco's own refineries at Utkal and Muri. More than half its output is exported to the United States, Japan, Korea, Mexico and Israel. The proposed expansion would roughly double the site. (<a href=\"https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india\" target=\"_blank\" rel=\"noopener\">Rio Tinto's release</a>; <a href=\"https://www.hindalco.com/about-us/manufacturing/mahan\" target=\"_blank\" rel=\"noopener\">Hindalco's page for the plant</a>)."
+     },
+     {
+      "t": "p",
+      "html": "That is the present tense. The past tense is more interesting, because Hindalco is a company whose balance sheet has been shaped for forty years by a single decision taken in 2007, and the memorandum signed this week is the first thing in a long time that is not about paying for it. (<a href=\"https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india\" target=\"_blank\" rel=\"noopener\">Rio Tinto's release</a>; <a href=\"https://www.hindalco.com/about-us/manufacturing/mahan\" target=\"_blank\" rel=\"noopener\">Hindalco's page for the plant</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "2. Renukoot, 1958",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "In the late 1950s, when India was drawing up its economic vision, G.D. Birla took the step that made the company: the country's first integrated aluminium facility, at Renukoot in Uttar Pradesh. It was small by any later standard and complete by the standard that mattered. A 40,000 tonne alumina refinery and a 20,000 tonne smelter, bauxite from the Lohardaga mines, and hydropower from the G B Pant Sagar dam project. (<a href=\"https://icsoba.org/assets/files/publications/2024/Papers/KN07%20-%20Journey%20of%20Hindalco%20as%20an%20Integrated%20Aluminium%20Producer.pdf\" target=\"_blank\" rel=\"noopener\">the ICSOBA paper</a>; <a href=\"https://www.hindalco.com/about-us/legacy\" target=\"_blank\" rel=\"noopener\">the company's own history</a>)."
+     },
+     {
+      "t": "p",
+      "html": "That combination, ore and power in the same place with a smelter between them, is the whole economics of aluminium. Smelting is electricity converted into metal, and the difference between a good aluminium company and a bad one is the price at which it can buy a kilowatt hour and the distance it has to move the ore. Renukoot was built on that arithmetic and never left it. (<a href=\"https://icsoba.org/assets/files/publications/2024/Papers/KN07%20-%20Journey%20of%20Hindalco%20as%20an%20Integrated%20Aluminium%20Producer.pdf\" target=\"_blank\" rel=\"noopener\">the ICSOBA paper</a>; <a href=\"https://www.hindalco.com/about-us/legacy\" target=\"_blank\" rel=\"noopener\">the company's own history</a>)."
+     },
+     {
+      "t": "p",
+      "html": "By 1999, through successive expansions, the company had reached 242,000 tonnes a year, twelve times the original smelter, without a single acquisition. Along the way it did the unglamorous technical work that compounds: it mastered double digestion for the boehmite bauxite of Lohardaga, and in 1986 it was the first in the world to commission a gas suspension calciner, replacing rotary kilns in the making of smelter-grade alumina. (<a href=\"https://icsoba.org/assets/files/publications/2024/Papers/KN07%20-%20Journey%20of%20Hindalco%20as%20an%20Integrated%20Aluminium%20Producer.pdf\" target=\"_blank\" rel=\"noopener\">the ICSOBA paper</a>; <a href=\"https://www.hindalco.com/about-us/legacy\" target=\"_blank\" rel=\"noopener\">the company's own history</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "3. The second generation and the first big purchase",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Aditya Vikram Birla grew the company beyond its first site. Then, under Kumar Mangalam Birla, Hindalco did the thing that changed its shape: it acquired Indal, the domestic aluminium major, and the Australian Nifty and Mt Gordon copper mines, and merged the group's copper division into it. Aluminium alone became a non-ferrous metals company with copper, and a company with mines in a country it had never operated in. (<a href=\"https://www.hindalco.com/about-us/legacy\" target=\"_blank\" rel=\"noopener\">the company's own history</a>; <a href=\"https://icsoba.org/assets/files/publications/2024/Papers/KN07%20-%20Journey%20of%20Hindalco%20as%20an%20Integrated%20Aluminium%20Producer.pdf\" target=\"_blank\" rel=\"noopener\">the ICSOBA paper</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The acquisitions worked. They were the right size, in the right businesses, and paid for in a way the balance sheet could absorb. Nothing in what followed contradicts that. What followed was a different kind of decision. (<a href=\"https://www.hindalco.com/about-us/legacy\" target=\"_blank\" rel=\"noopener\">the company's own history</a>; <a href=\"https://icsoba.org/assets/files/publications/2024/Papers/KN07%20-%20Journey%20of%20Hindalco%20as%20an%20Integrated%20Aluminium%20Producer.pdf\" target=\"_blank\" rel=\"noopener\">the ICSOBA paper</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "4. February 2007: buying something larger than yourself",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "On 11 February 2007, Hindalco and Novelis announced a definitive agreement under which Hindalco would acquire the American aluminium roller in an all-cash transaction valuing it at approximately 6 billion dollars, including about 2.4 billion dollars of debt. Novelis shareholders would receive 44.93 dollars a share. (<a href=\"https://investors.novelis.com/news-events/press-releases/detail/427/hindalco-industries-ltd-and-novelis-inc-announce-an-agreement-for-hindalcos-acquisition-of-novelis-for-approximately-6-0-billion\" target=\"_blank\" rel=\"noopener\">the joint announcement of 11 February 2007</a>; <a href=\"https://www.hindalco.com/about-us/legacy\" target=\"_blank\" rel=\"noopener\">Hindalco's own history</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Read the sentence again with the sizes in it. Hindalco was India's largest non-ferrous metals company. Novelis was the world's leading producer of aluminium rolled products, and it was larger than the company buying it. When the deal closed, the combined company was the world's largest aluminium rolling company, one of Asia's biggest primary aluminium producers, and India's leading copper producer. Kumar Mangalam Birla's statement at the time described it as a landmark transaction consistent with taking India to the world. (<a href=\"https://investors.novelis.com/news-events/press-releases/detail/427/hindalco-industries-ltd-and-novelis-inc-announce-an-agreement-for-hindalcos-acquisition-of-novelis-for-approximately-6-0-billion\" target=\"_blank\" rel=\"noopener\">the joint announcement of 11 February 2007</a>; <a href=\"https://www.hindalco.com/about-us/legacy\" target=\"_blank\" rel=\"noopener\">Hindalco's own history</a>)."
+     },
+     {
+      "t": "p",
+      "html": "It was also, in plain balance-sheet terms, a leveraged purchase of a cyclical business at the top of a cycle by a company that had never run a business of that size outside India. The next eighteen months explained the difference between those two descriptions. (<a href=\"https://investors.novelis.com/news-events/press-releases/detail/427/hindalco-industries-ltd-and-novelis-inc-announce-an-agreement-for-hindalcos-acquisition-of-novelis-for-approximately-6-0-billion\" target=\"_blank\" rel=\"noopener\">the joint announcement of 11 February 2007</a>; <a href=\"https://www.hindalco.com/about-us/legacy\" target=\"_blank\" rel=\"noopener\">Hindalco's own history</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "5. The refinancing",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "By November 2008 the financial system that had lent the bridge money had stopped working. Hindalco raised 982 million dollars in a foreign currency loan from a group of eleven banks and used it to clear the bridge loan taken for the Novelis purchase. A company official's description of the market at the time, reported by Reuters, was that paper like this was trading at Libor plus at least 800 basis points, if not 1,000. (<a href=\"https://www.livemint.com/Companies/LwopDJqtvV3XBRVycqh8jP/Hindalco-borrows-982-mn-to-refinance-Novelis-buyout.html\" target=\"_blank\" rel=\"noopener\">Reuters' report of the refinancing, carried by Livemint</a>; <a href=\"https://www.adityabirla.com/media/media-reports/buying-novelis-was-the-right-decision/\" target=\"_blank\" rel=\"noopener\">The Economic Times interview of 20 May 2009</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The equity came harder than the debt. Hindalco raised about 4,400 crore rupees through a rights issue that month, and much of it had to be covered by the founders and the underwriters after falling share prices undermined investor interest. The company also had about 5,300 crore rupees of treasury funds to put in. (<a href=\"https://www.livemint.com/Companies/LwopDJqtvV3XBRVycqh8jP/Hindalco-borrows-982-mn-to-refinance-Novelis-buyout.html\" target=\"_blank\" rel=\"noopener\">Reuters' report of the refinancing, carried by Livemint</a>; <a href=\"https://www.adityabirla.com/media/media-reports/buying-novelis-was-the-right-decision/\" target=\"_blank\" rel=\"noopener\">The Economic Times interview of 20 May 2009</a>)."
+     },
+     {
+      "t": "p",
+      "html": "In May 2009, in an interview with The Economic Times, Birla was still being asked whether Novelis had been the right thing to do, and answered that it had been. The question was fair. The deal had been struck at the height of the bull run alongside Tata's Corus and Jaguar Land Rover, and it was the only one of the three that had managed to refinance its debt. The paper noted at the time that whether it would succeed in the long run was still an open question. (<a href=\"https://www.livemint.com/Companies/LwopDJqtvV3XBRVycqh8jP/Hindalco-borrows-982-mn-to-refinance-Novelis-buyout.html\" target=\"_blank\" rel=\"noopener\">Reuters' report of the refinancing, carried by Livemint</a>; <a href=\"https://www.adityabirla.com/media/media-reports/buying-novelis-was-the-right-decision/\" target=\"_blank\" rel=\"noopener\">The Economic Times interview of 20 May 2009</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "6. The decade of carrying it",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "What followed was not a collapse and not a triumph. It was a decade in which a company with a large dollar debt and a cyclical dollar business had to run both, in a currency that moved against it, while building the assets that would eventually make the debt look small. (<a href=\"https://icsoba.org/assets/files/publications/2024/Papers/KN07%20-%20Journey%20of%20Hindalco%20as%20an%20Integrated%20Aluminium%20Producer.pdf\" target=\"_blank\" rel=\"noopener\">the ICSOBA paper</a>; <a href=\"https://www.hindalco.com/about-us/manufacturing/mahan\" target=\"_blank\" rel=\"noopener\">Hindalco's page for Mahan</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The building was real. Hindalco added the Utkal alumina refinery and the AP-36 smelters at Mahan and Aditya, moving from 242,000 tonnes at the end of the 1990s to a scale where India was a meaningful primary producer and the downstream business had a cost advantage to sell. It also learned to sell the technology it had learned: the ICSOBA account of the company's history lists in-house work on copper insert collector bars, magnetic compensation loops and cell lining designs, all of which reduce the electricity per tonne. (<a href=\"https://icsoba.org/assets/files/publications/2024/Papers/KN07%20-%20Journey%20of%20Hindalco%20as%20an%20Integrated%20Aluminium%20Producer.pdf\" target=\"_blank\" rel=\"noopener\">the ICSOBA paper</a>; <a href=\"https://www.hindalco.com/about-us/manufacturing/mahan\" target=\"_blank\" rel=\"noopener\">Hindalco's page for Mahan</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The debt did not go away. It was refinanced, extended and carried, and for years the company's valuation reflected a market that had decided the 2007 purchase had been a permanent tax on the equity. (<a href=\"https://icsoba.org/assets/files/publications/2024/Papers/KN07%20-%20Journey%20of%20Hindalco%20as%20an%20Integrated%20Aluminium%20Producer.pdf\" target=\"_blank\" rel=\"noopener\">the ICSOBA paper</a>; <a href=\"https://www.hindalco.com/about-us/manufacturing/mahan\" target=\"_blank\" rel=\"noopener\">Hindalco's page for Mahan</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "7. April 2020: the second purchase, at a seventh of the multiple, and the listing that was withdrawn",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Then, in the middle of a pandemic, Hindalco's subsidiary Novelis bought Aleris Corporation, a American rolled products company, for an enterprise value of 2.8 billion dollars, a multiple of 7.2 times, with 150 million dollars of targeted recurring synergies. The deal took Novelis into high-end aerospace, gave it a modern facility in China, and made it the leader in American building and construction. (<a href=\"https://www.hindalco.com/media/press-releases/hindalco-novelis-completes-acquisition-of-aleris\" target=\"_blank\" rel=\"noopener\">Hindalco's completion announcement</a>; <a href=\"https://www.renaissancecapital.com/IPO-Center/News/107144/us-based-aluminum-company-novelis-withdraws-878-million-ipo\" target=\"_blank\" rel=\"noopener\">Renaissance Capital's record of the withdrawal</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The contrast with 2007 is the point. The second acquisition was smaller, cheaper on every measure, bought with a subsidiary's balance sheet rather than the parent's, and bought into segments where the margin does not depend on the aluminium price. Birla's statement described it as a long-term strategic bet, much like Novelis was in 2007. The difference is that this one did not require the founders to underwrite a rights issue to survive it. (<a href=\"https://www.hindalco.com/media/press-releases/hindalco-novelis-completes-acquisition-of-aleris\" target=\"_blank\" rel=\"noopener\">Hindalco's completion announcement</a>; <a href=\"https://www.renaissancecapital.com/IPO-Center/News/107144/us-based-aluminum-company-novelis-withdraws-878-million-ipo\" target=\"_blank\" rel=\"noopener\">Renaissance Capital's record of the withdrawal</a>)."
+     },
+     {
+      "t": "p",
+      "html": "There is one more data point on how the 2007 purchase has been valued. In May 2024 Novelis filed with the American regulator for an initial public offering of 45 million shares, all secondary, at 18 to 21 dollars, to raise about 878 million dollars. In October 2024 it withdrew the registration. (<a href=\"https://www.hindalco.com/media/press-releases/hindalco-novelis-completes-acquisition-of-aleris\" target=\"_blank\" rel=\"noopener\">Hindalco's completion announcement</a>; <a href=\"https://www.renaissancecapital.com/IPO-Center/News/107144/us-based-aluminum-company-novelis-withdraws-878-million-ipo\" target=\"_blank\" rel=\"noopener\">Renaissance Capital's record of the withdrawal</a>)."
+     },
+     {
+      "t": "p",
+      "html": "A withdrawal is not a verdict, and the company never said why in a document this paper has read. What it does establish is that seventeen years after the acquisition, the value the market was willing to put on the rolled products business, in a sale of a minority stake, was not the value the parent had in mind. (<a href=\"https://www.hindalco.com/media/press-releases/hindalco-novelis-completes-acquisition-of-aleris\" target=\"_blank\" rel=\"noopener\">Hindalco's completion announcement</a>; <a href=\"https://www.renaissancecapital.com/IPO-Center/News/107144/us-based-aluminum-company-novelis-withdraws-878-million-ipo\" target=\"_blank\" rel=\"noopener\">Renaissance Capital's record of the withdrawal</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "8. The fire year",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The financial year that ended in March 2026 was the one in which the operating risk showed up. Hindalco reported record consolidated revenue of 2,74,944 crore rupees, up 15 per cent, and an all-time high consolidated EBITDA of 38,097 crore. Profit before exceptional items was 18,733 crore rupees, up 10 per cent. Profit after was 13,391 crore rupees, because of fires at Novelis's Oswego plant. (<a href=\"https://www.hindalco.com/media/press-releases/hindalco-results-q4-fy26\" target=\"_blank\" rel=\"noopener\">Hindalco's results release for the year ended 31 March 2026</a>)."
+     },
+     {
+      "t": "p",
+      "html": "That is the shape of a company that has become two companies: an Indian upstream business that earns money from the aluminium price and its own power costs, and a global downstream business whose earnings depend on running plants safely and on contracts that are not priced off the London Metal Exchange. In FY26 the first was excellent and the second had an accident. Consolidated net debt to EBITDA stood at 1.83 times at 31 March 2026 against 1.06 times a year earlier, which is what a fire and a commissioning program do to a balance sheet. (<a href=\"https://www.hindalco.com/media/press-releases/hindalco-results-q4-fy26\" target=\"_blank\" rel=\"noopener\">Hindalco's results release for the year ended 31 March 2026</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "9. The quarter that changed the argument",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "On 6 November, Hindalco reported its September quarter, and the numbers were the best in its history. Consolidated revenue of 91,708 crore rupees, up 39 per cent. EBITDA of 13,757 crore, up 42 per cent. Profit after tax of 7,533 crore rupees, up 59 per cent. Aluminium upstream EBITDA of 7,009 crore, up 55 per cent. Copper EBITDA of 1,673 crore, up 164 per cent, a record. Novelis adjusted EBITDA of 4,858 crore, up 32 per cent, with Oswego back to normal and the Bay Minette cold mill in commissioning. (<a href=\"https://www.hindalco.com/media/press-releases/hindalco-results-q2fy27\" target=\"_blank\" rel=\"noopener\">Hindalco's results release for the quarter ended 30 September 2026</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The detail that matters for the argument of this long read is the split. Almost half the company's earnings now come from businesses that are not linked to the LME: downstream rolling, copper, specialty products. Net debt to EBITDA was 1.80 times. The cyclical bet of 2007 has become a company with a foot in the price and a foot outside it, and the foot outside it is the one that grew. (<a href=\"https://www.hindalco.com/media/press-releases/hindalco-results-q2fy27\" target=\"_blank\" rel=\"noopener\">Hindalco's results release for the quarter ended 30 September 2026</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "10. The decision in front of them",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Which brings the memorandum back. Mahan already runs AP-36 technology, licensed from Aluminium Pechiney, whose smelting business passed through Alcan to Rio Tinto. The proposal on the table is for Rio Tinto to license its technology again, take a minority stake, and let Hindalco build and operate the expansion on infrastructure that already exists: 900 megawatts of captive power, an alumina supply from Utkal and Muri, a port and rail chain that has moved metal for a decade. (<a href=\"https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india\" target=\"_blank\" rel=\"noopener\">Rio Tinto's release of 16 December</a>; <a href=\"https://www.hindalco.com/about-us/manufacturing/mahan\" target=\"_blank\" rel=\"noopener\">Hindalco's Mahan page</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The decision is not whether aluminium demand will grow. It is whether Hindalco wants to be the company that adds primary capacity in India at a moment when the world's smelters are constrained by power and by carbon, and whether it wants to do that with a partner's technology and a partner's capital, or on its own balance sheet the way it did in 2007. (<a href=\"https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india\" target=\"_blank\" rel=\"noopener\">Rio Tinto's release of 16 December</a>; <a href=\"https://www.hindalco.com/about-us/manufacturing/mahan\" target=\"_blank\" rel=\"noopener\">Hindalco's Mahan page</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Birla's company has now done both. It bought scale in 2007 with debt it spent a decade carrying, and it bought margin in 2020 with a subsidiary's cash. The memorandum signed this week is smaller than either, and it is the first one in twenty years that asks the company to build rather than to buy. Whether that turns out to be the third kind of decision, or the first kind again, is what the next set of numbers will say. (<a href=\"https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india\" target=\"_blank\" rel=\"noopener\">Rio Tinto's release of 16 December</a>; <a href=\"https://www.hindalco.com/about-us/manufacturing/mahan\" target=\"_blank\" rel=\"noopener\">Hindalco's Mahan page</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Sources read for this piece: Rio Tinto's release of 16 December on the memorandum; Hindalco's page for the plant at Mahan and Hindalco's own history for the company's account of itself; the ICSOBA paper by two of its executives for the technical timeline; the joint announcement of 11 February 2007 and Hindalco's completion announcement for the two acquisitions; Reuters' report of the refinancing, carried by Livemint, for the 2008 loan and rights issue; The Economic Times interview of 20 May 2009, as republished by the Aditya Birla Group, for Kumar Mangalam Birla's own account; Hindalco's results release for the year ended 31 March 2026 and Hindalco's results release for the quarter ended 30 September 2026 for the financials; and Renaissance Capital's record of the withdrawal for the listing that was filed and pulled. (<a href=\"https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india\" target=\"_blank\" rel=\"noopener\">Rio Tinto's release of 16 December</a>; <a href=\"https://www.hindalco.com/about-us/manufacturing/mahan\" target=\"_blank\" rel=\"noopener\">Hindalco's Mahan page</a>)."
+     }
+    ]
+   }
+  ],
+  "audio": {
+   "full": "audio/lr73-full.mp3",
+   "durations": {
+    "full": 1069.36
+   },
+   "times": {
+    "full": "audio/lr73-full.times.json"
+   }
+  }
  }
 }

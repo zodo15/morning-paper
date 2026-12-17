@@ -1,0 +1,371 @@
+{
+ "day": 73,
+ "meta": {
+  "date": "Thursday 17 December 2026",
+  "short": "Thu 17 Dec",
+  "longread": "73"
+ },
+ "edition": {
+  "fact": "Edition 73. Thursday 17 December 2026. This edition runs 3,778 words. Indian equities fell for a second session as the market priced a January Federal Reserve increase after the central bank raised its target range to 4 to 4.25 per cent on 9 December; the Sensex settled 922.59 points or 1.09 per cent lower at 83,537.32 and the Nifty 50 233.90 points or 0.90 per cent lower at 25,666.70, with fourteen of sixteen sectors down, state-owned banks 3.8 per cent lower and information technology 2.7 per cent lower in a fourth straight decline; foreign investors bought a net Rs 1,984.41 crore and domestic institutions sold Rs 426.36 crore, and the rupee ended at 92.09 to the dollar against a previous close of 91.99; in the United States the S&P 500 rose 1.17 per cent to 6,974.08, the Nasdaq Composite 1.48 per cent to 23,448.50 and the Dow 202 points or 0.4 per cent; Brent settled at 86.18 dollars, up 3.62 per cent, and West Texas Intermediate at 78.34, up 2.97 per cent, a session after both hit four-month lows; Hindalco and Rio Tinto signed a memorandum of understanding to explore a joint venture adding about 375,000 tonnes of smelting capacity at Mahan, and the OpenAI Foundation committed its first 200 million dollars of research grants to high-burden diseases. The long read: Hindalco.",
+  "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The story this morning is a rate story wearing Indian clothes: the Federal Reserve raised in December and the market moved its expectation to January, and the two Indian sectors most exposed to American rates, IT and the state-owned banks, took the loss while foreign investors kept buying. The long read: Hindalco - a company that bought something larger than itself in 2007, spent a decade paying for it, and signed a memorandum this week that asks it to build rather than buy.",
+  "groups": [
+   {
+    "heading": "The 5-minute lead route",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Indian equities fell on Wednesday for the second session of the week, and the fall was concentrated where the world's interest-rate story reaches India fastest. The Sensex settled 922.59 points or 1.09 per cent lower at 83,537.32, and the Nifty 50 fell 233.90 points or 0.90 per cent to 25,666.70. Fourteen of the sixteen major sectors fell. State-owned banks lost 3.8 per cent, the most among major sectors, and information technology lost 2.7 per cent in a fourth consecutive down session (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's report of the session</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The cause is in Washington, not Mumbai. The Federal Reserve raised its target range by a quarter point to 4 to 4.25 per cent on 9 December on a 12-0 vote, and Wednesday's session priced the next move rather than that one: reports tied the selling to expectations of a January increase after November producer prices showed services costs rising. For Indian IT, a higher-for-longer American rate is a demand story, because discretionary spending by American clients is what the order book is made of (<a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" target=\"_blank\" rel=\"noopener\">the Federal Reserve's statement of 9 December</a>; <a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine on the January expectations</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Foreign investors did not join the selling. They bought a net Rs 1,984.41 crore of Indian equities, a third consecutive session of buying, while domestic institutions sold Rs 426.36 crore. The rupee ended at 92.09 to the dollar, down 0.1 per cent from a previous close of 91.99, having touched its strongest level in more than a year against the euro and the pound on the same day (<a href=\"https://www.cnbctv18.com/market/fiis-extend-buying-streak-infuse-rs1984-crore-into-equities-diis-sell-rs426-crore-20055831.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18 on the flows</a>; <a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-trips-to-9209-against-us-dollar-as-fed-rate-hike-bets-lift-greenback/article71822098.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine on the rupee</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The American market then did the opposite of what Asia had done. The S&amp;P 500 rose 1.17 per cent to 6,974.08, the Nasdaq Composite 1.48 per cent to 23,448.50, and the Dow 202 points or 0.4 per cent, the biggest gain since the day after Thanksgiving, led by chip companies and other AI-linked names (<a href=\"https://www.spglobal.com/spdji/en/indices/equity/sp-500/\" target=\"_blank\" rel=\"noopener\">S&P Dow Jones Indices</a>; <a href=\"https://api.nasdaq.com/api/quote/COMP/info?assetclass=index\" target=\"_blank\" rel=\"noopener\">Nasdaq's own index data</a>; <a href=\"https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Oil went the other way from everything else. Brent settled at 86.18 dollars a barrel, up 3.01 dollars or 3.62 per cent, and West Texas Intermediate at 78.34 dollars, up 2.26 dollars or 2.97 per cent, one session after both closed at four-month lows (<a href=\"https://www.thestar.com.my/news/world/2026/12/17/crude-futures-settle-higher\" target=\"_blank\" rel=\"noopener\">Xinhua's settle report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Two corporate facts carry the day. Hindalco and Rio Tinto signed a memorandum of understanding to explore a joint venture that would add about 375,000 tonnes a year of aluminium smelting capacity at Hindalco's Mahan plant in Madhya Pradesh, with Rio Tinto holding a minority stake and licensing its technology. And the OpenAI Foundation committed its first 200 million dollars of research grants, starting with tuberculosis and newborn mortality (<a href=\"https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india\" target=\"_blank\" rel=\"noopener\">Rio Tinto's release</a>; <a href=\"https://openaifoundation.org/news/high-burden-diseases\" target=\"_blank\" rel=\"noopener\">the OpenAI Foundation's own post</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The long read is Hindalco, a company that bought something larger than itself in 2007, spent a decade paying for it, and reported the best quarter in its history last month."
+     }
+    ]
+   },
+   {
+    "heading": "Front page",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Start with the transmission belt rather than the trigger. The trigger was American: a quarter-point increase on 9 December that took the federal funds target to 4 to 4.25 per cent, and a producer-price report for November that showed the cost of services rising, which moved the market's expectation to another increase in January. The transmission belt is the rupee and the order book. A rupee at 92 to the dollar flatters the headline revenue of an exporter and squeezes the margin on the work it does, and a client base that funds discretionary projects out of a high cost of capital postpones them (<a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" target=\"_blank\" rel=\"noopener\">the Federal Reserve's statement</a>; <a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's account of the session</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The Indian tape's shape says the same thing. Fourteen of sixteen sectors fell, but the two worst are the two most exposed to that chain: state-owned banks, down 3.8 per cent, and IT, down 2.7 per cent. The BusinessLine account attributes part of the financials selling to concerns about stress in the microfinance segment, which is a domestic problem arriving in the same week as the imported one (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The IT session was its fourth consecutive decline, with every constituent of the Nifty IT index in the red. HCL Technologies fell 4.4 per cent. CLSA cut its ratings on five Indian IT companies, including Tata Consultancy Services, Infosys and HCL Technologies. The reasons the market gave are consistent across reports: the rate outlook, a stronger rupee, and a question about how much of the sector's addressable market survives the automation it is itself selling (<a href=\"https://www.ndtvprofit.com/markets/it-stocks-in-red-tcs-wipro-hcl-tech-infosys-others-fall-nifty-it-down-for-fourth-straight-session-12470621\" target=\"_blank\" rel=\"noopener\">NDTV Profit</a>; <a href=\"https://indianexpress.com/article/business/market/indian-it-stocks-crash-up-to-4-percent-as-us-fed-rate-outlook-ai-spending-shift-weigh-on-sector-11008443/\" target=\"_blank\" rel=\"noopener\">the Indian Express</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The broader market was not in panic. Small-caps and mid-caps fell 0.8 per cent each, roughly in line with the Nifty, and the index has now given back 1 per cent this week after rising in six of the previous seven. A 1 per cent week after a seven-week run is a pause, not a verdict, and this paper will not treat it as one (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The flows are the counterweight. Foreign investors have now bought for three sessions running, and Wednesday's Rs 1,984.41 crore came on gross purchases of Rs 15,165.96 crore against gross sales of Rs 13,181.55 crore. Domestic institutions sold Rs 426.36 crore on gross purchases of Rs 16,890.94 crore. The foreign bid has been steady through a week in which the index fell, which is the opposite of the pattern that usually accompanies an IT-led selloff (<a href=\"https://www.cnbctv18.com/market/fiis-extend-buying-streak-infuse-rs1984-crore-into-equities-diis-sell-rs426-crore-20055831.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's provisional data</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The rupee's number needs one note. BusinessLine's close line puts it at 92.09, down 0.1 per cent from 91.99. PTI, in a report carried by The Hindu, puts the settle at 92.11 and labels it provisional. Both are Wednesday reports of the same session and they differ by two paise; the paper prints 92.09 as the close and records the second figure here rather than blending them (<a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-trips-to-9209-against-us-dollar-as-fed-rate-hike-bets-lift-greenback/article71822098.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>; <a href=\"https://www.thehindu.com/business/rupee-sheds-12-paise-to-settle-at-9211-against-us-dollar/article71822251.ece\" target=\"_blank\" rel=\"noopener\">PTI's report carried by The Hindu</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What to watch is not a level but a sequence: whether the January expectation that moved Indian IT survives the next American data point, and whether the foreign bid that has held through this week holds through a week in which the index actually falls."
+     }
+    ]
+   },
+   {
+    "heading": "Markets",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "India, Wednesday: the Sensex closed at 83,537.32, down 922.59 points or 1.09 per cent, and the Nifty 50 at 25,666.70, down 233.90 points or 0.90 per cent. Fourteen of sixteen major sectors fell. State-owned banks lost 3.8 per cent, IT 2.7 per cent, and small-caps and mid-caps 0.8 per cent each (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Flows, provisional: foreign investors bought a net Rs 1,984.41 crore, gross purchases of Rs 15,165.96 crore against gross sales of Rs 13,181.55 crore. Domestic institutions sold a net Rs 426.36 crore, gross purchases of Rs 16,890.94 crore against gross sales of Rs 17,317.30 crore. That is a third straight session of foreign buying (<a href=\"https://www.cnbctv18.com/market/fiis-extend-buying-streak-infuse-rs1984-crore-into-equities-diis-sell-rs426-crore-20055831.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Rupee: 92.09 to the dollar at the close, down 0.1 per cent from 91.99, with the currency at its strongest in more than a year against the euro and the pound. PTI's provisional settle is 92.11 (<a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-trips-to-9209-against-us-dollar-as-fed-rate-hike-bets-lift-greenback/article71822098.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>; <a href=\"https://www.thehindu.com/business/rupee-sheds-12-paise-to-settle-at-9211-against-us-dollar/article71822251.ece\" target=\"_blank\" rel=\"noopener\">PTI via The Hindu</a>)."
+     },
+     {
+      "t": "p",
+      "html": "United States, Wednesday: the S&amp;P 500 rose 1.17 per cent to 6,974.08 and the Nasdaq Composite 1.48 per cent, or 342.07 points, to 23,448.50, having traded between 23,045.12 and 23,543.52. The Dow added 202 points or 0.4 per cent. The Associated Press calls it the market's biggest gain since the day after Thanksgiving and its first gain in three days, led by chip companies and others tied to AI (<a href=\"https://www.spglobal.com/spdji/en/indices/equity/sp-500/\" target=\"_blank\" rel=\"noopener\">S&P Dow Jones Indices</a>; <a href=\"https://api.nasdaq.com/api/quote/COMP/info?assetclass=index\" target=\"_blank\" rel=\"noopener\">Nasdaq's own index data</a>; <a href=\"https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Oil: Brent for February settled at 86.18 dollars a barrel, up 3.01 dollars or 3.62 per cent, and West Texas Intermediate for January at 78.34 dollars, up 2.26 dollars or 2.97 per cent. That reverses, in one session, the four-month lows both benchmarks printed on Tuesday (<a href=\"https://www.thestar.com.my/news/world/2026/12/17/crude-futures-settle-higher\" target=\"_blank\" rel=\"noopener\">Xinhua's settle report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Asia, Wednesday: MSCI's broadest Asia-Pacific index fell 1.9 per cent to its lowest since April. Japan's Nikkei and South Korea's KOSPI fell more than 2 per cent each, and Taiwan's benchmark 3 per cent, as the same rate and AI-spending worries reached the region's exporters first (<a href=\"https://www.investing.com/news/economy-news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-5088740\" target=\"_blank\" rel=\"noopener\">Reuters' Asia wrap</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The sector board, in full: state-owned banks 3.8 per cent lower, IT 2.7 per cent, and fourteen of sixteen sectors down in all. The two that did not fall were fast-moving consumer goods and metals, which is where money goes when the question is the cost of capital rather than the level of demand (<a href=\"https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard's close report</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "New issues",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The primary market is in its year-end lull. No mainboard or SME initial public offering opened for bidding on Thursday and none was scheduled to list, and the two financial issuers that listed in Mumbai on Wednesday, InCred Holdings and Veritas Finance, are the last of this season's mainboard batch."
+     },
+     {
+      "t": "p",
+      "html": "What is coming is a product rather than a company. Mirae Asset Investment Managers opens the New Fund Offer for a Nifty NBFC ETF on Friday 18 December and closes it on 24 December, with the scheme reopening for continuous trading on 31 December. The fund tracks the Nifty NBFC Total Return Index, which makes it a wager on the same lending complex that sold off on Wednesday (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>)."
+     },
+     {
+      "t": "p",
+      "html": "That is the whole calendar. A paper that prints an empty calendar is more useful than one that fills the space with rumour, and there is nothing here to price."
+     }
+    ]
+   },
+   {
+    "heading": "Top movers - the rate's tape",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Wednesday's dispersion was the rate story, read name by name. The public sector banks led the fall: Bank of Maharashtra closed 9.26 per cent lower at 94.80 rupees, Bank of India 6.19 per cent lower at 163.80 and Union Bank of India 4.81 per cent lower at 196.00, on a day when the state-owned bank index fell 3.8 per cent. Syngene International lost 7.99 per cent to 417.20 and Laurus Labs 5.87 per cent to 2,666.00, and HCL Technologies 4.10 per cent to 1,463.60 (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261216_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 16 December</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Bank of Maharashtra-9.26%Syngene-7.99%Bank of India-6.19%Laurus Labs-5.87%Union Bank of India-4.81%HCL Technologies-4.10%MapMyIndia+9.07%Data Patterns+9.03%Kirloskar Engines+8.29%"
+     },
+     {
+      "t": "p",
+      "html": "The gainers were not a sector. Data Patterns closed 9.03 per cent higher at 5,045.00 on turnover of 93.8 crore rupees, MapMyIndia 9.07 per cent at 780.60 and Kirloskar Engines 8.29 per cent at 1,681.10. Read the tape as one line and it says what the index said: money left the lenders and the outsourcers, and what it bought was small, specific and unrelated to either."
+     }
+    ]
+   },
+   {
+    "heading": "Corporate actions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The filing that matters on Wednesday is not a dividend. Hindalco Industries and Rio Tinto signed a memorandum of understanding to explore a strategic joint venture to expand aluminium smelting capacity at Hindalco's Mahan plant in Singrauli district, Madhya Pradesh, by about 375,000 tonnes a year. Under the proposal Rio Tinto would hold a minority stake and license its smelting technology, and Hindalco would provide integrated manufacturing capability and shared infrastructure, with technology exclusivity and co-investment possible in later projects (<a href=\"https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india\" target=\"_blank\" rel=\"noopener\">Rio Tinto's release of 16 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Separately, Phoenix Mills said its subsidiary SGH Realty had entered a share subscription and shareholders' agreement with Torrent Green Energy and Torrent Urja 15 for 37,08,744 Class A equity shares, to buy renewable power from a captive generating plant. Neither filing changes a share count, and the paper prints them because both are commitments that will show up in the accounts before they show up in the price (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Finance Goldmine",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The commodity story has flipped in a session. On Tuesday Brent settled at 83.17 dollars, its lowest since 6 August, and West Texas Intermediate at 76.08, its lowest since 5 August. On Wednesday Brent settled at 86.18, up 3.62 per cent, and WTI at 78.34, up 2.97 per cent. The wire reports attribute the move to a surprise draw in American crude inventories and to attacks on tankers in the Middle East, and this paper prints the settles as the record and the attribution as the report it is (<a href=\"https://www.thestar.com.my/news/world/2026/12/17/crude-futures-settle-higher\" target=\"_blank\" rel=\"noopener\">Xinhua's settle report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "For India the arithmetic of a higher crude bill runs against the rupee, and the rupee fell on Wednesday after rising on Tuesday. A move of 3 dollars on Brent is not a crisis and it is not nothing: it lands on the import bill, on the oil marketing companies' under-recoveries and on the inflation print that the Reserve Bank is already watching, with consumer inflation above the top of its band in the last reading (<a href=\"https://www.thestar.com.my/news/world/2026/12/17/crude-futures-settle-higher\" target=\"_blank\" rel=\"noopener\">the same report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The lending complex is the other half of the money story. State-owned banks fell 3.8 per cent, the worst sector on the day, and the reports put part of that on stress in microfinance. A bank index that falls twice as much as the market on a day when foreign money is still buying is telling you that the domestic credit story and the global rate story are pulling in opposite directions (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The rupee at 92.09 against the dollar, with the currency stronger than a year ago against the euro and the pound, is the same story from the other side: an import bill that is about to get more expensive, a central bank with less room, and an equity market that has spent the week deciding which of those it cares about most (<a href=\"https://www.thehindubusinessline.com/markets/forex/rupee-trips-to-9209-against-us-dollar-as-fed-rate-hike-bets-lift-greenback/article71822098.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine on the rupee</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "AI Race",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The OpenAI Foundation, the non-profit arm that holds the for-profit company's governance, launched its third life-sciences program on Wednesday and put money behind it: High-Burden Diseases, with its first 200 million dollars of research and development grants, beginning with tuberculosis and newborn mortality. The foundation's stated criteria for picking a disease are that it causes more than 500,000 deaths a year, or equivalent ill health, and that AI can plausibly change the outcome (<a href=\"https://openaifoundation.org/news/high-burden-diseases\" target=\"_blank\" rel=\"noopener\">the OpenAI Foundation's post</a>)."
+     },
+     {
+      "t": "p",
+      "html": "That is a different kind of AI announcement from the ones this paper has covered this month. There is no product, no benchmark and no customer: there is a grant program with a published thesis, and the thesis is that the models are now useful enough at protein and diagnostic work that the constraint is money and clinical capacity rather than capability."
+     },
+     {
+      "t": "p",
+      "html": "The company's own news index for the week is otherwise about the business: a company post on how AI use is accelerating and the gap between companies is widening, a research post on exploitability, an essay on preserving human understanding, and Meet Skydive, the voice-driven Mac interface released on 14 December. Read together, the week's output is the company arguing that the capability is here and the deployment is uneven, which is also the argument the Indian IT selloff is having with itself (<a href=\"https://openai.com/news/\" target=\"_blank\" rel=\"noopener\">OpenAI's own news index</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "One concept: the price of a rate in a country that does not set it",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Wednesday's session is a clean demonstration of a thing that is easy to say and hard to feel: India does not set the price of global capital, and its most globally exposed industries are priced off a rate set in Washington. The Federal Reserve raised by a quarter point on 9 December, the market moved its expectation to January on a producer-price print, and within a day Indian IT lost 2.7 per cent and state-owned banks 3.8 per cent. The mechanism is worth separating from the noise. A higher American rate does three things to an Indian exporter at once: it slows the client's discretionary budget, it strengthens the dollar against the rupee, and it raises the discount rate applied to the exporter's future earnings. The first is a revenue effect, the second a margin effect and the third a valuation effect, and on Wednesday all three were being repriced in the same session."
+     },
+     {
+      "t": "p",
+      "html": "The interesting part is what did not happen. Foreign investors bought. Domestic institutions sold. The rupee weakened, which helps the exporters whose stocks fell. None of those three is consistent with a market that has decided India is a bad place to own; they are consistent with a market rotating out of the part of India that is priced off the American rate and into the part that is not."
+     },
+     {
+      "t": "p",
+      "html": "That distinction is the thing to carry into the next session. A rate story that reaches India through IT and the banks is a story about two sectors, not about the index, and the index's 0.90 per cent fall is the average of a bad day for the exposed and a flat day for the rest."
+     }
+    ]
+   },
+   {
+    "heading": "Setup board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The board was scored on Wednesday's session and nothing resolved. Kotak Mahindra Bank closed at 516.10 rupees, up 0.10 per cent, with the 437.55 trigger now held for a thirty-sixth session without activating; the close is 17.96 per cent above it and the day's low of 513.00 was 17.26 per cent above (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261216_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 16 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "ONGC closed at 214.80 rupees, down 1.47 per cent, a second consecutive close below its 218.50 coil floor. The coil is broken, the line stays on the board as a watchlist name, and no new coil is published on it until a fresh base forms. JSW Steel closed at 1,311.10 rupees, up 0.57 per cent, with the 1,370 target 4.49 per cent away and the 1,158.95 floor 11.60 per cent below. Hindalco closed at 927.95 rupees, up 0.25 per cent, 1.75 per cent above the 911-912 zone after a 913.05 low that stayed inside it, and it still has no published stop (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261216_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">the same bhavcopy</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Open lines, BSE official closes, Wednesday 16 December: <b>Kotak Mahindra Bank</b> 516.10 (+0.10%) - trigger holds, thirty-sixth session above 437.55; the close is 17.96% above it (day's low 513.00, 17.26% above); stop far away at 420. <b>ONGC</b> 214.80 (-1.47%) - a second close below the 218.50 coil floor, so the coil stays broken and the line stays a watchlist name; the 228 breakout line is 6.14% away. <b>JSW Steel</b> 1,311.10 (+0.57%) - the 1,370 target 4.49% away, the 1,158.95 floor 11.60% below the close. <b>Hindalco</b> 927.95 (+0.25%) - 1.75% above the 911-912 zone after a 913.05 low that stayed inside it, still with no published stop. Ledger and shelved lines: HCLTech 1,463.60 (-4.10%), Infosys 1,126.10 (-3.42%), Voltas 1,231.80 (-0.57%), Tech Mahindra 944.40 (-1.54%). Nothing resolved and nothing re-scored."
+     },
+     {
+      "t": "chart",
+      "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"JSW Steel: floor to target, Wednesday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">JSW Steel</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"483.4\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 1,158.95</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">target 1,370</text><text x=\"483.4\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Wed close 1,311.10</text><text x=\"397.9\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">4.49% to the target</text></svg>"
+     }
+    ]
+   },
+   {
+    "heading": "How the board scores",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "No prior-day stop trade",
+        "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+       },
+       {
+        "n": "2",
+        "title": "Worst fill in the zone",
+        "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+       },
+       {
+        "n": "3",
+        "title": "R:R on the worst fill",
+        "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+       },
+       {
+        "n": "4",
+        "title": "Resolution only",
+        "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The week ahead",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "Thu 17 Dec",
+        "detail": "The Bank of England and the European Central Bank decide policy, the Sensex weekly contract expires, and United States producer prices and retail sales are due (<a href=\"https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905\" target=\"_blank\" rel=\"noopener\">FXStreet's week-ahead note</a>)."
+       },
+       {
+        "n": "2",
+        "title": "Fri 18 Dec",
+        "detail": "Mirae Asset's Nifty NBFC ETF New Fund Offer opens and runs to 24 December, reopening for trading on 31 December (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>). The Bank of Japan decides policy the same day (<a href=\"https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905\" target=\"_blank\" rel=\"noopener\">FXStreet</a>)."
+       },
+       {
+        "n": "3",
+        "title": "Thu 24 Dec",
+        "detail": "The New Fund Offer closes; the scheme reopens on 31 December. No mainboard initial public offering is scheduled to open or list in between."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Notes on this edition",
+    "blocks": [
+     {
+      "t": "bullets",
+      "items": [
+       "Sources read for this edition: The Hindu BusinessLine's session blog for Wednesday's closes, the sector split and the rupee; the Federal Reserve's statement of 9 December for the policy rate and the vote; NDTV Profit and the Indian Express for the IT session and the CLSA downgrades; CNBC-TV18 for the provisional flows; S&P Dow Jones Indices for the S&P 500 close and Nasdaq's own index data for the composite; the Associated Press for the Dow and the account of the American session; Xinhua's settle report for the oil closes; Reuters for the Asian session; Business Standard for the two sectors that did not fall; the OpenAI Foundation's own post for its grants; Rio Tinto's release for the Mahan memorandum; and BSE's official bhavcopy for 16 December for every individual stock print in this paper.",
+       "The framing this edition uses is a rotation, not a rout, and the evidence for it is stated rather than implied: fourteen of sixteen sectors fell, but the two worst are the two most exposed to American rates, and foreign investors bought a net Rs 1,984.41 crore on the same session. Where the paper says why the IT sector fell, it reports what the sources said and does not assert a cause of its own.",
+       "Where sources disagreed, this is what was used. The rupee is printed at 92.09 from BusinessLine's close line, with PTI's provisional 92.11 recorded in the same paragraph rather than blended into it. The Dow's Wednesday move is printed as 202 points or 0.4 per cent from the Associated Press, because the index provider's page for the Dow was still serving Tuesday's data when this edition was built; the S&P 500 and the Nasdaq figures are the providers' own. The gold price is absent again: no owning source was read for Wednesday's close, so no number is printed.",
+       "The board's ONGC line carries the same status as yesterday and is described the same way: a second close below the published coil floor, a watchlist name, and no new coil published on it. The board's two IT ledger names, HCLTech and Infosys, are the same names that drove Wednesday's sector fall, which is why the board section cross-references the front page.",
+       "This paper reports and explains; it does not predict. No target for the index, no view on whether the IT decline continues, and no expectation of a central bank decision beyond what the central banks have published is printed anywhere in this edition."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The distinction that shaped this edition is between a market that fell and a market that repriced two sectors. Fourteen of sixteen sectors fell, so the breadth was real; but the size of the fall in the two worst sectors, and the fact that foreign investors bought a net Rs 1,984 crore on the same day, is the reason this paper describes a rotation rather than a rout. The paper also prints the rupee twice, 92.09 from BusinessLine and 92.11 from PTI, because the two same-day reports differ by two paise and neither is wrong enough to discard silently."
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "quick": "audio/d73-quick.mp3",
+  "durations": {
+   "full": 1771.92,
+   "quick": 236.08,
+   "segment1": 385.88,
+   "segment2": 129.0,
+   "segment3": 98.04,
+   "segment4": 348.32,
+   "segment5": 189.8,
+   "segment6": 194.96,
+   "segment7": 128.08,
+   "segment8": 250.8
+  },
+  "segments": [
+   {
+    "key": "segment1",
+    "label": "Opening and the five-minute lead route"
+   },
+   {
+    "key": "segment2",
+    "label": "Front page: the rate story reaching India"
+   },
+   {
+    "key": "segment3",
+    "label": "Front page: the flows and the rupee"
+   },
+   {
+    "key": "segment4",
+    "label": "Markets, new issues and the movers"
+   },
+   {
+    "key": "segment5",
+    "label": "Corporate actions and the Finance Goldmine"
+   },
+   {
+    "key": "segment6",
+    "label": "AI Race and one concept"
+   },
+   {
+    "key": "segment7",
+    "label": "The setup board and how the board scores"
+   },
+   {
+    "key": "segment8",
+    "label": "The week ahead and the notes on this edition"
+   }
+  ],
+  "times": {
+   "full": "audio/d73-full.times.json"
+  },
+  "full": "audio/d73-full.mp3",
+  "segment1": "audio/d73-segment1.mp3",
+  "segment2": "audio/d73-segment2.mp3",
+  "segment3": "audio/d73-segment3.mp3",
+  "segment4": "audio/d73-segment4.mp3",
+  "segment5": "audio/d73-segment5.mp3",
+  "segment6": "audio/d73-segment6.mp3",
+  "segment7": "audio/d73-segment7.mp3",
+  "segment8": "audio/d73-segment8.mp3"
+ }
+}
