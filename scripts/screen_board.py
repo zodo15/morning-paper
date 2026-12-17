@@ -16,6 +16,20 @@ It prints candidates ranked by a simple composite. It does NOT pick setups,
 publish stops or targets, or judge the news: those are done by hand.
 
 usage: screen_board.py --end YYYYMMDD [--days 90] [--min-turnover-cr 5]
+
+STANDING RULES FOR THIS SCREEN (main, 17 December 2026, after it was built):
+  * The trend test stays at 50 sessions. A 200-session filter is deliberately NOT
+    added: the board's targets sit four to five per cent away, so a long-horizon
+    trend filter would screen out the names turning up from a base that this board
+    exists to find.
+  * The ranked output is triage for the hand pass and nothing else. It must never
+    reach the edition in ranked form: no table, no "names to watch", no closing
+    paragraph. A ranked list of thirty-odd names in a paper that otherwise publishes
+    four lines with stops and targets reads as a buy list.
+  * A name reaches the board only after the hand pass publishes a zone, a stop and
+    a target it can be scored against, never because it sorted high.
+  * The edition says "no candidate cleared the screen" only when this script has
+    actually been run for that session.
 """
 import argparse, csv, io, os, sys, urllib.request, datetime, json
 
