@@ -9956,16 +9956,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr69-full.mp3",
-   "durations": {
-    "full": 1006.72
-   },
-   "times": {
-    "full": "audio/lr69-full.times.json"
-   }
-  }
+  ]
  },
  "70": {
   "title": "The forge that bet the house",
