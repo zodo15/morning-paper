@@ -53,14 +53,18 @@ Not used in 72 editions. The peg is the company's own reported quarter: revenue 
 - Company facts, owning: https://dixoninfo.com/ - India's largest EMS provider, 13th largest globally, 5.18 billion dollars of operating revenue, 30 manufacturing facilities, 7 R&D centres, more than 100 global brands, more than 30,000 employees.
 - The PLI scheme, owning: https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=200572 - Cabinet approval of 21 March 2020, an incentive of 4 to 6 per cent on incremental sales over the base year for five years, total cost about 40,995 crore rupees.
 - The PLI receivable, from the company's own filing as reported: 1,110.06 crore rupees outstanding under the scheme as of 30 September 2026, with formal determination and disbursement by the Project Management Agency still pending; the incentive income was recognised by a subsidiary in FY26 for eligible revenues above its prescribed annual ceiling. Source: The Economic Times, 30 October 2026 https://economictimes.indiatimes.com/industry/cons-products/electronics/dixon-has-1110-crore-pli-incentive-pending-chairmans-son-named-executive-director/articleshow/135364348.cms
-- Q2 FY27, RESOLVED from the company's own filing to the exchanges (Regulation 47 newspaper publication of the unaudited results, dated 31 October 2026, BSE scrip 540699, https://www.bseindia.com/xml-data/corpfiling/AttachHis/2336e442-6dfb-4af9-81c4-09a8770d2c94.pdf). Consolidated, quarter ended 30 September 2026, rupees crore:
-  - Total income from operations 21,862.37, against 15,350.78 in the same quarter a year earlier, up 42.4 per cent.
-  - Profit before tax before exceptional items 532.35, against 923.59.
-  - Profit after tax 410.87, against 745.70, down 44.9 per cent.
-  - Basic earnings per share 67.44, against 123.60.
-  - Half year: income 37,938.32, profit after tax 1,128.70.
-  - Standalone for the quarter: income 1,679.24, profit after tax 123.44.
-  - The disagreement is settled in favour of the filing: 21,862.37, not 21,794. The Free Press Journal's 21,794 figure is wrong and is not used. ET's 21,863 is a rounding of the filing.
+- Q2 FY27, READ FROM THE EXCHANGE-HOSTED FILING, and the two figures that looked like a disagreement are two lines of one statement. Document: BSE's integrated Ind-AS financial results for Dixon, scrip 540699, period ended 30 September 2026, https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_540699_30102026082209_IFIndAs.html - consolidated, rupees crore, three months ended 30 September 2026:
+  - Revenue from operations 21,793.64.
+  - Other income 68.73.
+  - Total income 21,862.37 (the two above sum to it exactly).
+  - Cost of materials consumed 20,679.08; employee benefit expense 215.72; finance costs 25.95; depreciation 110.06; other expenses 292.20; total expenses 21,332.83.
+  - Profit before exceptional items and tax 529.54; tax 121.48; profit from continuing operations 408.06; share of profit of associates and joint ventures 2.81; total profit for the period 410.87, of which 343.66 is attributable to owners of the parent and 67.21 to non-controlling interests.
+  - Basic earnings per share 67.44.
+  - Half year: revenue from operations 37,341.30, total income 37,938.32, total profit 1,128.70.
+  - NO CORRECTION IS OWED to either outlet: 21,794 is revenue from operations and 21,863 is total income. Both are right, on different lines. My earlier note calling one of them wrong was itself wrong and is withdrawn.
+- GROWTH RATES ARE NOT SAFE AND WILL NOT BE PRINTED. The filing carries current-period columns only, with no prior-year comparative. The publisher read comparatives of 15,547.66 against revenue from operations and 16,075.95 against total income, and the Reg 47 newspaper extract carries a third figure, 15,350.78, against its combined line. Until the matched pair is verified against the statement, the piece prints levels and no percentage growth.
+- The filing reports a single operating segment: note 4 says the company's business is Electronics Goods, so the piece must not describe a product or segment mix as if one were reported.
+- FY26 annual report, financial highlights (page 200), as read by the publisher: EBITDA margin 4.1 per cent in 2023-24, 3.9 per cent in 2024-25 and 5.3 per cent in 2025-26, on revenue of 1,76,909, 3,88,601 and 4,88,728 million rupees. Three years only, so any multi-year series must say where it starts.
 - Founding story and scale, journalism: Forbes India's 2022 profile, "From a single factory in 1993 to a Rs 10,700 crore electronic manufacturer for the world" https://www.forbesindia.com/article/2022-manufacturing-special/dixon-technologies-from-a-single-factory-in-1993-to-a-rs-10700-crore-electronic-manufacturer-for-the-world/77859/1 - Padget Electronics in Noida, a mobile line making 40,000 units a day, the Vachani family, capital efficiency.
 - Still to read for the build leg: the FY26 annual report (BSE annual report PDF for scrip 540699) for the multi-year revenue and margin series, the Q2 FY27 filing itself for the exact revenue and profit, and the Vivo joint venture's terms.
 
