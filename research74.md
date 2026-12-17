@@ -63,3 +63,8 @@ Not used in 72 editions. The peg is the company's own reported quarter: revenue 
 - The Nifty level: 25,660.25 (BusinessLine) against 25,663 (Business Standard headline). Name the disagreement or avoid the level.
 - Corporate actions for 18 December: no owning list read. Do not print an ex-date list from an aggregator.
 - No predictions: no view on whether the AI rally continues, no target for the Nifty, no expectation for the Fed beyond its published statement.
+
+## 8. Top movers inputs (BSE official bhavcopy, 17 December, turnover of Rs 5 crore or more)
+- Gainers: BLS 280.45 (+12.56 per cent, Rs 44.0 crore traded), INOX India 2,681.25 (+12.31, Rs 71.4 crore), Raymond Lifestyle 649.35 (+12.08, Rs 12.2 crore), Hubtown 275.15 (+8.26), Greaves Cotton 380.25 (+7.42), Saregama 581.80 (+7.32), VMM 83.50 (+6.37), Honasa 559.15 (+5.95).
+- Losers: Swiggy 209.20 (-4.65, Rs 127.5 crore), Patanjali 314.90 (-4.58, Rs 101.0 crore), Shipping Corporation 210.90 (-4.38), HFCL 175.90 (-4.14), Avanti Feeds 772.25 (-3.70), Jaiprakash Power 11.61 (-3.57), Cupid 431.05 (-3.33), Mphasis 2,417.65 (-3.06).
+- Note for the movers chart: Mphasis at Rs 2,417 is above the board's Rs 1,500 cap but the movers section is not the board and has never carried that cap. Say so if it matters.
