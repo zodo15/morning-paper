@@ -6,7 +6,7 @@
   "longread": "73"
  },
  "edition": {
-  "fact": "Edition 73. Thursday 17 December 2026. This edition runs 3,778 words. Indian equities fell for a second session as the market priced a January Federal Reserve increase after the central bank raised its target range to 4 to 4.25 per cent on 9 December; the Sensex settled 922.59 points or 1.09 per cent lower at 83,537.32 and the Nifty 50 233.90 points or 0.90 per cent lower at 25,666.70, with fourteen of sixteen sectors down, state-owned banks 3.8 per cent lower and information technology 2.7 per cent lower in a fourth straight decline; foreign investors bought a net Rs 1,984.41 crore and domestic institutions sold Rs 426.36 crore, and the rupee ended at 92.09 to the dollar against a previous close of 91.99; in the United States the S&P 500 rose 1.17 per cent to 6,974.08, the Nasdaq Composite 1.48 per cent to 23,448.50 and the Dow 202 points or 0.4 per cent; Brent settled at 86.18 dollars, up 3.62 per cent, and West Texas Intermediate at 78.34, up 2.97 per cent, a session after both hit four-month lows; Hindalco and Rio Tinto signed a memorandum of understanding to explore a joint venture adding about 375,000 tonnes of smelting capacity at Mahan, and the OpenAI Foundation committed its first 200 million dollars of research grants to high-burden diseases. The long read: Hindalco.",
+  "fact": "Edition 73. Thursday 17 December 2026. This edition runs 3,750 words. Indian equities fell for a second session as the market priced a January Federal Reserve increase after the central bank raised its target range to 4 to 4.25 per cent on 9 December; the Sensex settled 922.59 points or 1.09 per cent lower at 83,537.32 and the Nifty 50 233.90 points or 0.90 per cent lower at 25,666.70, with fourteen of sixteen sectors down, state-owned banks 3.8 per cent lower and information technology 2.7 per cent lower in a fourth straight decline; foreign investors bought a net Rs 1,984.41 crore and domestic institutions sold Rs 426.36 crore, and the rupee ended at 92.09 to the dollar against a previous close of 91.99; in the United States the S&P 500 rose 1.17 per cent to 6,974.08, the Nasdaq Composite 1.48 per cent to 23,448.50 and the Dow 202 points or 0.4 per cent; Brent settled at 86.18 dollars, up 3.62 per cent, and West Texas Intermediate at 78.34, up 2.97 per cent, a session after both hit four-month lows; Hindalco and Rio Tinto signed a memorandum of understanding to explore a joint venture adding about 375,000 tonnes of smelting capacity at Mahan, and the OpenAI Foundation committed its first 200 million dollars of research grants to high-burden diseases. The long read: Hindalco.",
   "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The story this morning is a rate story wearing Indian clothes: the Federal Reserve raised in December and the market moved its expectation to January, and the two Indian sectors most exposed to American rates, IT and the state-owned banks, took the loss while foreign investors kept buying. The long read: Hindalco - a company that bought something larger than itself in 2007, spent a decade paying for it, and signed a memorandum this week that asks it to build rather than buy.",
   "groups": [
    {
@@ -104,7 +104,7 @@
      },
      {
       "t": "p",
-      "html": "The sector board, in full: state-owned banks 3.8 per cent lower, IT 2.7 per cent, and fourteen of sixteen sectors down in all. The two that did not fall were fast-moving consumer goods and metals, which is where money goes when the question is the cost of capital rather than the level of demand (<a href=\"https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard's close report</a>)."
+      "html": "The sector board, in full: state-owned banks 3.8 per cent lower, IT 2.7 per cent lower, and fourteen of sixteen sectors down in all, which is a broad fall rather than a technology story alone (<a href=\"https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard's close report</a>)."
      }
     ]
    },
@@ -113,7 +113,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "The primary market is in its year-end lull. No mainboard or SME initial public offering opened for bidding on Thursday and none was scheduled to list, and the two financial issuers that listed in Mumbai on Wednesday, InCred Holdings and Veritas Finance, are the last of this season's mainboard batch."
+      "html": "The primary market is quiet. The two financial issuers that listed in Mumbai on Wednesday, InCred Holdings and Veritas Finance, are the most recent mainboard listings, and what is coming next is a product rather than a company."
      },
      {
       "t": "p",
@@ -121,7 +121,7 @@
      },
      {
       "t": "p",
-      "html": "That is the whole calendar. A paper that prints an empty calendar is more useful than one that fills the space with rumour, and there is nothing here to price."
+      "html": "That is what is scheduled. A paper that prints only what it can source is more useful than one that fills the space with rumour, and there is nothing else here to price."
      }
     ]
    },
