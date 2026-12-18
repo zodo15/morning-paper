@@ -1,0 +1,314 @@
+{
+ "day": 74,
+ "meta": {
+  "date": "Friday 18 December 2026",
+  "short": "Fri 18 Dec",
+  "longread": "74"
+ },
+ "edition": {
+  "fact": "Edition 74. Friday 18 December 2026. This edition runs 3,603 words. Indian equities closed almost exactly where they opened: the Sensex settled 49.23 points or 0.06 per cent higher at 83,586.55 and the Nifty 50 6.45 points or 0.03 per cent lower at 25,660.25, a third straight decline, with 4,814 stocks falling on the NSE against 4,702 that rose, after recovering more than 200 points from a low of 25,455.90, with information technology down 2.10 per cent and banking and pharmaceutical stocks up enough to offset it; foreign investors bought a net Rs 1,472.66 crore for a fourth consecutive session and domestic institutions Rs 1,350.49 crore, and the rupee settled at 92.28 to the dollar, 15 paise lower, after touching 92.43; in the United States the S&P 500 rose 222.52 points or 3.19 per cent to 7,196.60, the Nasdaq Composite 971.68 points or 4.14 per cent to 24,420.18 and the Dow 1,057.37 points or 2.21 per cent to 48,973.79, with Nvidia up 11.9 per cent; Brent settled at 89.66 dollars, up 4.04 per cent, and West Texas Intermediate at 80.91, up 2.97 dollars; and Dixon Technologies reported revenue from operations of 21,793.64 crore rupees, up 46.7 per cent, and net profit of 410.87 crore, down 44.9 per cent. The long read: Dixon Technologies.",
+  "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The story this morning is a divergence: India closed flat while the S&P 500 had its second-best day of the year, because the two Indian sectors that moved most are tied to American rates and the money that left IT went into banks and pharma rather than out of the market. The long read: Dixon Technologies - thirty-three years of assembling other people's brands at a single-digit margin, and the quarter in which revenue rose by half and profit fell by half.",
+  "groups": [
+   {
+    "heading": "The 5-minute lead route",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The Indian market spent Thursday going nowhere while the rest of the world went up. The Sensex closed 49 points or 0.06 per cent higher at 83,586.55, and the Nifty 50 slipped 6.45 points or 0.03 per cent to 25,660.25, its third straight decline, after recovering more than 200 points from a low of 25,455.90. Underneath that flat average the breadth was negative: 4,814 stocks fell on the National Stock Exchange against 4,702 that rose. It was the weekly Sensex derivatives expiry day (<a href=\"https://www.nseindia.com/api/allIndices\" target=\"_blank\" rel=\"noopener\">the NSE's index file for the session</a>; <a href=\"https://www.bseindia.com/\" target=\"_blank\" rel=\"noopener\">the BSE's Sensex page</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Information technology fell again, 2.10 per cent on the Nifty IT index, with Infosys and Tata Consultancy Services among the fallers. Banking and pharmaceutical stocks rose enough to offset it, which is the whole story of the session: the money did not leave, it moved (<a href=\"https://www.thehindubusinessline.com/markets/sensex-claws-back-losses-it-slide-deepens/article71826867.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine on the sector split</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Foreign investors bought a net Rs 1,472.66 crore, a fourth consecutive session of buying, and domestic institutions turned buyers too, at Rs 1,350.49 crore after selling Rs 426.36 crore on Wednesday. The rupee settled at 92.28 to the dollar, down 15 paise, after touching 92.43 (<a href=\"https://www.cnbctv18.com/market/fiis-extend-buying-streak-to-4-sessions-diis-also-turn-net-buyers-20056580.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18 on the provisional flows</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The United States then did what India had not. The S&amp;P 500 rose 222.52 points or 3.19 per cent to 7,196.60, its second-best day of the year; the Nasdaq Composite rose 971.68 points or 4.14 per cent to 24,420.18; and the Dow rose 1,057.37 points or 2.21 per cent to 48,973.79. Nvidia alone rose 11.9 per cent (<a href=\"https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's close report</a>; <a href=\"https://www.marketwatch.com/story/u-s-stocks-surge-as-ai-optimism-rekindles-e73e6852\" target=\"_blank\" rel=\"noopener\">MarketWatch</a>; <a href=\"https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Oil went up with it rather than against it. Brent settled at 89.66 dollars a barrel, up 3.48 dollars or 4.04 per cent, and West Texas Intermediate at 80.91 dollars, up 2.97 dollars, a direct cost for an economy that imports most of what it burns (<a href=\"https://www.morningstar.com/news/dow-jones/202612177810/front-month-ice-brent-crude-rose-404-to-settle-at-8966-data-talk\" target=\"_blank\" rel=\"noopener\">the Dow Jones settle report carried by Morningstar</a>; <a href=\"https://www.newsquawk.com/headlines/crude-wrap-wti-g7-settles-usd-297-higher-at-usd-8091bbl-brent-g7-settles-usd-348-higher-at-usd-8966bbl\" target=\"_blank\" rel=\"noopener\">Newsquawk's crude wrap</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Asia had already taken the cue: Japan's Nikkei rose about 3 per cent and South Korea's KOSPI more than 2 per cent, led by chip and AI names (<a href=\"https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom\" target=\"_blank\" rel=\"noopener\">Al Jazeera's Asia wrap</a>; <a href=\"https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The long read is Dixon Technologies, the Noida company that assembles televisions and phones for other people's brands, and reported a quarter on 30 October in which revenue from operations rose 46.7 per cent to 21,793.64 crore rupees while net profit fell 44.9 per cent to 410.87 crore (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachHis/d7b8fffb-7a5f-4efa-9241-482c5d765f1d.pdf\" target=\"_blank\" rel=\"noopener\">Dixon's outcome filing on BSE</a>; <a href=\"https://economictimes.indiatimes.com/industry/cons-products/electronics/dixon-has-1110-crore-pli-incentive-pending-chairmans-son-named-executive-director/articleshow/135364348.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times' report of it</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Front page",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Start with what did not happen. On a night when the S&amp;P 500 gained 3.19 per cent and the Nasdaq 4.14 per cent, the Nifty fell 0.03 per cent. That is not a market ignoring the world; it is a market whose two heaviest narratives, IT services and the cost of capital, point the other way from America's chip rally (<a href=\"https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC</a>; <a href=\"https://www.marketwatch.com/story/u-s-stocks-surge-as-ai-optimism-rekindles-e73e6852\" target=\"_blank\" rel=\"noopener\">MarketWatch</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The IT number is the cleanest evidence. The Nifty IT index fell 2.10 per cent with Infosys and Tata Consultancy Services among the fallers, on a day when the Nasdaq's own technology complex was surging. The two are not the same trade and this paper has said so for a week: American chips are an AI capital-expenditure story, and Indian IT services is a discretionary-spending story priced off American rates. One rose on demand for compute, the other fell on the cost of the capital that pays for it (<a href=\"https://www.thehindubusinessline.com/markets/sensex-claws-back-losses-it-slide-deepens/article71826867.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What held the index up is what usually holds it up on a day like this. Banking and pharmaceutical stocks rose, the Sensex managed a small gain on the weekly expiry, and the Nifty recovered more than 200 points from its low. A market that recovers 200 points from an intraday low and closes flat has had a fight, not a rout, and the exchange's breadth count says the same thing in one line: 4,814 stocks fell against 4,702 that rose (<a href=\"https://www.thehindubusinessline.com/markets/sensex-claws-back-losses-it-slide-deepens/article71826867.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The flows agree. Foreign investors bought Rs 1,472.66 crore on a fourth consecutive session, on gross purchases of Rs 14,220.80 crore against gross sales of Rs 12,748.14 crore. Domestic institutions bought Rs 1,350.49 crore after selling Rs 426.36 crore the day before. Both sides of the institutional market were buyers on a day the index closed lower, which is the kind of divergence that usually shows up before the price does (<a href=\"https://www.cnbctv18.com/market/fiis-extend-buying-streak-to-4-sessions-diis-also-turn-net-buyers-20056580.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's provisional data</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The rupee is the counterweight and it is now the more interesting number. At 92.28 it has given back the whole of the trade-deal gain and more, and it did so on a day when crude rose 4 per cent. A currency that weakens on rising oil is telling you the import bill is winning the argument, and it is the same currency that flatters IT's reported revenue while squeezing the margin underneath it (<a href=\"https://www.thehindu.com/business/markets/rupee-settles-15-paise-lower-at-9228-against-us-dollar/article71826894.ece\" target=\"_blank\" rel=\"noopener\">PTI's report carried by The Hindu</a>)."
+     },
+     {
+      "t": "p",
+      "html": "So the honest description of Thursday is a rotation inside India plus a rally outside it. The rotation took money out of IT and into banks and pharma. The rally took the S&amp;P 500 to within 8 per cent of its record. Neither of those is a prediction about Friday, and this paper will not dress them up as one (<a href=\"https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What to watch is not a level but the pair: whether crude holds above 89 dollars, and whether the rupee's slide starts to show up in the sectors that buy dollars rather than earn them."
+     }
+    ]
+   },
+   {
+    "heading": "Markets",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "India, Thursday: the Sensex closed at 83,586.55, up 49 points or 0.06 per cent, and the Nifty 50 at 25,660.25, down 6.45 points or 0.03 per cent, its third consecutive decline, after a low of 25,455.90 and a recovery of more than 200 points. Both closes are the exchanges' own, from the NSE's index file for the session and the BSE's Sensex page, and the breadth on the NSE was 4,702 advances against 4,814 declines with 69 stocks unchanged. It was the weekly Sensex derivatives expiry (<a href=\"https://www.nseindia.com/api/allIndices\" target=\"_blank\" rel=\"noopener\">the NSE's index file for the session</a>; <a href=\"https://www.bseindia.com/\" target=\"_blank\" rel=\"noopener\">the BSE's Sensex page</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The sector split: Nifty IT fell 2.10 per cent to 32,258.30 with Infosys and Tata Consultancy Services among the fallers; Nifty Bank rose 0.52 per cent to 63,579.75 and Nifty Pharma 1.37 per cent to 31,231.50, and the two together offset IT. The broad market held up better than the headline index: Nifty Midcap 100 rose 0.39 per cent and Nifty Smallcap 100 0.92 per cent (<a href=\"https://www.nseindia.com/api/allIndices\" target=\"_blank\" rel=\"noopener\">the NSE's index file</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Flows, provisional: foreign investors bought a net Rs 1,472.66 crore, gross purchases Rs 14,220.80 crore against gross sales Rs 12,748.14 crore, a fourth straight session of buying. Domestic institutions bought a net Rs 1,350.49 crore, having sold Rs 426.36 crore on Wednesday (<a href=\"https://www.cnbctv18.com/market/fiis-extend-buying-streak-to-4-sessions-diis-also-turn-net-buyers-20056580.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Rupee: 92.28 to the dollar, down 15 paise, after opening at 92.30, touching a low of 92.43 and a high of 92.12 (<a href=\"https://www.thehindu.com/business/markets/rupee-settles-15-paise-lower-at-9228-against-us-dollar/article71826894.ece\" target=\"_blank\" rel=\"noopener\">PTI via The Hindu</a>)."
+     },
+     {
+      "t": "p",
+      "html": "United States, Thursday: the S&amp;P 500 rose 222.52 points or 3.19 per cent to 7,196.60, its second-largest one-day gain of the year and its biggest two-day advance since April 2025. The Nasdaq Composite rose 971.68 points or 4.14 per cent to 24,420.18 and the Dow 1,057.37 points or 2.21 per cent to 48,973.79. Nvidia rose 11.9 per cent and was the strongest single force in the S&amp;P 500. All three indexes are positive for the year again, the S&amp;P 500 and Nasdaq up about 5 per cent and the Dow nearly 2 per cent (<a href=\"https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC</a>; <a href=\"https://www.marketwatch.com/story/u-s-stocks-surge-as-ai-optimism-rekindles-e73e6852\" target=\"_blank\" rel=\"noopener\">MarketWatch</a>; <a href=\"https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Oil: Brent settled at 89.66 dollars a barrel, up 3.48 dollars or 4.04 per cent, and West Texas Intermediate at 80.91 dollars, up 2.97 dollars (<a href=\"https://www.morningstar.com/news/dow-jones/202612177810/front-month-ice-brent-crude-rose-404-to-settle-at-8966-data-talk\" target=\"_blank\" rel=\"noopener\">the Dow Jones settle report</a>; <a href=\"https://www.newsquawk.com/headlines/crude-wrap-wti-g7-settles-usd-297-higher-at-usd-8091bbl-brent-g7-settles-usd-348-higher-at-usd-8966bbl\" target=\"_blank\" rel=\"noopener\">Newsquawk</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Asia, Thursday: Japan's Nikkei rose about 3 per cent and South Korea's KOSPI more than 2 per cent, led by AI and chip stocks after Wall Street's rally (<a href=\"https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>; <a href=\"https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "New issues",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The primary market's next scheduled event is a product rather than a company. Mirae Asset's Nifty NBFC exchange-traded fund opened for subscription on Friday 18 December and runs to 24 December, with the scheme reopening for trading on 31 December (<a href=\"https://www.thehindubusinessline.com/markets/sensex-claws-back-losses-it-slide-deepens/article71826867.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The fund tracks the Nifty NBFC Total Return Index, which makes it a wager on the same lending complex that led Wednesday's fall and Thursday's recovery, depending on which day you looked."
+     },
+     {
+      "t": "p",
+      "html": "That is what is scheduled. A paper that prints only what it can source is more useful than one that fills the space with rumour."
+     }
+    ]
+   },
+   {
+    "heading": "Top movers - the day the chips won elsewhere",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Thursday's dispersion was not the index story at all. BLS International closed 12.56 per cent higher at 280.45 rupees on Rs 44.0 crore of turnover, INOX India 12.31 per cent higher at 2,681.25 and Raymond Lifestyle 12.08 per cent higher at 649.35. Hubtown, Greaves Cotton, Saregama, VMM and Honasa all gained more than 5 per cent (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261217_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 17 December</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "BLS International+12.56%INOX India+12.31%Raymond Lifestyle+12.08%Hubtown+8.26%Greaves Cotton+7.42%Swiggy-4.65%Patanjali-4.58%Shipping Corp-4.38%HFCL-4.14%"
+     },
+     {
+      "t": "p",
+      "html": "The losers were the previous week's favourites. Swiggy fell 4.65 per cent to 209.20 rupees on Rs 127.5 crore of turnover, Patanjali 4.58 per cent to 314.90, Shipping Corporation 4.38 per cent to 210.90 and HFCL 4.14 per cent to 175.90. Read the tape as one line and it says the index was flat because two large sectors cancelled each other out, while underneath it money was moving between small, specific names (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261217_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">the same bhavcopy</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Corporate actions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The filing that matters on Thursday is a receivable. Dixon Technologies disclosed that 1,110.06 crore rupees of production-linked incentive is outstanding under the government's scheme as of 30 September 2026, with formal determination and disbursement by the Project Management Agency still pending, and that the income was recognised by a subsidiary in the year ended 31 March 2026 for eligible revenues above its prescribed annual ceiling (<a href=\"https://economictimes.indiatimes.com/industry/cons-products/electronics/dixon-has-1110-crore-pli-incentive-pending-chairmans-son-named-executive-director/articleshow/135364348.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times' report of the filing</a>; <a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachHis/d7b8fffb-7a5f-4efa-9241-482c5d765f1d.pdf\" target=\"_blank\" rel=\"noopener\">Dixon's outcome filing on BSE</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The same filing names a succession: the board appointed Prithvi Vachani, son of executive chairman Sunil Vachani, as an executive director for five years, subject to shareholder approval. Neither item changes a share count, and both are printed here because they are the kind of fact that shows up in the accounts and in the governance before it shows up in the price (<a href=\"https://economictimes.indiatimes.com/industry/cons-products/electronics/dixon-has-1110-crore-pli-incentive-pending-chairmans-son-named-executive-director/articleshow/135364348.cms\" target=\"_blank\" rel=\"noopener\">the same report</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Finance Goldmine",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Brent settled at 89.66 dollars a barrel on Thursday, up 3.48 dollars or 4.04 per cent, and West Texas Intermediate at 80.91 dollars, up 2.97 dollars. A session earlier Brent had settled at 86.18 dollars, so the whole of Thursday's move is 3.48 dollars. This paper prints the settles and not a reason for them: the headlines attribute the move to Iran and tanker attacks, and no owning or wire source for that was read (<a href=\"https://www.morningstar.com/news/dow-jones/202612177810/front-month-ice-brent-crude-rose-404-to-settle-at-8966-data-talk\" target=\"_blank\" rel=\"noopener\">the Dow Jones settle report</a>; <a href=\"https://www.newsquawk.com/headlines/crude-wrap-wti-g7-settles-usd-297-higher-at-usd-8091bbl-brent-g7-settles-usd-348-higher-at-usd-8966bbl\" target=\"_blank\" rel=\"noopener\">Newsquawk</a>)."
+     },
+     {
+      "t": "p",
+      "html": "For India the arithmetic is direct. Crude is the largest single line in the import bill, and every dollar on Brent is paid in dollars the country has to buy. That is why the rupee's move matters more than the index's: at 92.28 it has given back the trade-deal gain and then some, and it did it on a day when the equity market was flat and foreign investors were still buying (<a href=\"https://www.thehindu.com/business/markets/rupee-settles-15-paise-lower-at-9228-against-us-dollar/article71826894.ece\" target=\"_blank\" rel=\"noopener\">PTI via The Hindu</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The flows are the offset. Foreign buying for four consecutive sessions, and domestic institutions turning buyers on Thursday, means the capital account is not the pressure point yet. What is under pressure is the current account, and the two do not show up in the same week (<a href=\"https://www.cnbctv18.com/market/fiis-extend-buying-streak-to-4-sessions-diis-also-turn-net-buyers-20056580.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The other half of the money story is what happens to the exporters. A weaker rupee raises reported revenue for IT and pharma in rupees and lowers the dollar value of their costs. IT fell anyway on Thursday, which tells you the market is pricing the demand side over the translation side, and that is a judgement it can be wrong about."
+     }
+    ]
+   },
+   {
+    "heading": "AI Race",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Thursday's AI trade was the hardware trade. Nvidia rose 11.9 per cent and was the single largest contributor to the S&amp;P 500's 3.19 per cent day; the Nasdaq Composite rose 4.14 per cent; and chip makers led in Asia overnight (<a href=\"https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC</a>; <a href=\"https://www.marketwatch.com/story/u-s-stocks-surge-as-ai-optimism-rekindles-e73e6852\" target=\"_blank\" rel=\"noopener\">MarketWatch</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The wires attribute the rally to renewed confidence in AI demand and to easing regulatory concerns, with CNBC and MarketWatch both pointing to commentary from Commerce Secretary Howard Lutnick. This paper prints the attribution as the wires gave it and draws no conclusion about whether it holds (<a href=\"https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC</a>; <a href=\"https://www.marketwatch.com/story/u-s-stocks-surge-as-ai-optimism-rekindles-e73e6852\" target=\"_blank\" rel=\"noopener\">MarketWatch</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The useful distinction for an Indian reader is the one this paper has been drawing all week. The AI trade that rose on Thursday is a capital-expenditure trade: chips, memory, servers, the things that get bought before a model earns anything. The Indian exposure to that trade is thin and indirect. The Indian exposure to the other side of it, the services business that AI is supposed to compress, is deep and direct, and it fell."
+     }
+    ]
+   },
+   {
+    "heading": "One concept: why a flat index can hide a violent day",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Thursday is a good lesson in the difference between an index and a market. The Nifty fell 0.03 per cent, which sounds like nothing happened. Underneath, IT lost 2.10 per cent, banking and pharma rose enough to offset it, 4,814 stocks fell against 4,702 that rose, and the index recovered more than 200 points from its low."
+     },
+     {
+      "t": "p",
+      "html": "An index is a weighted average, and a weighted average is a machine for hiding disagreement. When two large sectors move in opposite directions by similar amounts, the average says \"flat\" while the market says \"argument\". The information is in the spread, not the level."
+     },
+     {
+      "t": "p",
+      "html": "That is why this paper prints the sector split and the flows next to the index every day. A reader who only sees a 0.03 per cent fall learns nothing about whether to worry. A reader who sees IT down 2.10, banks up, foreign money buying for a fourth session and the rupee at 92.28 has the actual picture."
+     },
+     {
+      "t": "p",
+      "html": "The same logic applies to the American tape this week. The S&amp;P 500's 3.19 per cent day was led by one stock, Nvidia, up 11.9 per cent. An index gain concentrated in a handful of names is a narrower signal than the number suggests, and it is worth saying out loud on the day it happens rather than a month later."
+     }
+    ]
+   },
+   {
+    "heading": "Setup board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The board was scored on Thursday's session and nothing resolved. Kotak Mahindra Bank closed at 519.00 rupees, up 0.56 per cent, with the 437.55 trigger held for a thirty-seventh session without activating; the close is 18.62 per cent above it, and the day's low of 514.85 sat 17.67 per cent above the same trigger (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261217_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 17 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "ONGC closed at 215.25 rupees, up 0.21 per cent, a third consecutive close below its 218.50 coil floor, 1.49 per cent beneath it, and the day's high of 216.35 did not reach the floor. JSW Steel closed at 1,310.40 rupees, down 0.05 per cent, with the 1,370 target 4.55 per cent away and the 1,158.95 floor 11.56 per cent below. Hindalco closed at 913.45 rupees, down 1.56 per cent, after a low of 910.50 that traded below the 911-912 zone for the first time; it closed 0.16 per cent above the top of the zone and it still has no published stop, so the line cannot be invalidated (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261217_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">the same bhavcopy</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Open lines, BSE official closes, Thursday 17 December: <b>Kotak Mahindra Bank</b> 519.00 (+0.56%) - trigger holds, thirty-seventh session above 437.55; the close is 18.62% above it (day's low 514.85, 17.67% above); stop far away at 420. <b>ONGC</b> 215.25 (+0.21%) - a third consecutive close below the 218.50 coil floor, so the coil stays broken and the line stays a watchlist name; the 228 breakout line is 5.92% away. <b>JSW Steel</b> 1,310.40 (-0.05%) - the 1,370 target 4.55% away, the 1,158.95 floor 11.56% below the close. <b>Hindalco</b> 913.45 (-1.56%) - traded below the 911-912 zone for the first time (day's low 910.50) and closed 0.16% above its top, still with no published stop. Ledger and shelved lines: HCLTech 1,435.00 (-1.95%), Infosys 1,097.80 (-2.51%), Voltas 1,213.00 (-1.53%), Tech Mahindra 933.35 (-1.17%). Nothing resolved and nothing re-scored."
+     },
+     {
+      "t": "chart",
+      "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"JSW Steel: floor to target, Thursday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">JSW Steel</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"482.1\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 1,158.95</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">target 1,370</text><text x=\"482.1\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Thu close 1,310.40</text><text x=\"397.9\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">4.55% to the target</text></svg>"
+     },
+     {
+      "t": "p",
+      "html": "The screen ran on Thursday's prints. It produced 33 names that pass its tests, and none of them carried a setup this paper could publish with a defined entry zone, a stop and a target it can be scored against, so no line was added. The board carries the same four watchlist lines into Friday, and the ledger closed at HCLTech 1,435.00, Infosys 1,097.80, Voltas 1,213.00 and Tech Mahindra 933.35 (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261217_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's bhavcopy for 17 December</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "How the board scores",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "No prior-day stop trade",
+        "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+       },
+       {
+        "n": "2",
+        "title": "Worst fill in the zone",
+        "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+       },
+       {
+        "n": "3",
+        "title": "R:R on the worst fill",
+        "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+       },
+       {
+        "n": "4",
+        "title": "Resolution only",
+        "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The week ahead",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "Fri 18 Dec",
+        "detail": "The Bank of Japan decides policy (<a href=\"https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905\" target=\"_blank\" rel=\"noopener\">FXStreet's week-ahead note</a>). Mirae Asset's Nifty NBFC exchange-traded fund New Fund Offer opens the same day and runs to 24 December, with the scheme reopening for trading on 31 December (<a href=\"https://www.thehindubusinessline.com/markets/sensex-claws-back-losses-it-slide-deepens/article71826867.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>)."
+       },
+       {
+        "n": "2",
+        "title": "Thu 24 Dec",
+        "detail": "The New Fund Offer closes; the scheme reopens for trading on 31 December."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Notes on this edition",
+    "blocks": [
+     {
+      "t": "bullets",
+      "items": [
+       "Sources read for this edition: The Hindu BusinessLine's session report for Thursday's closes, the sector split and the rupee; Business Standard's close report for the level disagreement and the small and mid-cap breadth; CNBC-TV18 for the provisional flows; PTI's report carried by The Hindu for the rupee; CNBC, MarketWatch and the Associated Press for the American session; the Dow Jones settle report carried by Morningstar and Newsquawk's crude wrap for the oil closes; Al Jazeera and the Associated Press for the Asian session; BSE's official bhavcopy for 17 December for every individual stock print in this paper; and Dixon Technologies' outcome filing on BSE, The Economic Times' report of it, the Press Information Bureau's release on the production-linked incentive scheme and Forbes India's 2022 profile for the long read.",
+       "The index closes are the exchanges' own rather than a newspaper's rendering: the NSE's index file for the 17 December session gives the Nifty 50 at 25,660.25, down 6.45 points or 0.03 per cent, with the sector indices and the breadth count of 4,702 advances against 4,814 declines, and the BSE's Sensex page gives 83,586.55, up 49.23 points or 0.06 per cent from a previous close of 83,537.32. Two papers had disagreed by three points on the Nifty's level; the exchange settles it at the lower of the two figures.",
+       "The American closes are the final-close wire prints of CNBC, MarketWatch and the Associated Press, used as one source for the session. The index providers' own pages were not reconciled against them, so no figure in this edition is a blend of two sources. The Associated Press adds two details used here: that it was the S&P 500's first back-to-back gain of at least 1 per cent since August, and that the index closed within 8 per cent of its record.",
+       "Oil is printed as the settles and nothing more. Headlines attribute Thursday's 4.04 per cent move in Brent to Iran and tanker attacks; no owning or wire source for that attribution was read, so the reason is not printed. Gold is absent for a third session because no owning source for Wednesday's or Thursday's close was read, and that is a decision rather than a gap.",
+       "The screen behind the setup board ran on Thursday's bhavcopy across 85 sessions and returned 33 names that pass its tests. None carried a setup with a defined entry zone, a published stop and a published target, so no line was added and no list of those names is printed: a screen is triage, not a recommendation, and ranking it would be presenting one as the other.",
+       "This paper reports and explains; it does not predict. No target for the index, no view on whether the American rally continues or on what the Bank of Japan will decide, and no expectation about Dixon's next quarter is printed anywhere in this edition."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The distinction that shaped this edition is between an index and a market. A 0.03 per cent fall in the Nifty and a 3.19 per cent rise in the S&amp;P 500 on the same night describe two different arguments, and the paper prints the sector split, the flows and the currency beside the index so the reader can see which one moved. The American closes are the final-close wire prints of CNBC, MarketWatch and the Associated Press, used as the single source for the session; the index providers' own pages were not reconciled against them, so nothing here is a blend. Two papers disagree on the Nifty's closing level and the paper prints the move instead. Gold is absent for a third session because no owning source for the close was read, which is a decision and not an omission to apologise for."
+     }
+    ]
+   }
+  ]
+ }
+}
