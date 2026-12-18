@@ -89,3 +89,15 @@ Every fact below was read on 19 December between 04:15 and 04:40 IST from the UR
 - Corporate actions for 19 December: no owning list read. Do not print an ex-date list from an aggregator.
 - BSE the stock: the bhavcopy extract has no BSE row, so any BSE print must come from the blog, which is a secondary source.
 - No predictions of any kind: no view on whether the US rally continues, no target for the Nifty, no expectation for Cipla's next quarter.
+
+## 9. Cipla: the FY26 annual report, read (added 04:22, after main's instruction)
+- The report opened. Source: https://www.cipla.com/sites/default/files/Cipla-Annual-Report-FY2025-26.pdf (downloaded, 20.1 MB, text extracted from pages 10-13).
+- Ten-Year Highlights, consolidated, in rupees crore, columns 2026 back to 2017:
+  - Revenue from operations: 28,163 | 27,548 | 25,774 | 22,753 | 21,763 | 19,160 | 17,132 | 16,362 | 15,219 | 14,630.
+  - Profit for the year: 3,879 | 5,273 | 4,122 | 2,802 | 2,517 | 2,405 | 1,547 | 1,528 | 1,411 | 1,006.
+  - Dividend: 1,292.4 | 1,050 | 686 | 404 | 403 | nil | 564 | 242 | 161 | 161.
+  - Total equity attributable to owners, 2026: 34,432.
+- What that series says, in arithmetic and nothing more: revenue has nearly doubled from 14,630 in FY17 to 28,163 in FY26, and it rose 2.2 per cent in FY26 from 27,548. Profit peaked at 5,273 in FY25 and fell to 3,879 in FY26, down 26.4 per cent, and is still above every year before FY24. So the papers' "35 per cent profit fall" for the September quarter sits on top of a year in which profit had already fallen by a quarter: the quarter is the second step, not the first.
+- Cross-check: the FY26 revenue and profit in this table match the company's Q4FY26 press release exactly (28,163 and 3,879), which is the consistency test the annual report has to pass before either number is printed.
+- Also from the report's own pages: the management council under MD and Global CEO Achin Gupta, with a Global Chief Manufacturing Officer (Prabhakaran Nair), a Global Head of Quality (Vijayasarathi Ramaswami), a CEO North America (Marc Falkin) and a CEO South Africa and Regional Head Africa (Paul Miller). Useful for the piece's "who runs it now" paragraph without a single inference.
+- Still to read if time allows: the financial capital chapter for the segment margin history and the manufactured capital chapter for the plant and compliance record. Neither is load-bearing for the numbers above.
