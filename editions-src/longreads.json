@@ -10130,16 +10130,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr70-full.mp3",
-   "durations": {
-    "full": 988.83
-   },
-   "times": {
-    "full": "audio/lr70-full.times.json"
-   }
-  }
+  ]
  },
  "71": {
   "title": "Two hundred and ninety-five rupees",
