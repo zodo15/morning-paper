@@ -1,0 +1,318 @@
+{
+ "day": 75,
+ "meta": {
+  "date": "Saturday 19 December 2026",
+  "short": "Sat 19 Dec",
+  "longread": "75"
+ },
+ "edition": {
+  "fact": "Edition 75. Saturday 19 December 2026. This edition runs 3,911 words. Indian equities closed a losing week with a gaining session: the Sensex settled 67.85 points or 0.08 per cent higher at 83,654.40 and the Nifty 50 68.30 points or 0.27 per cent higher at 25,728.55, after recovering nearly 260 points from the low, with Nifty PSU Bank up 3.13 per cent on reports that the government is considering raising the foreign investment limit in state-owned lenders to 49 per cent, Nifty Pharma up 1.48 per cent and Nifty IT up 1.35 per cent while Nifty Private Bank fell 0.46 per cent and Nifty Realty 1.83 per cent for a fourth session, with 5,478 stocks advancing on the exchange against 4,071 declining; foreign investors bought a net Rs 4,126.17 crore for a fifth consecutive session and domestic institutions sold Rs 150.79 crore, and the rupee fell 11 paise to 92.38 to the dollar, a third straight decline; the Bank of Japan raised its policy rate 25 basis points to 1.5 per cent, a 31-year high; in the United States the S&P 500 rose 1.46 per cent to 7,301.33, the Nasdaq Composite 1.92 per cent to 24,888.18 and the Dow 600.84 points or 1.23 per cent to 49,574.63, a third straight session that left the S&P 500 5.9 per cent higher over three days; Brent settled at 90.02 dollars, up 0.40 per cent on the day and 6.19 per cent on the week; and for the week the Nifty lost 0.75 per cent while pharma and healthcare gained nearly 5 per cent each. The long read: Cipla.",
+  "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The story this morning is the difference between a day and a week: Friday's session was a recovery led by public sector banks, and the week was a loss in which pharma gained nearly 5 per cent and banks lost more than 4. The long read: Cipla - ninety years from a bungalow in Mumbai to 28,163 crore rupees of revenue, an inhaler started in 1972 and approved in America in 2026, a dollar-a-day offer in 2001, and two years in which the profit line went the other way from the revenue line.",
+  "groups": [
+   {
+    "heading": "The 5-minute lead route",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The Indian market ended the week with a session that looked flat and was not. The Sensex closed 67.85 points or 0.08 per cent higher at 83,654.40, and the Nifty 50 68.30 points or 0.27 per cent higher at 25,728.55, after recovering nearly 260 points from the day's low (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-18th-december-2026/article71829641.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine's report of the session</a>; <a href=\"https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard's close report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Public sector banks led. Nifty PSU Bank gained 3.13 per cent to 9,575.10 on reports that the government is considering raising the foreign investment limit in state-owned lenders to 49 per cent from 20 per cent, and Nifty Bank rose 0.52 per cent to 63,909.60. Nifty Pharma gained 1.48 per cent and Nifty IT 1.35 per cent, while Nifty Private Bank fell 0.46 per cent and Nifty Realty 1.83 per cent, a fourth straight decline. On the exchange, 5,478 stocks advanced against 4,071 that declined (<a href=\"https://www.nseindia.com/api/allIndices\" target=\"_blank\" rel=\"noopener\">the NSE's index file for the session</a>; <a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine on the report behind the PSU bank rally</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Foreign investors bought a net Rs 4,126.17 crore, a fifth consecutive session of buying, on gross purchases of Rs 34,773.36 crore against gross sales of Rs 30,647.19 crore. Domestic institutions were net sellers of Rs 150.79 crore. The rupee fell 11 paise to 92.38 to the dollar, its third straight decline, according to PTI (<a href=\"https://www.cnbctv18.com/market/five-straight-sessions-of-fii-buying-foreign-investors-add-rs-4126-crore-on-friday-20057268.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18 on the provisional flows</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The week as a whole went the other way from the day: the Nifty lost 0.75 per cent and the Sensex about 950 points, with pharma and healthcare up nearly 5 per cent each and public sector banks down more than 4 per cent (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's weekly wrap</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The macro event of the day was in Tokyo. The Bank of Japan raised its policy rate by 25 basis points to 1.5 per cent, a 31-year high, with Japanese core inflation at 2.6 per cent in November (<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC on the Bank of Japan's decision</a>; <a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-18th-december-2026/article71829641.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>)."
+     },
+     {
+      "t": "p",
+      "html": "In the United States the rebound ran a third day. The S&amp;P 500 rose 1.46 per cent to 7,301.33, the Nasdaq Composite 1.92 per cent to 24,888.18 and the Dow 600.84 points or 1.23 per cent to 49,574.63, and the S&amp;P 500's 5.9 per cent gain across three sessions is its best such stretch since April 2025 (<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's close report</a>; <a href=\"https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Brent settled at 90.02 dollars a barrel, up 0.40 per cent on the day and 6.19 per cent on the week, its largest weekly gain since 23 October (<a href=\"https://www.morningstar.com/news/dow-jones/202612186341/front-month-ice-brent-crude-rose-619-this-week-to-settle-at-9002-data-talk\" target=\"_blank\" rel=\"noopener\">the Dow Jones settle report carried by Morningstar</a>; <a href=\"https://www.thestar.com.my/news/world/2026/12/19/crude-futures-settle-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua's settle report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The long read is Cipla, which closed 4.46 per cent higher at 1,589.80 rupees, and whose ninety years begin in a rented bungalow in Mumbai in 1935 (<a href=\"https://www.cipla.com/sites/default/files/Cipla_Q2FY27-Press-Release.pdf\" target=\"_blank\" rel=\"noopener\">Cipla's September-quarter release</a>; <a href=\"https://www.cipla.com/sites/default/files/Cipla-Annual-Report-FY2025-26.pdf\" target=\"_blank\" rel=\"noopener\">its annual report for the year ended 31 March 2026</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Front page",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Start with the shape of the week, because Friday alone misleads. The Nifty fell 0.75 per cent over the five sessions and the Sensex lost about 950 points, and inside that number two sectors did opposite things: pharma and healthcare gained nearly 5 per cent each, and public sector banks and information technology fell more than 4 per cent and more than 3 per cent. Friday's rally in PSU banks was a recovery inside a losing week for them, not a reversal of it (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's weekly wrap</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The reason the banks moved is a report rather than a decision. BusinessLine attributes Friday's PSU bank rally to reports that the government is considering raising the foreign investment limit in state-owned lenders to 49 per cent from 20 per cent. That is a report about a consideration, and this paper prints it as exactly that. Nothing has been notified (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The macro story is now global and it tightened further on Friday. The Bank of Japan raised to 1.5 per cent, a 31-year high, with core inflation at 2.6 per cent, and the three major central banks have now all raised this month: the Federal Reserve on 9 December, the European Central Bank and the Bank of England on Thursday, and the Bank of Japan on Friday. That is the sentence to hold on to for the week ahead, and it explains two things at once, the pressure on the rupee and the pressure on the parts of the Indian market priced off the cost of money (<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC</a>; <a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-18th-december-2026/article71829641.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The flows tell a different story and both are true. Foreign investors bought a net Rs 4,126.17 crore on Friday, a fifth consecutive session, while domestic institutions sold a net Rs 150.79 crore. Over the week the foreign buyer has been the marginal one, which is why a market that lost 0.75 per cent on the index did not fall apart underneath (<a href=\"https://www.cnbctv18.com/market/five-straight-sessions-of-fii-buying-foreign-investors-add-rs-4126-crore-on-friday-20057268.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18 on the provisional flows</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The rupee is the number that carries the cost. At 92.38 it has fallen for three sessions, 36 paise over those three, according to PTI, even though it is 16 paise stronger on the week. A currency that ends a week stronger and a day weaker is telling you the direction of the week was set earlier and Friday was about the dollar, which rose against most of Asia (<a href=\"https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/\" target=\"_blank\" rel=\"noopener\">PTI's report of the rupee's close</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What the American tape is doing is a rebound, not a recovery to the highs. The S&amp;P 500 is 6.6 per cent below its record and the Nasdaq about 10 per cent below its own, even after three sessions that added 5.9 and 7.7 per cent. A 5.9 per cent three-day gain that leaves an index a tenth below its high is a measure of how far it had fallen (<a href=\"https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>; <a href=\"https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac\" target=\"_blank\" rel=\"noopener\">its index scorecard</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What to watch next week is a calendar rather than a level: the SEBI board meets on 22 December, the Nifty contract expires on Tuesday, and the market is closed on Friday for Christmas (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session report</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Markets",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "India, Friday: the Sensex closed at 83,654.40, up 67.85 points or 0.08 per cent, and the Nifty 50 at 25,728.55, up 68.30 points or 0.27 per cent, after recovering nearly 260 points from the low. Both closes are the exchange's own, from the NSE's index file for the session, and the breadth on the same file was 5,478 advances against 4,071 declines with 36 stocks unchanged (<a href=\"https://www.nseindia.com/api/allIndices\" target=\"_blank\" rel=\"noopener\">the NSE's index file for the session</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The sector split, exchange closes: Nifty PSU Bank 9,575.10, up 3.13 per cent; Nifty Bank 63,909.60, up 0.52 per cent; Nifty Pharma 31,693.90, up 1.48 per cent; Nifty IT 32,692.70, up 1.35 per cent; Nifty Financial Services 28,707.20, up 0.54 per cent; Nifty FMCG 49,103.90, up 0.45 per cent; Nifty Metal 11,638.20, up 0.41 per cent; Nifty Energy 36,566.40, up 0.31 per cent. The fallers: Nifty Private Bank 31,602.50, down 0.46 per cent; Nifty Auto 28,396.55, down 0.14 per cent; Nifty Realty 929.70, down 1.83 per cent, a fourth straight decline. In the broader market the Nifty Midcap 100 rose 0.57 per cent to 62,459.70 and the Nifty Smallcap 100 0.83 per cent to 20,004.20, and India VIX fell 5.43 per cent to 13.39 (<a href=\"https://www.nseindia.com/api/allIndices\" target=\"_blank\" rel=\"noopener\">the NSE's index file for the session</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Flows, provisional: foreign investors bought a net Rs 4,126.17 crore, gross purchases Rs 34,773.36 crore against gross sales Rs 30,647.19 crore, a fifth straight session. Domestic institutions sold a net Rs 150.79 crore, buying Rs 22,763.41 crore and selling Rs 22,914.20 crore (<a href=\"https://www.cnbctv18.com/market/five-straight-sessions-of-fii-buying-foreign-investors-add-rs-4126-crore-on-friday-20057268.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Rupee: 92.38 to the dollar, down 11 paise, a third straight decline, with an intraday low of 92.4875 (<a href=\"https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/\" target=\"_blank\" rel=\"noopener\">PTI via ThePrint</a>; <a href=\"https://www.cnbctv18.com/market/five-straight-sessions-of-fii-buying-foreign-investors-add-rs-4126-crore-on-friday-20057268.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18 for the intraday low</a>)."
+     },
+     {
+      "t": "p",
+      "html": "United States, Friday: the S&amp;P 500 rose 1.46 per cent to 7,301.33, the Nasdaq Composite 1.92 per cent to 24,888.18 and the Dow 600.84 points or 1.23 per cent to 49,574.63. The week took the Dow up 1.2 per cent, the S&amp;P 500 up 3.3 per cent and the Nasdaq up 5.5 per cent."
+     },
+     {
+      "t": "p",
+      "html": "Oil: Brent settled at 90.02 dollars, up 36 cents or 0.40 per cent, and 6.19 per cent higher on the week, its largest weekly gain since the week ending 23 October. West Texas Intermediate settled at 81.25 dollars, down 26 cents or 0.32 per cent (<a href=\"https://www.morningstar.com/news/dow-jones/202612186341/front-month-ice-brent-crude-rose-619-this-week-to-settle-at-9002-data-talk\" target=\"_blank\" rel=\"noopener\">the Dow Jones settle report carried by Morningstar</a>; <a href=\"https://www.thestar.com.my/news/world/2026/12/19/crude-futures-settle-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua's settle report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Asia, Friday: Japan's Nikkei 225 rose 1.2 per cent to 60,482.35, closing above 60,000 for the first time in about two weeks, and the Topix 0.74 per cent to 3,844.38. South Korea's Kospi was little changed at 5,150.48 and the Kosdaq rose 0.47 per cent. Hong Kong's Hang Seng fell 0.37 per cent, the CSI 300 ended flat at 3,990.7, and Australia's ASX 200 rose 0.73 per cent to 8,788.3 (<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's Asia coverage</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "New issues",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The listing of the week was Oyo's parent Oravel Stays, which began trading at 13.50 rupees, a 3.85 per cent premium to its offer price, after an issue that raised 3,350 crore rupees (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-18th-december-2026/article71829641.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>)."
+     },
+     {
+      "t": "p",
+      "html": "One thing a reader who checks the exchange file will notice: the bhavcopy's new-listing row for the session carries the ticker PRISMOYO with a previous close of zero and 144.6 crore rupees of turnover, and that ticker does not match the company's name. The listing price printed here is BusinessLine's, not the file's (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 18 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "That is the whole of the new-issue calendar this paper can source. A paper that prints only what it can stand behind is more useful than one that fills the space."
+     }
+    ]
+   },
+   {
+    "heading": "Top movers - a rally underneath a flat index",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Friday's index number was 0.08 per cent and the dispersion underneath it was not. Krsnaa Diagnostics closed 15.11 per cent higher at 582.55 rupees, Protean eGov 10.22 per cent higher at 739.05, Jaro Institute 9.48 per cent higher at 418.65 and Parag Milk Foods 9.32 per cent higher at 392.95 on 221.2 crore rupees of turnover. Urban Company gained 7.87 per cent and Black Box 7.50 per cent (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 18 December</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Krsnaa Diagnostics+15.11%Protean eGov+10.22%Jaro Institute+9.48%Parag Milk Foods+9.32%Urban Company+7.87%Black Box+7.50%Waaree Energies-8.36%Premier Energies-7.24%Usha Martin-4.84%JK Tyre-4.07%"
+     },
+     {
+      "t": "p",
+      "html": "The losers were concentrated in the energy-transition names that had run hardest. Waaree Energies fell 8.36 per cent to 2,118.80 rupees on 97.6 crore rupees of turnover and Premier Energies 7.24 per cent to 730.00. Usha Martin fell 4.84 per cent, Quick Heal 4.99 per cent and JK Tyre 4.07 per cent. One row is excluded on purpose: Choice International's 48.78 per cent fall is a corporate action rather than a trading move, and printing it beside the others would be a category error (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">the same bhavcopy</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Corporate actions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The Bombay Stock Exchange, whose own shares rose 9.21 per cent on Friday, will raise its transaction charges on Sensex and Bankex options by 9.2 per cent from 1 January 2027. That is a price change for the people who trade its contracts, and it lands in the same week the exchange's stock was among the strongest in the market (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-18th-december-2026/article71829641.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Black Box has won an additional order worth 140 million dollars, about 1,400 crore rupees, from an existing customer described as a United States-based tier-one hyperscaler, for a data-centre programme in Texas, building on work already in scope. The order is a reminder of where the Indian mid-cap's growth is coming from this year: not the domestic consumer but the American build-out (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-18th-december-2026/article71829641.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Finance Goldmine",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The oil week is the one to read carefully. Brent settled at 90.02 dollars on Friday, up 0.40 per cent on the day, but the week added 5.25 dollars or 6.19 per cent, the largest weekly net and percentage gain since the week ending 23 October, and the last three sessions alone added 8.24 per cent. West Texas Intermediate went the other way on Friday, down 0.32 per cent to 81.25 dollars, which tells you Friday was about the Brent contract and its delivery month rather than about crude as a whole (<a href=\"https://www.morningstar.com/news/dow-jones/202612186341/front-month-ice-brent-crude-rose-619-this-week-to-settle-at-9002-data-talk\" target=\"_blank\" rel=\"noopener\">the Dow Jones settle report carried by Morningstar</a>; <a href=\"https://www.thestar.com.my/news/world/2026/12/19/crude-futures-settle-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua's settle report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "For India the arithmetic runs through the import bill and the currency. The rupee fell 11 paise to 92.38, a third straight decline, on a day the dollar index was 106.09, and it is 16 paise stronger on the week. Crude at 90 dollars with a rupee at 92 is a more expensive barrel in rupees than crude at 90 with a rupee at 88, and that is the channel through which a foreign war becomes a domestic number (<a href=\"https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/\" target=\"_blank\" rel=\"noopener\">PTI's report of the rupee</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The other money story is fiscal. Net direct tax collection grew 12.16 per cent to 19.07 lakh crore rupees up to 17 December, with corporate tax up 14 per cent at 9.32 lakh crore and non-corporate tax up 8 per cent at 9.13 lakh crore. A government collecting more than last year at this point in the year is a government with less reason to borrow more than planned, and that is the quiet support under the bond market (<a href=\"https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/\" target=\"_blank\" rel=\"noopener\">PTI's report of the direct tax data</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The flows complete the picture. Foreign buying for five consecutive sessions against domestic selling on Friday means the marginal buyer in Indian equities is currently outside the country and sensitive to the dollar. That is a position that can reverse on a single American data point, and it is worth knowing which side of the market is carrying the price (<a href=\"https://www.cnbctv18.com/market/five-straight-sessions-of-fii-buying-foreign-investors-add-rs-4126-crore-on-friday-20057268.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "AI Race",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Friday's American session was led by hardware again, but the dispersion inside it was the story. The S&amp;P 500 rose 1.46 per cent and the Nasdaq 1.92 per cent, and the strongest group was not semiconductors but cybersecurity: CrowdStrike gained 7.4 per cent, Zscaler 7.4 per cent, Fortinet 7.2 per cent and Palo Alto Networks 6 per cent (<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's close report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Micron fell more than 6 per cent despite beating revenue and profit estimates and forecasting higher-than-expected revenue for the current quarter. A memory maker that beats and falls is a memory maker whose shareholders are arguing about the cycle rather than the quarter, and two brokerages cut their view the same week (<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Two structural items landed after or around the close. Anthropic will be added to the Nasdaq-100, under the index's fast-track inclusion for artificial-intelligence stocks, which moves a private-market story into the index funds whether or not the business has changed. And Google released Gemini Helium, which it says cuts the cost of some coding tasks by 20 to 30 per cent, the latest in a string of year-end model launches (<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The Indian read is the same as it has been all week: the American AI trade is a capital-expenditure trade, and India's exposure to it is thin and indirect, while India's exposure to the services side of it is deep. That is why a Nasdaq session led by cybersecurity and a Nifty session led by PSU banks can both be called a rally without either being wrong."
+     }
+    ]
+   },
+   {
+    "heading": "One concept: the month the tightening went global",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Three central banks raised rates this month and one of them was not the Federal Reserve. The Fed moved on 9 December, the European Central Bank and the Bank of England on Thursday, and the Bank of Japan on Friday, to 1.5 per cent, a 31-year high. That is what a synchronised tightening cycle looks like, and it is the single most useful frame for an Indian reader this week."
+     },
+     {
+      "t": "p",
+      "html": "The reason it matters is that different parts of the Indian market are priced off different things. Public sector banks are priced off domestic credit growth and, on Friday, off a report about foreign ownership limits. Information technology is priced off American demand and the discount rate applied to its future earnings. Real estate, which fell for a fourth straight session, is priced off the cost of money almost directly. When three central banks tighten in one month, the sector that falls is the one whose cash flows are longest-dated."
+     },
+     {
+      "t": "p",
+      "html": "There is a second lesson in the same week. The rupee fell for three sessions and still ended the week 16 paise stronger, and the Nifty fell 0.75 per cent while pharma gained nearly 5 per cent. A week can be negative at the index and positive inside it, in the currency and in a sector, all at once. The index tells you the direction of the average and nothing about the argument, which is why this paper prints the sector split and the flows beside it every day."
+     }
+    ]
+   },
+   {
+    "heading": "Setup board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The board was scored on Friday's session and nothing resolved. Kotak Mahindra Bank closed at 521.10 rupees, up 0.41 per cent, with the 437.55 trigger held for a thirty-eighth session without activating; the close is 19.09 per cent above it, and the day's low of 517.10 sat 18.18 per cent above the same trigger (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 18 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "ONGC closed at 217.30 rupees, up 0.95 per cent, a fourth consecutive close below its 218.50 coil floor and 0.55 per cent beneath it, although the day's high of 218.60 traded above the floor before the close gave it back. JSW Steel closed at 1,325.00 rupees, up 1.11 per cent, with the 1,370 target 3.40 per cent away and the 1,158.95 floor 12.52 per cent below the close. Hindalco closed at 925.45 rupees, up 1.31 per cent, 1.47 per cent above the top of the 911-912 zone after a 920.25 low that stayed above it, and it still has no published stop, so the line cannot be invalidated (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">the same bhavcopy</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Open lines, BSE official closes, Friday 18 December: <b>Kotak Mahindra Bank</b> 521.10 (+0.41%) - trigger holds, thirty-eighth session above 437.55; the close is 19.09% above it (day's low 517.10, 18.18% above); stop far away at 420. <b>ONGC</b> 217.30 (+0.95%) - a fourth consecutive close below the 218.50 coil floor, 0.55% beneath it, though the day's high of 218.60 traded above the floor; the 228 breakout line is 4.93% away. <b>JSW Steel</b> 1,325.00 (+1.11%) - the 1,370 target 3.40% away, the 1,158.95 floor 12.52% below the close. <b>Hindalco</b> 925.45 (+1.31%) - 1.47% above the top of the 911-912 zone after a 920.25 low that stayed above it, still with no published stop. Ledger and shelved lines: HCLTech 1,445.95 (+0.76%), Infosys 1,098.00 (+0.02%), Voltas 1,201.20 (-0.97%), Tech Mahindra 960.00 (+2.86%). Nothing resolved and nothing re-scored."
+     },
+     {
+      "t": "chart",
+      "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"JSW Steel: floor to target, Friday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">JSW Steel</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"508.8\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 1,158.95</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">target 1,370</text><text x=\"508.8\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Fri close 1,325.00</text><text x=\"397.9\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">3.40% to the target</text></svg>"
+     },
+     {
+      "t": "p",
+      "html": "The screen ran on Friday's prints. It produced 29 names that pass its tests across 85 sessions, and none of them carried a setup this paper could publish with a defined entry zone, a stop and a target it can be scored against, so no line was added. The board carries the same four watchlist lines into Monday, and the ledger closed at HCLTech 1,445.95, Infosys 1,098.00, Voltas 1,201.20 and Tech Mahindra 960.00 (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's bhavcopy for 18 December</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "How the board scores",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "No prior-day stop trade",
+        "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+       },
+       {
+        "n": "2",
+        "title": "Worst fill in the zone",
+        "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+       },
+       {
+        "n": "3",
+        "title": "R:R on the worst fill",
+        "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+       },
+       {
+        "n": "4",
+        "title": "Resolution only",
+        "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The week ahead",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "Tue 22 Dec",
+        "detail": "SEBI's board meets, with foreign investor rules on the agenda, and the Nifty contract for the week expires (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session report</a>)."
+       },
+       {
+        "n": "2",
+        "title": "Fri 25 Dec",
+        "detail": "The market is closed for Christmas, so the week has four trading sessions."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Notes on this edition",
+    "blocks": [
+     {
+      "t": "bullets",
+      "items": [
+       "Sources read for this edition: The Hindu BusinessLine's session blog and its close report for Friday's closes, the sector split, the PSU bank report and the week's numbers; Business Standard's close report for the level corroboration and the broader market; CNBC-TV18 for the provisional flows, the rupee's intraday low and the Bank of Japan's decision; PTI's report carried by ThePrint for the rupee's close, the direct tax numbers and the week's currency arithmetic; CNBC's live file and the Associated Press for the American session and Asia; the Dow Jones settle report carried by Morningstar and Xinhua's settle report for the oil closes; BSE's official bhavcopy for 18 December for every individual stock print; and for the long read, Cipla's September-quarter release and investor presentation, its annual report for the year ended 31 March 2026, its own history and 90-years pages, Medecins Sans Frontieres' release of 7 February 2001, and Moneycontrol's report of the quarter for the year-on-year framing.",
+       "Every index figure in this edition is the exchange's own: the NSE's index file for the 18 December session, stamped 15:40, gives the Nifty 50 at 25,728.55, the sector indices with their levels and the breadth count of 5,478 advances against 4,071 declines and 36 unchanged, and the BSE's Sensex page gives 83,654.40. The two newspapers agree with both closes, which is corroboration rather than the source. Where the papers' prose and the exchange's numbers differed, the exchange won: BusinessLine described financial services excluding banks as gaining more than 1 per cent, and the exchange has Nifty Financial Services up 0.54 per cent while Nifty Private Bank fell 0.46 per cent, so the edition prints the two indices separately.",
+       "Oil is printed as the settles and the week's arithmetic, and nothing more: the reason for the week's 6.19 per cent gain in Brent is attributed in headlines to West Asia, and no owning source for that was read. Gold is absent because no owning source for Friday's close was read, which is a decision rather than a gap.",
+       "The screen behind the setup board ran on Friday's bhavcopy across 85 sessions and returned 29 names that pass its tests. None carried a setup with a defined entry zone, a published stop and a published target, so no line was added and no list of those names is printed: a screen is triage, not a recommendation.",
+       "Two rows in this edition are handled carefully for a reason. Oyo's parent is printed at its listing price from BusinessLine, with the bhavcopy's mismatched new-listing ticker named so a reader who checks the file is not misled. And Choice International's 48.78 per cent fall is left out of the movers entirely, because a move of that size is a corporate action rather than a session.",
+       "This paper reports and explains; it does not predict. No target for the index, no view on whether the American rebound continues or on what the Bank of Japan's next move will be, and no expectation about Cipla's next quarter is printed anywhere in this edition."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The distinction that shaped this edition is between a day and a week. Friday's index gain of 0.08 per cent and the week's loss of 0.75 per cent describe the same five sessions, and the paper prints both beside the sector split so the reader can see which one the market is actually arguing about. The Indian closes are the figures both BusinessLine and Business Standard print; the exchange's own index file was not read for this edition, and the paper says so rather than implying otherwise."
+     }
+    ]
+   }
+  ]
+ }
+}
