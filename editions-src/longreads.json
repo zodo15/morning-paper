@@ -11103,8 +11103,12 @@
   ],
   "audio": {
    "full": "audio/lr75-full.mp3",
-   "durations": {},
-   "times": {}
+   "durations": {
+    "full": 1079.56
+   },
+   "times": {
+    "full": "audio/lr75-full.times.json"
+   }
   }
  }
 }
