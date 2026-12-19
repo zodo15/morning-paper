@@ -10328,16 +10328,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr71-full.mp3",
-   "durations": {
-    "full": 1186.96
-   },
-   "times": {
-    "full": "audio/lr71-full.times.json"
-   }
-  }
+  ]
  },
  "72": {
   "title": "Forty-two rupees a share",
