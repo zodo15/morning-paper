@@ -58,3 +58,12 @@ Read on 20 December between 04:15 and 04:40 IST. Live site check: readslowburn.v
 - SEBI: everything on the 22 December agenda is reported, not decided. The edition must say "is expected to consider", never "will approve".
 - IndiGo's board approval: reported by three outlets, owning filing not yet read.
 - No predictions: no view on what SEBI will decide, no forecast for IndiGo's next quarter or the rupee.
+
+### Main's ruling on the IndiGo peg (20 Dec, 04:20) - read before writing
+- The July MoU already carried the 1,000-plus LEAP-1A order, the 510 aircraft, the MRO support and the services agreement. Saturday's exchange filing was a General Update with no press release enclosed, and the only new fact is that the agreements became definitive.
+- So the edition must NOT present Saturday as news of an order. The honest sentence is that the agreements became definitive on Saturday, on an order the market has known about since July. It is a good long-read peg and a bad news peg, and the piece is built on the founding decision with the signature as the reason it runs today.
+- The FY26 net loss of Rs 2,394 crore against Rs 7,502 crore excluding forex and exceptionals is the number that makes the piece worth reading. It goes near the top of the argument, not behind the engine count.
+- If the 2019-2022 promoter dispute cannot be sourced to a filing or an order, end on the engine order and the loss, and say in the piece that the dispute is not sourced here rather than writing around it.
+### More owning material, read at 04:20 from the FY26 annual report's Managing Director's message
+- Rahul Bhatia, Managing Director, in his own words: the year marks 20 years of operations; the company operated over 2,150 daily flights across more than 140 destinations; it stands among the world's top ten airlines; its market leadership is over 60 per cent market share. Also from the MD&A: a fleet exceeding 400 aircraft, an order book exceeding 900 aircraft including the A321, and planned A350 additions.
+- The framing sentence in his message, which the piece can quote: "What began as an ambitious vision to democratize air travel and make flying affordable and accessible to millions has evolved into one of the world's leading aviation enterprises, closely aligned to the nation's growth."
