@@ -1,0 +1,322 @@
+{
+ "day": 76,
+ "meta": {
+  "date": "Sunday 20 December 2026",
+  "short": "Sun 20 Dec",
+  "longread": "76"
+ },
+ "edition": {
+  "fact": "Edition 76. Sunday 20 December 2026. This edition runs 3,918 words. There was no trading session on Saturday or Sunday; over the week to Friday 18 December the Nifty 50 fell 0.75 per cent and the Sensex about 950 points, while pharmaceutical and healthcare indices gained nearly 5 per cent each and public sector banks fell more than 4 per cent, and foreign investors bought on all five sessions. SEBI's board meets on Tuesday 22 December and is expected to consider scrapping the additional disclosure framework for foreign portfolio investors, along with SME listing reforms, oversight of how companies use issue proceeds and governance norms for market infrastructure institutions; nothing has been decided. The National Commission for Protection of Child Rights has published draft guidelines on children's use of social media and gaming and invited comments, and the Chinakuri coal mine disaster in West Bengal stands at 42 dead with 34 bodies recovered, per an official bulletin cited by PTI. On Saturday IndiGo's board approved execution of its CFM agreements for more than 1,000 LEAP-1A engines and a dedicated engine MRO facility in India, on an order announced in July. The long read: IndiGo.",
+  "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. There was no session this weekend, so the paper measures the week to Friday and looks at what Tuesday will decide: SEBI's board takes up the foreign portfolio investor disclosure framework, which is a different rule from the report that moved public sector banks on Friday. The long read: IndiGo - a hundred aircraft ordered before the first flight, one type of aeroplane for twenty years, a thousand engines signed for on Saturday, and a year in which the rupee took more out of the reported result than the operations put in.",
+  "groups": [
+   {
+    "heading": "The 5-minute lead route",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "There was no trading session on Saturday or Sunday. The week ended on Friday, when the Nifty 50 closed at 25,728.55, up 68.30 points or 0.27 per cent, and the Sensex at 83,654.40, up 67.85 points or 0.08 per cent, and over the five sessions the Nifty lost 0.75 per cent and the Sensex about 950 points (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 18 December</a>; <a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's weekly wrap</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The week's event is on Tuesday, not in the price. SEBI's board meets on 22 December and is expected to consider scrapping the additional disclosure framework for foreign portfolio investors, along with an overhaul of SME listing rules, tighter oversight of how companies use money raised from the public, and revised governance norms for market infrastructure institutions. Nothing has been decided, and every verb about Tuesday stays in the conditional (<a href=\"https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard on the board's agenda</a>; <a href=\"https://economictimes.indiatimes.com/markets/stocks/news/sebi-likely-to-consider-plan-to-scrap-additional-disclosures-for-fpis/articleshow/136868203.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times</a>)."
+     },
+     {
+      "t": "p",
+      "html": "That item is not the same as the report that moved public sector banks on Friday. Friday's rally was about a reported proposal to raise the foreign investment limit in state-owned lenders to 49 per cent from 20 per cent. Tuesday's is about how much ownership detail foreign funds must disclose. Two different rules, two different regulators, and this paper keeps them apart (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's report of the session</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The National Commission for Protection of Child Rights has published draft guidelines on the safe and age-appropriate use of social media and gaming platforms by children, and invited comments. The aims listed by the government's own news service are child-friendly safety features, parental supervision, data privacy, protection from harmful and addictive features, and greater accountability for platforms (<a href=\"https://newsonair.gov.in/centre-releases-draft-guidelines-for-safe-use-of-social-media-and-online-gaming-platforms-by-children/\" target=\"_blank\" rel=\"noopener\">the government's news service</a>)."
+     },
+     {
+      "t": "p",
+      "html": "In West Bengal the Chinakuri coal mine disaster stands at 42 dead, with 34 bodies brought out and eight still to be retrieved, according to an official bulletin cited by PTI. Three injured miners are out of danger and two need treatment for fractures, the chief minister said (<a href=\"https://indianexpress.com/article/india/india-news-live-updates-19-december-2026-delhi-mumbai-lucknow-weather-up-punjab-election-cm-kamal-yojana-up-aadhaar-11012419/\" target=\"_blank\" rel=\"noopener\">the Indian Express live file citing PTI</a>)."
+     },
+     {
+      "t": "p",
+      "html": "On Saturday IndiGo's board approved the execution of its agreements with CFM International for more than 1,000 LEAP-1A engines to power 510 Airbus A320neo family aircraft, and for a dedicated engine maintenance facility in India. The order itself has been public since July; what changed is that the agreements became definitive, and this paper describes it that way rather than as a new order (<a href=\"https://timesofindia.indiatimes.com/business/india-business/days-after-us-trade-deal-indigo-board-approves-execution-of-record-cfm-order/articleshow/136882222.cms\" target=\"_blank\" rel=\"noopener\">The Times of India's report</a>; <a href=\"https://www.goindigo.in/press-releases/indigo-cfm-sign-mou-for-1000-leap-1a-engines.html\" target=\"_blank\" rel=\"noopener\">IndiGo's July release on the memorandum</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Inside the week, the rotation was the story. Pharmaceutical and healthcare indices gained nearly 5 per cent each while public sector banks fell more than 4 per cent, and foreign investors bought on all five sessions (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's weekly wrap</a>; <a href=\"https://www.cnbctv18.com/market/five-straight-sessions-of-fii-buying-foreign-investors-add-rs-4126-crore-on-friday-20057268.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18 on the flows</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The long read is IndiGo, which is twenty years old this year, carries over 60 per cent of the domestic market, and reported a net loss of 2,394 crore rupees for the year to March 2026 after what it calls exceptionally sharp rupee depreciation (<a href=\"https://www.goindigo.in/press-releases/indigo-fy2026-capacity-and-income-growth.html\" target=\"_blank\" rel=\"noopener\">IndiGo's results release for the year ended 31 March 2026</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Front page",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Start with what Tuesday is and is not. SEBI's board is expected to consider scrapping the additional disclosure framework for foreign portfolio investors, a regime introduced in August 2023 after Hindenburg Research's allegations against the Adani group. It requires ownership details down to natural persons for concentrated group holdings and for funds with Indian equity assets above 50,000 crore rupees. The regulator has argued that the requirements are stricter than those in competing markets and could discourage foreign investment, and global associations representing offshore investors have said in their submissions that removing it would cut compliance costs. All of that is a proposal and a consultation. The board decides on Tuesday (<a href=\"https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard</a>; <a href=\"https://economictimes.indiatimes.com/markets/stocks/news/sebi-likely-to-consider-plan-to-scrap-additional-disclosures-for-fpis/articleshow/136868203.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The distinction that will be lost in the telling: Friday's public sector bank rally had nothing to do with this. That move followed reports that the government is considering raising the foreign investment limit in state-owned lenders to 49 per cent from 20 per cent, which is a rule about who may own an Indian bank, not about what a foreign fund must disclose. A reader who conflates them will think the regulator is about to deliver something to PSU bank shareholders, and it is not (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The rest of the agenda is technical and matters to smaller companies. An overhaul of SME listing rules, tighter oversight of how listed companies use the money they raise, and revised governance norms for market infrastructure institutions, which is the category that includes the exchanges and depositories themselves. The SME item is the one with the widest reach: it changes the gate through which hundreds of small companies come to market each year (<a href=\"https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard on the board's agenda</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The human story of the weekend is in West Bengal. The Chinakuri mine disaster's toll stands at 42, with 34 bodies recovered and eight still underground, and the state's chief minister has said three injured miners are out of danger and two need treatment for fractures. This paper prints the bulletin's numbers as of writing and asserts no cause (<a href=\"https://indianexpress.com/article/india/india-news-live-updates-19-december-2026-delhi-mumbai-lucknow-weather-up-punjab-election-cm-kamal-yojana-up-aadhaar-11012419/\" target=\"_blank\" rel=\"noopener\">the Indian Express live file citing PTI</a>)."
+     },
+     {
+      "t": "p",
+      "html": "On the regulatory side away from markets, the child rights commission has put draft guidelines on children's use of social media and gaming into the public domain. The aims it lists are safety features designed for children, parental supervision, data privacy, protection from harmful and addictive features, and greater accountability from platforms, and it applies to any platform offering services to users in India. Comments are invited from parents, children, teachers, experts and technology companies (<a href=\"https://newsonair.gov.in/centre-releases-draft-guidelines-for-safe-use-of-social-media-and-online-gaming-platforms-by-children/\" target=\"_blank\" rel=\"noopener\">the government's news service</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The market's own week was a rotation rather than a verdict. The Nifty lost 0.75 per cent, and inside that number pharmaceutical and healthcare indices gained nearly 5 per cent each while public sector banks fell more than 4 per cent and information technology more than 3 per cent. Foreign investors bought on all five sessions, which is why an index that lost three-quarters of a per cent did not fall further (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's weekly wrap</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What comes next is a calendar with three fixed points. SEBI's board on Tuesday, the Nifty contract's expiry on the same day, and a closed market on Friday for Christmas. After that the year ends, and the first week of January will be the first clean read on whether the December rotation was positioning or conviction (<a href=\"https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard</a>; <a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine on the expiry and the holiday</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Markets",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The week, not a session: there was no trading on Saturday or Sunday, so every number here is the week to Friday 18 December."
+     },
+     {
+      "t": "p",
+      "html": "The index: the Nifty 50 closed the week at 25,728.55, up 68.30 points or 0.27 per cent on Friday but down 0.75 per cent over the five sessions, and the Sensex at 83,654.40, up 67.85 points or 0.08 per cent on Friday and down about 950 points over the week (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 18 December</a>; <a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's weekly wrap</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The sector week: pharmaceutical and healthcare indices gained nearly 5 per cent each, public sector banks fell more than 4 per cent and information technology more than 3 per cent. On Friday alone the split was the other way round inside the banks, with Nifty PSU Bank up 3.13 per cent, which is why the weekly and daily pictures have to be read together (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The flows: foreign investors bought a net 4,126.17 crore rupees on Friday, a fifth consecutive session of buying, and domestic institutions sold a net 150.79 crore rupees on the same day (<a href=\"https://www.cnbctv18.com/market/five-straight-sessions-of-fii-buying-foreign-investors-add-rs-4126-crore-on-friday-20057268.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18's provisional data</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The rupee's week: the currency closed at 92.38 to the dollar on Friday, down 11 paise and a third straight daily decline, 36 paise weaker over those three sessions, but 16 paise stronger over the week as a whole (<a href=\"https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/\" target=\"_blank\" rel=\"noopener\">PTI's report of the rupee's close and its week</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The oil week: Brent settled at 90.02 dollars on Friday, up 0.40 per cent on the day and 6.19 per cent over the week, its largest weekly gain since the week ending 23 October, and West Texas Intermediate at 81.25 dollars, down 0.32 per cent on Friday (<a href=\"https://www.morningstar.com/news/dow-jones/202612186341/front-month-ice-brent-crude-rose-619-this-week-to-settle-at-9002-data-talk\" target=\"_blank\" rel=\"noopener\">the Dow Jones settle report</a>; <a href=\"https://www.thestar.com.my/news/world/2026/12/19/crude-futures-settle-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The American week: the S&amp;P 500 rose 1.46 per cent on Friday to 7,301.33, the Nasdaq Composite 1.92 per cent to 24,888.18 and the Dow 600.84 points or 1.23 per cent to 49,574.63, and over the week the Dow gained 1.2 per cent, the S&amp;P 500 3.3 per cent and the Nasdaq 5.5 per cent (<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's close report</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "New issues",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The primary market's week ahead is regulatory rather than transactional, and the item that matters is on Tuesday's SEBI agenda: an overhaul of the rules under which small and medium enterprises list (<a href=\"https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard on the board's agenda</a>)."
+     },
+     {
+      "t": "p",
+      "html": "That is a gate, not a listing. The SME platform has been the route by which several hundred small companies a year have raised money in India, and the way it is priced, disclosed and monitored determines whether that route stays open to serious companies or becomes a shortcut. The board is also expected to consider tighter oversight of how listed companies use the money they raise, which is the same question asked after the money has arrived (<a href=\"https://economictimes.indiatimes.com/markets/stocks/news/sebi-likely-to-consider-plan-to-scrap-additional-disclosures-for-fpis/articleshow/136868203.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times</a>)."
+     },
+     {
+      "t": "p",
+      "html": "No new issue is scheduled to open or close over the weekend, and this paper does not print a calendar it cannot source."
+     }
+    ]
+   },
+   {
+    "heading": "Top movers - the week",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The week's dispersion was wider than the index's three-quarters of a per cent. Bajaj Healthcare rose 39.56 per cent over the five sessions to 476.95 rupees, SETL 34.34 per cent to 548.90 and Quick Heal 29.86 per cent to 302.50. BLS International gained 22.61 per cent, Centum 22.38 per cent, Unichem Laboratories 20.89 per cent and Solara Active 18.37 per cent (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261211_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's bhavcopies for 11 and 18 December</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">the same two files</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Bajaj Healthcare+39.56%SETL+34.34%Quick Heal+29.86%BLS International+22.61%Centum+22.38%Unichem Labs+20.89%Solara Active+18.37%Shipping Corp-16.46%Remagnet-15.76%Bank of Maharashtra-12.24%Waaree Energies-10.79%Premier Energies-10.36%"
+     },
+     {
+      "t": "p",
+      "html": "The week's losers were the names that had run hardest in the energy transition and in shipping. Shipping Corporation fell 16.46 per cent to 204.55 rupees, Remagnet 15.76 per cent, Bank of Maharashtra 12.24 per cent, Waaree Energies 10.79 per cent and Premier Energies 10.36 per cent. Choice International's 48.56 per cent fall is left out of the chart on purpose: a move of that size over a week is a corporate action, not a verdict from the market, and printing it beside the others would be a category error (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">the same two bhavcopies</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Corporate actions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The corporate action of the weekend is a signature. On Saturday IndiGo's board approved the execution of its agreements with CFM International, a 50:50 joint venture of GE Aerospace and Safran, for more than 1,000 LEAP-1A engines to power 510 Airbus A320neo family aircraft, and for a dedicated engine maintenance, repair and overhaul facility in India. The order was announced in July and is the largest single order ever placed for LEAP engines; what Saturday did was make the agreements definitive (<a href=\"https://timesofindia.indiatimes.com/business/india-business/days-after-us-trade-deal-indigo-board-approves-execution-of-record-cfm-order/articleshow/136882222.cms\" target=\"_blank\" rel=\"noopener\">The Times of India's report</a>; <a href=\"https://www.goindigo.in/press-releases/indigo-cfm-sign-mou-for-1000-leap-1a-engines.html\" target=\"_blank\" rel=\"noopener\">IndiGo's July release on the memorandum</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The other dated item is a price change. The Bombay Stock Exchange will raise its transaction charges on Sensex and Bankex options by 9.2 per cent from 1 January 2027, which lands on the desks of everyone who trades its contracts and arrives in a week when the exchange's own shares were among the strongest in the market (<a href=\"https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-18th-december-2026/article71829641.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine's session blog</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Finance Goldmine",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The rupee's week is the clearest example of how a week and a day can disagree. The currency fell for three sessions, 36 paise in all, and still ended the week 16 paise stronger, because the moves earlier in the week had gone the other way. A reader who watched only Friday would have concluded the rupee was in a slide; a reader who watched only the week would have concluded it was stable. Both are descriptions of the same five days (<a href=\"https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/\" target=\"_blank\" rel=\"noopener\">PTI's report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Oil went the other way on both measures. Brent settled at 90.02 dollars, up 0.40 per cent on Friday and 6.19 per cent over the week, its largest weekly gain since the week ending 23 October. The first two sessions of the week had given back 1.89 per cent, and the three sessions to Friday alone added 8.24 per cent, which is where the week's 6.19 came from. West Texas Intermediate ended at 81.25 dollars, down 0.32 per cent on Friday, which is the contract doing something different from the Brent contract on the last day (<a href=\"https://www.morningstar.com/news/dow-jones/202612186341/front-month-ice-brent-crude-rose-619-this-week-to-settle-at-9002-data-talk\" target=\"_blank\" rel=\"noopener\">the Dow Jones settle report</a>; <a href=\"https://www.thestar.com.my/news/world/2026/12/19/crude-futures-settle-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Behind both is the dollar, which traded at 106.09 on the index on Friday, and behind that is a month in which the Federal Reserve, the European Central Bank and the Bank of Japan all raised rates while the Bank of England held its Bank Rate at 4 per cent. A rupee that holds roughly flat through that is doing better than the headlines about a three-day slide suggest (<a href=\"https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/\" target=\"_blank\" rel=\"noopener\">PTI on the dollar index</a>; <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" target=\"_blank\" rel=\"noopener\">the Federal Reserve's statement of 9 December</a>; <a href=\"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html\" target=\"_blank\" rel=\"noopener\">the ECB's decisions of 17 December</a>; <a href=\"https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf\" target=\"_blank\" rel=\"noopener\">the Bank of Japan's decision of 18 December</a>; <a href=\"https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026\" target=\"_blank\" rel=\"noopener\">the Bank of England's summary of 17 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The fiscal side closed the week with a number worth keeping: net direct tax collection grew 12.16 per cent to 19.07 lakh crore rupees up to 17 December, with corporate tax up 14 per cent at 9.32 lakh crore and non-corporate tax up 8 per cent at 9.13 lakh crore. A government collecting more than last year at this point needs to borrow less than planned, which is the quiet support under the bond market going into the year end (<a href=\"https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/\" target=\"_blank\" rel=\"noopener\">PTI's report of the direct tax data</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "AI Race",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The week in artificial intelligence was settled on Friday in New York and it was not a quiet one. Micron fell more than 6 per cent despite beating revenue and profit estimates and forecasting higher-than-expected revenue, which is the market arguing about the memory cycle rather than the quarter. Anthropic will be added to the Nasdaq-100 under the index's fast-track inclusion for artificial-intelligence stocks. Google released Gemini Helium, which it says cuts the cost of some coding tasks by 20 to 30 per cent (<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's close report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The strongest group on Friday was not chips but security. CrowdStrike gained 7.4 per cent, Zscaler 7.4 per cent, Fortinet 7.2 per cent and Palo Alto Networks 6 per cent, as the market priced rising AI-enabled threats and the shift to post-quantum security (<a href=\"https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC</a>)."
+     },
+     {
+      "t": "p",
+      "html": "For an Indian reader the useful distinction is the same as it has been all month. The American AI trade is a capital-expenditure trade in hardware and a security trade in software, and India's exposure to both is thin and indirect. India's exposure to the services side of AI, which is where the compression is expected to show up, is deep and direct, and that is the part the Indian market has been pricing all week."
+     }
+    ]
+   },
+   {
+    "heading": "One concept: the difference between \"expected to consider\" and \"approved\"",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "This weekend is a good week to learn a small discipline that saves a lot of money: telling the difference between a regulator's agenda and a regulator's decision."
+     },
+     {
+      "t": "p",
+      "html": "On Tuesday SEBI's board is expected to consider a set of proposals. That sentence contains four separate facts, and only one of them is about Tuesday. A proposal exists, it has been consulted on, it is on the agenda, and the board has not decided. Each of those is a different level of certainty, and the market routinely prices the fourth as though it were the third."
+     },
+     {
+      "t": "p",
+      "html": "The specific case makes the point. Scrapping the additional disclosure framework for foreign portfolio investors would be a meaningful change for offshore funds, and the reporting around it is detailed and well sourced. None of that makes it a decision, and the difference between a framework that is scrapped and one that is amended is the difference between a headline and an outcome."
+     },
+     {
+      "t": "p",
+      "html": "The same discipline applies to the other item this paper carries today. The child rights commission has published draft guidelines and invited comments, which is a consultation, not a rule. And Friday's PSU bank rally followed a report that the government is considering a change, which is a report about a consideration, which is two steps short of a notification."
+     },
+     {
+      "t": "p",
+      "html": "A paper that keeps those levels apart is more useful than one that reports everything at the same temperature. This one prints the verb it was given."
+     }
+    ]
+   },
+   {
+    "heading": "Setup board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The board was not re-scored, because there was no session to score it on. Friday's closes stand as the week's last prints, and the four watchlist lines carry into Monday unchanged (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's official bhavcopy for 18 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Kotak Mahindra Bank closed the week at 521.10 rupees, up 0.04 per cent over the five sessions, with the 437.55 trigger held for a thirty-eighth session without activating; the close is 19.09 per cent above it. ONGC closed at 217.30 rupees, down 1.36 per cent over the week, a fourth consecutive close below its 218.50 coil floor and 0.55 per cent beneath it, though Friday's high of 218.60 traded above the floor. JSW Steel closed at 1,325.00 rupees, up 0.98 per cent over the week, with the 1,370 target 3.40 per cent away and the 1,158.95 floor 12.52 per cent below. Hindalco closed at 925.45 rupees, up 1.92 per cent over the week, 1.47 per cent above the top of the 911-912 zone and still without a published stop, so the line cannot be invalidated (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261211_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's bhavcopies for 11 and 18 December</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">the same two files</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Open lines, BSE official closes, week to Friday 18 December: <b>Kotak Mahindra Bank</b> 521.10 (+0.04% over the week) - trigger holds, thirty-eighth session above 437.55; the close is 19.09% above it; stop far away at 420. <b>ONGC</b> 217.30 (-1.36% over the week) - a fourth consecutive close below the 218.50 coil floor, 0.55% beneath it, though Friday's high of 218.60 traded above the floor; the 228 breakout line is 4.93% away. <b>JSW Steel</b> 1,325.00 (+0.98% over the week) - the 1,370 target 3.40% away, the 1,158.95 floor 12.52% below the close. <b>Hindalco</b> 925.45 (+1.92% over the week) - 1.47% above the top of the 911-912 zone, still with no published stop. Ledger and shelved lines: HCLTech 1,445.95, Infosys 1,098.00, Voltas 1,201.20, Tech Mahindra 960.00. No session on Saturday or Sunday, so nothing was re-scored."
+     },
+     {
+      "t": "chart",
+      "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"JSW Steel: floor to target, Friday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">JSW Steel</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"508.8\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 1,158.95</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">target 1,370</text><text x=\"508.8\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Fri close 1,325.00</text><text x=\"397.9\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">3.40% to the target</text></svg>"
+     },
+     {
+      "t": "p",
+      "html": "The screen did not run, because it needs a session's prints and there was none. It runs on Monday's bhavcopy, and this paper will report what it finds then rather than implying a result it does not have. The ledger closed the week at HCLTech 1,445.95, Infosys 1,098.00, Voltas 1,201.20 and Tech Mahindra 960.00 (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's bhavcopy for 18 December</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "How the board scores",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "No prior-day stop trade",
+        "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+       },
+       {
+        "n": "2",
+        "title": "Worst fill in the zone",
+        "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+       },
+       {
+        "n": "3",
+        "title": "R:R on the worst fill",
+        "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+       },
+       {
+        "n": "4",
+        "title": "Resolution only",
+        "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The week ahead",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "Tue 22 Dec",
+        "detail": "SEBI's board meets, with the additional disclosure framework for foreign portfolio investors, SME listing rules, oversight of how companies use issue proceeds, and governance norms for market infrastructure institutions on the agenda (<a href=\"https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard</a>). The Nifty contract for the week expires the same day (<a href=\"https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+       },
+       {
+        "n": "2",
+        "title": "Fri 25 Dec",
+        "detail": "The market is closed for Christmas, so the week has four trading sessions."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Notes on this edition",
+    "blocks": [
+     {
+      "t": "bullets",
+      "items": [
+       "Sources read for this edition: Business Standard and The Economic Times for SEBI's board agenda on 22 December, and BusinessLine's earlier report that a SEBI panel backed scrapping the additional disclosure norms; the government's news service for the draft guidelines on children's use of social media and gaming; The Indian Express's live file, citing PTI, for the Chinakuri mine disaster and the official bulletin's numbers; The Times of India and IndiGo's own July release for the CFM agreements; BusinessLine for the week's market numbers, the BSE transaction-charge change and the expiry and holiday calendar; CNBC-TV18 for the provisional flows; PTI's report carried by ThePrint for the rupee, the dollar index and the direct tax data; the Dow Jones settle report carried by Morningstar and Xinhua for the oil closes; CNBC for the American week and the artificial-intelligence items; and BSE's official bhavcopies for 11 and 18 December for every individual stock print and every weekly calculation in this paper.",
+       "There was no trading on Saturday or Sunday, so every market number in this edition is the week to Friday 18 December and is described as the week. Friday's closes are carried as Friday's, not as a new session. The weekly movers are computed from the two Friday bhavcopies, and the chart excludes bond rows, rights entitlements, illiquid tickers and Choice International's 48.56 per cent corporate-action fall, because a move of that kind is not a verdict from the market.",
+       "The regulatory items are printed at the level of certainty their sources support. SEBI's board is expected to consider a set of proposals on 22 December and has decided nothing, so every verb about it stays conditional. The child rights commission has published draft guidelines and invited comments, which is a consultation. Friday's public sector bank rally followed a report that the government is considering raising the foreign investment limit in state-owned lenders, which is a report about a consideration. The edition keeps those three levels apart and says which is which.",
+       "The Chinakuri mine disaster is printed with the toll the official bulletin gives as of writing, 42 dead with 34 bodies recovered and eight still to be retrieved, and no cause is asserted. If the bulletin's numbers move before publication, the later set is the one that prints.",
+       "The long read's peg is handled carefully: the CFM order was announced in July, Saturday's filing was a general update with no press release, and the only new fact is that the agreements became definitive. The edition says that rather than presenting Saturday as news of an order.",
+       "This paper reports and explains; it does not predict. No view on what SEBI's board will decide, no forecast for the rupee or for IndiGo's next quarter, and no expectation about the year-end rally is printed anywhere in this edition."
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The distinction that shaped this edition is between a session and a week, and between an agenda and a decision. There was no trading on Saturday or Sunday, so every market number here is the week to Friday 18 December and is described as such; and the regulatory items are described at the level of certainty their sources support, which for SEBI's board is that it is expected to consider and nothing more. Where a claim rests on a report rather than a document, the paper says report."
+     }
+    ]
+   }
+  ]
+ }
+}
