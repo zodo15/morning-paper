@@ -10510,16 +10510,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr72-full.mp3",
-   "durations": {
-    "full": 1090.02
-   },
-   "times": {
-    "full": "audio/lr72-full.times.json"
-   }
-  }
+  ]
  },
  "73": {
   "title": "Forty years of paying for it",
