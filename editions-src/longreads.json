@@ -11289,8 +11289,12 @@
   ],
   "audio": {
    "full": "audio/lr76-full.mp3",
-   "durations": {},
-   "times": {}
+   "durations": {
+    "full": 1086.7
+   },
+   "times": {
+    "full": "audio/lr76-full.times.json"
+   }
   }
  }
 }

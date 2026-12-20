@@ -318,5 +318,66 @@
     ]
    }
   ]
+ },
+ "audio": {
+  "quick": "audio/d76-quick.mp3",
+  "full": "audio/d76-full.mp3",
+  "durations": {
+   "full": 1794.8,
+   "quick": 234.4,
+   "segment1": 365.1,
+   "segment2": 142.4,
+   "segment3": 92.6,
+   "segment4": 338.4,
+   "segment5": 221.0,
+   "segment6": 190.5,
+   "segment7": 174.8,
+   "segment8": 260.6
+  },
+  "segments": [
+   {
+    "key": "segment1",
+    "label": "Opening and the five-minute lead route"
+   },
+   {
+    "key": "segment2",
+    "label": "Front page: the rate story reaching India"
+   },
+   {
+    "key": "segment3",
+    "label": "Front page: the flows and the rupee"
+   },
+   {
+    "key": "segment4",
+    "label": "Markets, new issues and the movers"
+   },
+   {
+    "key": "segment5",
+    "label": "Corporate actions and the Finance Goldmine"
+   },
+   {
+    "key": "segment6",
+    "label": "AI Race and one concept"
+   },
+   {
+    "key": "segment7",
+    "label": "The setup board and how the board scores"
+   },
+   {
+    "key": "segment8",
+    "label": "The week ahead and the notes on this edition"
+   }
+  ],
+  "times": {
+   "full": "audio/d76-full.times.json"
+  },
+  "segment1": "audio/d76-segment1.mp3",
+  "segment2": "audio/d76-segment2.mp3",
+  "segment3": "audio/d76-segment3.mp3",
+  "segment4": "audio/d76-segment4.mp3",
+  "segment5": "audio/d76-segment5.mp3",
+  "segment6": "audio/d76-segment6.mp3",
+  "segment7": "audio/d76-segment7.mp3",
+  "segment8": "audio/d76-segment8.mp3"
  }
 }
