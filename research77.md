@@ -14,8 +14,7 @@ OPEN: the sitting calendar and the listed business must be confirmed at the Sans
 ₹1 lakh crore 28-day variable rate repo auction on Monday 21 December, 9:30-10:00, reversal 18 January 2027, notified under the LAF, per an RBI press release dated 18 December; the decision followed a review of liquidity conditions, with banking-system liquidity in deficit.
 Source: CNBC-TV18, 20 Dec 15:03 IST — https://www.cnbctv18.com/business/finance/rbi-1-trillion-28-day-vrr-auction-december-21-2026-20057668.htm (cites the RBI release of 18 Dec)
 RBI press releases index: https://www.rbi.org.in/ScriptS/BS_PressReleaseDisplay.aspx
-A second, larger figure circulates — ₹3 trillion of liquidity through OMOs and a forex swap — carried by DD News on 21 Dec: https://ddnews.gov.in/en/rbi-announces-%E2%82%B93-trillion-liquidity-injection-through-omos-and-forex-swap/
-OPEN AND LOAD-BEARING: the ₹3 trillion figure is not yet seen in an RBI document. Either find the RBI release or print only the ₹1 lakh crore auction, which is documented.
+DO NOT USE the ₹3 trillion figure. It circulates this morning as a 21 December story (DD News, and an IANS copy), but the underlying event is from 23 December 2025 — Business Standard's original is dated 23 December 2025, https://www.business-standard.com/finance/news/rbi-to-infuse-nearly-rs-3-trillion-via-omos-buy-sell-swaps-125122301078_1.html . It is a year-old story republished with a fresh date. Only the ₹1 lakh crore 28-day VRR auction is documented for today.
 
 ### 3. Disinvestment at an eight-year high; IDBI Bank is the year's big transaction
 ₹60,262 crore raised through disinvestment in 2026-27 so far, the highest in eight years, plus ₹6,367 crore of asset monetisation, for ₹66,629 crore or about 83 per cent of the ₹80,000 crore budgeted target.
@@ -28,7 +27,7 @@ The Hindu, 14 Oct — https://www.thehindu.com/business/Industry/cabinet-approve
 ### 4. Congress to oppose the banking bill
 Congress has said it will oppose the Banking Corporate Governance Reforms Bill 2026, which raises the foreign investment cap in public sector banks to 49 per cent — the bill behind Friday's PSU bank rally story.
 Source: ET, 20 Dec — https://economictimes.indiatimes.com/news/politics-and-nation/congress-to-oppose-bill-raising-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/136893328.cms
-OPEN: confirm the bill's name and the 49 per cent figure against the bill text or a PIB/Lok Sabha record before printing them as fact.
+Reported consistently on 17-18 December by PTI, The Hindu, BusinessLine, Mint and Moneycontrol: the Banking Corporate Governance Reforms Bill 2026 would raise the foreign investment ceiling in public sector banks to 49 per cent, covering SBI and eleven other PSBs, and would require a woman independent director. No PIB release or bill text found yet, so print it as what the government has said it will introduce, attributed, and not as law or as passed.
 
 ### 5. SEBI board tomorrow (Tuesday 22 December)
 Expected to consider withdrawing the additional disclosure requirements for foreign portfolio investors, and halving the minimum investment in SME IPOs. The FPI Advisory Committee has approved the proposal, with 97 of the 100 consultation responses favouring withdrawal. In the SME segment, SEBI also proposes replacing the ₹25 crore paid-up capital ceiling with market-capitalisation-based listing criteria, with companies valued up to ₹1,000 crore after the issue required to list on the SME platform.
@@ -49,7 +48,8 @@ Source: The Hindu, 20 Dec — https://www.thehindu.com/news/international/india-
 ### 8. AI: Anthropic to block Claude from pretraining rival models
 CNBC reported on 20 December that Anthropic will bar use of Claude for pretraining competing AI models.
 Source: CNBC, 20 Dec — https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
-OPEN: the owning document is Anthropic's own usage policy or announcement. Find it before printing terms; otherwise attribute to CNBC's report as a report.
+Owning document found: Anthropic, "Expanding our safeguards on AI research", published 18 December 2026 by Sam McCandlish, co-founder and responsible scaling officer — https://www.anthropic.com/news/expanding-safeguards-ai-research
+What it actually says: starting with its next Opus model Anthropic will block research on pretraining, the first stage of building large language models. It is not blocking all AI research: coding and machine-learning work on models other than LLMs is not targeted. The blocks will not be perfect and may flag work that was not meant to be blocked, especially LLM training work; blocks are visible to the user, and a blocked user can continue on an earlier Claude model. Since Claude Fable 5.2 it has also made targeted changes to how it trains publicly released models, to slow how quickly each new model improves at LLM research and development. Stated aim: keep models from advancing substantially beyond Claude Opus 5.5 in that area. TechCrunch on 19 December framed it as possibly kneecapping competitors — that is comment, not fact, and stays out unless attributed as criticism.
 
 ## The week ahead (verified, no forecasts)
 - Holiday-shortened week: Friday 25 December is Christmas, a market holiday. Confirm against the exchange holiday list before printing.
