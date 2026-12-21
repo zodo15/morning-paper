@@ -1,0 +1,333 @@
+{
+ "day": 77,
+ "meta": {
+  "date": "Monday 21 December 2026",
+  "short": "Mon 21 Dec",
+  "longread": "77"
+ },
+ "edition": {
+  "fact": "Edition 77. Monday 21 December 2026. This edition runs 3,724 words. There was no trading session on Saturday or Sunday; the last print is Friday 18 December, when the Nifty 50 closed at 25,728.55 and the Sensex at 83,654.40, down 0.75 per cent and about 950 points over the week, with pharmaceutical and healthcare indices up nearly 5 per cent each and public sector banks down more than 4. Parliament's Winter Session opens today with seven sitting days to 30 December, and the government has said it will bring a bill raising the foreign investment ceiling in public sector banks to 49 per cent; the Reserve Bank holds a one lakh crore rupee 28-day variable rate repo auction this morning, with repayment on 18 January 2027. SEBI's board meets tomorrow and is expected to consider withdrawing the additional disclosure requirements for foreign portfolio investors and halving the minimum investment in SME initial public offerings; nothing has been decided. Shriram Finance replaces Trent in the Sensex from today's open, and the Chinakuri mine disaster in West Bengal now stands at 42 dead with 35 bodies recovered. The long read: IDBI Bank.",
+  "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. There was no session at the weekend, so the paper's prices are Friday's and the news is the weekend's: Parliament opens with a banking bill, the Reserve Bank supplies a lakh crore of 28-day money this morning, and SEBI's board decides tomorrow. The long read: IDBI Bank - a development finance institution created by statute in 1964, converted into a commercial bank in 2004, put into the central bank's corrective framework in 2017, repaired at public expense, and now being sold to Fairfax at the top of its own recovery.",
+  "groups": [
+   {
+    "heading": "The 5-minute lead route",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "There was no trading session on Saturday or Sunday. The last print is Friday 18 December, when the Nifty 50 closed at 25,728.55, up 68.30 points or 0.27 per cent, and the Sensex at 83,654.40, up 67.85 points or 0.08 per cent; over the five sessions the Nifty lost 0.75 per cent and the Sensex about 950 points."
+     },
+     {
+      "t": "p",
+      "html": "Two things happen today, and both are dated. Parliament's Winter Session opens with seven scheduled sitting days to 30 December, and the government has said it will bring a Banking Corporate Governance Reforms Bill that would raise the foreign investment ceiling in public sector banks to 49 per cent, covering the State Bank of India and eleven other state-run lenders, and require a woman independent director on their boards. Separately, the Reserve Bank holds a one lakh crore rupee 28-day variable rate repo auction this morning, from 9:30 to 10:00, with the reversal on 18 January 2027, a liquidity operation announced in its own release of 18 December."
+     },
+     {
+      "t": "p",
+      "html": "Tomorrow is the decision day that has been on the calendar for a week. SEBI's board meets on 22 December and is expected to consider withdrawing the additional disclosure requirements for foreign portfolio investors and halving the minimum investment in small and medium enterprise initial public offerings. Nothing has been decided, and every verb about Tuesday stays in the conditional."
+     },
+     {
+      "t": "p",
+      "html": "One index change takes effect today, and it is arithmetic rather than news: Shriram Finance replaces Trent in the Sensex from the open, which forces index funds tracking the benchmark to trade both stocks."
+     },
+     {
+      "t": "p",
+      "html": "In West Bengal the Chinakuri mine disaster now stands at 42 dead with 35 of the bodies brought to the surface, up from the 34 this paper printed yesterday, and two more people were arrested on Sunday for allegedly destroying evidence. Water in the mine is slowing the last phase of the search."
+     },
+     {
+      "t": "p",
+      "html": "The government's disinvestment programme has raised 60,262 crore rupees so far this financial year, its highest in eight years, and the year's largest transaction is still pending: the sale of 60.72 per cent of IDBI Bank to a subsidiary of Canada's Fairfax Financial for 52,878 crore rupees, which is waiting on the Reserve Bank and on statutory approvals and is expected to close by March 2027."
+     },
+     {
+      "t": "p",
+      "html": "Anthropic said on 18 December that, starting with its next Opus model, it will block research on pretraining, the first stage of building a large language model, while leaving other machine learning work alone."
+     },
+     {
+      "t": "p",
+      "html": "The long read is IDBI Bank: a development finance institution created by statute in 1964 to lend long to Indian industry, turned into a commercial bank in 2004, put into the Reserve Bank's corrective framework in 2017, rescued by LIC, and now being sold at the point where it finally earns."
+     }
+    ]
+   },
+   {
+    "heading": "Front page",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The banking bill is the item that will move prices this week, and it should be described before it is judged. As reported by the wire services and by this morning's papers, the Banking Corporate Governance Reforms Bill 2026 would raise the ceiling on foreign investment in public sector banks to 49 per cent from the present 20 per cent, name the State Bank of India and eleven other lenders within its scope, and require each of those boards to carry a woman independent director. It is listed for the Winter Session, which opens today and runs for seven sitting days to 30 December. The bill has not been introduced, let alone passed, and the Congress has said it will oppose it. What the market did on Friday, when public sector banks rose 3.13 per cent, was react to the report of the proposal; what happens today is that Parliament opens (<a href=\"https://www.thehindubusinessline.com/economy/govt-plans-to-raise-foreign-investment-cap-in-sbi-11-psbs-to-49-mandate-woman-directors/article71831170.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine on the bill's scope</a>; <a href=\"https://economictimes.indiatimes.com/news/politics-and-nation/congress-to-oppose-bill-raising-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/136893328.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times on the Congress's opposition</a>; <a href=\"https://www.livemint.com/economy/parliament-winter-session-sensex-rejig-ipo-rush-11797707970772.html\" target=\"_blank\" rel=\"noopener\">Mint on the session's length</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The second dated event is smaller and more immediately felt in the money market. The Reserve Bank will conduct a one lakh crore rupee 28-day variable rate repo auction between 9:30 and 10:00 this morning, with the money repaid on 18 January 2027. It is a liquidity operation, not a policy signal: the central bank lends against collateral at a rate discovered in the auction, and the size tells you how tight the system has been. That the banking system has been running a liquidity deficit is the reason the operation exists (<a href=\"https://www.cnbctv18.com/business/finance/rbi-1-trillion-28-day-vrr-auction-december-21-2026-20057668.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18 on the Reserve Bank's release of 18 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The fiscal story underneath both is the disinvestment number. Sixty thousand two hundred and sixty-two crore rupees has come in this year, the best in eight years, and another 6,367 crore from asset monetisation, for 66,629 crore or about 83 per cent of the 80,000 crore budgeted. More than half of the disinvestment total is one transaction: the government's 6.5 per cent stake sale in LIC, which raised 31,515 crore. The rest is a list of minority sales in Coal India, NHPC, SAIL, Hindustan Copper, General Insurance Corporation, Central Bank of India, Indian Railway Finance Corporation, Cochin Shipyard and NLC India (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI's report carried by Business Standard</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The large item, though, has not been paid for yet. In October the Cabinet approved the sale of 60.72 per cent of IDBI Bank, 30.48 per cent from the government and 30.24 per cent from LIC, to a Fairfax Financial subsidiary for 52,878 crore rupees. The government expects about 26,500 crore of that, LIC the rest, and after completion the government would hold 15 per cent and LIC 19 per cent. It is the largest foreign direct investment in India's financial sector on the government's own description, and it cannot be counted until the Reserve Bank clears the buyer (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's release of 14 October</a>; <a href=\"https://www.thehindu.com/business/Industry/cabinet-approves-fairfaxs-52878-cr-bid-for-idbi-bank-largest-fdi-ever-in-indias-financial-sector/article71583489.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's report of it</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The human story of the weekend remains in West Bengal. The Chinakuri toll is 42. Thirty-five bodies have been brought to the surface and handed over for post-mortem, and the rest are still inside the mine, where water has slowed the search. Two more people were arrested on Sunday for allegedly destroying evidence, and the state's mining minister said compensation will be paid through the district magistrates rather than at the handover of bodies. No cause has been established and this paper asserts none (<a href=\"https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-chinakuri-mine-asansol-blast-live-updates-search-rescue-operation-death-toll-news/article71837352.ece\" target=\"_blank\" rel=\"noopener\">The Hindu's live file</a>; <a href=\"https://economictimes.indiatimes.com/news/india/two-more-arrested-rescue-slows-as-waterlogging-hampers-operations/articleshow/136903288.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times</a>)."
+     },
+     {
+      "t": "p",
+      "html": "In technology, Anthropic's own note of 18 December sets out a rule with a date on it. From its next Opus model it will block research on pretraining; it says it is not blocking all artificial intelligence research, that coding and machine learning work on models other than large language models is not targeted, that the blocks will not be perfect and may catch work that was not meant to be caught, and that a blocked user can continue on an earlier Claude model. The stated purpose is to keep its models from advancing substantially beyond Claude Opus 5.5 in that line of work (<a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\" target=\"_blank\" rel=\"noopener\">Anthropic's note of 18 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "And a diplomatic item with no market consequence today: India has handed over the BRICS chairship to China, which takes the grouping into its next cycle (<a href=\"https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece\" target=\"_blank\" rel=\"noopener\">The Hindu</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Markets",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The last print, not a session: there has been no trading since Friday 18 December, so every price here is Friday's close and every week figure is the week to that date."
+     },
+     {
+      "t": "p",
+      "html": "The index: the Nifty 50 at 25,728.55, up 68.30 points or 0.27 per cent on Friday and down 0.75 per cent over the five sessions, and the Sensex at 83,654.40, up 67.85 points or 0.08 per cent on Friday and about 950 points lower over the week."
+     },
+     {
+      "t": "p",
+      "html": "The rotation inside the week: pharmaceutical and healthcare indices gained nearly 5 per cent each while public sector banks fell more than 4 per cent and information technology more than 3 per cent. On Friday alone the banks went the other way, with the Nifty PSU Bank index up 3.13 per cent, which is why the weekly and the daily pictures have to be read together."
+     },
+     {
+      "t": "p",
+      "html": "The flows: foreign investors bought a net 4,126.17 crore rupees on Friday, a fifth consecutive session of buying, and domestic institutions sold a net 150.79 crore rupees on the same day."
+     },
+     {
+      "t": "p",
+      "html": "The index change at the open: Shriram Finance replaces Trent in the Sensex from today, a substitution announced by the index provider in November, and passive funds that track the benchmark must sell the outgoing constituent and buy the incoming one at today's prices (<a href=\"https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf\" target=\"_blank\" rel=\"noopener\">the index provider's reconstitution notice</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The calendar for the week is short and fixed: four trading sessions, because Friday 25 December is a holiday for Christmas, a Nifty weekly expiry tomorrow, and SEBI's board meeting on the same day (<a href=\"https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html\" target=\"_blank\" rel=\"noopener\">Mint on the holiday</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "New issues",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The primary market has a heavier week than the secondary one. Nine issues worth about 10,500 crore rupees are scheduled to close this week, and two of them are the ones worth naming: Carlsberg India's initial public offering, which opened after the brewer announced the launch on 14 December, and Sagar Defence Engineering, which opens this week (<a href=\"https://www.businesstoday.in/markets/ipo-corner/story/ipos-this-week-9-issues-worth-rs-10500-crore-to-close-carlsberg-sagar-defence-among-key-names-574554-2026-12-20\" target=\"_blank\" rel=\"noopener\">Business Today's calendar</a>; <a href=\"https://carlsberggroup.com/newsroom/carlsberg-india-limited-announces-initial-public-offering/\" target=\"_blank\" rel=\"noopener\">Carlsberg's own announcement of the issue</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The SME part of that calendar is the part the regulator is about to change. SEBI's board is expected to consider halving the minimum investment in SME initial public offerings and replacing the 25 crore rupee paid-up capital ceiling with a market capitalisation test, under which companies valued at up to 1,000 crore rupees after the issue would list on the SME platform. None of that is decided, and this week's issues will be priced under the rules as they stand (<a href=\"https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What the paper does not do is tell you what any of these issues will do on listing. The subscription figures will be published by the exchanges, and they are the only measure available until the shares trade."
+     }
+    ]
+   },
+   {
+    "heading": "Top movers - the week",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "No session since Friday, so the week's movers stand exactly as the close left them, and they are carried here because they are the last complete read on dispersion: Bajaj Healthcare 39.56 per cent over the five sessions to 476.95 rupees, SETL 34.34 per cent to 548.90, Quick Heal 29.86 per cent to 302.50, BLS International 22.61 per cent, Centum 22.38 per cent, Unichem Laboratories 20.89 per cent and Solara Active 18.37 per cent."
+     },
+     {
+      "t": "chart",
+      "svg": "Bajaj Healthcare+39.56%SETL+34.34%Quick Heal+29.86%BLS International+22.61%Centum+22.38%Unichem Labs+20.89%Solara Active+18.37%Shipping Corp-16.46%Remagnet-15.76%Bank of Maharashtra-12.24%Waaree Energies-10.79%Premier Energies-10.36%"
+     },
+     {
+      "t": "p",
+      "html": "The week's losers were Shipping Corp at 16.46 per cent lower, Remagnet 15.76 per cent, Bank of Maharashtra 12.24 per cent, Waaree Energies 10.79 per cent and Premier Energies 10.36 per cent. The same exclusions apply as on Sunday: bond rows, rights entitlements, illiquid tickers and the 48.56 per cent fall in Choice International, which was a corporate action rather than a verdict from the market."
+     }
+    ]
+   },
+   {
+    "heading": "Corporate actions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Two dated items, one of which the reader will feel in an index fund and one in the calendar. Shriram Finance enters the Sensex and Trent leaves it at today's open, which is the mechanical trade that every passive fund tracking the benchmark has to make today. And the market closes on Friday 25 December for Christmas, which leaves four sessions this week."
+     },
+     {
+      "t": "p",
+      "html": "There is no dividend, split or bonus in the paper's own record for today that this edition can source, and nothing is printed as though there were."
+     }
+    ]
+   },
+   {
+    "heading": "Finance Goldmine",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The rupee closed Friday at 92.38 to the dollar, down 11 paise, its third consecutive daily decline, 36 paise weaker across those three sessions but still 16 paise stronger over the week. That combination is the whole point of reading a week rather than a day: the currency spent the week giving back what it had gained early and ended it ahead of where it started (<a href=\"https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/\" target=\"_blank\" rel=\"noopener\">PTI's report of the close and the week</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The domestic answer to a tight money market is the auction this morning. The Reserve Bank's one lakh crore rupee 28-day variable rate repo, running from 9:30 to 10:00 with repayment on 18 January 2027, is the central bank supplying duration to banks that need it. A repo auction of that size is a statement about the deficit, not about the direction of interest rates (<a href=\"https://www.cnbctv18.com/business/finance/rbi-1-trillion-28-day-vrr-auction-december-21-2026-20057668.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18 on the Reserve Bank's release</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Oil is where the week's real move was. Brent settled at 90.02 dollars, up 0.40 per cent on Friday and 6.19 per cent over the week, its largest weekly gain since the week ending 23 October. The shape of it matters: the first two sessions of the week gave back 1.89 per cent, and the three sessions to Friday alone added 8.24 per cent, which is where the week's 6.19 came from. West Texas Intermediate ended at 81.25 dollars, down 0.32 per cent on Friday (<a href=\"https://www.morningstar.com/news/dow-jones/202612186341/front-month-ice-brent-crude-rose-619-this-week-to-settle-at-9002-data-talk\" target=\"_blank\" rel=\"noopener\">the Dow Jones settle report</a>; <a href=\"https://www.thestar.com.my/news/world/2026/12/19/crude-futures-settle-mixed\" target=\"_blank\" rel=\"noopener\">Xinhua</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Behind the currency and the crude price is the dollar, which traded at 106.09 on the index on Friday, and a month in which the Federal Reserve, the European Central Bank and the Bank of Japan all raised rates while the Bank of England held its Bank Rate at 4 per cent. A rupee that ends a week like that slightly stronger is doing better than the daily headlines about a three-session slide suggest (<a href=\"https://theprint.in/economy/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar/3130754/\" target=\"_blank\" rel=\"noopener\">PTI on the dollar index</a>; <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" target=\"_blank\" rel=\"noopener\">the Federal Reserve's statement of 9 December</a>; <a href=\"https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html\" target=\"_blank\" rel=\"noopener\">the ECB's decisions of 17 December</a>; <a href=\"https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf\" target=\"_blank\" rel=\"noopener\">the Bank of Japan's decision of 18 December</a>; <a href=\"https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026\" target=\"_blank\" rel=\"noopener\">the Bank of England's summary of 17 December</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "AI Race",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Anthropic's note of 18 December is the substantive item of the weekend, and it is narrow on purpose. Starting with its next Opus model it will block research on pretraining, the stage at which a model is trained on a corpus to produce a base model. It says explicitly that it is not blocking all artificial intelligence research, that coding and machine learning work on models other than large language models is not targeted, and that the blocks will not be perfect: some work that was not meant to be caught will be caught, especially around large language model training. Blocks are visible to the user, and a blocked user can continue the same work on an earlier Claude model (<a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\" target=\"_blank\" rel=\"noopener\">Anthropic's note of 18 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The second half of the note is about training rather than use. Since Claude Fable 5.2, Anthropic says, it has made targeted changes to how it trains publicly released models in order to slow how quickly each new model improves at language model research and development. The stated aim of both measures is to keep its models from advancing substantially beyond Claude Opus 5.5 in that area."
+     },
+     {
+      "t": "p",
+      "html": "The criticism is real and should be reported as criticism rather than as fact: the argument made against the policy, by TechCrunch among others on 19 December, is that a safety framing also happens to protect a commercial lead. This paper records that the objection has been made and does not adjudicate it (<a href=\"https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/\" target=\"_blank\" rel=\"noopener\">TechCrunch's report of 19 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What the document does not say is anything about India, about pricing, or about what happens to research already under way. Those questions are unanswered in the source and are not answered here."
+     }
+    ]
+   },
+   {
+    "heading": "One concept: what a variable rate repo auction is",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The Reserve Bank is holding one this morning, so it is worth two hundred words. A repo is a loan against securities: the central bank gives a bank cash and takes government bonds as collateral, and the bank buys them back later at an agreed price. The repo rate is the price of that cash (<a href=\"https://www.rbi.org.in/ScriptS/BS_PressReleaseDisplay.aspx\" target=\"_blank\" rel=\"noopener\">the Reserve Bank's press releases</a>)."
+     },
+     {
+      "t": "p",
+      "html": "A variable rate repo is the same operation with the price discovered in an auction rather than fixed by the policy rate. Banks bid, the central bank accepts the bids it wants, and the cut-off rate that emerges is the market's own reading of what short-term money is worth that morning. A 28-day tenor means the cash is locked for four weeks, which is why it is a tool for a system that is short of durable liquidity rather than merely short of overnight cash."
+     },
+     {
+      "t": "p",
+      "html": "The details of this one, all from the central bank's own release: one lakh crore rupees notified, 9:30 to 10:00 this morning, reversal on 18 January 2027. The number to watch afterwards is not the cut-off alone but the bid-to-cover, because an auction that is barely covered says the system needs more than this, and one that is heavily oversubscribed says the deficit is being met."
+     }
+    ]
+   },
+   {
+    "heading": "Setup board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The board was not re-scored, because there has been no session since Friday and a screen that re-scores on stale prices is a screen that invents movement. Friday's closes stand as the last prints (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's bhavcopy for 18 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Kotak Mahindra Bank closed the week at 521.10 rupees, up 0.04 per cent over the five sessions, holding above its 437.55 trigger for a thirty-eighth session and 19.09 per cent above it. ONGC closed at 217.30, down 1.36 per cent over the week and 0.55 per cent below the 218.50 floor of its coil, a fourth consecutive close beneath it although Friday's high of 218.60 traded above it. JSW Steel closed at 1,325.00, up 0.98 per cent on the week, with its 1,370 target 3.40 per cent away and its 1,158.95 floor 12.52 per cent below. Hindalco closed at 925.45, up 1.92 per cent, 1.47 per cent above the top of its 911 to 912 zone and still without a published stop (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261211_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's bhavcopies for 11 and 18 December</a>; <a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261218_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">the same two files</a>)."
+     },
+     {
+      "t": "chart",
+      "svg": "Open lines, BSE official closes, week to Friday 18 December: <b>Kotak Mahindra Bank</b> 521.10 (+0.04% over the week) - trigger holds, thirty-eighth session above 437.55; the close is 19.09% above it; stop far away at 420. <b>ONGC</b> 217.30 (-1.36% over the week) - a fourth consecutive close below the 218.50 coil floor, 0.55% beneath it, though Friday's high of 218.60 traded above the floor; the 228 breakout line is 4.93% away. <b>JSW Steel</b> 1,325.00 (+0.98% over the week) - the 1,370 target 3.40% away, the 1,158.95 floor 12.52% below the close. <b>Hindalco</b> 925.45 (+1.92% over the week) - 1.47% above the top of the 911-912 zone, still with no published stop. Ledger and shelved lines: HCLTech 1,445.95, Infosys 1,098.00, Voltas 1,201.20, Tech Mahindra 960.00. No session on Saturday or Sunday, so nothing was re-scored."
+     },
+     {
+      "t": "chart",
+      "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"JSW Steel: floor to target, Friday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">JSW Steel</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"508.8\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 1,158.95</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">target 1,370</text><text x=\"508.8\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Fri close 1,325.00</text><text x=\"397.9\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">3.40% to the target</text></svg>"
+     },
+     {
+      "t": "p",
+      "html": "The screen itself runs on today's prints, and the first honest reading of the week comes after the close."
+     }
+    ]
+   },
+   {
+    "heading": "How the board scores",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "No prior-day stop trade",
+        "detail": "A setup activates only if the zone fills before any prior-day trade at or below the stop; a stop touched first kills the line before entry."
+       },
+       {
+        "n": "2",
+        "title": "Worst fill in the zone",
+        "detail": "Entry is assumed at the worst price inside the published zone, not the best."
+       },
+       {
+        "n": "3",
+        "title": "R:R on the worst fill",
+        "detail": "Reward-to-risk is computed from the worst fill to the published stop and target; lines that fail stay on the watchlist, not the board."
+       },
+       {
+        "n": "4",
+        "title": "Resolution only",
+        "detail": "Every published setup stays on the board until its target or its stop resolves it; resolved lines move to the ledger with gross and net (0.3% cost convention)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The week ahead",
+    "blocks": [
+     {
+      "t": "rows",
+      "items": [
+       {
+        "n": "1",
+        "title": "Mon 21 Dec",
+        "detail": "Parliament's Winter Session opens, with seven sitting days to 30 December; the Reserve Bank's one lakh crore rupee 28-day variable rate repo auction runs from 9:30 to 10:00; and Shriram Finance replaces Trent in the Sensex from the open (<a href=\"https://www.bseindices.com/Downloads/MediaRelease/Reconstitutionofindices20112026_20262011.pdf\" target=\"_blank\" rel=\"noopener\">the index provider</a>)."
+       },
+       {
+        "n": "2",
+        "title": "Tue 22 Dec",
+        "detail": "SEBI's board meets, with the foreign portfolio investor disclosure framework and the SME listing rules on the agenda and nothing decided in advance (<a href=\"https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece\" target=\"_blank\" rel=\"noopener\">BusinessLine</a>); the Nifty's weekly contract expires the same day; and the United Kingdom publishes revised third-quarter GDP figures (<a href=\"https://www.livemint.com/economy/parliament-winter-session-sensex-rejig-ipo-rush-11797707970772.html\" target=\"_blank\" rel=\"noopener\">Mint</a>)."
+       },
+       {
+        "n": "3",
+        "title": "Wed 23 and Thu 24 Dec",
+        "detail": "The last two full sessions before the holiday. November's core sector output is due during the week and this paper has no confirmed release date for it."
+       },
+       {
+        "n": "4",
+        "title": "Fri 25 Dec",
+        "detail": "The market is closed for Christmas, which leaves four trading sessions this week (<a href=\"https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html\" target=\"_blank\" rel=\"noopener\">Mint</a>)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Notes on this edition",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Sources read for this edition: the Reserve Bank's press releases and the CNBC-TV18 report of its 18 December release for the variable rate repo auction; PTI's report carried by Business Standard for the disinvestment numbers; the government's own release of 14 October and The Hindu's report of it for the IDBI Bank transaction; BusinessLine for SEBI's board agenda and the SME proposals; The Hindu's live file, Business Standard and The Economic Times for the Chinakuri mine; Anthropic's note of 18 December and TechCrunch's report of 19 December for the artificial intelligence item; Mint, The Economic Times and the wire services for the Winter Session and the banking bill; the index provider's announcement for the Sensex change; and the exchange and IPO calendars for the primary market."
+     },
+     {
+      "t": "p",
+      "html": "There was no trading on Saturday or Sunday. Every market number in this edition is Friday's close or the week to Friday 18 December and is described as such; nothing here is presented as a new session."
+     },
+     {
+      "t": "p",
+      "html": "The regulatory items are printed at the level of certainty their sources support. The banking bill has been reported as what the government will introduce and has not been introduced; SEBI's board is expected to consider proposals tomorrow and has decided nothing; the Fairfax purchase of IDBI Bank has Cabinet approval and no regulatory clearance yet. The edition keeps those three levels apart and says which is which."
+     },
+     {
+      "t": "p",
+      "html": "The Chinakuri figure has moved since yesterday's edition, which printed 34 bodies recovered. It now prints 35 of 42, as of Sunday evening, with the rest still inside the mine, and the change is stated rather than quietly substituted."
+     },
+     {
+      "t": "p",
+      "html": "Two stories circulating this morning with today's date are not news and are not printed: a central bank liquidity injection of three lakh crore rupees, which is a December 2025 event republished with a new date, and two corporate acquisitions dated yesterday whose announcements are from 2024. Both were checked at their original sources and dropped."
+     },
+     {
+      "t": "p",
+      "html": "This paper reports and explains; it does not predict. No view on whether the banking bill passes, what SEBI's board will decide, what the rupee or Brent does next, or how any of this week's issues will list is printed anywhere in this edition."
+     }
+    ]
+   }
+  ]
+ }
+}

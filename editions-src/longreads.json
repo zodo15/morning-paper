@@ -11287,5 +11287,196 @@
     "full": "audio/lr76-full.times.json"
    }
   }
+ },
+ "77": {
+  "title": "The bank the state is selling at the moment it works",
+  "fact": "A Slow Burn long read, Monday 21 December 2026. In October the Cabinet approved the sale of 60.72 per cent of IDBI Bank, held by the government and LIC, to a subsidiary of Canada's Fairfax Financial Holdings for 52,878 crore rupees, subject to Reserve Bank and statutory approvals and expected to close by March 2027. The bank was constituted under an Act of Parliament in 1964 as an industrial development finance institution, converted into a commercial bank in 2004, put into the Reserve Bank's corrective framework on 5 May 2017 and released from it on 10 March 2021. For the year ended 31 March 2026 it reported a profit after tax of 9,513 crore rupees, a gross non-performing asset ratio of 2.32 per cent and capital adequacy of 26.65 per cent.",
+  "thumb": "photos/lr77-hero.jpg",
+  "hero": {
+   "img": "photos/lr77-hero.jpg",
+   "alt": "Abstract plate: a pale block of light widening across a dark grid, rendered as flat bands of colour",
+   "caption": "IDBI was constituted under the Industrial Development Bank of India Act 1964 and served as a development finance institution for forty years before its conversion into a bank."
+  },
+  "groups": [
+   {
+    "heading": "1. A sale that has not happened yet",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The largest foreign direct investment in the history of India's financial sector is not a transaction that has taken place. It is a transaction that has been approved. (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI, carried by Business Standard</a>; <a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's press release of 14 October 2026</a>; <a href=\"https://www.thehindu.com/business/Industry/cabinet-approves-fairfaxs-52878-cr-bid-for-idbi-bank-largest-fdi-ever-in-indias-financial-sector/article71583489.ece\" target=\"_blank\" rel=\"noopener\">The Hindu</a>)."
+     },
+     {
+      "t": "p",
+      "html": "In October the Cabinet Committee on Economic Affairs cleared the strategic restructuring of IDBI Bank: 60.72 per cent of the equity, 30.48 per cent from the government and 30.24 per cent from the Life Insurance Corporation of India, sold to a strategic buyer, which turned out to be a subsidiary of Canada's Fairfax Financial Holdings. The price is 52,878 crore rupees. The government expects to receive about 26,500 crore of it, LIC the rest, and after completion the government would retain 15 per cent and LIC 19 per cent. (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI, carried by Business Standard</a>; <a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's press release of 14 October 2026</a>; <a href=\"https://www.thehindu.com/business/Industry/cabinet-approves-fairfaxs-52878-cr-bid-for-idbi-bank-largest-fdi-ever-in-indias-financial-sector/article71583489.ece\" target=\"_blank\" rel=\"noopener\">The Hindu</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What stands between the approval and the money is the Reserve Bank of India, which has to clear the buyer, and a set of statutory approvals. The government's own expectation, reported by the wire services, is that the deal concludes by March 2027. Until then it is not in the disinvestment receipts, which is why the year's collection of 60,262 crore rupees, the highest in eight years, does not include it. (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI, carried by Business Standard</a>; <a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's press release of 14 October 2026</a>; <a href=\"https://www.thehindu.com/business/Industry/cabinet-approves-fairfaxs-52878-cr-bid-for-idbi-bank-largest-fdi-ever-in-indias-financial-sector/article71583489.ece\" target=\"_blank\" rel=\"noopener\">The Hindu</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Everything in this piece is about why that transaction is interesting, and none of it is a view on whether it will close. (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI, carried by Business Standard</a>; <a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's press release of 14 October 2026</a>; <a href=\"https://www.thehindu.com/business/Industry/cabinet-approves-fairfaxs-52878-cr-bid-for-idbi-bank-largest-fdi-ever-in-indias-financial-sector/article71583489.ece\" target=\"_blank\" rel=\"noopener\">The Hindu</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "2. 1964: a bank built to do something commercial banks would not",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The Industrial Development Bank of India was constituted under an Act of Parliament in 1964 and came into being on 1 July 1964, by a government notification dated 22 June. Its purpose was the one that development finance institutions existed for across the post-war world: to lend long-term money to industry in a country where the banking system lent short. (<a href=\"https://www.idbi.bank.in/pdf/BriefHistoryofIDBI.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's own note on its constitution</a>)."
+     },
+     {
+      "t": "p",
+      "html": "That distinction is the whole of the institution's original design. A commercial bank funds itself with deposits it must repay on demand, and it therefore lends for months and years, not decades. A development bank borrows long, from the government and from multilateral institutions, and lends long, to steel plants, cement works, fertiliser factories and machine-tool shops. India in 1964 needed the second kind of institution and did not have enough of them. (<a href=\"https://www.idbi.bank.in/pdf/BriefHistoryofIDBI.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's own note on its constitution</a>)."
+     },
+     {
+      "t": "p",
+      "html": "For forty years IDBI did that work. It was, in the language of the Companies Act, a public financial institution. It underwrote industrial expansion, it refinanced state-level institutions, and it was for a period the largest single source of long-term industrial finance in the country. (<a href=\"https://www.idbi.bank.in/pdf/BriefHistoryofIDBI.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's own note on its constitution</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "3. 2004: the statute that changed the business",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "In 2003 Parliament passed the Industrial Development Bank (Transfer of Undertaking and Repeal) Act, which repealed the 1964 Act. Under it, a new company called Industrial Development Bank of India Limited was incorporated on 27 September 2004, and the undertaking of the old institution vested in it with effect from 1 October 2004. The bank has described the change plainly in its own history note: it had served as a development finance institution for forty years until 2004, when it was transformed into a bank. (<a href=\"https://www.idbi.bank.in/pdf/BriefHistoryofIDBI.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's own note on the repeal and the merger</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Then came the consolidation. IDBI Bank Limited, until then a wholly owned subsidiary, was amalgamated into IDBI Limited with effect from 2 April 2005 under section 44A of the Banking Regulation Act. In 2006 the bank absorbed United Western Bank, a Satara-based private lender that the Reserve Bank had placed under moratorium. (<a href=\"https://www.idbi.bank.in/pdf/BriefHistoryofIDBI.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's own note on the repeal and the merger</a>)."
+     },
+     {
+      "t": "p",
+      "html": "By the end of that sequence, an institution created to lend long to industry had become a commercial bank with branches, deposits, a retail book and a demand-liability balance sheet. That is the decision this piece is about, because everything that followed came from it. (<a href=\"https://www.idbi.bank.in/pdf/BriefHistoryofIDBI.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's own note on the repeal and the merger</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "4. What a development bank carries into a commercial bank",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "A development bank's assets are long and illiquid. A commercial bank's liabilities are short and can walk out of the door on any morning. Put the first inside the second and you have not diversified a business, you have imported a maturity mismatch and a credit culture built for a different kind of borrower. (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's press release of 14 October 2026</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The assets IDBI brought with it were project loans to industry, made on the assumption that a promoter's cash flows would arrive over fifteen years. In the 2000s and 2010s, a number of those projects did not arrive at all: infrastructure with no traffic, steel with no margin, power with no buyer. When a loan like that stops performing, a bank has to provision against it out of current profit, and a bank that has just converted from a development institution has less profit to provision against than its loan book assumes. (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's press release of 14 October 2026</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The public record of what followed is the Reserve Bank's own chronology. On 5 May 2017 the central bank put IDBI Bank under the Prompt Corrective Action framework, the regime it uses when a bank's capital, asset quality or leverage has breached thresholds, and imposed restrictions in view of the bank's non-performing assets and its losses. That is not a supervisory comment on a bad quarter. It is a formal statement that the bank needed to be repaired. (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's press release of 14 October 2026</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "5. The repair, and who paid for it",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The repair was paid for by the shareholder, twice over. The government's release of October 2026 says it directly: because of the bank's poor financial health it required repeated infusion of capital, initially provided by the Government of India and later by LIC. By March 2026 the register showed the government at 45.48 per cent and LIC at 49.24 per cent, with the public holding the remainder. (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's press release of 14 October 2026</a>; <a href=\"https://www.idbi.bank.in/pdf/Analyst_Mar-2026.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's investors' presentation</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The restrictions were lifted by a Reserve Bank letter dated 10 March 2021, subject to conditions and continued monitoring. That date is the hinge of the story, because a bank out of corrective action can grow, and this one then did. (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's press release of 14 October 2026</a>; <a href=\"https://www.idbi.bank.in/pdf/Analyst_Mar-2026.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's investors' presentation</a>)."
+     },
+     {
+      "t": "p",
+      "html": "It is worth being precise about what lifting the framework does and does not mean. It means the bank met the thresholds for capital, asset quality and leverage that the framework tests. It does not mean the loan book became good overnight, and the years since have been spent provisioning, recovering and rebuilding a book that could be lent against. (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323318&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the government's press release of 14 October 2026</a>; <a href=\"https://www.idbi.bank.in/pdf/Analyst_Mar-2026.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's investors' presentation</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "6. The numbers the repair produced",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "For the year ended 31 March 2026 the bank reported a profit after tax of 9,513 crore rupees, up 27 per cent from 7,515 crore the year before, on a pre-tax profit of 11,926 crore and net interest income of 19,403 crore. Operating profit was 10,838 crore, slightly lower than the previous year. (<a href=\"https://www.idbi.bank.in/pdf/Analyst_Mar-2026.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's investors' presentation</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The balance sheet tells you where the profit came from. Deposits were 3,47,163 crore rupees, up 12 per cent, and net advances 2,53,626 crore, up 16 per cent, of which retail advances were 1,77,295 crore. The current and savings account ratio was 44.59 per cent, which is a cheap deposit base for a bank of this size. The net interest margin for the March quarter was 4.15 per cent and the return on assets 1.75 per cent. (<a href=\"https://www.idbi.bank.in/pdf/Analyst_Mar-2026.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's investors' presentation</a>)."
+     },
+     {
+      "t": "p",
+      "html": "And the asset quality is the part that would have been unimaginable in 2017. Gross non-performing assets were 2.32 per cent of advances at the end of March 2026, down 66 basis points over the year, net non-performing assets were 0.15 per cent, and the provision coverage ratio was 99.39 per cent. Capital adequacy was 26.65 per cent, with tier one at 25.56 per cent. (<a href=\"https://www.idbi.bank.in/pdf/Analyst_Mar-2026.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's investors' presentation</a>)."
+     },
+     {
+      "t": "p",
+      "html": "A bank that was in the corrective framework in 2017, with losses large enough to require repeated recapitalisation, ended the year to March 2026 with a 2.32 per cent gross NPA and a 26.65 per cent capital ratio. That is what nine years of provisioning and a change in the lending mix produce. (<a href=\"https://www.idbi.bank.in/pdf/Analyst_Mar-2026.pdf\" target=\"_blank\" rel=\"noopener\">IDBI Bank's investors' presentation</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "7. The quarter that shows the machine, and the trap in reading it",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The September 2026 quarter is the best illustration of both the progress and the care needed in reading it. Net profit was 2,205 crore rupees, up 4 per cent on the June quarter. Against the September 2025 quarter it was down 39 per cent, and the reason is not the business: the year-earlier quarter carried a one-off gain from the bank's stake in NSDL. Excluding that gain, the year-on-year rise in net profit is 14 per cent and in operating profit 59 per cent. (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachHis/d757fc33-0da5-47e2-9401-2f47fb66adc3.pdf\" target=\"_blank\" rel=\"noopener\">the bank's press release on the quarter ended 30 September 2026</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The operating numbers in that quarter were better than the headline. Net interest income was 4,228 crore rupees, up 29 per cent year on year. The net interest margin was 4.11 per cent, 40 basis points higher. Deposits were 3,55,684 crore, up 17 per cent, and net advances 2,71,533 crore, up 18 per cent, with gross advances split 31 per cent corporate and 69 per cent retail. Gross non-performing assets were 2.12 per cent, net 0.17 per cent, and capital adequacy 27.10 per cent. (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachHis/d757fc33-0da5-47e2-9401-2f47fb66adc3.pdf\" target=\"_blank\" rel=\"noopener\">the bank's press release on the quarter ended 30 September 2026</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Read together with the annual numbers, the picture is of a bank whose earnings engine now runs on retail and small-business lending funded by cheap deposits, with a legacy corporate book small enough and provisioned enough to stop dominating the results. That is the asset being sold. (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachHis/d757fc33-0da5-47e2-9401-2f47fb66adc3.pdf\" target=\"_blank\" rel=\"noopener\">the bank's press release on the quarter ended 30 September 2026</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "8. What 52,878 crore rupees is buying",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The arithmetic of the deal is simple and worth stating. Sixty point seven two per cent of the equity for 52,878 crore rupees implies a value for the whole bank of about 87,000 crore rupees, which is arithmetic on the announced figures rather than a published valuation. The buyer gets control, and the seller keeps a stake: 15 per cent with the government and 19 per cent with LIC. (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI, carried by Business Standard</a>; <a href=\"https://www.thehindu.com/business/Industry/cabinet-approves-fairfaxs-52878-cr-bid-for-idbi-bank-largest-fdi-ever-in-indias-financial-sector/article71583489.ece\" target=\"_blank\" rel=\"noopener\">The Hindu</a>; <a href=\"https://www.moneycontrol.com/news/business/markets/idbi-bank-disinvestment-enters-crucial-stage-as-rbi-examines-fairfax-says-dipam-secretary-chawla-14089847.html\" target=\"_blank\" rel=\"noopener\">DIPAM's November comments</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The buyer is a subsidiary of Fairfax Financial Holdings, the Toronto-based holding company run by Prem Watsa, whose Indian insurance interests already make it a familiar name in this market. The government calls the transaction the largest foreign direct investment in India's financial sector, and on the announced price that description is not a stretch. (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI, carried by Business Standard</a>; <a href=\"https://www.thehindu.com/business/Industry/cabinet-approves-fairfaxs-52878-cr-bid-for-idbi-bank-largest-fdi-ever-in-indias-financial-sector/article71583489.ece\" target=\"_blank\" rel=\"noopener\">The Hindu</a>; <a href=\"https://www.moneycontrol.com/news/business/markets/idbi-bank-disinvestment-enters-crucial-stage-as-rbi-examines-fairfax-says-dipam-secretary-chawla-14089847.html\" target=\"_blank\" rel=\"noopener\">DIPAM's November comments</a>)."
+     },
+     {
+      "t": "p",
+      "html": "What the buyer is actually purchasing is a deposit franchise of more than 3.5 lakh crore rupees, a retail-heavy loan book growing at 18 per cent, a capital ratio of 27 per cent, and a clean asset quality profile. What it is also purchasing is a bank that was, within the last decade, insolvent in all but name, and a set of obligations to the staff and to the branch network that the government has said will be protected. (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI, carried by Business Standard</a>; <a href=\"https://www.thehindu.com/business/Industry/cabinet-approves-fairfaxs-52878-cr-bid-for-idbi-bank-largest-fdi-ever-in-indias-financial-sector/article71583489.ece\" target=\"_blank\" rel=\"noopener\">The Hindu</a>; <a href=\"https://www.moneycontrol.com/news/business/markets/idbi-bank-disinvestment-enters-crucial-stage-as-rbi-examines-fairfax-says-dipam-secretary-chawla-14089847.html\" target=\"_blank\" rel=\"noopener\">DIPAM's November comments</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "9. The reason it is being sold now",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Here is the uncomfortable logic of the transaction, and it is the reason this piece is running today rather than in 2017. A bank in the corrective framework cannot be sold for a good price. It has no profits to value, a loan book no buyer wants, and a regulator who will not approve a change of control. The state had to fix it first, and the fixing is what created the value that is now being realised. (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI, carried by Business Standard</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The same is true of the year's disinvestment programme as a whole. Sixty thousand two hundred and sixty-two crore rupees has been raised this year, the most in eight years, and more than half of it came from selling 6.5 per cent of LIC — an institution that was itself listed only recently. The pattern is consistent: the assets that can be sold are the ones that have been made saleable. (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI, carried by Business Standard</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Whether that is good policy is a question this paper does not answer, and neither does it predict the outcome of the approval process. What it can say is what the numbers say: a development bank created in 1964 to lend long to industry was converted into a commercial bank in 2004, imported a loan book that put it into the central bank's corrective framework in 2017, was recapitalised by the government and then by LIC, and now earns more in a year than its entire equity was worth when it was in trouble. (<a href=\"https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html\" target=\"_blank\" rel=\"noopener\">PTI, carried by Business Standard</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "10. The decision in front of the regulator",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The Reserve Bank is examining the buyer, as it must. The government says it expects completion by March 2027. The money is not in the receipts yet, the residual stakes are fixed at 15 and 19 per cent, and the employees' interests have been described by the government as protected."
+     },
+     {
+      "t": "p",
+      "html": "What happens next is a regulatory decision, and this paper will not pretend to know it. What it can leave you with is the shape of the thing being decided: whether a bank built by an Act of Parliament in 1964, converted by another Act in 2003, and repaired at public expense between 2017 and 2026, should pass into private ownership at the top of its own recovery rather than at the bottom of its decline. That is the question in the file. The answer is not yet written."
+     }
+    ]
+   }
+  ],
+  "audio": {
+   "full": "audio/lr77-full.mp3",
+   "durations": {},
+   "times": {}
+  }
  }
 }
