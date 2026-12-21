@@ -1044,7 +1044,15 @@
     if (a === 'lanesnext' || a === 'lanesback') { var strip = document.querySelector('.cfs .lanes'); if (strip) strip.scrollBy({left: (a === 'lanesnext' ? 1 : -1) * strip.clientWidth * .8, behavior:'smooth'}); }
     else if (a === 'next') cardStep(1); else if (a === 'prev') cardStep(-1); else if (a === 'first') { CARDS.lane = 'all'; renderCardsView(); goTo(0); } else if (a === 'unread') { CARDS.lane = 'unread'; CARDS.i = 0; renderCardsView(); }
     else if (a === 'gear') { var g = document.getElementById('cfs-set'); if (g) g.hidden = !g.hidden; }
-    else if (a === 'more') { var c = filteredCards()[CARDS.i]; var s = document.getElementById('cfs-sheet'); if (c && s) { document.getElementById('cfs-sheet-p').innerHTML = moreHTML(c); s.hidden = false; } }
+    else if (a === 'more') {
+      /* The panel belongs to the card whose More was tapped. Bring that card to the front
+         first, so the sheet and the page behind it can never show two different cards. */
+      var pgs = document.querySelectorAll('#track .pg');
+      var ix = Array.prototype.indexOf.call(pgs, b.closest ? b.closest('.pg') : null);
+      if (ix >= 0 && ix !== CARDS.i) goTo(ix);
+      var c = filteredCards()[CARDS.i]; var s = document.getElementById('cfs-sheet');
+      if (c && s) { document.getElementById('cfs-sheet-p').innerHTML = moreHTML(c); s.hidden = false; }
+    }
     else if (a === 'closemore') closeSheet();
     else if (a === 'retrycards') { var pid = CARDS.pending; renderCards(pid); }
   });
