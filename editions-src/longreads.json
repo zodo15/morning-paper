@@ -11475,8 +11475,12 @@
   ],
   "audio": {
    "full": "audio/lr77-full.mp3",
-   "durations": {},
-   "times": {}
+   "durations": {
+    "full": 1102.1
+   },
+   "times": {
+    "full": "audio/lr77-full.times.json"
+   }
   }
  }
 }
