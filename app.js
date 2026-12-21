@@ -1045,12 +1045,18 @@
     else if (a === 'next') cardStep(1); else if (a === 'prev') cardStep(-1); else if (a === 'first') { CARDS.lane = 'all'; renderCardsView(); goTo(0); } else if (a === 'unread') { CARDS.lane = 'unread'; CARDS.i = 0; renderCardsView(); }
     else if (a === 'gear') { var g = document.getElementById('cfs-set'); if (g) g.hidden = !g.hidden; }
     else if (a === 'more') {
-      /* The panel belongs to the card whose More was tapped. Bring that card to the front
-         first, so the sheet and the page behind it can never show two different cards. */
-      var pgs = document.querySelectorAll('#track .pg');
-      var ix = Array.prototype.indexOf.call(pgs, b.closest ? b.closest('.pg') : null);
-      if (ix >= 0 && ix !== CARDS.i) goTo(ix);
-      var c = filteredCards()[CARDS.i]; var s = document.getElementById('cfs-sheet');
+      /* The panel belongs to the card whose More was tapped. Take that card from the page
+         the button sits in, then redraw the track from the same card before the sheet
+         opens. The page behind the sheet is positioned from CARDS.i and the live pager
+         height, so if either has drifted (a resize, a re-render, a deep link landing
+         before layout) the sheet would otherwise sit over a different card. */
+      var pg = b.closest ? b.closest('.pg') : null;
+      var cid = pg ? pg.getAttribute('data-id') : null;
+      var list = filteredCards(), c = null, k;
+      if (cid) { for (k = 0; k < list.length; k++) { if (list[k].id === cid) { CARDS.i = k; c = list[k]; break; } } }
+      if (c) { applyTrack(false); scheduleSeen(c.id); if (history.replaceState) history.replaceState(null, '', '#/cards/' + c.id); }
+      if (!c) c = filteredCards()[CARDS.i];
+      var s = document.getElementById('cfs-sheet');
       if (c && s) { document.getElementById('cfs-sheet-p').innerHTML = moreHTML(c); s.hidden = false; }
     }
     else if (a === 'closemore') closeSheet();
