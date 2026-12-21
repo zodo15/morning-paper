@@ -10688,16 +10688,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr73-full.mp3",
-   "durations": {
-    "full": 1093.72
-   },
-   "times": {
-    "full": "audio/lr73-full.times.json"
-   }
-  }
+  ]
  },
  "74": {
   "title": "A dollar fifty a set",
