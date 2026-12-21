@@ -39,10 +39,14 @@ Also reported by AP — https://apnews.com/article/wall-street-stocks-dow-nasdaq
 - The United Kingdom publishes revised third-quarter GDP figures (Mint, 20 Dec — https://www.livemint.com/economy/parliament-winter-session-sensex-rejig-ipo-rush-11797707970772.html).
 - Parliament's Winter Session continues; the Banking Corporate Governance Reforms Bill (49 per cent foreign investment ceiling in PSBs) is listed.
 
-## Fresh item to verify before printing: Bank of Maharashtra
-The stock fell 6.5 per cent on Monday after the bank reported a cybersecurity incident; media reports say more than ₹90 crore was siphoned from government accounts. Nifty PSU Bank fell 4.30 per cent with Bank of Maharashtra the largest drag.
-Source: Moneycontrol, 21 Dec — https://www.moneycontrol.com/news/business/markets/sensex-falls-350-pts-nifty-near-25-600-rising-crude-prices-among-key-reasons-behind-market-decline-14108165.html
-OPEN AND LOAD-BEARING: find the bank's own exchange filing or an RBI/ CERT-In statement before printing the ₹90 crore figure or describing the mechanism. If only media reports exist, print it as what was reported and attribute it, and do not state the amount as fact.
+## Bank of Maharashtra: the cyber incident, now sourced
+The bank disclosed a cybersecurity incident to the exchanges on 19 December, saying it expected no material operational impact. Reports over the weekend put the amount siphoned at ₹92.54 crore, from accounts including the BCCI's and the Chief Minister Gram Sadak Yojana's, routed through 57 accounts, and reported on 20 December that the bank had restored about ₹90 crore and that neither the state government nor the BCCI had suffered a loss. The shares fell 6.5 per cent on Monday.
+Sources: ET, 19 Dec — https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-reports-cybersecurity-incident-says-no-material-operational-impact-is-expected/articleshow/136872741.cms
+BusinessLine, 19 Dec — https://www.thehindubusinessline.com/money-and-banking/bank-of-maharastrareports-cyber-security-incident/article71835427.ece
+Indian Express explainer, 20 Dec — https://indianexpress.com/article/explained/bcci-targeted-inside-bank-of-maharashtra-cyberattack-11013560/
+ET, 20 Dec, on the restoration — https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-restores-rs-90-crore-siphoned-off-in-cyber-fraud-state-govt-and-bcci-suffer-no-loss/articleshow/136897704.cms
+The Hindu, 21 Dec, on the share fall — https://www.thehindu.com/business/markets/bank-of-maharashtra-shares-tumble-65-after-925-crore-cyber-fraud/article71840855.ece
+How to print it: the exchange disclosure is the bank's own and said no material operational impact was expected; the amount, the accounts and the restoration come from reports, and must be attributed as reports. Do not state the amount as the bank's own figure. The honest line is that the bank told the exchanges less than the reports did.
 
 ## Artificial intelligence, 21 December
 - OpenAI introduced GPT-6.2 Cyber and "cyber-critical models in Daybreak". Owning: https://openai.com/index/introducing-gpt-6-2-cyber
