@@ -962,6 +962,11 @@
   function lastIdx() { var n = filteredCards().length; return n ? n : 0; }
   function applyTrack(anim, extra) {
     var tr = document.getElementById('track'); if (!tr) return;
+    /* Tapping a button the browser has to reach for scrolls the nearest scrollable box,
+       and this pager is overflow:hidden but still scrolls that way. The track's transform
+       does the positioning, so a leftover scroll here puts a different card behind the
+       sheet than the sheet describes. Reset it before every placement. */
+    var pgr = document.getElementById('pager'); if (pgr && pgr.scrollTop) pgr.scrollTop = 0;
     tr.style.transition = anim ? 'transform .34s cubic-bezier(.22,.8,.24,1)' : 'none';
     tr.style.transform = 'translate3d(0,' + (-CARDS.i * pagerH() + (extra || 0)) + 'px,0)';
     var n = filteredCards().length, pos = document.getElementById('cpos');
