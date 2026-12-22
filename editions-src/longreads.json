@@ -10874,16 +10874,7 @@
      }
     ]
    }
-  ],
-  "audio": {
-   "full": "audio/lr74-full.mp3",
-   "durations": {
-    "full": 1031.84
-   },
-   "times": {
-    "full": "audio/lr74-full.times.json"
-   }
-  }
+  ]
  },
  "75": {
   "title": "A dollar a day",
