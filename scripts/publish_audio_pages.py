@@ -34,12 +34,28 @@ REPO = 'zodo15/morning-paper'
 KEEP_DAYS = 4          # editions kept on the host, counting the newest one
 AUDIO_RE = re.compile(r'^(?:d|lr)(\d+)[-.]')
 
+CRED_RE = re.compile(r'://[^/@\s]+@')
+
+def redact(s):
+    """Never print a credential. Any token-inline URL (https://user:token@host)
+    loses its userinfo before it reaches stdout, a log or a captured result."""
+    return CRED_RE.sub('://***@', s)
+
 def run(cmd, cwd=None):
-    print('+', ' '.join(cmd))
+    print('+', redact(' '.join(cmd)))
     subprocess.run(cmd, cwd=cwd or ROOT, check=True)
 
 def out(cmd, cwd=None):
     return subprocess.run(cmd, cwd=cwd or ROOT, capture_output=True, text=True).stdout.strip()
+
+def run_capture(cmd, cwd=None):
+    r = subprocess.run(cmd, cwd=cwd or ROOT, capture_output=True, text=True)
+    if r.stdout.strip():
+        print(redact(r.stdout.strip()))
+    if r.stderr.strip():
+        print(redact(r.stderr.strip()))
+    r.check_returncode()
+    return r
 
 def pages_token(token_file=None):
     tok = os.environ.get('GITHUB_TOKEN', '').strip()
