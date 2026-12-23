@@ -1,0 +1,96 @@
+{
+ "caption": "Open lines, BSE official closes, session to Tuesday 22 December",
+ "options": [
+  {
+   "number": 1,
+   "name": "Kotak Mahindra Bank"
+  },
+  {
+   "number": 2,
+   "name": "ONGC"
+  },
+  {
+   "number": 3,
+   "name": "JSW Steel"
+  },
+  {
+   "number": 4,
+   "name": "Hindalco"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Status",
+   "best": 0,
+   "values": [
+    "Watchlist - trigger held",
+    "Watchlist - coil broken on a sixth close",
+    "Watchlist - target in reach",
+    "Watchlist - above the zone, no stop"
+   ]
+  },
+  {
+   "label": "Entry / trigger",
+   "values": [
+    "Rs 437.55 is the price that would activate the line - held for a fortieth session without triggering; close Rs 514.50 (-1.47% on the day) sits 17.59% above it",
+    "Breakout above 228 with crude holding - close Rs 216.00 (-0.55% on the day), a sixth close below the 218.50 coil floor, 1.14% beneath it",
+    "Hold 1,158.95, then reclaim 1,218.90-1,222.30 - close Rs 1,313.75 (+0.34% on the day), the 1,370 target untouched and 4.28% away",
+    "No verified entry zone yet - close Rs 923.60 (unchanged), 1.27% above the 911-912 zone"
+   ]
+  },
+  {
+   "label": "Stop / invalidation",
+   "values": [
+    "Below Rs 420 shelves it",
+    "Coil floor Rs 218.50, broken on the close",
+    "Under 1,158.95 breaks the floor",
+    "n/a (not a setup)"
+   ]
+  },
+  {
+   "label": "Target / objective",
+   "values": [
+    "Structured-setup candidate",
+    "Coil top Rs 238.75",
+    "5 November swing high near Rs 1,370",
+    "n/a"
+   ]
+  },
+  {
+   "label": "R:R at worst fill",
+   "values": [
+    "n/a (not a setup)",
+    "below the screen",
+    "2.33 to 1 at the worst fill",
+    "n/a"
+   ]
+  },
+  {
+   "label": "Reference price",
+   "values": [
+    "Rs 514.50 (Tuesday close)",
+    "Rs 216.00 (Tuesday close)",
+    "Rs 1,313.75 (Tuesday close)",
+    "Rs 923.60 (Tuesday close)"
+   ]
+  }
+ ],
+ "range": {
+  "label": "JSW Steel in rupees: floor to target, marker at Tuesday's close, 4.28 per cent to the target",
+  "row": {
+   "label": "JSW Steel",
+   "low": 1158.95,
+   "now": 1313.75,
+   "high": 1370.0,
+   "highlight": true
+  },
+  "range": [
+   1158.95,
+   1370.0
+  ],
+  "scaleLabels": [
+   "1,158.95",
+   "1,370"
+  ]
+ }
+}
