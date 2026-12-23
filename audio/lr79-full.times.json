@@ -1,0 +1,817 @@
+{
+ "version": 1,
+ "audio": "audio/lr79-full.mp3",
+ "blocks": [
+  {
+   "s": 71.26,
+   "e": 73.41,
+   "sentences": [
+    {
+     "t": "Chapter 1.",
+     "s": 71.26,
+     "e": 71.95
+    },
+    {
+     "t": "A Tuesday in December",
+     "s": 71.95,
+     "e": 73.41
+    }
+   ]
+  },
+  {
+   "s": 73.54,
+   "e": 101.46,
+   "sentences": [
+    {
+     "t": "The Shipping Corporation of India rose 12.91 per cent on Tuesday to close at 233.00 rupees, on a day when the Sensex fell 0.54 per cent.",
+     "s": 73.54,
+     "e": 84.33
+    },
+    {
+     "t": "It was the third-largest gainer in the cash market's A series, behind a hydroelectric utility that rose 19.99 per cent and a holding company that rose 16.61.",
+     "s": 84.33,
+     "e": 96.78
+    },
+    {
+     "t": "(BusinessLine's closing file; the Dow Jones settle report).",
+     "s": 96.78,
+     "e": 101.46
+    }
+   ]
+  },
+  {
+   "s": 101.52,
+   "e": 143.02,
+   "sentences": [
+    {
+     "t": "There is a straightforward reason and a complicated one.",
+     "s": 101.52,
+     "e": 105.39
+    },
+    {
+     "t": "The straightforward reason is crude: Brent settled 3.63 per cent higher at 93.90 dollars after attacks on tankers in Iraqi and UAE waters, and a tanker owner's revenue line is a freight rate before it is anything else.",
+     "s": 105.39,
+     "e": 120.44
+    },
+    {
+     "t": "The complicated reason is that this company has spent seven years being sold, unsold, and argued over, and on 15 December the tender for very large gas carriers was rewritten in a way that trade reporting reads as the collapse of the oil shipping joint venture it led.",
+     "s": 120.44,
+     "e": 138.95
+    },
+    {
+     "t": "(BusinessLine's closing file; the Dow Jones settle report).",
+     "s": 138.95,
+     "e": 143.02
+    }
+   ]
+  },
+  {
+   "s": 143.09,
+   "e": 161.36,
+   "sentences": [
+    {
+     "t": "A stock can move 13 per cent on a freight rate.",
+     "s": 143.09,
+     "e": 146.44
+    },
+    {
+     "t": "What it is worth is a question about a Cabinet decision in 2019, a halt in 2026, and a ministry that has been reported to want the first one reversed.",
+     "s": 146.44,
+     "e": 157.15
+    },
+    {
+     "t": "(BusinessLine's closing file; the Dow Jones settle report).",
+     "s": 157.15,
+     "e": 161.36
+    }
+   ]
+  },
+  {
+   "s": 161.42,
+   "e": 163.45,
+   "sentences": [
+    {
+     "t": "Chapter 2.",
+     "s": 161.42,
+     "e": 162.12
+    },
+    {
+     "t": "What the company is",
+     "s": 162.12,
+     "e": 163.45
+    }
+   ]
+  },
+  {
+   "s": 163.58,
+   "e": 188.64,
+   "sentences": [
+    {
+     "t": "The Shipping Corporation of India was created in 1961, when the government merged a set of private shipping lines into a single national carrier.",
+     "s": 163.58,
+     "e": 173.14
+    },
+    {
+     "t": "It has been, for six decades, the carrier of last resort: the fleet the country calls on when commercial operators will not sail, whether because a route is unprofitable, a cargo is strategic, or a crisis has made insurance impossible.",
+     "s": 173.14,
+     "e": 188.64
+    }
+   ]
+  },
+  {
+   "s": 188.71,
+   "e": 209.39,
+   "sentences": [
+    {
+     "t": "Its business is three things at once.",
+     "s": 188.71,
+     "e": 191.08
+    },
+    {
+     "t": "It runs liner services, which move containers on fixed schedules.",
+     "s": 191.08,
+     "e": 195.24
+    },
+    {
+     "t": "It runs bulk carriers, which move dry cargo such as coal and iron ore on charter.",
+     "s": 195.24,
+     "e": 200.43
+    },
+    {
+     "t": "And it runs tankers, which move crude and petroleum products, and which are the reason its share price is sensitive to a week like this one.",
+     "s": 200.43,
+     "e": 209.39
+    }
+   ]
+  },
+  {
+   "s": 209.46,
+   "e": 231.03,
+   "sentences": [
+    {
+     "t": "That combination is unusual among listed shipping companies, most of which specialise.",
+     "s": 209.46,
+     "e": 215.35
+    },
+    {
+     "t": "It is also the reason the company is hard to value: a liner business is a logistics contract, a bulk business is a spot-rate bet, and a tanker business is a geopolitical instrument.",
+     "s": 215.35,
+     "e": 227.74
+    },
+    {
+     "t": "The government's stake in it was 63.75 per cent.",
+     "s": 227.74,
+     "e": 231.03
+    }
+   ]
+  },
+  {
+   "s": 231.09,
+   "e": 235.6,
+   "sentences": [
+    {
+     "t": "Chapter 3.",
+     "s": 231.09,
+     "e": 232.17
+    },
+    {
+     "t": "The decision of 21 November 2019",
+     "s": 232.17,
+     "e": 235.6
+    }
+   ]
+  },
+  {
+   "s": 235.73,
+   "e": 264.6,
+   "sentences": [
+    {
+     "t": "On 21 November 2019 the Union Cabinet approved strategic disinvestment in five central public sector enterprises, and the Shipping Corporation of India was one of them, alongside Bharat Petroleum and three others.",
+     "s": 235.73,
+     "e": 251.06
+    },
+    {
+     "t": "The approval was for the sale of the government's entire stake, with management control, to a strategic buyer.",
+     "s": 251.06,
+     "e": 258.98
+    },
+    {
+     "t": "(Business Standard's report of 21 November 2019; The Indian Express's report).",
+     "s": 258.98,
+     "e": 264.6
+    }
+   ]
+  },
+  {
+   "s": 264.66,
+   "e": 298.67,
+   "sentences": [
+    {
+     "t": "The structure was the standard one of that period: a transaction adviser and a legal adviser appointed, expressions of interest invited, a preliminary information memorandum issued, and the buyer to be chosen on price and on a business plan for the asset.",
+     "s": 264.66,
+     "e": 282.18
+    },
+    {
+     "t": "Air India was sold under that template in 2021.",
+     "s": 282.18,
+     "e": 285.41
+    },
+    {
+     "t": "Bharat Petroleum's sale was shelved.",
+     "s": 285.41,
+     "e": 287.88
+    },
+    {
+     "t": "The Shipping Corporation's went into a longer and stranger process than either.",
+     "s": 287.88,
+     "e": 293.31
+    },
+    {
+     "t": "(Business Standard's report of 21 November 2019; The Indian Express's report).",
+     "s": 293.31,
+     "e": 298.67
+    }
+   ]
+  },
+  {
+   "s": 298.73,
+   "e": 322.66,
+   "sentences": [
+    {
+     "t": "The case for it, in 2019, was the standard case: the government did not need to own a shipping company, the proceeds would fund public investment, and a private owner would invest in a fleet the government would not.",
+     "s": 298.73,
+     "e": 313.93
+    },
+    {
+     "t": "The case against it was made later and louder.",
+     "s": 313.93,
+     "e": 317.17
+    },
+    {
+     "t": "(Business Standard's report of 21 November 2019; The Indian Express's report).",
+     "s": 317.17,
+     "e": 322.66
+    }
+   ]
+  },
+  {
+   "s": 322.72,
+   "e": 325.07,
+   "sentences": [
+    {
+     "t": "Chapter 4.",
+     "s": 322.72,
+     "e": 323.43
+    },
+    {
+     "t": "Why it took seven years",
+     "s": 323.43,
+     "e": 325.07
+    }
+   ]
+  },
+  {
+   "s": 325.19,
+   "e": 356.22,
+   "sentences": [
+    {
+     "t": "The process ran into the two problems that have stopped most Indian strategic sales.",
+     "s": 325.19,
+     "e": 330.56
+    },
+    {
+     "t": "The first is the asset's own complexity.",
+     "s": 330.56,
+     "e": 333.11
+    },
+    {
+     "t": "A shipping company carries its value in ships, in long-term charters, in joint ventures and in land, and each of those needs a separate answer before a bidder can price the whole.",
+     "s": 333.11,
+     "e": 344.54
+    },
+    {
+     "t": "The Shipping Corporation had a shipping joint venture with an overseas partner, property in Mumbai, and a fleet of mixed age, and the transaction documents had to deal with all of it.",
+     "s": 344.54,
+     "e": 356.22
+    }
+   ]
+  },
+  {
+   "s": 356.29,
+   "e": 385.41,
+   "sentences": [
+    {
+     "t": "The second is bidder appetite.",
+     "s": 356.29,
+     "e": 358.25
+    },
+    {
+     "t": "A strategic sale needs a buyer willing to pay for control of a business whose earnings depend on freight rates, and the years after 2019 were not kind to that arithmetic: freight markets swung violently through the pandemic, then normalised, then tightened again.",
+     "s": 358.25,
+     "e": 375.42
+    },
+    {
+     "t": "The government extended deadlines more than once, and the process moved from expressions of interest to requests for proposal and then into a long quiet.",
+     "s": 375.42,
+     "e": 385.41
+    }
+   ]
+  },
+  {
+   "s": 385.47,
+   "e": 389.47,
+   "sentences": [
+    {
+     "t": "None of that is unusual.",
+     "s": 385.47,
+     "e": 387.02
+    },
+    {
+     "t": "What is unusual is what happened next.",
+     "s": 387.02,
+     "e": 389.47
+    }
+   ]
+  },
+  {
+   "s": 389.54,
+   "e": 392.45,
+   "sentences": [
+    {
+     "t": "Chapter 5.",
+     "s": 389.54,
+     "e": 390.23
+    },
+    {
+     "t": "The numbers it was being sold on",
+     "s": 390.23,
+     "e": 392.45
+    }
+   ]
+  },
+  {
+   "s": 392.58,
+   "e": 405.02,
+   "sentences": [
+    {
+     "t": "The company's own filings tell the story of a business that became more valuable while nobody was buying it.",
+     "s": 392.58,
+     "e": 399.84
+    },
+    {
+     "t": "(the company's audited results for FY26; Fortune India on the first quarter).",
+     "s": 399.84,
+     "e": 405.02
+    }
+   ]
+  },
+  {
+   "s": 405.08,
+   "e": 439.03,
+   "sentences": [
+    {
+     "t": "For the year ended 31 March 2026, the Shipping Corporation reported standalone profit before tax of 1,395.89 crore rupees, against 822.45 crore the year before.",
+     "s": 405.08,
+     "e": 418.3
+    },
+    {
+     "t": "Its board recommended a dividend of one rupee per share, ten per cent on a face value of ten rupees.",
+     "s": 418.3,
+     "e": 426.56
+    },
+    {
+     "t": "That is a company whose earnings nearly doubled in a year of firm freight.",
+     "s": 426.56,
+     "e": 432.67
+    },
+    {
+     "t": "(the company's audited results for FY26; Fortune India on the first quarter).",
+     "s": 432.67,
+     "e": 439.03
+    }
+   ]
+  },
+  {
+   "s": 439.09,
+   "e": 458.89,
+   "sentences": [
+    {
+     "t": "The first quarter of the current year was stronger still: profit rose 75 per cent to 620 crore rupees, which the company attributed to strong freight rates and the performance of its tanker business.",
+     "s": 439.09,
+     "e": 453.37
+    },
+    {
+     "t": "(the company's audited results for FY26; Fortune India on the first quarter).",
+     "s": 453.37,
+     "e": 458.89
+    }
+   ]
+  },
+  {
+   "s": 458.95,
+   "e": 490.36,
+   "sentences": [
+    {
+     "t": "Read those two paragraphs against the 2019 decision and the awkwardness is visible.",
+     "s": 458.95,
+     "e": 464.49
+    },
+    {
+     "t": "The government put a national carrier on the block when tanker earnings were weak, and by the time the sale process had stalled, freight had made the same asset profitable.",
+     "s": 464.49,
+     "e": 475.96
+    },
+    {
+     "t": "A sale priced in a weak market and executed in a strong one is a sale that is hard to justify at the desk and easy to attack in Parliament.",
+     "s": 475.96,
+     "e": 485.23
+    },
+    {
+     "t": "(the company's audited results for FY26; Fortune India on the first quarter).",
+     "s": 485.23,
+     "e": 490.36
+    }
+   ]
+  },
+  {
+   "s": 490.42,
+   "e": 492.01,
+   "sentences": [
+    {
+     "t": "Chapter 6.",
+     "s": 490.42,
+     "e": 491.15
+    },
+    {
+     "t": "The reversal",
+     "s": 491.15,
+     "e": 492.01
+    }
+   ]
+  },
+  {
+   "s": 492.14,
+   "e": 512.89,
+   "sentences": [
+    {
+     "t": "In April 2026 the government halted the privatisation of the Shipping Corporation of India and of the Container Corporation of India, and the stated reason was to enhance national shipping capacity.",
+     "s": 492.14,
+     "e": 506.45
+    },
+    {
+     "t": "(the Economic Times Infra report of April 2026; Business Standard's report of June 2026).",
+     "s": 506.45,
+     "e": 512.89
+    }
+   ]
+  },
+  {
+   "s": 512.95,
+   "e": 547.53,
+   "sentences": [
+    {
+     "t": "In June 2026 the Shipping Ministry was reported to be seeking a reversal of the 2019 Cabinet decision on the Shipping Corporation's divestment, in the name of the government's maritime push.",
+     "s": 512.95,
+     "e": 526.58
+    },
+    {
+     "t": "That is a precise thing to report and an imprecise thing to rely on: a ministry seeking a reversal is not a Cabinet reversing, and the 2019 approval stands until it is withdrawn by the body that gave it.",
+     "s": 526.58,
+     "e": 541.15
+    },
+    {
+     "t": "(the Economic Times Infra report of April 2026; Business Standard's report of June 2026).",
+     "s": 541.15,
+     "e": 547.53
+    }
+   ]
+  },
+  {
+   "s": 547.6,
+   "e": 575.07,
+   "sentences": [
+    {
+     "t": "This paper has not read the government's 2026 decision at its owning source.",
+     "s": 547.6,
+     "e": 552.92
+    },
+    {
+     "t": "What it can report is the sequence: a halt in April, reported at the time; a ministry move in June, reported by a financial daily; and a strategic sale that has not been formally cancelled in any document this edition has seen.",
+     "s": 552.92,
+     "e": 568.83
+    },
+    {
+     "t": "(the Economic Times Infra report of April 2026; Business Standard's report of June 2026).",
+     "s": 568.83,
+     "e": 575.07
+    }
+   ]
+  },
+  {
+   "s": 575.13,
+   "e": 578.31,
+   "sentences": [
+    {
+     "t": "Chapter 7.",
+     "s": 575.13,
+     "e": 576.04
+    },
+    {
+     "t": "The tender of 15 December",
+     "s": 576.04,
+     "e": 578.31
+    }
+   ]
+  },
+  {
+   "s": 578.43,
+   "e": 599.5,
+   "sentences": [
+    {
+     "t": "The piece of news that moved the stock this month was smaller and more technical.",
+     "s": 578.43,
+     "e": 584.01
+    },
+    {
+     "t": "On 15 December, trade reporting said the tender for very large gas carriers had been rewritten in a way that signalled the collapse of the oil shipping joint venture the Shipping Corporation led.",
+     "s": 584.01,
+     "e": 597.43
+    },
+    {
+     "t": "(vessels.news on 15 December).",
+     "s": 597.43,
+     "e": 599.5
+    }
+   ]
+  },
+  {
+   "s": 599.56,
+   "e": 630.72,
+   "sentences": [
+    {
+     "t": "That is a report, and this paper prints it as one.",
+     "s": 599.56,
+     "e": 602.9
+    },
+    {
+     "t": "If it holds, it matters for a reason beyond one contract: the joint venture was part of the argument for the company's strategic value, and its unwinding changes what a buyer in 2019 would have been buying.",
+     "s": 602.9,
+     "e": 616.64
+    },
+    {
+     "t": "If it does not hold, the tender rewrite still tells you that the government is procuring gas carrier capacity through a different route than the one the company's structure assumed.",
+     "s": 616.64,
+     "e": 628.72
+    },
+    {
+     "t": "(vessels.news on 15 December).",
+     "s": 628.72,
+     "e": 630.72
+    }
+   ]
+  },
+  {
+   "s": 630.78,
+   "e": 645.82,
+   "sentences": [
+    {
+     "t": "Either way, the market treated it as good news for the equity on a day when freight was already rising, which is the sort of reaction that tells you more about positioning than about the business.",
+     "s": 630.78,
+     "e": 643.82
+    },
+    {
+     "t": "(vessels.news on 15 December).",
+     "s": 643.82,
+     "e": 645.82
+    }
+   ]
+  },
+  {
+   "s": 645.88,
+   "e": 649.18,
+   "sentences": [
+    {
+     "t": "Chapter 8.",
+     "s": 645.88,
+     "e": 646.59
+    },
+    {
+     "t": "What national shipping capacity means",
+     "s": 646.59,
+     "e": 649.18
+    }
+   ]
+  },
+  {
+   "s": 649.31,
+   "e": 658.0,
+   "sentences": [
+    {
+     "t": "The phrase in the April announcement was \"national shipping capacity\", and it is worth taking seriously rather than treating as a slogan.",
+     "s": 649.31,
+     "e": 658.0
+    }
+   ]
+  },
+  {
+   "s": 658.07,
+   "e": 692.84,
+   "sentences": [
+    {
+     "t": "India's overseas trade moves overwhelmingly on foreign-flagged ships.",
+     "s": 658.07,
+     "e": 662.48
+    },
+    {
+     "t": "That is not a scandal; it is what happens when a country's fleet is small relative to its trade, and it has a cost that shows up in three places.",
+     "s": 662.48,
+     "e": 671.74
+    },
+    {
+     "t": "The freight bill is paid in dollars, so a weak rupee makes imports more expensive.",
+     "s": 671.74,
+     "e": 676.99
+    },
+    {
+     "t": "Capacity is allocated by market at the moment of a shock, so in a crisis Indian cargo queues behind whoever contracted first.",
+     "s": 676.99,
+     "e": 684.98
+    },
+    {
+     "t": "And insurance and war-risk premiums are set by flag and by owner, which means a national fleet is a form of self-insurance.",
+     "s": 684.98,
+     "e": 692.84
+    }
+   ]
+  },
+  {
+   "s": 692.9,
+   "e": 716.25,
+   "sentences": [
+    {
+     "t": "The counter-argument is equally old: a government-owned shipping company is a capital allocation decision made by a ministry, and the record of state shipping lines worldwide is a record of fleets bought late and sold cheap.",
+     "s": 692.9,
+     "e": 707.64
+    },
+    {
+     "t": "Both arguments were available in 2019 and both are available now.",
+     "s": 707.64,
+     "e": 711.91
+    },
+    {
+     "t": "What changed is the price of the asset and the state of the world.",
+     "s": 711.91,
+     "e": 716.25
+    }
+   ]
+  },
+  {
+   "s": 716.32,
+   "e": 718.03,
+   "sentences": [
+    {
+     "t": "Chapter 9.",
+     "s": 716.32,
+     "e": 717.06
+    },
+    {
+     "t": "What to watch",
+     "s": 717.06,
+     "e": 718.03
+    }
+   ]
+  },
+  {
+   "s": 718.16,
+   "e": 724.56,
+   "sentences": [
+    {
+     "t": "Three things, none of which is a forecast.",
+     "s": 718.16,
+     "e": 720.85
+    },
+    {
+     "t": "(the same trade report; the company's own results filing).",
+     "s": 720.85,
+     "e": 724.56
+    }
+   ]
+  },
+  {
+   "s": 724.63,
+   "e": 740.24,
+   "sentences": [
+    {
+     "t": "First, the formal status of the 2019 Cabinet approval.",
+     "s": 724.63,
+     "e": 728.25
+    },
+    {
+     "t": "Until a Cabinet decision withdraws it, the strategic sale is approved policy and the process is paused rather than ended.",
+     "s": 728.25,
+     "e": 736.35
+    },
+    {
+     "t": "(the same trade report; the company's own results filing).",
+     "s": 736.35,
+     "e": 740.24
+    }
+   ]
+  },
+  {
+   "s": 740.3,
+   "e": 756.86,
+   "sentences": [
+    {
+     "t": "Second, the joint venture.",
+     "s": 740.3,
+     "e": 741.96
+    },
+    {
+     "t": "A tender rewrite is a procurement fact; a joint venture unwinding is a corporate one, and the company's own disclosure on it would settle the question the trade report opened.",
+     "s": 741.96,
+     "e": 753.15
+    },
+    {
+     "t": "(the same trade report; the company's own results filing).",
+     "s": 753.15,
+     "e": 756.86
+    }
+   ]
+  },
+  {
+   "s": 756.93,
+   "e": 781.67,
+   "sentences": [
+    {
+     "t": "Third, the freight market.",
+     "s": 756.93,
+     "e": 758.66
+    },
+    {
+     "t": "The company's earnings now depend on tanker and bulk rates, and those depend on the same things that moved Brent 3.63 per cent on Tuesday: attacks on shipping, rerouting, insurance, and the length of the voyage.",
+     "s": 758.66,
+     "e": 772.78
+    },
+    {
+     "t": "A carrier of last resort earns most in the years when nobody wants to sail.",
+     "s": 772.78,
+     "e": 777.79
+    },
+    {
+     "t": "(the same trade report; the company's own results filing).",
+     "s": 777.79,
+     "e": 781.67
+    }
+   ]
+  },
+  {
+   "s": 781.74,
+   "e": 782.62,
+   "sentences": [
+    {
+     "t": "10.",
+     "s": 781.74,
+     "e": 781.96
+    },
+    {
+     "t": "The point",
+     "s": 781.96,
+     "e": 782.62
+    }
+   ]
+  },
+  {
+   "s": 782.75,
+   "e": 809.21,
+   "sentences": [
+    {
+     "t": "The Shipping Corporation of India is a company that was put up for sale in 2019 because the government decided it should not own a shipping company, and was taken off the block in 2026 because the government decided it needed national shipping capacity.",
+     "s": 782.75,
+     "e": 799.83
+    },
+    {
+     "t": "Both decisions were made in good faith by the same state, seven years apart, and the asset in between nearly doubled its profit before tax.",
+     "s": 799.83,
+     "e": 809.21
+    }
+   ]
+  },
+  {
+   "s": 809.27,
+   "e": 823.36,
+   "sentences": [
+    {
+     "t": "That is not a story about a stock that rose 12.91 per cent on Tuesday.",
+     "s": 809.27,
+     "e": 814.08
+    },
+    {
+     "t": "It is a story about what a country thinks a fleet is for, and how slowly that answer changes, and how much it costs to change it twice.",
+     "s": 814.08,
+     "e": 823.36
+    }
+   ]
+  }
+ ]
+}

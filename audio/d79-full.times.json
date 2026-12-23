@@ -1,0 +1,817 @@
+{
+ "version": 1,
+ "audio": "audio/d79-full.mp3",
+ "blocks": [
+  {
+   "s": 131.01,
+   "e": 155.02,
+   "sentences": [
+    {
+     "t": "SEBI decided, and the decision was the one it had been circling for a week.",
+     "s": 131.01,
+     "e": 136.01
+    },
+    {
+     "t": "The board met on Tuesday and withdrew the additional disclosure framework imposed on foreign portfolio investors in 2023, replacing investor-level disclosure with a quarterly certification from promoters and acquirers that they do not exercise control through undisclosed arrangements.",
+     "s": 136.01,
+     "e": 155.02
+    }
+   ]
+  },
+  {
+   "s": 155.08,
+   "e": 168.76,
+   "sentences": [
+    {
+     "t": "The same meeting halved the minimum application size for an SME initial public offering to one lakh rupees, and capped the tenure of a stock exchange chief at twelve years across market infrastructure institutions.",
+     "s": 155.08,
+     "e": 168.76
+    }
+   ]
+  },
+  {
+   "s": 168.83,
+   "e": 200.82,
+   "sentences": [
+    {
+     "t": "The market fell for a second day.",
+     "s": 168.83,
+     "e": 172.39
+    },
+    {
+     "t": "The Sensex closed at 82,831.56, down 446.26 points or 0.54 per cent, and the Nifty 50 at 25,465.20, down 97.35 points or 0.38 per cent.",
+     "s": 172.39,
+     "e": 186.98
+    },
+    {
+     "t": "Nifty Media was the worst sector at 2.40 per cent lower; information technology, pharma, state-owned banks and oil and gas rose.",
+     "s": 186.98,
+     "e": 200.82
+    }
+   ]
+  },
+  {
+   "s": 200.88,
+   "e": 223.18,
+   "sentences": [
+    {
+     "t": "The number that moved most was not an index.",
+     "s": 200.88,
+     "e": 204.05
+    },
+    {
+     "t": "Brent settled at 93.90 dollars, up 3.63 per cent, its largest single-session gain of the month, on attacks on tankers in Iraqi and UAE waters.",
+     "s": 204.05,
+     "e": 214.26
+    },
+    {
+     "t": "That is a supply story with a freight story inside it, and it explains more about this market's mood than any domestic item.",
+     "s": 214.26,
+     "e": 223.18
+    }
+   ]
+  },
+  {
+   "s": 223.24,
+   "e": 242.63,
+   "sentences": [
+    {
+     "t": "Foreign investors sold 2,534.31 crore rupees net on Tuesday and domestic institutions bought 3,331.44 crore, the same pattern as Monday, only smaller.",
+     "s": 223.24,
+     "e": 238.47
+    },
+    {
+     "t": "The rupee slipped to 92.57 to the dollar.",
+     "s": 238.47,
+     "e": 242.63
+    }
+   ]
+  },
+  {
+   "s": 242.69,
+   "e": 277.41,
+   "sentences": [
+    {
+     "t": "In the United States the chip trade broke: the S&amp;P 500 lost 0.42 per cent to 7,318.07, its first loss in five days, the Nasdaq fell 1.08 per cent to 24,745.98 and the Dow closed at 49,781.23, after the House of Representatives approved a bill to keep the most advanced American chips out of China and S&amp;P cut Nvidia's credit rating to AA- from AA.",
+     "s": 242.69,
+     "e": 277.41
+    }
+   ]
+  },
+  {
+   "s": 277.47,
+   "e": 293.82,
+   "sentences": [
+    {
+     "t": "The long read is the Shipping Corporation of India, which rose 12.91 per cent on Tuesday, was put up for strategic sale by a Cabinet decision in 2019, and was taken off the block this year in the name of national shipping capacity.",
+     "s": 277.47,
+     "e": 293.82
+    }
+   ]
+  },
+  {
+   "s": 293.82,
+   "e": 338.73,
+   "sentences": [
+    {
+     "t": "Start with what the regulator actually did, because the headlines will flatten it.",
+     "s": 293.82,
+     "e": 299.07
+    },
+    {
+     "t": "SEBI withdrew the additional disclosure requirements for foreign portfolio investors, the regime introduced in August 2023 after the Hindenburg allegations, which required certain funds to disclose ownership down to natural persons.",
+     "s": 299.07,
+     "e": 313.93
+    },
+    {
+     "t": "What replaces it is not nothing: promoters and acquirers must now certify every quarter that they do not exercise control through undisclosed arrangements, and a false declaration invites regulatory action.",
+     "s": 313.93,
+     "e": 327.13
+    },
+    {
+     "t": "The compliance burden moves from the foreign investor, who often could not see through the layers, to the Indian promoter, who can (BusinessLine; The Hindu; Business Standard; PTI).",
+     "s": 327.13,
+     "e": 338.73
+    }
+   ]
+  },
+  {
+   "s": 338.79,
+   "e": 377.33,
+   "sentences": [
+    {
+     "t": "SEBI's own context for the change is a number it put on the record: foreign portfolio investors pulled more than 62 billion dollars out of Indian equities between October 2024 and October 2026.",
+     "s": 338.79,
+     "e": 351.53
+    },
+    {
+     "t": "Its chairman, Tuhin Kanta Pandey, was careful to say that outflows should not be linked directly to regulatory restrictions, pointing instead to corporate earnings, currency movements, taxation and opportunities in other markets.",
+     "s": 351.53,
+     "e": 366.64
+    },
+    {
+     "t": "Both statements are worth printing together, because the first is a fact and the second is a judgement about causation that the regulator itself declined to make.",
+     "s": 366.64,
+     "e": 377.33
+    }
+   ]
+  },
+  {
+   "s": 377.4,
+   "e": 405.98,
+   "sentences": [
+    {
+     "t": "The other two decisions are smaller and will matter to different people.",
+     "s": 377.4,
+     "e": 381.89
+    },
+    {
+     "t": "The minimum application for an SME initial public offering is halved to one lakh rupees, which widens the investor base for a segment that had been made harder to enter two years ago.",
+     "s": 381.89,
+     "e": 393.31
+    },
+    {
+     "t": "And the tenure of a chief executive at a stock exchange or another market infrastructure institution is capped at twelve years, which is a governance rule aimed at the institutions that run the plumbing.",
+     "s": 393.31,
+     "e": 405.98
+    }
+   ]
+  },
+  {
+   "s": 406.04,
+   "e": 432.15,
+   "sentences": [
+    {
+     "t": "Oil is the second story and the bigger number.",
+     "s": 406.04,
+     "e": 409.2
+    },
+    {
+     "t": "Brent settled at 93.90 dollars, up 3.63 per cent, after attacks on tankers in Iraqi and UAE waters.",
+     "s": 409.2,
+     "e": 416.0
+    },
+    {
+     "t": "For an economy that imports most of its crude, a move of that size in a day is a tax on the currency, a cost for the refiners and a reason for the central bank to stay careful (the Dow Jones settle report; BusinessLine's closing file).",
+     "s": 416.0,
+     "e": 432.15
+    }
+   ]
+  },
+  {
+   "s": 432.15,
+   "e": 469.08,
+   "sentences": [
+    {
+     "t": "The market's own day was a second consecutive fall, and the internals were worse than the index.",
+     "s": 432.15,
+     "e": 439.52
+    },
+    {
+     "t": "The Sensex lost 0.54 per cent and the Nifty 0.38, but Nifty Media fell 2.40 per cent, chemicals 1.80 and financial services excluding banks 1.28, while information technology, pharma, state-owned banks, consumer durables, oil and gas and healthcare rose.",
+     "s": 439.52,
+     "e": 459.02
+    },
+    {
+     "t": "A market where the index falls and half the sectors rise is a market rotating rather than retreating (BusinessLine's closing file).",
+     "s": 459.02,
+     "e": 469.08
+    }
+   ]
+  },
+  {
+   "s": 469.14,
+   "e": 503.78,
+   "sentences": [
+    {
+     "t": "In the United States the cause was specific.",
+     "s": 469.14,
+     "e": 472.42
+    },
+    {
+     "t": "Chip stocks fell after the House approved a bill designed to keep advanced American chips and chipmaking equipment out of China, and after S&amp;P Global cut Nvidia's long-term credit rating to AA- from AA.",
+     "s": 472.42,
+     "e": 487.77
+    },
+    {
+     "t": "The Nasdaq lost 1.08 per cent, the S&amp;P 500 0.42 and the Dow 0.04, which is the shape of a sell-off concentrated in one industry rather than a market losing confidence (CNBC's close report; the Associated Press).",
+     "s": 487.77,
+     "e": 503.78
+    }
+   ]
+  },
+  {
+   "s": 503.78,
+   "e": 533.15,
+   "sentences": [
+    {
+     "t": "A second down day, with the damage narrower than the headline.",
+     "s": 503.78,
+     "e": 511.06
+    },
+    {
+     "t": "The Sensex closed at 82,831.56, down 446.26 points or 0.54 per cent, and the Nifty 50 at 25,465.20, down 97.35 points or 0.38 per cent, below the 25,500 mark (BusinessLine's closing file).",
+     "s": 511.06,
+     "e": 533.15
+    }
+   ]
+  },
+  {
+   "s": 533.21,
+   "e": 559.15,
+   "sentences": [
+    {
+     "t": "The sector table was split rather than red.",
+     "s": 533.21,
+     "e": 536.25
+    },
+    {
+     "t": "Nifty Media fell 2.40 per cent, chemicals 1.80 and financial services excluding banks 1.28, while information technology, pharma, PSU banks, consumer durables, oil and gas and healthcare gained.",
+     "s": 536.25,
+     "e": 549.96
+    },
+    {
+     "t": "That split is the day's real information: money left the expensive and the cyclical and went to the defensive and the state-owned.",
+     "s": 549.96,
+     "e": 559.15
+    }
+   ]
+  },
+  {
+   "s": 559.21,
+   "e": 578.52,
+   "sentences": [
+    {
+     "t": "The flows repeated Monday's pattern at a smaller size: foreign investors sold 2,534.31 crore rupees net and domestic institutions bought 3,331.44 crore (CNBC-TV18's provisional data; the Financial Express).",
+     "s": 559.21,
+     "e": 578.52
+    }
+   ]
+  },
+  {
+   "s": 578.58,
+   "e": 600.39,
+   "sentences": [
+    {
+     "t": "The rupee closed at 92.57 to the dollar, weaker than Monday's 92.42, and Brent's settle at 93.90 dollars is the reason.",
+     "s": 578.58,
+     "e": 588.45
+    },
+    {
+     "t": "A currency that loses 15 paise in a day while crude gains 3.63 per cent is doing what an importer's currency does (BusinessLine's closing file).",
+     "s": 588.45,
+     "e": 600.39
+    }
+   ]
+  },
+  {
+   "s": 600.45,
+   "e": 610.51,
+   "sentences": [
+    {
+     "t": "The week's calendar is nearly done: Wednesday and Thursday are the last two full sessions before Christmas, and Friday 25 December is a holiday.",
+     "s": 600.45,
+     "e": 610.51
+    }
+   ]
+  },
+  {
+   "s": 610.57,
+   "e": 632.95,
+   "sentences": [
+    {
+     "t": "The SME market got its rule change.",
+     "s": 610.57,
+     "e": 612.88
+    },
+    {
+     "t": "SEBI halved the minimum application size for an SME initial public offering to one lakh rupees, and it is also replacing the paid-up capital ceiling with a market capitalisation test under which a company valued at up to 1,000 crore rupees after its issue would list on the SME platform (The Hindu; PTI).",
+     "s": 612.88,
+     "e": 632.95
+    }
+   ]
+  },
+  {
+   "s": 633.01,
+   "e": 655.0,
+   "sentences": [
+    {
+     "t": "The reason given is participation.",
+     "s": 633.01,
+     "e": 635.14
+    },
+    {
+     "t": "The minimum application was raised nearly two years ago, and the regulator is now widening the door for investors while tightening eligibility and disclosure for the issuers themselves.",
+     "s": 635.14,
+     "e": 646.77
+    },
+    {
+     "t": "Both halves of that sentence matter: a lower ticket without better disclosure would simply have moved the risk onto smaller buyers.",
+     "s": 646.77,
+     "e": 655.0
+    }
+   ]
+  },
+  {
+   "s": 655.07,
+   "e": 663.69,
+   "sentences": [
+    {
+     "t": "Nothing here is a view on any issue.",
+     "s": 655.07,
+     "e": 657.33
+    },
+    {
+     "t": "The subscription figures published by the exchanges remain the only measure available before listing.",
+     "s": 657.33,
+     "e": 663.69
+    }
+   ]
+  },
+  {
+   "s": 723.93,
+   "e": 741.3,
+   "sentences": [
+    {
+     "t": "The chart is computed from BSE's official bhavcopies for 21 and 22 December, cash segment, series A, and excludes rows with turnover below 5 crore rupees, plus two moves this edition could not separate from a corporate action (the two bhavcopies).",
+     "s": 723.93,
+     "e": 741.3
+    }
+   ]
+  },
+  {
+   "s": 741.3,
+   "e": 755.91,
+   "sentences": [
+    {
+     "t": "The Nifty's weekly contract expired on Tuesday, so the next expiry is in the new week.",
+     "s": 741.3,
+     "e": 747.06
+    },
+    {
+     "t": "Friday 25 December is a market holiday for Christmas, which leaves Wednesday and Thursday as the last two full sessions of the week.",
+     "s": 747.06,
+     "e": 755.91
+    }
+   ]
+  },
+  {
+   "s": 755.97,
+   "e": 764.75,
+   "sentences": [
+    {
+     "t": "There is no dividend, split or bonus in the paper's record for today that this edition can source, and nothing is printed as though there were.",
+     "s": 755.97,
+     "e": 764.75
+    }
+   ]
+  },
+  {
+   "s": 764.81,
+   "e": 792.86,
+   "sentences": [
+    {
+     "t": "Oil is the week's number now.",
+     "s": 764.81,
+     "e": 766.95
+    },
+    {
+     "t": "Brent settled at 93.90 dollars, up 3.63 per cent, after attacks on tankers in Iraqi and UAE waters, and it has now risen from 90.02 dollars on Friday to 93.90 in two sessions.",
+     "s": 766.95,
+     "e": 779.87
+    },
+    {
+     "t": "The move is a supply-risk move, and supply-risk moves in crude travel into freight rates, insurance premiums and the import bill at the same time (the Dow Jones settle report).",
+     "s": 779.87,
+     "e": 792.86
+    }
+   ]
+  },
+  {
+   "s": 792.92,
+   "e": 814.46,
+   "sentences": [
+    {
+     "t": "The rupee is the transmission belt.",
+     "s": 792.92,
+     "e": 795.25
+    },
+    {
+     "t": "It closed at 92.57 to the dollar, down 15 paise on the day and weaker for a fifth session, and the sequence is now familiar: crude up, dollar up, rupee down, and the central bank holding a liquidity operation to keep the money market from tightening further (BusinessLine's closing file).",
+     "s": 795.25,
+     "e": 814.46
+    }
+   ]
+  },
+  {
+   "s": 814.52,
+   "e": 844.6,
+   "sentences": [
+    {
+     "t": "The American side is worth watching for a different reason.",
+     "s": 814.52,
+     "e": 818.49
+    },
+    {
+     "t": "The ten-year Treasury yield has stayed above 4.98 per cent and the dollar index above 106 while the S&amp;P 500 made four consecutive gains into Monday; on Tuesday the equity market finally gave a little back.",
+     "s": 818.49,
+     "e": 832.55
+    },
+    {
+     "t": "When yields and equities rise together for a week and then equities stumble, the usual explanation is that the discount rate has caught up with the earnings (CNBC's close report).",
+     "s": 832.55,
+     "e": 844.6
+    }
+   ]
+  },
+  {
+   "s": 844.66,
+   "e": 851.84,
+   "sentences": [
+    {
+     "t": "Nothing here is a forecast.",
+     "s": 844.66,
+     "e": 846.33
+    },
+    {
+     "t": "The oil price, the rupee and the yield are reported as Tuesday's closes and nothing more.",
+     "s": 846.33,
+     "e": 851.84
+    }
+   ]
+  },
+  {
+   "s": 851.84,
+   "e": 878.04,
+   "sentences": [
+    {
+     "t": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Monday at the same per-token price as the versions they replace, and made Sonnet 5.6 the default model on the free plan on claude.ai.",
+     "s": 851.84,
+     "e": 864.76
+    },
+    {
+     "t": "That second sentence is the one that matters to anyone building with these tools: near-frontier capability is now the free tier's default rather than a paid upgrade (Anthropic's own release).",
+     "s": 864.76,
+     "e": 878.04
+    }
+   ]
+  },
+  {
+   "s": 878.1,
+   "e": 902.16,
+   "sentences": [
+    {
+     "t": "Opus 5.6's improvements are in vision and spatial awareness, and the company ties them to simulations and visualisations, front-end web work, reading dense charts and documents, 3D models, and generating images and videos.",
+     "s": 878.1,
+     "e": 893.49
+    },
+    {
+     "t": "Customers on eligible paid plans get up to double the usage limits from 21 December to 3 January, in the company's own words.",
+     "s": 893.49,
+     "e": 902.16
+    }
+   ]
+  },
+  {
+   "s": 902.23,
+   "e": 940.42,
+   "sentences": [
+    {
+     "t": "The same week, the same company restricted what its models may be used to build.",
+     "s": 902.23,
+     "e": 907.88
+    },
+    {
+     "t": "On 18 December Anthropic said that from its next Opus model it will block research on pretraining, and on Monday it published the results of its first 14-day waiting period under a pilot speed limit on AI self-improvement.",
+     "s": 907.88,
+     "e": 923.59
+    },
+    {
+     "t": "The developer response was to write a licence: MITNC-1.0, MIT-style terms for everyone except Anthropic, published on 19 December and past 21,000 stars on GitHub by Tuesday evening (Anthropic's note of 18 December; its note on the pilot).",
+     "s": 923.59,
+     "e": 940.42
+    }
+   ]
+  },
+  {
+   "s": 940.74,
+   "e": 963.36,
+   "sentences": [
+    {
+     "t": "Those two facts belong in one paragraph rather than two, because they are the same fact: the frontier got cheaper to use on the day its owner narrowed what it may be used for.",
+     "s": 940.74,
+     "e": 951.76
+    },
+    {
+     "t": "The capability claims are the company's; the star count is a number with a date on it, and this paper prints it as that and not as a verdict on the argument (the MITNC-1.0 repository).",
+     "s": 951.76,
+     "e": 963.36
+    }
+   ]
+  },
+  {
+   "s": 963.67,
+   "e": 974.1,
+   "sentences": [
+    {
+     "t": "SEBI withdrew the additional disclosure requirements on Tuesday, so it is worth knowing what was there and what now stands in its place (Business Standard; PTI).",
+     "s": 963.67,
+     "e": 974.1
+    }
+   ]
+  },
+  {
+   "s": 974.16,
+   "e": 999.17,
+   "sentences": [
+    {
+     "t": "The framework, introduced in August 2023, required certain foreign portfolio investors to disclose ownership down to the natural persons behind the investment: concentrated group holdings, and funds with Indian equity assets above 50,000 crore rupees.",
+     "s": 974.16,
+     "e": 990.94
+    },
+    {
+     "t": "It was aimed at a specific worry, that a foreign fund could be used to hide who really controlled an Indian listed company.",
+     "s": 990.94,
+     "e": 999.17
+    }
+   ]
+  },
+  {
+   "s": 999.23,
+   "e": 1024.68,
+   "sentences": [
+    {
+     "t": "What replaces it is a certification at the Indian end.",
+     "s": 999.23,
+     "e": 1002.68
+    },
+    {
+     "t": "Promoters and acquirers must now confirm every quarter that they do not exercise control through undisclosed arrangements.",
+     "s": 1002.68,
+     "e": 1010.48
+    },
+    {
+     "t": "SEBI's whole-time member Kamlesh Chandra Varshney explained the logic: promoters and acquirers are better placed to know about such arrangements than a foreign investor who has to obtain information through several layers.",
+     "s": 1010.48,
+     "e": 1024.68
+    }
+   ]
+  },
+  {
+   "s": 1024.74,
+   "e": 1041.32,
+   "sentences": [
+    {
+     "t": "Whether that works is not a question this paper answers.",
+     "s": 1024.74,
+     "e": 1028.27
+    },
+    {
+     "t": "What it can say is that the burden has moved from the investor who could not see through the layers to the Indian party who can, and that the certification is only as good as the consequence for a false one.",
+     "s": 1028.27,
+     "e": 1041.32
+    }
+   ]
+  },
+  {
+   "s": 1041.32,
+   "e": 1047.5,
+   "sentences": [
+    {
+     "t": "Scored on Tuesday's official closes.",
+     "s": 1041.32,
+     "e": 1043.46
+    },
+    {
+     "t": "Nothing resolved: no published target and no published stop was hit.",
+     "s": 1043.46,
+     "e": 1047.5
+    }
+   ]
+  },
+  {
+   "s": 1047.56,
+   "e": 1070.15,
+   "sentences": [
+    {
+     "t": "Kotak Mahindra Bank closed at 514.50 rupees, down 1.47 per cent, still 17.59 per cent above its 437.55 trigger and a fortieth consecutive session above it, with the 420 stop 22.50 per cent below (BSE's bhavcopy for 22 December).",
+     "s": 1047.56,
+     "e": 1070.15
+    }
+   ]
+  },
+  {
+   "s": 1070.21,
+   "e": 1090.86,
+   "sentences": [
+    {
+     "t": "ONGC closed at 216.00, down 0.55 per cent, a sixth consecutive close below the 218.50 coil floor and now 1.14 per cent beneath it, with the session high failing to reach the floor.",
+     "s": 1070.21,
+     "e": 1085.7
+    },
+    {
+     "t": "The 228 breakout line is 5.56 per cent away (the same file).",
+     "s": 1085.7,
+     "e": 1090.86
+    }
+   ]
+  },
+  {
+   "s": 1090.92,
+   "e": 1116.81,
+   "sentences": [
+    {
+     "t": "JSW Steel closed at 1,313.75, up 0.34 per cent, with the 1,370 target 4.28 per cent away and the 1,158.95 floor 13.36 per cent below.",
+     "s": 1090.92,
+     "e": 1107.56
+    },
+    {
+     "t": "Reward-to-risk at the worst fill of 1,222.30 is 2.33 to 1 (the same file).",
+     "s": 1107.56,
+     "e": 1116.81
+    }
+   ]
+  },
+  {
+   "s": 1116.87,
+   "e": 1131.7,
+   "sentences": [
+    {
+     "t": "Hindalco closed at 923.60, unchanged, 1.27 per cent above the top of its 911 to 912 zone, still without a published stop and therefore still not sizeable (the same file).",
+     "s": 1116.87,
+     "e": 1131.7
+    }
+   ]
+  },
+  {
+   "s": 1131.76,
+   "e": 1158.82,
+   "sentences": [
+    {
+     "t": "The four rules that keep the board honest, unchanged: a setup activates only if the zone fills before any prior-day trade at or below the stop; entry is assumed at the worst price in the published zone; reward-to-risk is computed from that worst fill to the published stop and target; and every published setup stays on the board until its target or its stop resolves it, with resolved lines moving to the ledger at a 0.3 per cent cost convention.",
+     "s": 1131.76,
+     "e": 1158.82
+    }
+   ]
+  },
+  {
+   "s": 1158.82,
+   "e": 1174.14,
+   "sentences": [
+    {
+     "t": "Wednesday 23 and Thursday 24 December: the last two full sessions before the holiday, with November's core sector output due during the week and no confirmed release date this paper can source (BusinessLine's closing file).",
+     "s": 1158.82,
+     "e": 1174.14
+    }
+   ]
+  },
+  {
+   "s": 1174.2,
+   "e": 1178.6,
+   "sentences": [
+    {
+     "t": "Friday 25 December: the market is closed for Christmas.",
+     "s": 1174.2,
+     "e": 1178.6
+    }
+   ]
+  },
+  {
+   "s": 1178.66,
+   "e": 1188.49,
+   "sentences": [
+    {
+     "t": "Monday 28 December: the first session after the holiday, and the first read on whether the two-day fall was rotation or the start of something.",
+     "s": 1178.66,
+     "e": 1188.49
+    }
+   ]
+  },
+  {
+   "s": 1188.55,
+   "e": 1197.28,
+   "sentences": [
+    {
+     "t": "Tuesday 29 December: the Nifty's next weekly expiry falls in the following week, and the year's final sessions will be thin.",
+     "s": 1188.55,
+     "e": 1197.28
+    }
+   ]
+  },
+  {
+   "s": 1197.34,
+   "e": 1240.62,
+   "sentences": [
+    {
+     "t": "Sources read for this edition: BusinessLine, The Hindu, Business Standard and PTI for SEBI's board decisions of 22 December; BusinessLine's live file for Tuesday's index, sector and breadth numbers; CNBC-TV18 and the Financial Express for the provisional flows; the Dow Jones settle report carried by Morningstar for the Brent close; CNBC and the Associated Press for the American close and the chip sell-off; Anthropic's own pages of 18 and 21 December and the MITNC-1.0 repository for the artificial intelligence items; and BSE's official bhavcopies for 21 and 22 December for every individual stock print in this paper.",
+     "s": 1197.34,
+     "e": 1240.62
+    }
+   ]
+  },
+  {
+   "s": 1240.93,
+   "e": 1262.54,
+   "sentences": [
+    {
+     "t": "The regulatory items are now reported as decisions rather than expectations, because the board met and decided.",
+     "s": 1240.93,
+     "e": 1247.78
+    },
+    {
+     "t": "What is not in this paper is SEBI's own press release text: the four outlets report the same three decisions consistently, and this edition prints them as reported by those outlets rather than as quotations from a document it did not read.",
+     "s": 1247.78,
+     "e": 1262.54
+    }
+   ]
+  },
+  {
+   "s": 1262.6,
+   "e": 1269.8,
+   "sentences": [
+    {
+     "t": "The oil move is a fact and the cause is reported: attacks on tankers in Iraqi and UAE waters, attributed as reports.",
+     "s": 1262.6,
+     "e": 1269.8
+    }
+   ]
+  },
+  {
+   "s": 1269.86,
+   "e": 1301.97,
+   "sentences": [
+    {
+     "t": "Two things are deliberately missing.",
+     "s": 1269.86,
+     "e": 1272.35
+    },
+    {
+     "t": "The Shipping Corporation's formation in 1961 and the government's 63.75 per cent stake are printed from the public record of the 2019 sale; this edition did not read the company's FY26 annual report, so no revenue figure and no fleet count appear anywhere in the long read.",
+     "s": 1272.35,
+     "e": 1291.2
+    },
+    {
+     "t": "And two of Tuesday's largest falls, Hubtown and CGCL, are left out of the movers chart because this edition could not separate them from a corporate action.",
+     "s": 1291.2,
+     "e": 1301.97
+    }
+   ]
+  },
+  {
+   "s": 1302.21,
+   "e": 1316.56,
+   "sentences": [
+    {
+     "t": "This paper reports and explains; it does not predict.",
+     "s": 1302.21,
+     "e": 1305.49
+    },
+    {
+     "t": "No view on where crude or the rupee goes from here, whether the two-day fall continues, what the FPI withdrawal does to flows, or how the Shipping Corporation's future is decided.",
+     "s": 1305.49,
+     "e": 1316.56
+    }
+   ]
+  }
+ ]
+}
