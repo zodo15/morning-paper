@@ -61,7 +61,18 @@ The ownership story, from NDTV Profit's report of the exit: in 2019 funds associ
 
 Story shape for the build leg: an IT services company that was a mid-tier subsidiary, was bought by a private equity firm, renamed, and then outgrew its own sector by betting on order intake and margin rather than on scale alone - and which is now selling identity security for AI agents, which is a strange and telling place for an Indian IT firm to be in 2026. The closing scene is available and real: the same week the partnership was announced, the stock fell nearly 5 per cent and its former owner finished selling.
 
-OPEN: the FY26 full-year revenue and the acquisition history beyond the rename (the company has bought several businesses) were not verified this run. Either verify at the annual report or write the piece on the Q2 FY27 numbers, the ownership record and the Vobis partnership only.
+7. Q4 FY26 investor presentation and factsheet - https://investors.coforge.com/hubfs/Investor-Presentation-and-Factsheet-Q4FY26.pdf
+8. Encora acquisition closure, 23 April 2026 - https://news.coforge.com/newsroom/press-release/coforge-announces-the-successful-closure-of-the-encora-acquisition
+9. Cigniti acquisition closure, 30 April 2026 - https://news.coforge.com/newsroom/press-release/coforge-successfully-closes-cigniti-acquisition
+10. Annual report 2026 ("AI-First Engineering") - https://investors.coforge.com/hubfs/Annual-Report-2026.pdf
+
+Full year FY26, from the company's Q4 FY26 presentation: revenue 1,870.3 million dollars, up 29.2 per cent; EBIT 269.6 million dollars, up 73.7 per cent, margin 14.4 per cent, up 370 basis points; EBITDA 347.4 million dollars, up 68.2 per cent. The March quarter alone: revenue 489.1 million dollars, EBIT margin 16.6 per cent, the highest quarterly margin the company had printed. Top five clients were 21.8 per cent of March-quarter revenue and 21 per cent of FY26 revenue.
+
+The acquisition record, at the company's own releases:
+- Encora, announced December 2025 and closed 23 April 2026. Shares were allotted to the sellers on a preferential basis at 1,815.91 rupees a share. The company took a 550 million dollar three-year loan at 4.6 per cent fixed instead of raising a QIP, and cancelled the QIP plan. Encora's financials consolidate from 1 May 2026, so FY27 carries eleven months of it.
+- Cigniti Technologies, closed 30 April 2026 after NCLT, CCI and SEBI clearances. The company says the acquired business's EBITDA margin went from 11 to 19 per cent in six quarters, and its top two acquired clients went from 25 million dollars a year to 75 million. It describes the resulting core as a 2 billion dollar business made only of AI-led engineering, data and cloud services.
+
+That is enough for ten chapters without stretching: the rename and the private equity arc, Cigniti, Encora, the margin story, the order book, the AI-native repositioning, and the identity-security partnership that the market marked down 5 per cent.
 
 ## Editorial notes for Ed81
 - The Markets section opens by saying the market was closed today for Christmas and trading resumes on Monday 28 December, then gives Thursday's session labelled as Thursday's.
