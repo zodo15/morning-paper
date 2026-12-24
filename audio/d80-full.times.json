@@ -1,0 +1,972 @@
+{
+ "version": 1,
+ "audio": "audio/d80-full.mp3",
+ "blocks": [
+  {
+   "s": 97.32,
+   "e": 124.9,
+   "sentences": [
+    {
+     "t": "The market stopped falling, and the reason was oil.",
+     "s": 97.32,
+     "e": 102.97
+    },
+    {
+     "t": "The Nifty 50 closed at 25,526.00, up 60.80 points or 0.24 per cent, after trading as low as 25,312.40; the Sensex closed at 82,965.33, up 133.77 points or 0.16 per cent.",
+     "s": 102.97,
+     "e": 121.69
+    },
+    {
+     "t": "Two sessions of losses ended.",
+     "s": 121.69,
+     "e": 124.9
+    }
+   ]
+  },
+  {
+   "s": 124.96,
+   "e": 142.45,
+   "sentences": [
+    {
+     "t": "Brent had already done the work before the Indian open.",
+     "s": 124.96,
+     "e": 128.83
+    },
+    {
+     "t": "February crude settled at 90.65 dollars on Tuesday night, down 3.25 dollars or 3.46 per cent, after President Trump said the United States had no immediate plan for military action against Iran.",
+     "s": 128.83,
+     "e": 142.45
+    }
+   ]
+  },
+  {
+   "s": 142.51,
+   "e": 156.6,
+   "sentences": [
+    {
+     "t": "Realty, autos and state-owned banks led the rebound.",
+     "s": 142.51,
+     "e": 145.78
+    },
+    {
+     "t": "Information technology was the exception and fell 1.28 per cent, which is the day's other fact: money came back into the domestic cyclicals and stayed out of the exporters.",
+     "s": 145.78,
+     "e": 156.6
+    }
+   ]
+  },
+  {
+   "s": 156.66,
+   "e": 170.1,
+   "sentences": [
+    {
+     "t": "Foreign investors bought 14 crore rupees of equities net and domestic institutions bought 161 crore, which is a rounding error against the 2,534 crore of selling on Tuesday.",
+     "s": 156.66,
+     "e": 170.1
+    }
+   ]
+  },
+  {
+   "s": 170.16,
+   "e": 178.73,
+   "sentences": [
+    {
+     "t": "The rupee fell for a sixth session to 92.83 to the dollar, one paisa weaker, and that is now the quiet number in the paper.",
+     "s": 170.16,
+     "e": 178.73
+    }
+   ]
+  },
+  {
+   "s": 178.79,
+   "e": 196.04,
+   "sentences": [
+    {
+     "t": "In the United States the Dow closed above 50,000 for the first time, at 50,106.46, up 325.23 points, after Washington and Beijing extended their trade truce by six months, from 10 January to 10 July.",
+     "s": 178.79,
+     "e": 196.04
+    }
+   ]
+  },
+  {
+   "s": 196.1,
+   "e": 217.29,
+   "sentences": [
+    {
+     "t": "The long read is Eternal, the company that used to be called Zomato, read through its own quarterly letter: a food delivery business growing 21.5 per cent, a quick commerce business growing 79.3 per cent, and a management that has decided the ten-minute delivery window is the thing artificial intelligence cannot take away.",
+     "s": 196.1,
+     "e": 217.29
+    }
+   ]
+  },
+  {
+   "s": 217.29,
+   "e": 248.18,
+   "sentences": [
+    {
+     "t": "Oil is the lead and it is worth being precise about why.",
+     "s": 217.29,
+     "e": 221.13
+    },
+    {
+     "t": "Brent fell 3.46 per cent to 90.65 dollars and West Texas Intermediate 3.62 per cent to 81.29, after Trump said there was no immediate plan for action against Iran following talks with the visiting Israeli prime minister, Gadi Eisenkot.",
+     "s": 221.13,
+     "e": 237.26
+    },
+    {
+     "t": "A firmer dollar, near a 21-month high, and a build in American crude stocks did the rest in thin holiday trade (Xinhua's settle report; Reuters on the reason).",
+     "s": 237.26,
+     "e": 248.18
+    }
+   ]
+  },
+  {
+   "s": 248.23,
+   "e": 279.53,
+   "sentences": [
+    {
+     "t": "The Indian market read that as permission to buy what it had sold on Monday and Tuesday.",
+     "s": 248.23,
+     "e": 256.43
+    },
+    {
+     "t": "The Nifty opened weak, touched 25,312.40, and then climbed to close 60.80 points higher at 25,526.00.",
+     "s": 256.43,
+     "e": 265.84
+    },
+    {
+     "t": "The Sensex's gain was 133.77 points, or 0.16 per cent, to 82,965.33.",
+     "s": 265.84,
+     "e": 272.17
+    },
+    {
+     "t": "Realty, auto and public sector bank stocks led (BusinessLine's closing report).",
+     "s": 272.17,
+     "e": 279.53
+    }
+   ]
+  },
+  {
+   "s": 279.58,
+   "e": 303.23,
+   "sentences": [
+    {
+     "t": "Two readings of that move are on the record and they disagree in emphasis, so both are printed.",
+     "s": 279.58,
+     "e": 285.12
+    },
+    {
+     "t": "Vinod Nair of Geojit attributed the rebound to the crude pullback after the president played down the prospect of military action.",
+     "s": 285.12,
+     "e": 292.69
+    },
+    {
+     "t": "Ponmudi R of Enrich Money said the advances across segments pointed to selective bargain-hunting in beaten-down stocks rather than a broad return of risk appetite (the same report).",
+     "s": 292.69,
+     "e": 303.23
+    }
+   ]
+  },
+  {
+   "s": 303.28,
+   "e": 327.56,
+   "sentences": [
+    {
+     "t": "The counterweight was information technology, which fell 1.28 per cent.",
+     "s": 303.28,
+     "e": 307.63
+    },
+    {
+     "t": "That is consistent with the American story rather than the Indian one: on Tuesday the chip trade broke on a bill restricting Chinese access to advanced American semiconductors and a credit downgrade for Nvidia, and the companies that earn in dollars from Western clients were sold the next morning in Mumbai (the same report).",
+     "s": 307.63,
+     "e": 327.56
+    }
+   ]
+  },
+  {
+   "s": 327.56,
+   "e": 351.88,
+   "sentences": [
+    {
+     "t": "The flows were almost nothing, and the direction is the interesting part.",
+     "s": 327.56,
+     "e": 332.85
+    },
+    {
+     "t": "Foreign investors bought 14 crore rupees net and domestic institutions 161 crore, a day after foreigners sold 2,534 crore.",
+     "s": 332.85,
+     "e": 341.68
+    },
+    {
+     "t": "A market that stops falling on flows that small is a market where the selling has paused rather than reversed (CNBC-TV18's provisional data).",
+     "s": 341.68,
+     "e": 351.88
+    }
+   ]
+  },
+  {
+   "s": 351.94,
+   "e": 372.3,
+   "sentences": [
+    {
+     "t": "The rupee closed at 92.83, one paisa lower, its sixth consecutive decline.",
+     "s": 351.94,
+     "e": 358.06
+    },
+    {
+     "t": "It opened at 92.97, touched 93.08 and recovered to 92.77 before settling, which is what a currency does when the dollar is strong and importers are covering (PTI's report).",
+     "s": 358.06,
+     "e": 372.3
+    }
+   ]
+  },
+  {
+   "s": 372.36,
+   "e": 417.51,
+   "sentences": [
+    {
+     "t": "In the United States the news was in a document rather than an index.",
+     "s": 372.36,
+     "e": 378.38
+    },
+    {
+     "t": "Treasury Secretary Scott Bessent and the trade representative, Jamieson Greer, extended the trade truce with China by six months, moving the expiry from 10 January to 10 July.",
+     "s": 378.38,
+     "e": 393.67
+    },
+    {
+     "t": "The Dow rose 325.23 points to 50,106.46, the S&amp;P 500 0.82 per cent to 7,378.44 and the Nasdaq 1.14 per cent to 25,028.96, with Nvidia up 4 per cent and Broadcom nearly 3 per cent as the chip stocks recovered Tuesday's losses (CNBC's close report; the Associated Press).",
+     "s": 393.67,
+     "e": 417.51
+    }
+   ]
+  },
+  {
+   "s": 417.57,
+   "e": 442.25,
+   "sentences": [
+    {
+     "t": "There is a live question hanging over that.",
+     "s": 417.57,
+     "e": 420.16
+    },
+    {
+     "t": "Trump told the Wall Street Journal that the chip bill would likely cause a large-scale trade war, and worse, and traders are waiting to see whether he vetoes it.",
+     "s": 420.16,
+     "e": 429.88
+    },
+    {
+     "t": "A market that rallies on a truce extension while the president threatens to veto the underlying legislation is a market pricing the truce and ignoring the threat, which is a description and not a forecast.",
+     "s": 429.88,
+     "e": 442.25
+    }
+   ]
+  },
+  {
+   "s": 442.25,
+   "e": 470.54,
+   "sentences": [
+    {
+     "t": "Wednesday was a rebound in the index and a rotation underneath it.",
+     "s": 442.25,
+     "e": 449.29
+    },
+    {
+     "t": "The Nifty 50 closed at 25,526.00, up 60.80 points or 0.24 per cent, off an intraday low of 25,312.40.",
+     "s": 449.29,
+     "e": 460.07
+    },
+    {
+     "t": "The Sensex closed at 82,965.33, up 133.77 points or 0.16 per cent (BusinessLine's closing report).",
+     "s": 460.07,
+     "e": 470.54
+    }
+   ]
+  },
+  {
+   "s": 470.59,
+   "e": 487.47,
+   "sentences": [
+    {
+     "t": "Realty, auto and PSU bank stocks led the gains, information technology fell 1.28 per cent, and the broader market was stronger than the headline: the Nifty Smallcap 100 rose 1.22 per cent and the Midcap 100 added 0.30 per cent.",
+     "s": 470.59,
+     "e": 487.47
+    }
+   ]
+  },
+  {
+   "s": 487.53,
+   "e": 494.17,
+   "sentences": [
+    {
+     "t": "Eternal and Cipla were the strongest Nifty constituents, and Tech Mahindra and Max Healthcare the weakest.",
+     "s": 487.53,
+     "e": 494.17
+    }
+   ]
+  },
+  {
+   "s": 494.23,
+   "e": 516.99,
+   "sentences": [
+    {
+     "t": "The flows repeated the pattern of the week at a smaller size: foreign investors bought 14 crore rupees net and domestic institutions bought 161 crore, against foreign selling of 2,534 crore and domestic buying of 3,331 crore on Tuesday (CNBC-TV18's provisional data; the Financial Express).",
+     "s": 494.23,
+     "e": 516.99
+    }
+   ]
+  },
+  {
+   "s": 517.04,
+   "e": 529.27,
+   "sentences": [
+    {
+     "t": "The rupee closed at 92.83 to the dollar, one paisa weaker, its sixth straight decline, after trading between 92.77 and 93.08 (PTI's report).",
+     "s": 517.04,
+     "e": 529.27
+    }
+   ]
+  },
+  {
+   "s": 529.33,
+   "e": 534.45,
+   "sentences": [
+    {
+     "t": "Today is the last full session of the week.",
+     "s": 529.33,
+     "e": 531.86
+    },
+    {
+     "t": "The market is closed tomorrow for Christmas.",
+     "s": 531.86,
+     "e": 534.45
+    }
+   ]
+  },
+  {
+   "s": 534.51,
+   "e": 542.65,
+   "sentences": [
+    {
+     "t": "Nothing in the primary market was verified for today, and this edition does not print a subscription table it has not read at the exchanges.",
+     "s": 534.51,
+     "e": 542.65
+    }
+   ]
+  },
+  {
+   "s": 542.71,
+   "e": 562.56,
+   "sentences": [
+    {
+     "t": "The live context is Tuesday's decision by SEBI's board, which halved the minimum application for an SME initial public offering to one lakh rupees and replaced the paid-up capital ceiling with a market capitalisation test, under which a company valued at up to 1,000 crore rupees after its issue would list on the SME platform.",
+     "s": 542.71,
+     "e": 562.56
+    }
+   ]
+  },
+  {
+   "s": 562.62,
+   "e": 571.64,
+   "sentences": [
+    {
+     "t": "The effect of that change will show up in the issues filed after it, not in this week's.",
+     "s": 562.62,
+     "e": 567.78
+    },
+    {
+     "t": "The paper will report them when the exchanges publish the numbers.",
+     "s": 567.78,
+     "e": 571.64
+    }
+   ]
+  },
+  {
+   "s": 571.7,
+   "e": 607.96,
+   "sentences": [
+    {
+     "t": "The extremes were in the mid caps and in the names that had been hit hardest.",
+     "s": 571.7,
+     "e": 579.11
+    },
+    {
+     "t": "Jamna Auto Industries rose 20.00 per cent to 492.70 rupees, Olectra Greentech 14.90 per cent to 1,029.95, CGCL 13.43 per cent to 226.30, Manappuram Finance 6.90, Shakti Pumps 6.66, Bank of Maharashtra 6.39, IREDA 6.38 and SJVN 6.03 per cent (BSE's bhavcopy for 23 December; the file for 22 December).",
+     "s": 579.11,
+     "e": 607.96
+    }
+   ]
+  },
+  {
+   "s": 608.37,
+   "e": 637.36,
+   "sentences": [
+    {
+     "t": "On the losing side, JSW Holdings fell 8.27 per cent to 13,534.90 rupees, the Shipping Corporation of India 6.18 per cent to 218.60 after Tuesday's 12.91 per cent gain, Blue Star 3.88, BBOX 3.15, Adani Energy Solutions 3.05, Crompton Greaves Consumer 3.02 and Tech Mahindra 2.80 per cent.",
+     "s": 608.37,
+     "e": 637.36
+    }
+   ]
+  },
+  {
+   "s": 637.59,
+   "e": 653.54,
+   "sentences": [
+    {
+     "t": "The chart is computed from BSE's official bhavcopies for 22 and 23 December, cash segment, series A, and excludes rows with turnover below 5 crore rupees and one move that is a corporate action rather than a market verdict (the two bhavcopies).",
+     "s": 637.59,
+     "e": 653.54
+    }
+   ]
+  },
+  {
+   "s": 653.54,
+   "e": 661.89,
+   "sentences": [
+    {
+     "t": "Today is the last full trading session of the week in India.",
+     "s": 653.54,
+     "e": 657.52
+    },
+    {
+     "t": "Friday 25 December is the only weekday market holiday in December.",
+     "s": 657.52,
+     "e": 661.89
+    }
+   ]
+  },
+  {
+   "s": 661.95,
+   "e": 675.36,
+   "sentences": [
+    {
+     "t": "In the United States the exchanges close early today and are shut tomorrow, with equity trading resuming on Sunday 27 December at 9 pm New York time, which is Monday morning in India (Nasdaq's holiday alert).",
+     "s": 661.95,
+     "e": 675.36
+    }
+   ]
+  },
+  {
+   "s": 675.41,
+   "e": 688.93,
+   "sentences": [
+    {
+     "t": "This edition could not verify an ex-dividend or ex-date list for today at an owning source, so it prints none.",
+     "s": 675.41,
+     "e": 681.82
+    },
+    {
+     "t": "A list assembled from an aggregator is exactly the kind of plausible detail that turns out to be a day or a company wrong.",
+     "s": 681.82,
+     "e": 688.93
+    }
+   ]
+  },
+  {
+   "s": 688.99,
+   "e": 708.43,
+   "sentences": [
+    {
+     "t": "Crude did the week's work in one session.",
+     "s": 688.99,
+     "e": 692.4
+    },
+    {
+     "t": "Brent for February delivery settled at 90.65 dollars, down 3.25 dollars or 3.46 per cent, and WTI at 81.29, down 3.05 or 3.62 per cent, erasing Tuesday's gains in full (Xinhua's settle report).",
+     "s": 692.4,
+     "e": 708.43
+    }
+   ]
+  },
+  {
+   "s": 708.49,
+   "e": 735.93,
+   "sentences": [
+    {
+     "t": "Three things pushed in the same direction.",
+     "s": 708.49,
+     "e": 711.59
+    },
+    {
+     "t": "Trump ruled out immediate military action against Iran.",
+     "s": 711.59,
+     "e": 715.66
+    },
+    {
+     "t": "The dollar held near a 21-month high, which makes dollar-denominated crude more expensive for everyone else.",
+     "s": 715.66,
+     "e": 723.65
+    },
+    {
+     "t": "And American crude inventories rose by 828,000 barrels to 423.3 million in the week to 18 December, against analysts' expectations of a 764,000-barrel draw (Reuters).",
+     "s": 723.65,
+     "e": 735.93
+    }
+   ]
+  },
+  {
+   "s": 735.99,
+   "e": 754.21,
+   "sentences": [
+    {
+     "t": "The supply side is not quiet, though.",
+     "s": 735.99,
+     "e": 738.5
+    },
+    {
+     "t": "Baker Hughes reported the combined rig count up two to 614, a third consecutive weekly gain and the highest since April 2024.",
+     "s": 738.5,
+     "e": 747.0
+    },
+    {
+     "t": "Both benchmarks are still on course for their biggest annual percentage rise since 2021 (the same report).",
+     "s": 747.0,
+     "e": 754.21
+    }
+   ]
+  },
+  {
+   "s": 754.27,
+   "e": 777.07,
+   "sentences": [
+    {
+     "t": "The rupee is the transmission belt and it is not cooperating with the oil move.",
+     "s": 754.27,
+     "e": 759.41
+    },
+    {
+     "t": "It fell one paisa to 92.83, a sixth straight decline, even as crude dropped 3.46 per cent.",
+     "s": 759.41,
+     "e": 765.28
+    },
+    {
+     "t": "A currency that weakens on a day crude falls is telling you the pressure is coming from the dollar and from year-end portfolio flows rather than from the import bill (PTI's report).",
+     "s": 765.28,
+     "e": 777.07
+    }
+   ]
+  },
+  {
+   "s": 777.13,
+   "e": 794.36,
+   "sentences": [
+    {
+     "t": "The American data added a note.",
+     "s": 777.13,
+     "e": 779.04
+    },
+    {
+     "t": "Core personal consumption expenditure inflation showed headline prices 3.8 per cent higher than a year earlier, which is sticky enough that the market's rally is happening despite the inflation print rather than because of it (CNBC's close report).",
+     "s": 779.04,
+     "e": 794.36
+    }
+   ]
+  },
+  {
+   "s": 794.42,
+   "e": 800.92,
+   "sentences": [
+    {
+     "t": "Nothing here is a forecast.",
+     "s": 794.42,
+     "e": 796.0
+    },
+    {
+     "t": "The settlement prices, the inventory number and the rig count are Wednesday's facts.",
+     "s": 796.0,
+     "e": 800.92
+    }
+   ]
+  },
+  {
+   "s": 812.93,
+   "e": 832.1,
+   "sentences": [
+    {
+     "t": "Since what the company calls the Hugging Face incident, it has required safety cases for novel research workloads.",
+     "s": 812.93,
+     "e": 819.87
+    },
+    {
+     "t": "Every research job involving inference must now be covered by an approved safety case before it can run, and a system called Control Room enforces that automatically across its research infrastructure.",
+     "s": 819.87,
+     "e": 832.1
+    }
+   ]
+  },
+  {
+   "s": 832.16,
+   "e": 864.02,
+   "sentences": [
+    {
+     "t": "Each case answers three questions: how aligned the model checkpoints used in the workload are, whether the perimeter of the workload limits what the model can send out, and whether the model can be monitored during the run to catch behaviour nobody wants.",
+     "s": 832.16,
+     "e": 847.66
+    },
+    {
+     "t": "Workload owners support the case with evidence from red-teaming and evaluations, and it is reviewed by research and safety leads and, where required, by the company's internal Safety Advisory Group and the safety and security committee of the OpenAI Foundation's board.",
+     "s": 847.66,
+     "e": 864.02
+    }
+   ]
+  },
+  {
+   "s": 864.2,
+   "e": 884.71,
+   "sentences": [
+    {
+     "t": "The admission is this sentence, in the company's own words: rolling out safety cases came at a significant cost to the speed of research, and early on researchers sometimes had to wait for multiple approvals before they could run a single experiment.",
+     "s": 864.2,
+     "e": 879.41
+    },
+    {
+     "t": "It says it has since become more precise about which experiments need the extra review.",
+     "s": 879.41,
+     "e": 884.71
+    }
+   ]
+  },
+  {
+   "s": 884.77,
+   "e": 891.87,
+   "sentences": [
+    {
+     "t": "The company is also publishing a redacted safety case, which is the first one this paper has seen published by a lab.",
+     "s": 884.77,
+     "e": 891.87
+    }
+   ]
+  },
+  {
+   "s": 891.93,
+   "e": 905.46,
+   "sentences": [
+    {
+     "t": "That is the whole item.",
+     "s": 891.93,
+     "e": 893.33
+    },
+    {
+     "t": "It is a process story rather than a capability story, and this paper prints it as one: a lab describing the machinery it built to slow itself down, and saying plainly that the machinery cost it time.",
+     "s": 893.33,
+     "e": 905.46
+    }
+   ]
+  },
+  {
+   "s": 905.52,
+   "e": 914.2,
+   "sentences": [
+    {
+     "t": "The phrase is borrowed from industries where being wrong kills people, and it is worth knowing what it means before the word becomes wallpaper.",
+     "s": 905.52,
+     "e": 914.2
+    }
+   ]
+  },
+  {
+   "s": 914.26,
+   "e": 938.77,
+   "sentences": [
+    {
+     "t": "A safety case is an argument, backed by evidence, that a specific activity is safe enough to run under specific conditions.",
+     "s": 914.26,
+     "e": 921.76
+    },
+    {
+     "t": "It is not a test and it is not a certificate.",
+     "s": 921.76,
+     "e": 924.5
+    },
+    {
+     "t": "In aviation and in nuclear power it is a structured document that says: here is what could go wrong, here is what we have done about it, here is the evidence that those measures work, and here is how we will know if they stop working.",
+     "s": 924.5,
+     "e": 938.77
+    }
+   ]
+  },
+  {
+   "s": 938.83,
+   "e": 963.34,
+   "sentences": [
+    {
+     "t": "Applied to a model training run, the argument has three parts, which is exactly the structure OpenAI describes.",
+     "s": 938.83,
+     "e": 945.61
+    },
+    {
+     "t": "The first is the model itself: are the checkpoints being used aligned in the way the company believes they are.",
+     "s": 945.61,
+     "e": 952.4
+    },
+    {
+     "t": "The second is containment: if the model tries to do something it should not, can it get out of the environment.",
+     "s": 952.4,
+     "e": 959.18
+    },
+    {
+     "t": "The third is monitoring: while the run is going, will anyone notice.",
+     "s": 959.18,
+     "e": 963.34
+    }
+   ]
+  },
+  {
+   "s": 963.52,
+   "e": 979.06,
+   "sentences": [
+    {
+     "t": "What makes it a case rather than a checklist is that a person signs it, and that the signer can be wrong.",
+     "s": 963.52,
+     "e": 969.92
+    },
+    {
+     "t": "That is also why the company's admission about research speed matters: a safety case that costs nothing to produce is not a safety case, it is a form.",
+     "s": 969.92,
+     "e": 979.06
+    }
+   ]
+  },
+  {
+   "s": 979.12,
+   "e": 994.65,
+   "sentences": [
+    {
+     "t": "Whether this machinery works is not a question this paper can answer.",
+     "s": 979.12,
+     "e": 983.34
+    },
+    {
+     "t": "What it can say is that a lab has now described the three questions it asks itself, published one redacted case, and stated the price it pays in time.",
+     "s": 983.34,
+     "e": 992.51
+    },
+    {
+     "t": "Those are facts with dates on them.",
+     "s": 992.51,
+     "e": 994.65
+    }
+   ]
+  },
+  {
+   "s": 994.65,
+   "e": 1001.16,
+   "sentences": [
+    {
+     "t": "Scored on Wednesday's official closes.",
+     "s": 994.65,
+     "e": 996.98
+    },
+    {
+     "t": "Nothing resolved: no published target and no published stop was hit.",
+     "s": 996.98,
+     "e": 1001.16
+    }
+   ]
+  },
+  {
+   "s": 1001.22,
+   "e": 1033.13,
+   "sentences": [
+    {
+     "t": "Kotak Mahindra Bank closed at 509.60 rupees, down 0.95 per cent, a forty-first consecutive session above its 437.55 trigger, with the close 16.47 per cent above it and the 420 stop 17.58 per cent below.",
+     "s": 1001.22,
+     "e": 1019.9
+    },
+    {
+     "t": "The session high of 516.20 did not reach the trigger's business, because the trigger was long since behind it (BSE's bhavcopy for 23 December).",
+     "s": 1019.9,
+     "e": 1033.13
+    }
+   ]
+  },
+  {
+   "s": 1033.19,
+   "e": 1059.18,
+   "sentences": [
+    {
+     "t": "ONGC closed at 217.25, up 0.58 per cent, still below the 218.50 coil floor and now 0.57 per cent beneath it, a seventh consecutive close below.",
+     "s": 1033.19,
+     "e": 1047.38
+    },
+    {
+     "t": "The session high of 217.35 stopped short of the floor, and the 228 breakout line is 4.95 per cent away (the same file).",
+     "s": 1047.38,
+     "e": 1059.18
+    }
+   ]
+  },
+  {
+   "s": 1059.24,
+   "e": 1085.97,
+   "sentences": [
+    {
+     "t": "JSW Steel closed at 1,308.10, down 0.43 per cent, with the 1,370 target 4.73 per cent away and the 1,158.95 floor 11.40 per cent below.",
+     "s": 1059.24,
+     "e": 1076.03
+    },
+    {
+     "t": "Reward-to-risk at the worst fill of 1,222.30 stays at 2.33 to 1 (the same file).",
+     "s": 1076.03,
+     "e": 1085.97
+    }
+   ]
+  },
+  {
+   "s": 1086.03,
+   "e": 1105.82,
+   "sentences": [
+    {
+     "t": "Hindalco closed at 919.10, down 0.49 per cent.",
+     "s": 1086.03,
+     "e": 1090.26
+    },
+    {
+     "t": "It traded down to 909.00, below the 911 to 912 zone, and closed back above it, 0.78 per cent over the top.",
+     "s": 1090.26,
+     "e": 1100.02
+    },
+    {
+     "t": "Still no published stop, so still not sizeable (the same file).",
+     "s": 1100.02,
+     "e": 1105.82
+    }
+   ]
+  },
+  {
+   "s": 1105.88,
+   "e": 1133.88,
+   "sentences": [
+    {
+     "t": "The four rules that keep the board honest, unchanged: a setup activates only if the zone fills before any prior-day trade at or below the stop; entry is assumed at the worst price in the published zone; reward-to-risk is computed from that worst fill to the published stop and target; and every published setup stays on the board until its target or its stop resolves it, with resolved lines moving to the ledger at a 0.3 per cent cost convention.",
+     "s": 1105.88,
+     "e": 1133.88
+    }
+   ]
+  },
+  {
+   "s": 1133.88,
+   "e": 1142.94,
+   "sentences": [
+    {
+     "t": "Thursday 24 December, today: the last full session of the week in India, and an early close in the United States (Nasdaq's holiday alert).",
+     "s": 1133.88,
+     "e": 1142.94
+    }
+   ]
+  },
+  {
+   "s": 1142.99,
+   "e": 1149.34,
+   "sentences": [
+    {
+     "t": "Friday 25 December: the market is closed for Christmas, the only weekday holiday in December.",
+     "s": 1142.99,
+     "e": 1149.34
+    }
+   ]
+  },
+  {
+   "s": 1149.39,
+   "e": 1157.75,
+   "sentences": [
+    {
+     "t": "Monday 28 December: the first session after the holiday, with American markets having reopened on Sunday evening New York time.",
+     "s": 1149.39,
+     "e": 1157.75
+    }
+   ]
+  },
+  {
+   "s": 1157.81,
+   "e": 1171.19,
+   "sentences": [
+    {
+     "t": "The following week brings the year's final sessions, which are thin on volume and heavy on positioning, and January's first week, when the trade truce extension signed this week begins to be tested in practice rather than announced.",
+     "s": 1157.81,
+     "e": 1171.19
+    }
+   ]
+  },
+  {
+   "s": 1171.25,
+   "e": 1230.93,
+   "sentences": [
+    {
+     "t": "Sources read for this edition: BusinessLine's report of Wednesday's session for the index, sector and breadth numbers and for the two attributed explanations of the rebound; CNBC-TV18 and the Financial Express for the provisional flows; PTI for the rupee's close, its intraday range and its sixth consecutive decline; Xinhua for the Brent and WTI settles and Reuters, carried by Investing.com, for the reason, the inventory build, the rig count and the dollar's level; CNBC and the Associated Press for the American close, the trade truce extension and the chip stocks; Nasdaq's own trader alert for the holiday calendar; OpenAI's safety-cases update of 22 December for the AI item; Eternal's Q2 FY27 shareholders' letter of 21 October 2026 and the exchange filing of the same document for the long read; and BSE's official bhavcopies for 22 and 23 December for every individual stock print and every board calculation in this paper.",
+     "s": 1171.25,
+     "e": 1230.93
+    }
+   ]
+  },
+  {
+   "s": 1231.1,
+   "e": 1243.27,
+   "sentences": [
+    {
+     "t": "The oil settle is printed from Xinhua and Reuters rather than from the Dow Jones settle report this paper usually carries, because that file was not located for Wednesday's session.",
+     "s": 1231.1,
+     "e": 1241.59
+    },
+    {
+     "t": "Both wires agree to the cent.",
+     "s": 1241.59,
+     "e": 1243.27
+    }
+   ]
+  },
+  {
+   "s": 1243.33,
+   "e": 1259.64,
+   "sentences": [
+    {
+     "t": "Two things are deliberately missing.",
+     "s": 1243.33,
+     "e": 1245.58
+    },
+    {
+     "t": "No ex-dividend or ex-date list is printed for today, because none could be verified at an owning source.",
+     "s": 1245.58,
+     "e": 1252.08
+    },
+    {
+     "t": "And Bosch Ltd's 94.15 per cent fall is excluded from the movers chart: that is a demerger, not a verdict from the market.",
+     "s": 1252.08,
+     "e": 1259.64
+    }
+   ]
+  },
+  {
+   "s": 1259.7,
+   "e": 1271.06,
+   "sentences": [
+    {
+     "t": "The AI item is a process story and is described as one.",
+     "s": 1259.7,
+     "e": 1262.91
+    },
+    {
+     "t": "No capability claim, no benchmark number and no view on whether the company's approach works is printed, because none of those was verified.",
+     "s": 1262.91,
+     "e": 1271.06
+    }
+   ]
+  },
+  {
+   "s": 1271.12,
+   "e": 1283.92,
+   "sentences": [
+    {
+     "t": "This paper reports and explains; it does not predict.",
+     "s": 1271.12,
+     "e": 1274.43
+    },
+    {
+     "t": "No view on where crude goes after a 3.46 per cent fall, whether the rebound holds, what the rupee does next, or how Eternal's store expansion turns out.",
+     "s": 1274.43,
+     "e": 1283.92
+    }
+   ]
+  }
+ ]
+}

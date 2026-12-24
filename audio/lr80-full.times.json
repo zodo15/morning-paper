@@ -1,0 +1,954 @@
+{
+ "version": 1,
+ "audio": "audio/lr80-full.mp3",
+ "blocks": [
+  {
+   "s": 68.23,
+   "e": 70.74,
+   "sentences": [
+    {
+     "t": "Chapter 1.",
+     "s": 68.23,
+     "e": 68.88
+    },
+    {
+     "t": "A letter, not a press release",
+     "s": 68.88,
+     "e": 70.74
+    }
+   ]
+  },
+  {
+   "s": 70.86,
+   "e": 88.5,
+   "sentences": [
+    {
+     "t": "The most interesting thing an Indian company published this quarter was a shareholders' letter that spent several pages arguing about artificial intelligence, and the company was not a software firm.",
+     "s": 70.86,
+     "e": 83.39
+    },
+    {
+     "t": "(Eternal's Q2 FY27 shareholders' letter; the exchange filing of the same letter).",
+     "s": 83.39,
+     "e": 88.5
+    }
+   ]
+  },
+  {
+   "s": 88.55,
+   "e": 126.69,
+   "sentences": [
+    {
+     "t": "Eternal, which used to be called Zomato, reported for the quarter to September 2026: consolidated adjusted revenue of 24,621 crore rupees, up 76 per cent from a year earlier; net order value across its consumer businesses of 35,644 crore rupees, up 54 per cent; and adjusted operating profit of 666 crore rupees, up 197 per cent.",
+     "s": 88.55,
+     "e": 114.75
+    },
+    {
+     "t": "Those are the numbers.",
+     "s": 114.75,
+     "e": 116.5
+    },
+    {
+     "t": "The argument is what the letter does with them.",
+     "s": 116.5,
+     "e": 120.24
+    },
+    {
+     "t": "(Eternal's Q2 FY27 shareholders' letter; the exchange filing of the same letter).",
+     "s": 120.24,
+     "e": 126.69
+    }
+   ]
+  },
+  {
+   "s": 126.75,
+   "e": 164.24,
+   "sentences": [
+    {
+     "t": "The argument is that a dark store which receives an order, assigns a picker, and dispatches a rider inside a ten-minute window is a sequence of physical actions that no software agent can perform or route around, and that this is why the business is defensible in a world where agents do the shopping.",
+     "s": 126.75,
+     "e": 145.19
+    },
+    {
+     "t": "The letter puts its food delivery and quick commerce businesses in what it calls the low-risk zone against that threat, and its live events business in the medium-to-high zone, because a concert ticket can be bought from anywhere.",
+     "s": 145.19,
+     "e": 159.28
+    },
+    {
+     "t": "(Eternal's Q2 FY27 shareholders' letter; the exchange filing of the same letter).",
+     "s": 159.28,
+     "e": 164.24
+    }
+   ]
+  },
+  {
+   "s": 164.3,
+   "e": 178.84,
+   "sentences": [
+    {
+     "t": "That is a management team telling its owners where it thinks it is safe.",
+     "s": 164.3,
+     "e": 168.91
+    },
+    {
+     "t": "It is also, read carefully, a statement about what the company has become.",
+     "s": 168.91,
+     "e": 173.65
+    },
+    {
+     "t": "(Eternal's Q2 FY27 shareholders' letter; the exchange filing of the same letter).",
+     "s": 173.65,
+     "e": 178.84
+    }
+   ]
+  },
+  {
+   "s": 178.9,
+   "e": 180.33,
+   "sentences": [
+    {
+     "t": "Chapter 2.",
+     "s": 178.9,
+     "e": 179.58
+    },
+    {
+     "t": "What it was",
+     "s": 179.58,
+     "e": 180.33
+    }
+   ]
+  },
+  {
+   "s": 180.45,
+   "e": 195.11,
+   "sentences": [
+    {
+     "t": "Zomato began as a restaurant discovery site, a place to look at menus and read reviews, and it became a delivery company by adding the thing the listings could not do: move the food.",
+     "s": 180.45,
+     "e": 191.34
+    },
+    {
+     "t": "(Reuters on the rebrand; the company's letter of introduction).",
+     "s": 191.34,
+     "e": 195.11
+    }
+   ]
+  },
+  {
+   "s": 195.17,
+   "e": 221.98,
+   "sentences": [
+    {
+     "t": "The business that made it famous is still the one that pays.",
+     "s": 195.17,
+     "e": 199.35
+    },
+    {
+     "t": "Food delivery reported net order value of 11,445 crore rupees for the quarter, up 21.5 per cent from a year earlier, and the company says that growth has now accelerated for five consecutive quarters.",
+     "s": 199.35,
+     "e": 213.28
+    },
+    {
+     "t": "Its adjusted operating margin was 5.5 per cent of order value.",
+     "s": 213.28,
+     "e": 217.59
+    },
+    {
+     "t": "(Reuters on the rebrand; the company's letter of introduction).",
+     "s": 217.59,
+     "e": 221.98
+    }
+   ]
+  },
+  {
+   "s": 222.04,
+   "e": 244.69,
+   "sentences": [
+    {
+     "t": "The long arc matters more than the quarter.",
+     "s": 222.04,
+     "e": 224.94
+    },
+    {
+     "t": "Food delivery order value has more than doubled in four years, from 18,160 crore rupees in the year to March 2022 to the current run rate, which is a sentence about a market that kept growing after everyone had declared it mature.",
+     "s": 224.94,
+     "e": 240.44
+    },
+    {
+     "t": "(Reuters on the rebrand; the company's letter of introduction).",
+     "s": 240.44,
+     "e": 244.69
+    }
+   ]
+  },
+  {
+   "s": 244.75,
+   "e": 277.64,
+   "sentences": [
+    {
+     "t": "In February 2025 the company renamed itself Eternal and said why.",
+     "s": 244.75,
+     "e": 248.74
+    },
+    {
+     "t": "Its founder, Deepinder Goyal, put it in the letter to shareholders: the company had thought of renaming itself publicly when something beyond Zomato became a significant driver of its future, and with Blinkit, that moment had arrived.",
+     "s": 248.74,
+     "e": 263.13
+    },
+    {
+     "t": "The company now comprises four businesses: Zomato for food delivery, Blinkit for quick commerce, District for live events and dining out, and Hyperpure for kitchen supplies.",
+     "s": 263.13,
+     "e": 273.77
+    },
+    {
+     "t": "(Reuters on the rebrand; the company's letter of introduction).",
+     "s": 273.77,
+     "e": 277.64
+    }
+   ]
+  },
+  {
+   "s": 277.88,
+   "e": 280.44,
+   "sentences": [
+    {
+     "t": "Chapter 3.",
+     "s": 277.88,
+     "e": 278.55
+    },
+    {
+     "t": "The acquisition nobody liked",
+     "s": 278.55,
+     "e": 280.44
+    }
+   ]
+  },
+  {
+   "s": 301.42,
+   "e": 341.64,
+   "sentences": [
+    {
+     "t": "Four years later the segment's numbers answer the argument.",
+     "s": 301.42,
+     "e": 306.21
+    },
+    {
+     "t": "Blinkit reported net order value of 20,940 crore rupees for the quarter, up 79.3 per cent from a year earlier and 22.2 per cent from the previous quarter.",
+     "s": 306.21,
+     "e": 318.73
+    },
+    {
+     "t": "It added 308 net new stores in three months, taking the total to 2,751.",
+     "s": 318.73,
+     "e": 324.5
+    },
+    {
+     "t": "And its adjusted operating margin improved for the sixth consecutive quarter to 0.9 per cent of order value, which turned a 156 crore rupee loss a year earlier into a 184 crore rupee profit.",
+     "s": 324.5,
+     "e": 339.94
+    },
+    {
+     "t": "(the Q2 FY27 letter).",
+     "s": 339.94,
+     "e": 341.64
+    }
+   ]
+  },
+  {
+   "s": 341.76,
+   "e": 364.89,
+   "sentences": [
+    {
+     "t": "That is the pivot of this story, and it is worth stating plainly: the business that was supposed to be a distraction is now the larger of the two by order value, 20,940 crore against food delivery's 11,445 crore, and it is profitable before the food business's margin has moved much at all.",
+     "s": 341.76,
+     "e": 363.32
+    },
+    {
+     "t": "(the Q2 FY27 letter).",
+     "s": 363.32,
+     "e": 364.89
+    }
+   ]
+  },
+  {
+   "s": 364.95,
+   "e": 387.29,
+   "sentences": [
+    {
+     "t": "The customer base is 37 million monthly transacting customers.",
+     "s": 364.95,
+     "e": 370.19
+    },
+    {
+     "t": "The company's guidance, given in the same letter, is to cross 3,500 stores by March 2027 and about 5,000 by March 2028, raised from an earlier target of 3,000 stores for March 2027.",
+     "s": 370.19,
+     "e": 385.51
+    },
+    {
+     "t": "(the Q2 FY27 letter).",
+     "s": 385.51,
+     "e": 387.29
+    }
+   ]
+  },
+  {
+   "s": 387.35,
+   "e": 389.62,
+   "sentences": [
+    {
+     "t": "Chapter 4.",
+     "s": 387.35,
+     "e": 388.02
+    },
+    {
+     "t": "The other two businesses",
+     "s": 388.02,
+     "e": 389.62
+    }
+   ]
+  },
+  {
+   "s": 389.74,
+   "e": 410.41,
+   "sentences": [
+    {
+     "t": "District, the going-out business that sells movie, event and dining bookings, reported order value of 3,259 crore rupees, up 58 per cent, with its adjusted operating margin improving to minus 2.0 per cent from minus 3.1 per cent.",
+     "s": 389.74,
+     "e": 406.41
+    },
+    {
+     "t": "Its loss was flat at 64 crore rupees.",
+     "s": 406.41,
+     "e": 409.1
+    },
+    {
+     "t": "(the same letter).",
+     "s": 409.1,
+     "e": 410.41
+    }
+   ]
+  },
+  {
+   "s": 426.8,
+   "e": 448.26,
+   "sentences": [
+    {
+     "t": "Neither is a profit centre.",
+     "s": 426.8,
+     "e": 428.43
+    },
+    {
+     "t": "Both are worth their place in the story for a different reason: they are the parts of the company that make the other two harder to copy.",
+     "s": 428.43,
+     "e": 436.69
+    },
+    {
+     "t": "Hyperpure is sourcing and quality control that a competitor has to build from nothing.",
+     "s": 436.69,
+     "e": 441.87
+    },
+    {
+     "t": "District is the demand side of the restaurant business that feeds the delivery business.",
+     "s": 441.87,
+     "e": 447.17
+    },
+    {
+     "t": "(the same letter).",
+     "s": 447.17,
+     "e": 448.26
+    }
+   ]
+  },
+  {
+   "s": 448.37,
+   "e": 467.15,
+   "sentences": [
+    {
+     "t": "The company's own description of why private labels matter is the same idea from the other end.",
+     "s": 448.37,
+     "e": 454.07
+    },
+    {
+     "t": "Blinkit, it says, is the distribution and discovery platform for thousands of brands, many of them emerging, and Hyperpure already gives it the sourcing and quality control that a private label needs.",
+     "s": 454.07,
+     "e": 466.07
+    },
+    {
+     "t": "(the same letter).",
+     "s": 466.07,
+     "e": 467.15
+    }
+   ]
+  },
+  {
+   "s": 467.33,
+   "e": 469.83,
+   "sentences": [
+    {
+     "t": "Chapter 5.",
+     "s": 467.33,
+     "e": 467.98
+    },
+    {
+     "t": "How the stores actually grow",
+     "s": 467.98,
+     "e": 469.83
+    }
+   ]
+  },
+  {
+   "s": 469.95,
+   "e": 477.04,
+   "sentences": [
+    {
+     "t": "The letter contains a passage that is unusual in a shareholder document, about how a store fills up.",
+     "s": 469.95,
+     "e": 475.96
+    },
+    {
+     "t": "(the same letter).",
+     "s": 475.96,
+     "e": 477.04
+    }
+   ]
+  },
+  {
+   "s": 477.1,
+   "e": 503.56,
+   "sentences": [
+    {
+     "t": "Each store has a finite capacity to serve, the company says, and the constraint is not demand but the sequence inside the building: a picker has to find the item, someone has to assign and dispatch, and all of it has to fit inside a ten-minute promise.",
+     "s": 477.1,
+     "e": 492.43
+    },
+    {
+     "t": "New stores in smaller cities, it says, reach 1,000 orders a day in about the same time as new stores in the metros, which is a claim about how portable the model is.",
+     "s": 492.43,
+     "e": 502.46
+    },
+    {
+     "t": "(the same letter).",
+     "s": 502.46,
+     "e": 503.56
+    }
+   ]
+  },
+  {
+   "s": 503.62,
+   "e": 517.98,
+   "sentences": [
+    {
+     "t": "That is the operational claim underneath the growth: the unit is not a shop, it is a queue with a deadline, and the company's expansion is a bet that the queue can be replicated faster than competitors can copy the format.",
+     "s": 503.62,
+     "e": 516.9
+    },
+    {
+     "t": "(the same letter).",
+     "s": 516.9,
+     "e": 517.98
+    }
+   ]
+  },
+  {
+   "s": 518.04,
+   "e": 536.93,
+   "sentences": [
+    {
+     "t": "The cost of that bet shows up in the margins of new stores, which weigh on profitability in their early months.",
+     "s": 518.04,
+     "e": 524.7
+    },
+    {
+     "t": "The company expects the improvement in its mature stores and cities to more than offset that, which is the sort of expectation that either shows up in the next four quarters or does not.",
+     "s": 524.7,
+     "e": 535.85
+    },
+    {
+     "t": "(the same letter).",
+     "s": 535.85,
+     "e": 536.93
+    }
+   ]
+  },
+  {
+   "s": 536.99,
+   "e": 539.19,
+   "sentences": [
+    {
+     "t": "Chapter 6.",
+     "s": 536.99,
+     "e": 537.64
+    },
+    {
+     "t": "What the competition did",
+     "s": 537.64,
+     "e": 539.19
+    }
+   ]
+  },
+  {
+   "s": 539.31,
+   "e": 557.67,
+   "sentences": [
+    {
+     "t": "The letter is candid that competition changed the arithmetic.",
+     "s": 539.31,
+     "e": 542.97
+    },
+    {
+     "t": "Across its more contested markets, it says, new stores are performing differently from what it had anticipated; in the metros it is usually competing for a market that already exists, while in smaller cities it is creating one.",
+     "s": 542.97,
+     "e": 556.59
+    },
+    {
+     "t": "(the same letter).",
+     "s": 556.59,
+     "e": 557.67
+    }
+   ]
+  },
+  {
+   "s": 557.73,
+   "e": 578.41,
+   "sentences": [
+    {
+     "t": "That distinction is the whole competitive story in one line.",
+     "s": 557.73,
+     "e": 561.33
+    },
+    {
+     "t": "In a metro, quick commerce is a fight over customers who already order in ten minutes from somebody.",
+     "s": 561.33,
+     "e": 567.35
+    },
+    {
+     "t": "In a smaller city, the first operator to put a dark store in the right place is not taking share, it is building a habit, and the cost of being second is much higher.",
+     "s": 567.35,
+     "e": 577.32
+    },
+    {
+     "t": "(the same letter).",
+     "s": 577.32,
+     "e": 578.41
+    }
+   ]
+  },
+  {
+   "s": 578.47,
+   "e": 603.2,
+   "sentences": [
+    {
+     "t": "The format has been copied.",
+     "s": 578.47,
+     "e": 580.14
+    },
+    {
+     "t": "Reliance's JioMart, Amazon's Indian business and Walmart's Flipkart have all built quick commerce operations, and Swiggy's Instamart has been in the market since before Blinkit was bought.",
+     "s": 580.14,
+     "e": 591.83
+    },
+    {
+     "t": "The category that looked like a subsidy war in 2022 is now four well-capitalised companies and a question about which of them can make the unit economics work first.",
+     "s": 591.83,
+     "e": 602.08
+    },
+    {
+     "t": "(the same letter).",
+     "s": 602.08,
+     "e": 603.2
+    }
+   ]
+  },
+  {
+   "s": 603.32,
+   "e": 606.12,
+   "sentences": [
+    {
+     "t": "Chapter 7.",
+     "s": 603.32,
+     "e": 604.0
+    },
+    {
+     "t": "The AI argument, read carefully",
+     "s": 604.0,
+     "e": 606.12
+    }
+   ]
+  },
+  {
+   "s": 606.24,
+   "e": 614.22,
+   "sentences": [
+    {
+     "t": "The letter's AI section is the part worth arguing with, because it is the part the company is least able to prove.",
+     "s": 606.24,
+     "e": 613.13
+    },
+    {
+     "t": "(the same letter).",
+     "s": 613.13,
+     "e": 614.22
+    }
+   ]
+  },
+  {
+   "s": 614.28,
+   "e": 636.45,
+   "sentences": [
+    {
+     "t": "Its claim is that food delivery and quick commerce sit in a low-risk zone because an agent cannot pick a product off a shelf, and because reordered carts are in low single digits on both apps, so the behaviour an agent would automate barely exists.",
+     "s": 614.28,
+     "e": 629.14
+    },
+    {
+     "t": "District sits in the medium-to-high zone because a ticket is a ticket and an agent can buy one anywhere.",
+     "s": 629.14,
+     "e": 635.37
+    },
+    {
+     "t": "(the same letter).",
+     "s": 635.37,
+     "e": 636.45
+    }
+   ]
+  },
+  {
+   "s": 636.51,
+   "e": 659.57,
+   "sentences": [
+    {
+     "t": "That is a defensible position and it is also a position taken by a company that has an interest in it.",
+     "s": 636.51,
+     "e": 642.62
+    },
+    {
+     "t": "The counter-argument is that the agent does not need to pick anything: it needs to be the interface through which the order is placed, and if it can compare a ten-minute delivery against a scheduled one, the ten-minute promise stops being a moat and becomes a cost.",
+     "s": 642.62,
+     "e": 658.49
+    },
+    {
+     "t": "(the same letter).",
+     "s": 658.49,
+     "e": 659.57
+    }
+   ]
+  },
+  {
+   "s": 659.63,
+   "e": 679.65,
+   "sentences": [
+    {
+     "t": "What the letter does not claim, and this paper will not claim for it, is that the question is settled.",
+     "s": 659.63,
+     "e": 665.78
+    },
+    {
+     "t": "It says the company has been thinking about which of its businesses an agent can disintermediate, and it names the ones it thinks it can defend.",
+     "s": 665.78,
+     "e": 674.47
+    },
+    {
+     "t": "That is more than most managements have published.",
+     "s": 674.47,
+     "e": 677.48
+    },
+    {
+     "t": "It is not a proof.",
+     "s": 677.48,
+     "e": 678.57
+    },
+    {
+     "t": "(the same letter).",
+     "s": 678.57,
+     "e": 679.65
+    }
+   ]
+  },
+  {
+   "s": 679.71,
+   "e": 682.39,
+   "sentences": [
+    {
+     "t": "Chapter 8.",
+     "s": 679.71,
+     "e": 680.38
+    },
+    {
+     "t": "The numbers behind the promise",
+     "s": 680.38,
+     "e": 682.39
+    }
+   ]
+  },
+  {
+   "s": 682.51,
+   "e": 688.0,
+   "sentences": [
+    {
+     "t": "Three numbers hold the quarter together.",
+     "s": 682.51,
+     "e": 684.92
+    },
+    {
+     "t": "(the same letter; the results table in the filing).",
+     "s": 684.92,
+     "e": 688.0
+    }
+   ]
+  },
+  {
+   "s": 688.06,
+   "e": 702.36,
+   "sentences": [
+    {
+     "t": "Revenue growth of 76 per cent against like-for-like growth of 58 per cent is the first: the gap is acquisitions and new capacity, and the company is careful to give both.",
+     "s": 688.06,
+     "e": 699.06
+    },
+    {
+     "t": "(the same letter; the results table in the filing).",
+     "s": 699.06,
+     "e": 702.36
+    }
+   ]
+  },
+  {
+   "s": 702.42,
+   "e": 724.41,
+   "sentences": [
+    {
+     "t": "Operating profit of 666 crore rupees on 35,644 crore of consumer order value is the second: that is a margin of under 2 per cent on the value of what moves through the platform, which is the number that tells you how much room there is before anyone gets rich.",
+     "s": 702.42,
+     "e": 720.8
+    },
+    {
+     "t": "(the same letter; the results table in the filing).",
+     "s": 720.8,
+     "e": 724.41
+    }
+   ]
+  },
+  {
+   "s": 724.47,
+   "e": 739.84,
+   "sentences": [
+    {
+     "t": "And the store count, 2,751 rising to a guided 5,000 by March 2028, is the third: it is the only one of the three that is a promise rather than a result.",
+     "s": 724.47,
+     "e": 735.98
+    },
+    {
+     "t": "(the same letter; the results table in the filing).",
+     "s": 735.98,
+     "e": 739.84
+    }
+   ]
+  },
+  {
+   "s": 739.9,
+   "e": 757.12,
+   "sentences": [
+    {
+     "t": "Read together, they describe a company that has solved demand and is now testing whether the supply side, which in this business means real estate, staffing and cold chain in hundreds of Indian cities, scales at the same rate as the app.",
+     "s": 739.9,
+     "e": 754.07
+    },
+    {
+     "t": "(the same letter; the results table in the filing).",
+     "s": 754.07,
+     "e": 757.12
+    }
+   ]
+  },
+  {
+   "s": 757.18,
+   "e": 758.79,
+   "sentences": [
+    {
+     "t": "Chapter 9.",
+     "s": 757.18,
+     "e": 757.88
+    },
+    {
+     "t": "What to watch",
+     "s": 757.88,
+     "e": 758.79
+    }
+   ]
+  },
+  {
+   "s": 758.91,
+   "e": 762.25,
+   "sentences": [
+    {
+     "t": "Four things, none of them a forecast.",
+     "s": 758.91,
+     "e": 761.16
+    },
+    {
+     "t": "(the same letter).",
+     "s": 761.16,
+     "e": 762.25
+    }
+   ]
+  },
+  {
+   "s": 762.31,
+   "e": 776.01,
+   "sentences": [
+    {
+     "t": "First, the store number each quarter against the guidance of 3,500 by March 2027.",
+     "s": 762.31,
+     "e": 768.12
+    },
+    {
+     "t": "A guidance raise is easy; hitting it in the March quarter, which is seasonally soft, is not.",
+     "s": 768.12,
+     "e": 774.72
+    },
+    {
+     "t": "(the same letter).",
+     "s": 774.72,
+     "e": 776.01
+    }
+   ]
+  },
+  {
+   "s": 776.07,
+   "e": 793.71,
+   "sentences": [
+    {
+     "t": "Second, the quick commerce margin.",
+     "s": 776.07,
+     "e": 778.3
+    },
+    {
+     "t": "Sixth consecutive quarter of improvement to 0.9 per cent is the number to hold in mind, because a business that is profitable at 0.9 per cent is profitable by a hair, and a bad quarter in any one city can take it back.",
+     "s": 778.3,
+     "e": 792.54
+    },
+    {
+     "t": "(the same letter).",
+     "s": 792.54,
+     "e": 793.71
+    }
+   ]
+  },
+  {
+   "s": 793.77,
+   "e": 810.28,
+   "sentences": [
+    {
+     "t": "Third, District.",
+     "s": 793.77,
+     "e": 794.9
+    },
+    {
+     "t": "A loss of 64 crore rupees on 3,259 crore of order value is a business being carried for its strategic value rather than its profit, and the company's own AI argument is the reason to keep carrying it.",
+     "s": 794.9,
+     "e": 809.01
+    },
+    {
+     "t": "(the same letter).",
+     "s": 809.01,
+     "e": 810.28
+    }
+   ]
+  },
+  {
+   "s": 810.34,
+   "e": 822.26,
+   "sentences": [
+    {
+     "t": "Fourth, the competition's unit economics.",
+     "s": 810.34,
+     "e": 812.81
+    },
+    {
+     "t": "Quick commerce in India is now a four-way fight, and the first operator to show a durable margin at scale sets the price for everyone else.",
+     "s": 812.81,
+     "e": 821.18
+    },
+    {
+     "t": "(the same letter).",
+     "s": 821.18,
+     "e": 822.26
+    }
+   ]
+  },
+  {
+   "s": 822.32,
+   "e": 823.15,
+   "sentences": [
+    {
+     "t": "10.",
+     "s": 822.32,
+     "e": 822.53
+    },
+    {
+     "t": "The point",
+     "s": 822.53,
+     "e": 823.15
+    }
+   ]
+  },
+  {
+   "s": 823.27,
+   "e": 845.02,
+   "sentences": [
+    {
+     "t": "Eternal is a company that began as a directory, became a delivery business, bought a grocery business that most people thought was a mistake, renamed itself after the thing that had become its future, and now reports a quarter in which the grocery business is bigger than the delivery business and profitable for the first time.",
+     "s": 823.27,
+     "e": 843.71
+    },
+    {
+     "t": "(the Q2 FY27 letter).",
+     "s": 843.71,
+     "e": 845.02
+    }
+   ]
+  },
+  {
+   "s": 845.08,
+   "e": 862.9,
+   "sentences": [
+    {
+     "t": "Along the way it has made the argument that the physical world is the last defensible place to stand: that a picker in a dark store at eleven at night is not something a model can replace, and that the ten-minute promise is therefore an asset rather than a cost.",
+     "s": 845.08,
+     "e": 861.58
+    },
+    {
+     "t": "(the Q2 FY27 letter).",
+     "s": 861.58,
+     "e": 862.9
+    }
+   ]
+  },
+  {
+   "s": 862.96,
+   "e": 886.44,
+   "sentences": [
+    {
+     "t": "Whether that is true will be decided by things this paper cannot see, which is the ordinary condition of every business.",
+     "s": 862.96,
+     "e": 870.45
+    },
+    {
+     "t": "What can be said with a date on it is that the company put the argument in writing, attached the numbers that support it, and named the part of its own business it thinks is vulnerable.",
+     "s": 870.45,
+     "e": 882.01
+    },
+    {
+     "t": "That is more than most letters to shareholders do.",
+     "s": 882.01,
+     "e": 885.13
+    },
+    {
+     "t": "(the Q2 FY27 letter).",
+     "s": 885.13,
+     "e": 886.44
+    }
+   ]
+  }
+ ]
+}
