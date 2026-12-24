@@ -11254,16 +11254,7 @@
           }
         ]
       }
-    ],
-    "audio": {
-      "full": "audio/lr76-full.mp3",
-      "durations": {
-        "full": 1086.7
-      },
-      "times": {
-        "full": "audio/lr76-full.times.json"
-      }
-    }
+    ]
   },
   "77": {
     "title": "The bank the state is selling at the moment it works",
