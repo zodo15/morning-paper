@@ -48,7 +48,7 @@ Three things pushed in the same direction. Trump ruled out immediate military ac
 The supply side is not quiet, though. Baker Hughes reported the combined rig count up two to 614, a third consecutive weekly gain and the highest since April 2024. Both benchmarks are still on course for their biggest annual percentage rise since 2021.
 The rupee is the transmission belt and it is not cooperating with the oil move. It fell one paisa to 92.83, a sixth straight decline, even as crude dropped 3.46 per cent. A currency that weakens on a day crude falls is telling you the pressure is coming from the dollar and from year-end portfolio flows rather than from the import bill.
 The American data added a note. Core personal consumption expenditure inflation showed headline prices 3.8 per cent higher than a year earlier, which is sticky enough that the market's rally is happening despite the inflation print rather than because of it.
-Nothing here is a forecast. The settles, the inventory number and the rig count are Wednesday's facts.
+Nothing here is a forecast. The settlement prices, the inventory number and the rig count are Wednesday's facts.
 
 ## AI Race
 OpenAI published an account of how it decides a research experiment is safe to run, and the interesting part is what it admits about the cost.

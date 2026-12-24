@@ -641,7 +641,8 @@ def group_text(g):
 
 fact_clean = re.sub(r"This edition runs (?:[0-9,]+|WORDCOUNT) words\.", "", ed['fact'])
 fact_clean = re.sub(r"^Edition 78\. [^.]+\. ", "", fact_clean)
-opening = respell("Slow Burn, Thursday the twenty-fourth of December twenty twenty-six, edition seventy-eight. " + fact_clean + " " + ed['intro'])
+_fc = re.sub(r"^Edition \d+\.\s*", "", fact_clean)
+opening = respell("Slow Burn, Thursday the twenty-fourth of December twenty twenty-six, edition eighty. " + _fc + " " + ed['intro'])
 
 segs = [
     ("Opening and the five-minute lead route", [0]),
