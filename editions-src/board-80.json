@@ -1,0 +1,96 @@
+{
+ "caption": "Open lines, BSE official closes, session to Wednesday 23 December",
+ "options": [
+  {
+   "number": 1,
+   "name": "Kotak Mahindra Bank"
+  },
+  {
+   "number": 2,
+   "name": "ONGC"
+  },
+  {
+   "number": 3,
+   "name": "JSW Steel"
+  },
+  {
+   "number": 4,
+   "name": "Hindalco"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Status",
+   "best": 0,
+   "values": [
+    "Watchlist - trigger held",
+    "Watchlist - coil broken on a seventh close",
+    "Watchlist - target in reach",
+    "Watchlist - zone tested and reclaimed, no stop"
+   ]
+  },
+  {
+   "label": "Entry / trigger",
+   "values": [
+    "Rs 437.55 is the price that would activate the line - held for a forty-first session without triggering; close Rs 509.60 (-0.95% on the day) sits 16.47% above it",
+    "Breakout above 228 with crude holding - close Rs 217.25 (+0.58% on the day), a seventh close below the 218.50 coil floor, 0.57% beneath it",
+    "Hold 1,158.95, then reclaim 1,218.90-1,222.30 - close Rs 1,308.10 (-0.43% on the day), the 1,370 target untouched and 4.73% away",
+    "No verified entry zone yet - close Rs 919.10 (-0.49% on the day), 0.78% above the 911-912 zone after trading below it"
+   ]
+  },
+  {
+   "label": "Stop / invalidation",
+   "values": [
+    "Below Rs 420 shelves it",
+    "Coil floor Rs 218.50, broken on the close",
+    "Under 1,158.95 breaks the floor",
+    "n/a (not a setup)"
+   ]
+  },
+  {
+   "label": "Target / objective",
+   "values": [
+    "Structured-setup candidate",
+    "Coil top Rs 238.75",
+    "5 November swing high near Rs 1,370",
+    "n/a"
+   ]
+  },
+  {
+   "label": "R:R at worst fill",
+   "values": [
+    "n/a (not a setup)",
+    "below the screen",
+    "2.33 to 1 at the worst fill",
+    "n/a"
+   ]
+  },
+  {
+   "label": "Reference price",
+   "values": [
+    "Rs 509.60 (Wednesday close)",
+    "Rs 217.25 (Wednesday close)",
+    "Rs 1,308.10 (Wednesday close)",
+    "Rs 919.10 (Wednesday close)"
+   ]
+  }
+ ],
+ "range": {
+  "label": "JSW Steel in rupees: floor to target, marker at Wednesday's close, 4.73 per cent to the target",
+  "row": {
+   "label": "JSW Steel",
+   "low": 1158.95,
+   "now": 1308.1,
+   "high": 1370.0,
+   "highlight": true
+  },
+  "range": [
+   1158.95,
+   1370.0
+  ],
+  "scaleLabels": [
+   "1,158.95",
+   "1,370"
+  ]
+ }
+}
