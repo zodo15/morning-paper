@@ -1,0 +1,677 @@
+{
+ "version": 1,
+ "audio": "audio/lr81-full.mp3",
+ "blocks": [
+  {
+   "s": 70.28,
+   "e": 73.12,
+   "sentences": [
+    {
+     "t": "Chapter 1.",
+     "s": 70.28,
+     "e": 70.97
+    },
+    {
+     "t": "Two acquisitions in a fortnight",
+     "s": 70.97,
+     "e": 73.12
+    }
+   ]
+  },
+  {
+   "s": 118.68,
+   "e": 137.34,
+   "sentences": [
+    {
+     "t": "Most companies would make that the story of their year.",
+     "s": 118.68,
+     "e": 122.46
+    },
+    {
+     "t": "For Coforge it was the year's machinery, because the thing that had to be explained was not what it bought but what it had become.",
+     "s": 122.46,
+     "e": 131.37
+    },
+    {
+     "t": "(the Encora closure release; the Cigniti closure release; the Q2 FY27 results release).",
+     "s": 131.37,
+     "e": 137.34
+    }
+   ]
+  },
+  {
+   "s": 137.92,
+   "e": 172.64,
+   "sentences": [
+    {
+     "t": "The company now describes its core as a 2 billion dollar business made only of AI-led engineering, data and cloud services.",
+     "s": 137.92,
+     "e": 147.92
+    },
+    {
+     "t": "In the quarter to September it reported revenue of 61,708 million rupees, or 652.2 million dollars, up 53.6 per cent from a year earlier in rupees and 40.1 per cent in dollars, with an operating margin of 16 per cent.",
+     "s": 147.92,
+     "e": 165.56
+    },
+    {
+     "t": "(the Encora closure release; the Cigniti closure release; the Q2 FY27 results release).",
+     "s": 165.56,
+     "e": 172.64
+    }
+   ]
+  },
+  {
+   "s": 173.22,
+   "e": 175.22,
+   "sentences": [
+    {
+     "t": "Chapter 2.",
+     "s": 173.22,
+     "e": 173.93
+    },
+    {
+     "t": "What it was before",
+     "s": 173.93,
+     "e": 175.22
+    }
+   ]
+  },
+  {
+   "s": 243.31,
+   "e": 245.89,
+   "sentences": [
+    {
+     "t": "Chapter 3.",
+     "s": 243.31,
+     "e": 244.04
+    },
+    {
+     "t": "The bet that got it there",
+     "s": 244.04,
+     "e": 245.89
+    }
+   ]
+  },
+  {
+   "s": 267.77,
+   "e": 306.68,
+   "sentences": [
+    {
+     "t": "For the year to March 2026 the company reported revenue of 1,870.3 million dollars, up 29.2 per cent, and operating profit of 269.6 million, up 73.7 per cent, with the margin at 14.4 per cent, 370 basis points higher than the year before.",
+     "s": 267.77,
+     "e": 290.41
+    },
+    {
+     "t": "In the March quarter alone the margin reached 16.6 per cent, the highest quarterly print the company had recorded.",
+     "s": 290.41,
+     "e": 301.26
+    },
+    {
+     "t": "(the Q4 FY26 investor presentation; the Q2 FY27 release).",
+     "s": 301.26,
+     "e": 306.68
+    }
+   ]
+  },
+  {
+   "s": 306.75,
+   "e": 354.37,
+   "sentences": [
+    {
+     "t": "The quarter to September went further.",
+     "s": 306.75,
+     "e": 310.11
+    },
+    {
+     "t": "Revenue grew 53.6 per cent in rupees and 40.1 per cent in dollars, operating profit rose 67.8 per cent to 9,847 million rupees, and profit after tax rose 56.5 per cent to 5,881 million rupees.",
+     "s": 310.11,
+     "e": 327.11
+    },
+    {
+     "t": "The company signed eight large deals, the most it has signed in a single quarter, took order intake of 1.04 billion dollars, and ended with a signed order book for the next twelve months of 2.38 billion dollars, 45 per cent higher than a year earlier.",
+     "s": 327.11,
+     "e": 349.33
+    },
+    {
+     "t": "(the Q4 FY26 investor presentation; the Q2 FY27 release).",
+     "s": 349.33,
+     "e": 354.37
+    }
+   ]
+  },
+  {
+   "s": 354.44,
+   "e": 378.51,
+   "sentences": [
+    {
+     "t": "It also raised its margin guidance for the year from 15.5 per cent to 16, and its chief executive, Sudhir Singh, said on the record that the company expects 17 per cent next year and is targeting a place among the top three scaled IT services firms on margin.",
+     "s": 354.44,
+     "e": 374.17
+    },
+    {
+     "t": "(the Q4 FY26 investor presentation; the Q2 FY27 release).",
+     "s": 374.17,
+     "e": 378.51
+    }
+   ]
+  },
+  {
+   "s": 378.58,
+   "e": 380.9,
+   "sentences": [
+    {
+     "t": "Chapter 4.",
+     "s": 378.58,
+     "e": 379.3
+    },
+    {
+     "t": "How it paid for growth",
+     "s": 379.3,
+     "e": 380.9
+    }
+   ]
+  },
+  {
+   "s": 381.03,
+   "e": 393.61,
+   "sentences": [
+    {
+     "t": "Growth by acquisition fails more often than it works, and the usual reason is that the buyer pays for revenue it cannot make profitable.",
+     "s": 381.03,
+     "e": 389.85
+    },
+    {
+     "t": "(the Cigniti closure release; the Encora closure release).",
+     "s": 389.85,
+     "e": 393.61
+    }
+   ]
+  },
+  {
+   "s": 458.8,
+   "e": 460.93,
+   "sentences": [
+    {
+     "t": "Chapter 5.",
+     "s": 458.8,
+     "e": 459.53
+    },
+    {
+     "t": "The margin argument",
+     "s": 459.53,
+     "e": 460.93
+    }
+   ]
+  },
+  {
+   "s": 461.05,
+   "e": 472.35,
+   "sentences": [
+    {
+     "t": "There is a version of this story that is only about arithmetic, and it is worth stating because it is the version the company is selling.",
+     "s": 461.05,
+     "e": 470.79
+    },
+    {
+     "t": "(the Q2 FY27 release).",
+     "s": 470.79,
+     "e": 472.35
+    }
+   ]
+  },
+  {
+   "s": 472.41,
+   "e": 500.16,
+   "sentences": [
+    {
+     "t": "Indian IT services has spent two decades as a business of headcount: more people, more revenue, thin margins, and a stock price that tracks the number of employees added each quarter.",
+     "s": 472.41,
+     "e": 485.02
+    },
+    {
+     "t": "Coforge's numbers describe something else, a firm growing revenue 53 per cent while growing profit faster, which means the revenue is coming from work that prices better rather than from more seats.",
+     "s": 485.02,
+     "e": 498.65
+    },
+    {
+     "t": "(the Q2 FY27 release).",
+     "s": 498.65,
+     "e": 500.16
+    }
+   ]
+  },
+  {
+   "s": 500.23,
+   "e": 529.66,
+   "sentences": [
+    {
+     "t": "Whether that is a durable change or a favourable mix in a good year is the question an investor has to answer.",
+     "s": 500.23,
+     "e": 507.6
+    },
+    {
+     "t": "The company's answer is that it has restructured what it sells: engineering, data and cloud work rather than the traditional application maintenance, delivered by teams that include people it calls forward-deployed engineers, who sit inside a client's business and own an outcome rather than a ticket queue.",
+     "s": 507.6,
+     "e": 528.18
+    },
+    {
+     "t": "(the Q2 FY27 release).",
+     "s": 528.18,
+     "e": 529.66
+    }
+   ]
+  },
+  {
+   "s": 529.72,
+   "e": 549.21,
+   "sentences": [
+    {
+     "t": "It launched a unit for that in the September quarter, and it expanded an engineering centre in Krak\u00f3w, Poland, as a nearshore hub for European work.",
+     "s": 529.72,
+     "e": 539.84
+    },
+    {
+     "t": "Both are small moves in the quarter's numbers and large moves in the story the company is telling about what it is.",
+     "s": 539.84,
+     "e": 547.71
+    },
+    {
+     "t": "(the Q2 FY27 release).",
+     "s": 547.71,
+     "e": 549.21
+    }
+   ]
+  },
+  {
+   "s": 549.28,
+   "e": 551.67,
+   "sentences": [
+    {
+     "t": "Chapter 6.",
+     "s": 549.28,
+     "e": 549.98
+    },
+    {
+     "t": "The week it went strange",
+     "s": 549.98,
+     "e": 551.67
+    }
+   ]
+  },
+  {
+   "s": 551.79,
+   "e": 571.93,
+   "sentences": [
+    {
+     "t": "On 23 December, two days before Christmas, Coforge announced a partnership with Vobis ARC, a firm that advises on artificial intelligence risk and governance, to sell identity security for what the two companies call human and non-human identities, including AI agents.",
+     "s": 551.79,
+     "e": 570.28
+    },
+    {
+     "t": "(the Vobis ARC release).",
+     "s": 570.28,
+     "e": 571.93
+    }
+   ]
+  },
+  {
+   "s": 613.36,
+   "e": 637.44,
+   "sentences": [
+    {
+     "t": "The market's verdict on the announcement was to mark the stock down 4.71 per cent to 2,178.00 rupees on the day the partnership was reported.",
+     "s": 613.36,
+     "e": 623.81
+    },
+    {
+     "t": "That is not a judgement on whether the partnership is sensible; it is what happens when a stock has run hard and a press release arrives in a thin holiday week.",
+     "s": 623.81,
+     "e": 635.66
+    },
+    {
+     "t": "(the Vobis ARC release).",
+     "s": 635.66,
+     "e": 637.44
+    }
+   ]
+  },
+  {
+   "s": 637.76,
+   "e": 639.89,
+   "sentences": [
+    {
+     "t": "Chapter 7.",
+     "s": 637.76,
+     "e": 638.52
+    },
+    {
+     "t": "The owner who left",
+     "s": 638.52,
+     "e": 639.89
+    }
+   ]
+  },
+  {
+   "s": 640.02,
+   "e": 645.83,
+   "sentences": [
+    {
+     "t": "In the same period the company's former owner finished leaving.",
+     "s": 640.02,
+     "e": 644.27
+    },
+    {
+     "t": "(NDTV Profit's report).",
+     "s": 644.27,
+     "e": 645.83
+    }
+   ]
+  },
+  {
+   "s": 678.48,
+   "e": 703.39,
+   "sentences": [
+    {
+     "t": "Private equity exits are usually the end of a story rather than a part of it.",
+     "s": 678.48,
+     "e": 683.53
+    },
+    {
+     "t": "This one is worth printing because of what it says about the shape of Indian IT: a firm bought as a mid-tier vendor, renamed, run for margin, and sold as a growth company, with the buyer's return coming from the operating change rather than from leverage or from a lucky multiple.",
+     "s": 683.53,
+     "e": 701.88
+    },
+    {
+     "t": "(NDTV Profit's report).",
+     "s": 701.88,
+     "e": 703.39
+    }
+   ]
+  },
+  {
+   "s": 703.46,
+   "e": 718.95,
+   "sentences": [
+    {
+     "t": "What is left is a company with 73.37 per cent public shareholding, the Life Insurance Corporation at 6 per cent, mutual funds at 27 and foreign investors at about 24.",
+     "s": 703.46,
+     "e": 717.06
+    },
+    {
+     "t": "(NDTV Profit's report).",
+     "s": 717.06,
+     "e": 718.95
+    }
+   ]
+  },
+  {
+   "s": 719.01,
+   "e": 721.72,
+   "sentences": [
+    {
+     "t": "Chapter 8.",
+     "s": 719.01,
+     "e": 719.74
+    },
+    {
+     "t": "What the numbers do not say",
+     "s": 719.74,
+     "e": 721.72
+    }
+   ]
+  },
+  {
+   "s": 721.85,
+   "e": 728.05,
+   "sentences": [
+    {
+     "t": "Three things are worth holding apart from the sales pitch.",
+     "s": 721.85,
+     "e": 726.34
+    },
+    {
+     "t": "(the Q2 FY27 release).",
+     "s": 726.34,
+     "e": 728.05
+    }
+   ]
+  },
+  {
+   "s": 728.11,
+   "e": 751.73,
+   "sentences": [
+    {
+     "t": "The first is that 53.6 per cent revenue growth is not organic.",
+     "s": 728.11,
+     "e": 732.9
+    },
+    {
+     "t": "The company itself separates the two: 40.1 per cent growth in dollars, and 3.8 per cent sequential organic growth in constant currency.",
+     "s": 732.9,
+     "e": 743.32
+    },
+    {
+     "t": "Both numbers are real and they describe different businesses, one bought and one built.",
+     "s": 743.32,
+     "e": 750.03
+    },
+    {
+     "t": "(the Q2 FY27 release).",
+     "s": 750.03,
+     "e": 751.73
+    }
+   ]
+  },
+  {
+   "s": 751.8,
+   "e": 773.8,
+   "sentences": [
+    {
+     "t": "The second is that attrition is 10.4 per cent, unchanged from the previous quarter, which in an industry that normally runs at twice that is either a sign of a stable, well-managed workforce or a sign that the work is being delivered differently.",
+     "s": 751.8,
+     "e": 769.04
+    },
+    {
+     "t": "Both readings are consistent with the numbers.",
+     "s": 769.04,
+     "e": 772.26
+    },
+    {
+     "t": "(the Q2 FY27 release).",
+     "s": 772.26,
+     "e": 773.8
+    }
+   ]
+  },
+  {
+   "s": 773.87,
+   "e": 792.65,
+   "sentences": [
+    {
+     "t": "The third is that the order book is signed but not delivered.",
+     "s": 773.87,
+     "e": 778.33
+    },
+    {
+     "t": "A 2.38 billion dollar order book for the next twelve months is a promise about future revenue, and the company's margin guidance assumes it converts at the prices it expects.",
+     "s": 778.33,
+     "e": 791.04
+    },
+    {
+     "t": "(the Q2 FY27 release).",
+     "s": 791.04,
+     "e": 792.65
+    }
+   ]
+  },
+  {
+   "s": 792.71,
+   "e": 794.45,
+   "sentences": [
+    {
+     "t": "Chapter 9.",
+     "s": 792.71,
+     "e": 793.47
+    },
+    {
+     "t": "What to watch",
+     "s": 793.47,
+     "e": 794.45
+    }
+   ]
+  },
+  {
+   "s": 794.58,
+   "e": 799.94,
+   "sentences": [
+    {
+     "t": "Four things, none of them a forecast.",
+     "s": 794.58,
+     "e": 797.54
+    },
+    {
+     "t": "(the Q2 FY27 results release).",
+     "s": 797.54,
+     "e": 799.94
+    }
+   ]
+  },
+  {
+   "s": 800.01,
+   "e": 814.4,
+   "sentences": [
+    {
+     "t": "First, the March quarter, which is the first full quarter carrying Encora for the whole period, and the first honest test of whether the acquisition helps or dilutes the margin.",
+     "s": 800.01,
+     "e": 812.31
+    },
+    {
+     "t": "(the Q2 FY27 results release).",
+     "s": 812.31,
+     "e": 814.4
+    }
+   ]
+  },
+  {
+   "s": 814.72,
+   "e": 826.01,
+   "sentences": [
+    {
+     "t": "Second, whether the 16 per cent margin guidance holds through a year in which two acquisitions are being integrated at once.",
+     "s": 814.72,
+     "e": 823.81
+    },
+    {
+     "t": "(the Q2 FY27 results release).",
+     "s": 823.81,
+     "e": 826.01
+    }
+   ]
+  },
+  {
+   "s": 826.08,
+   "e": 840.02,
+   "sentences": [
+    {
+     "t": "Third, whether the identity-security partnership produces a disclosed deal, since a partnership announcement without a customer is a press release rather than a business.",
+     "s": 826.08,
+     "e": 837.93
+    },
+    {
+     "t": "(the Q2 FY27 results release).",
+     "s": 837.93,
+     "e": 840.02
+    }
+   ]
+  },
+  {
+   "s": 840.08,
+   "e": 854.47,
+   "sentences": [
+    {
+     "t": "Fourth, the order book's conversion.",
+     "s": 840.08,
+     "e": 842.6
+    },
+    {
+     "t": "Eight large deals in one quarter is the strongest number the company printed, and it only matters if those deals start appearing in revenue.",
+     "s": 842.6,
+     "e": 852.38
+    },
+    {
+     "t": "(the Q2 FY27 results release).",
+     "s": 852.38,
+     "e": 854.47
+    }
+   ]
+  },
+  {
+   "s": 854.54,
+   "e": 855.44,
+   "sentences": [
+    {
+     "t": "10.",
+     "s": 854.54,
+     "e": 854.76
+    },
+    {
+     "t": "The point",
+     "s": 854.76,
+     "e": 855.44
+    }
+   ]
+  },
+  {
+   "s": 881.32,
+   "e": 908.75,
+   "sentences": [
+    {
+     "t": "The last part is the interesting one.",
+     "s": 881.32,
+     "e": 883.91
+    },
+    {
+     "t": "An Indian IT services firm's traditional product is people who do what a client's own staff cannot afford to do.",
+     "s": 883.91,
+     "e": 891.75
+    },
+    {
+     "t": "Selling identity governance for autonomous agents is a bet that the client's staff will soon include software that acts on its own, and that somebody will have to be responsible for what it does.",
+     "s": 891.75,
+     "e": 905.39
+    },
+    {
+     "t": "(the Q2 FY27 release; the Q4 FY26 presentation).",
+     "s": 905.39,
+     "e": 908.75
+    }
+   ]
+  },
+  {
+   "s": 908.82,
+   "e": 941.6,
+   "sentences": [
+    {
+     "t": "Whether that bet pays is not knowable from a press release, and this paper does not pretend otherwise.",
+     "s": 908.82,
+     "e": 915.98
+    },
+    {
+     "t": "What is knowable is the record: a company that grew revenue 53 per cent and profit faster, that paid for growth with a loan rather than dilution, and whose former owner sold at more than three times what it paid.",
+     "s": 915.98,
+     "e": 930.86
+    },
+    {
+     "t": "That is a build story with numbers in it, which is rarer than the version told in investor presentations.",
+     "s": 930.86,
+     "e": 938.23
+    },
+    {
+     "t": "(the Q2 FY27 release; the Q4 FY26 presentation).",
+     "s": 938.23,
+     "e": 941.6
+    }
+   ]
+  }
+ ]
+}
