@@ -52,7 +52,12 @@ Numbers, read from the consolidated results in the company's own filing:
 
 Story shape: a Coimbatore electronics manufacturing company that grew from making boards for others into one of India's two commercial semiconductor packaging plants, at Sanand in Gujarat, inaugurated by the Prime Minister and now producing for Alpha and Omega Semiconductor - and the quarter in which its revenue nearly stalled and its profit fell two thirds while it carried the interest cost of building that plant. That is a build story with a real cost side rather than a press release.
 
-OPEN for the build leg: the founder's name and history, the original 1988 founding and the IPO date, the exact capacity figure at Sanand (BusinessLine reports 2.3 billion units a year), and the customer list beyond Alpha and Omega. Verify at the annual report and the company's own pages, or write the piece on the filing, the plant and the two release documents.
+Verified since, from the company's own annual report for FY2022-23 (https://www.kaynestechnology.co.in/doc/Codes-and-Policies/Annual%20Report%20FY2022-23%2023082023.pdf):
+- The company was established in 1988; the report's own words are "from our humble beginnings in 1988" and "since our establishment in 1988".
+- Ramesh Kunhikannan is the Promoter and Managing Director and has been with the company since its inception in 1988. Savitha Ramesh is the Promoter and Chairperson.
+- The initial public offer was in November 2022: 14,613,624 equity shares aggregating 8,578.20 million rupees (offer document at https://nsearchives.nseindia.com/corporate/FP_INE918Z01012_17NOV2022.pdf; the BSE draft red herring prospectus is at https://www.bseindia.com/corporates/download/374514/Kaynes%20Technology%20-%20DRHP_20220418124641.pdf).
+
+STILL OPEN: the exact capacity figure at Sanand (BusinessLine reports 2.3 billion units a year - use it as the reporting it is, or verify at the company's own release), and the customer list beyond Alpha and Omega. If the customer list does not verify, write the piece without it rather than listing names from memory.
 
 ## Editorial notes for Ed82
 - No market anywhere traded on Friday. Every market section says so in its first line, and the Indian numbers stay labelled Thursday's.
