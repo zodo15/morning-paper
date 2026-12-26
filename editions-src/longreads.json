@@ -11606,16 +11606,7 @@
           }
         ]
       }
-    ],
-    "audio": {
-      "full": "audio/lr78-full.mp3",
-      "durations": {
-        "full": 903.7
-      },
-      "times": {
-        "full": "audio/lr78-full.times.json"
-      }
-    }
+    ]
   },
   "79": {
     "title": "The ship that was sold and then wasn't",
