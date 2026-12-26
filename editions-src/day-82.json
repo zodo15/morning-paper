@@ -291,16 +291,16 @@
   "audio": {
     "quick": "audio/d82-quick.mp3",
     "durations": {
-      "full": 1037.48,
-      "quick": 97.54,
-      "segment1": 182.23,
-      "segment2": 101.38,
+      "full": 1208.92,
+      "quick": 126.44,
+      "segment1": 223.84,
+      "segment2": 154.88,
       "segment3": 62.76,
       "segment4": 90.71,
       "segment5": 96.47,
       "segment6": 258.39,
       "segment7": 91.61,
-      "segment8": 159.19
+      "segment8": 168.36
     },
     "segments": [
       {
