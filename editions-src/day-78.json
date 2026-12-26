@@ -386,13 +386,13 @@
   "times": {
    "full": "audio/d78-full.times.json"
   },
-  "segment1": "audio/d78-segment1.mp3",
-  "segment2": "audio/d78-segment2.mp3",
-  "segment3": "audio/d78-segment3.mp3",
-  "segment4": "audio/d78-segment4.mp3",
-  "segment5": "audio/d78-segment5.mp3",
-  "segment6": "audio/d78-segment6.mp3",
-  "segment7": "audio/d78-segment7.mp3",
-  "segment8": "audio/d78-segment8.mp3"
+  "segment1": "audio/d78-seg1.mp3",
+  "segment2": "audio/d78-seg2.mp3",
+  "segment3": "audio/d78-seg3.mp3",
+  "segment4": "audio/d78-seg4.mp3",
+  "segment5": "audio/d78-seg5.mp3",
+  "segment6": "audio/d78-seg6.mp3",
+  "segment7": "audio/d78-seg7.mp3",
+  "segment8": "audio/d78-seg8.mp3"
  }
 }

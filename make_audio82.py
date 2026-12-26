@@ -693,7 +693,7 @@ lrs = json.load(open('/downloads/morning-paper/editions-src/longreads.json'))
 lr = lrs['82']
 lr_parts = ["Slow Burn long read. " + lr['title'] + ". " + re.sub(r"^A Slow Burn long read, Saturday 26 December 2026. ", "", lr['fact'])]
 for g in lr['groups']:
-    h = re.sub(r"^(\d)\. ", r"Chapter \1. ", g['heading'])
+    h = re.sub(r"^(\d{1,2})\. ", r"Chapter \1. ", g['heading'])
     lr_parts.append(h + '. ' + group_text(g))
 texts['lr-full'] = respell(' '.join(lr_parts))
 

@@ -408,14 +408,14 @@
         "label": "The week ahead and the notes on this edition"
       }
     ],
-    "segment1": "audio/d81-segment1.mp3",
-    "segment2": "audio/d81-segment2.mp3",
-    "segment3": "audio/d81-segment3.mp3",
-    "segment4": "audio/d81-segment4.mp3",
-    "segment5": "audio/d81-segment5.mp3",
-    "segment6": "audio/d81-segment6.mp3",
-    "segment7": "audio/d81-segment7.mp3",
-    "segment8": "audio/d81-segment8.mp3",
+    "segment1": "audio/d81-seg1.mp3",
+    "segment2": "audio/d81-seg2.mp3",
+    "segment3": "audio/d81-seg3.mp3",
+    "segment4": "audio/d81-seg4.mp3",
+    "segment5": "audio/d81-seg5.mp3",
+    "segment6": "audio/d81-seg6.mp3",
+    "segment7": "audio/d81-seg7.mp3",
+    "segment8": "audio/d81-seg8.mp3",
     "full": "audio/d81-full.mp3"
   },
   "times": {
