@@ -1,0 +1,678 @@
+{
+ "version": 1,
+ "audio": "audio/lr82-full.mp3",
+ "blocks": [
+  {
+   "s": 57.42,
+   "e": 59.89,
+   "sentences": [
+    {
+     "t": "Chapter 1.",
+     "s": 57.42,
+     "e": 58.0
+    },
+    {
+     "t": "A quarter that went the wrong way",
+     "s": 58.0,
+     "e": 59.89
+    }
+   ]
+  },
+  {
+   "s": 89.27,
+   "e": 108.95,
+   "sentences": [
+    {
+     "t": "The cause is visible in the same table.",
+     "s": 89.27,
+     "e": 91.85
+    },
+    {
+     "t": "Finance costs for the quarter were 371.36 million rupees against 132.63 million a year earlier, which is what happens when a company borrows to build something large before the something earns anything.",
+     "s": 91.85,
+     "e": 105.18
+    },
+    {
+     "t": "(the company's results filing for the September quarter).",
+     "s": 105.18,
+     "e": 108.95
+    }
+   ]
+  },
+  {
+   "s": 109.0,
+   "e": 122.67,
+   "sentences": [
+    {
+     "t": "That is the honest starting point for this story, because the interesting question is not why a fast-growing electronics company had a bad quarter.",
+     "s": 109.0,
+     "e": 116.94
+    },
+    {
+     "t": "It is what it was building while the profit fell.",
+     "s": 116.94,
+     "e": 119.59
+    },
+    {
+     "t": "(the company's results filing for the September quarter).",
+     "s": 119.59,
+     "e": 122.67
+    }
+   ]
+  },
+  {
+   "s": 122.73,
+   "e": 125.78,
+   "sentences": [
+    {
+     "t": "Chapter 2.",
+     "s": 122.73,
+     "e": 123.29
+    },
+    {
+     "t": "Thirty years of making other people's boards",
+     "s": 123.29,
+     "e": 125.78
+    }
+   ]
+  },
+  {
+   "s": 148.19,
+   "e": 176.5,
+   "sentences": [
+    {
+     "t": "For most of its life it did what a great many Indian electronics companies do: printed circuit board assembly, cable harnesses, and industrial electronics, made to a customer's design.",
+     "s": 148.19,
+     "e": 158.93
+    },
+    {
+     "t": "It is unglamorous, it is skilled, and it is a business of thin margins and hard-won qualifications, because a board that goes into a train or a medical device has to be certified for that job and the certification takes years.",
+     "s": 158.93,
+     "e": 172.13
+    },
+    {
+     "t": "(the annual report for FY2022-23; the offer document for the 2022 listing).",
+     "s": 172.13,
+     "e": 176.5
+    }
+   ]
+  },
+  {
+   "s": 176.56,
+   "e": 197.36,
+   "sentences": [
+    {
+     "t": "The company listed in November 2022, selling 14,613,624 shares for about 8,578.20 million rupees.",
+     "s": 176.56,
+     "e": 185.33
+    },
+    {
+     "t": "That is a mid-cap float, and the money went into capacity.",
+     "s": 185.33,
+     "e": 190.58
+    },
+    {
+     "t": "(the annual report for FY2022-23; the offer document for the 2022 listing).",
+     "s": 190.58,
+     "e": 197.36
+    }
+   ]
+  },
+  {
+   "s": 197.41,
+   "e": 199.99,
+   "sentences": [
+    {
+     "t": "Chapter 3.",
+     "s": 197.41,
+     "e": 198.01
+    },
+    {
+     "t": "The bet: from boards to packaging",
+     "s": 198.01,
+     "e": 199.99
+    }
+   ]
+  },
+  {
+   "s": 212.27,
+   "e": 236.66,
+   "sentences": [
+    {
+     "t": "Packaging and testing is the last stage of making a chip, the part where a silicon die is mounted, wired, sealed and tested before it goes to a customer.",
+     "s": 212.27,
+     "e": 220.52
+    },
+    {
+     "t": "It is capital-intensive, technically demanding, and almost entirely done in Taiwan, Malaysia, the Philippines and China.",
+     "s": 220.52,
+     "e": 227.0
+    },
+    {
+     "t": "India has wanted a domestic capability for a decade and has had, until recently, essentially none.",
+     "s": 227.0,
+     "e": 232.29
+    },
+    {
+     "t": "(the Prime Minister's office release; BusinessLine's report of the inauguration).",
+     "s": 232.29,
+     "e": 236.66
+    }
+   ]
+  },
+  {
+   "s": 261.65,
+   "e": 278.11,
+   "sentences": [
+    {
+     "t": "The first customer publicly named is Alpha and Omega Semiconductor, which began production of its intelligent power modules at the site.",
+     "s": 261.65,
+     "e": 269.29
+    },
+    {
+     "t": "The plant has been reported at a capacity of about 2.3 billion units a year.",
+     "s": 269.29,
+     "e": 273.55
+    },
+    {
+     "t": "(the Prime Minister's office release; BusinessLine's report of the inauguration).",
+     "s": 273.55,
+     "e": 278.11
+    }
+   ]
+  },
+  {
+   "s": 278.16,
+   "e": 280.41,
+   "sentences": [
+    {
+     "t": "Chapter 4.",
+     "s": 278.16,
+     "e": 278.75
+    },
+    {
+     "t": "What a packaging plant costs",
+     "s": 278.75,
+     "e": 280.41
+    }
+   ]
+  },
+  {
+   "s": 280.52,
+   "e": 297.84,
+   "sentences": [
+    {
+     "t": "The arithmetic of a plant like this is simple and brutal.",
+     "s": 280.52,
+     "e": 283.59
+    },
+    {
+     "t": "It consumes capital for two to three years before it produces revenue, it carries interest from the day the loan is drawn rather than the day the building is finished, and its customer qualifications take months each.",
+     "s": 283.59,
+     "e": 295.3
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 295.3,
+     "e": 297.84
+    }
+   ]
+  },
+  {
+   "s": 297.89,
+   "e": 318.21,
+   "sentences": [
+    {
+     "t": "That is what the September quarter's numbers show.",
+     "s": 297.89,
+     "e": 300.78
+    },
+    {
+     "t": "The finance line nearly tripled.",
+     "s": 300.78,
+     "e": 302.62
+    },
+    {
+     "t": "The revenue did not grow with it, because packaging revenue arrives with qualified customers rather than with a building.",
+     "s": 302.62,
+     "e": 309.61
+    },
+    {
+     "t": "And the profit, which had been running above a thousand million rupees a quarter, fell to 398 million.",
+     "s": 309.61,
+     "e": 315.5
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 315.5,
+     "e": 318.21
+    }
+   ]
+  },
+  {
+   "s": 318.26,
+   "e": 331.88,
+   "sentences": [
+    {
+     "t": "A company doing this with borrowed money is making a bet that the qualification cycle finishes before the interest bill becomes the story.",
+     "s": 318.26,
+     "e": 325.72
+    },
+    {
+     "t": "In Kaynes's case the bet is public and the scoreboard is quarterly.",
+     "s": 325.72,
+     "e": 329.34
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 329.34,
+     "e": 331.88
+    }
+   ]
+  },
+  {
+   "s": 331.99,
+   "e": 334.51,
+   "sentences": [
+    {
+     "t": "Chapter 5.",
+     "s": 331.99,
+     "e": 332.58
+    },
+    {
+     "t": "The restatement, and what it says",
+     "s": 332.58,
+     "e": 334.51
+    }
+   ]
+  },
+  {
+   "s": 334.62,
+   "e": 343.57,
+   "sentences": [
+    {
+     "t": "There is a second thing in the same filing that matters more than the profit fall, and it is easy to miss.",
+     "s": 334.62,
+     "e": 340.33
+    },
+    {
+     "t": "(the notes in the results filing for the September quarter).",
+     "s": 340.33,
+     "e": 343.57
+    }
+   ]
+  },
+  {
+   "s": 343.62,
+   "e": 367.21,
+   "sentences": [
+    {
+     "t": "The company restated earlier periods.",
+     "s": 343.62,
+     "e": 345.62
+    },
+    {
+     "t": "The notes say revenue had been recognised on certain sales where the transfer of control to the customer was not complete at the reporting date, and that in another case costs had been capitalised as property, plant and equipment under a revenue contract.",
+     "s": 345.62,
+     "e": 359.39
+    },
+    {
+     "t": "Both were reversed, and the revenue and costs were recognised in the correct periods.",
+     "s": 359.39,
+     "e": 363.98
+    },
+    {
+     "t": "(the notes in the results filing for the September quarter).",
+     "s": 363.98,
+     "e": 367.21
+    }
+   ]
+  },
+  {
+   "s": 367.27,
+   "e": 392.9,
+   "sentences": [
+    {
+     "t": "Read plainly, that is an admission that the company had been counting some sales early and some costs as assets.",
+     "s": 367.27,
+     "e": 373.31
+    },
+    {
+     "t": "Neither is unusual in a fast-growing manufacturer, and both were corrected by the company in its own filing rather than by an auditor's qualification.",
+     "s": 373.31,
+     "e": 381.4
+    },
+    {
+     "t": "But a reader should know that the growth rates being compared are restated ones, and that the earlier numbers this paper quotes are the restated numbers.",
+     "s": 381.4,
+     "e": 389.66
+    },
+    {
+     "t": "(the notes in the results filing for the September quarter).",
+     "s": 389.66,
+     "e": 392.9
+    }
+   ]
+  },
+  {
+   "s": 392.95,
+   "e": 407.27,
+   "sentences": [
+    {
+     "t": "For a company in the middle of a capital project, the difference between revenue recognised on dispatch and revenue recognised on transfer of control is the difference between a good quarter and a real one.",
+     "s": 392.95,
+     "e": 404.04
+    },
+    {
+     "t": "(the notes in the results filing for the September quarter).",
+     "s": 404.04,
+     "e": 407.27
+    }
+   ]
+  },
+  {
+   "s": 407.32,
+   "e": 409.68,
+   "sentences": [
+    {
+     "t": "Chapter 6.",
+     "s": 407.32,
+     "e": 407.89
+    },
+    {
+     "t": "Why the stock has been volatile",
+     "s": 407.89,
+     "e": 409.68
+    }
+   ]
+  },
+  {
+   "s": 427.05,
+   "e": 444.53,
+   "sentences": [
+    {
+     "t": "A company priced for a decade of growth reports a quarter of 3.7 per cent revenue growth and a two-thirds profit fall, and the shares react.",
+     "s": 427.05,
+     "e": 434.94
+    },
+    {
+     "t": "They did: the stock fell sharply after the results, on the margin squeeze and the interest line rather than on the revenue.",
+     "s": 434.94,
+     "e": 441.88
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 441.88,
+     "e": 444.53
+    }
+   ]
+  },
+  {
+   "s": 444.58,
+   "e": 453.75,
+   "sentences": [
+    {
+     "t": "That reaction is not a verdict on the plant.",
+     "s": 444.58,
+     "e": 446.97
+    },
+    {
+     "t": "It is the market repricing the time between spending the money and earning it.",
+     "s": 446.97,
+     "e": 451.2
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 451.2,
+     "e": 453.75
+    }
+   ]
+  },
+  {
+   "s": 453.8,
+   "e": 455.73,
+   "sentences": [
+    {
+     "t": "Chapter 7.",
+     "s": 453.8,
+     "e": 454.43
+    },
+    {
+     "t": "The industry backdrop",
+     "s": 454.43,
+     "e": 455.73
+    }
+   ]
+  },
+  {
+   "s": 455.84,
+   "e": 462.28,
+   "sentences": [
+    {
+     "t": "Three things have changed for Indian electronics manufacturing in the last four years, and Kaynes sits inside all three.",
+     "s": 455.84,
+     "e": 462.28
+    }
+   ]
+  },
+  {
+   "s": 462.38,
+   "e": 474.23,
+   "sentences": [
+    {
+     "t": "The first is the production-linked incentive schemes, which pay companies a percentage of incremental sales for making things in India, and which turned electronics assembly from a marginal business into a subsidised one.",
+     "s": 462.38,
+     "e": 474.23
+    }
+   ]
+  },
+  {
+   "s": 474.29,
+   "e": 483.94,
+   "sentences": [
+    {
+     "t": "The second is the China-plus-one shift, which moved a share of global electronics assembly to India and Vietnam and gave Indian suppliers customers they could not previously reach.",
+     "s": 474.29,
+     "e": 483.94
+    }
+   ]
+  },
+  {
+   "s": 483.99,
+   "e": 501.31,
+   "sentences": [
+    {
+     "t": "The third is the semiconductor mission, which is trying to build a domestic chip supply chain from nothing: fabrication, packaging, design and testing.",
+     "s": 483.99,
+     "e": 492.11
+    },
+    {
+     "t": "Kaynes's Sanand plant is a packaging bet inside that programme, and its success or failure will be read as evidence about the programme rather than only about the company.",
+     "s": 492.11,
+     "e": 501.31
+    }
+   ]
+  },
+  {
+   "s": 501.52,
+   "e": 503.77,
+   "sentences": [
+    {
+     "t": "Chapter 8.",
+     "s": 501.52,
+     "e": 502.13
+    },
+    {
+     "t": "What the numbers do not say",
+     "s": 502.13,
+     "e": 503.77
+    }
+   ]
+  },
+  {
+   "s": 522.75,
+   "e": 546.45,
+   "sentences": [
+    {
+     "t": "What it does say is that the consolidated business grew 3.7 per cent in the quarter while carrying a finance cost nearly three times last year's, and that the first half's revenue grew 17.9 per cent to 18,987.27 million rupees while profit fell by more than half to 852.13 million.",
+     "s": 522.75,
+     "e": 543.06
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 543.06,
+     "e": 546.45
+    }
+   ]
+  },
+  {
+   "s": 546.51,
+   "e": 555.35,
+   "sentences": [
+    {
+     "t": "That combination, decent top-line growth and collapsing profit, is what a capital project looks like from the inside.",
+     "s": 546.51,
+     "e": 552.82
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 552.82,
+     "e": 555.35
+    }
+   ]
+  },
+  {
+   "s": 555.41,
+   "e": 556.85,
+   "sentences": [
+    {
+     "t": "Chapter 9.",
+     "s": 555.41,
+     "e": 556.04
+    },
+    {
+     "t": "What to watch",
+     "s": 556.04,
+     "e": 556.85
+    }
+   ]
+  },
+  {
+   "s": 556.96,
+   "e": 561.52,
+   "sentences": [
+    {
+     "t": "Four things, none of them a forecast.",
+     "s": 556.96,
+     "e": 558.97
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 558.97,
+     "e": 561.52
+    }
+   ]
+  },
+  {
+   "s": 561.57,
+   "e": 570.2,
+   "sentences": [
+    {
+     "t": "First, the December quarter's finance cost, which will say whether the borrowing has peaked or is still climbing.",
+     "s": 561.57,
+     "e": 567.67
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 567.67,
+     "e": 570.2
+    }
+   ]
+  },
+  {
+   "s": 580.18,
+   "e": 591.17,
+   "sentences": [
+    {
+     "t": "Third, whether the revenue restatement changes the growth comparisons the company presents next quarter, since restated growth is the only honest comparison.",
+     "s": 580.18,
+     "e": 588.64
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 588.64,
+     "e": 591.17
+    }
+   ]
+  },
+  {
+   "s": 591.22,
+   "e": 599.64,
+   "sentences": [
+    {
+     "t": "Fourth, the order book, because a packaging plant without booked customers is a building with machines in it.",
+     "s": 591.22,
+     "e": 597.1
+    },
+    {
+     "t": "(the results filing for the September quarter).",
+     "s": 597.1,
+     "e": 599.64
+    }
+   ]
+  },
+  {
+   "s": 599.69,
+   "e": 600.87,
+   "sentences": [
+    {
+     "t": "Chapter 10.",
+     "s": 599.69,
+     "e": 600.34
+    },
+    {
+     "t": "The point",
+     "s": 600.34,
+     "e": 600.87
+    }
+   ]
+  },
+  {
+   "s": 621.57,
+   "e": 639.74,
+   "sentences": [
+    {
+     "t": "The quarter that this paper is reporting is the one where the cost of that attempt arrived before the revenue from it, and where the company's own filing had to correct how it had been recognising revenue and capitalising costs in earlier periods.",
+     "s": 621.57,
+     "e": 634.85
+    },
+    {
+     "t": "(Alpha and Omega Semiconductor's production release; BusinessLine on the plant's capacity).",
+     "s": 634.85,
+     "e": 639.74
+    }
+   ]
+  },
+  {
+   "s": 639.8,
+   "e": 657.92,
+   "sentences": [
+    {
+     "t": "That is not a scandal and it is not a triumph.",
+     "s": 639.8,
+     "e": 642.28
+    },
+    {
+     "t": "It is what a bet looks like at the point where the money is spent and the answer is not yet in, and it is more informative than either the promotional version of the story or the share-price version.",
+     "s": 642.28,
+     "e": 653.01
+    },
+    {
+     "t": "(Alpha and Omega Semiconductor's production release; BusinessLine on the plant's capacity).",
+     "s": 653.01,
+     "e": 657.92
+    }
+   ]
+  }
+ ]
+}
