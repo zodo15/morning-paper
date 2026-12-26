@@ -6,7 +6,7 @@
     "longread": "82"
   },
   "edition": {
-    "fact": "Edition 82. Saturday 26 December 2026. This edition runs 2,583 words. Nothing traded yesterday: the Indian market and the American exchanges were both closed for Christmas, so the last prices in this paper are Thursday 24 December's. The president said on Christmas Day that he will sign the bill restricting China's access to advanced computing chips, using the discretion it gives him over which chips are sold. The Reserve Bank's December Bulletin says inflationary pressures are becoming entrenched and broad-based, with headline retail inflation at 6.17 per cent in November; the article does not represent the central bank's views. The Ministry of Electronics and Information Technology opened its consultation on AI regulation on 24 December, with submissions until 31 January. The long read: Kaynes Technology.",
+    "fact": "Edition 82. Saturday 26 December 2026. This edition runs 2,680 words. Nothing traded yesterday: the Indian market and the American exchanges were both closed for Christmas, so the last prices in this paper are Thursday 24 December's. The president said on Christmas Day that he will sign the bill restricting China's access to advanced computing chips, using the discretion it gives him over which chips are sold. The Reserve Bank's December Bulletin says inflationary pressures are becoming entrenched and broad-based, with headline retail inflation at 6.17 per cent in November; the article does not represent the central bank's views. The Ministry of Electronics and Information Technology opened its consultation on AI regulation on 24 December, with submissions until 31 January. The long read: Kaynes Technology.",
     "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. Yesterday's paper asked whether the chip bill would be signed or vetoed; on Christmas Day the president answered. The market sections are one line each, because there was no session anywhere yesterday and this paper will not dress Thursday's prices up as new ones. The long read: Kaynes Technology, a Coimbatore board maker that built one of India's two semiconductor packaging plants, in the quarter its profit fell two thirds.",
     "groups": [
       {
@@ -14,7 +14,7 @@
         "blocks": [
           {
             "t": "p",
-            "html": "Yesterday's paper ended with a question: whether the American chip bill would be signed or vetoed. On Christmas Day the president answered it. \"I'll sign it,\" Donald Trump said at Mar-a-Lago, adding that \"a lot of the details are up to the president\"."
+            "html": "Yesterday's paper ended with a question: whether the American chip bill would be signed or vetoed. On Christmas Eve the president answered it. \"I'll sign it,\" Donald Trump said at Mar-a-Lago, adding that \"a lot of the details are up to the president\". He has not signed it, and the bill is not law until he does. Beijing answered the next day, 25 December, with a promise of countermeasures."
           },
           {
             "t": "p",
@@ -43,7 +43,7 @@
         "blocks": [
           {
             "t": "p",
-            "html": "Start with the chip bill, because it is the only thing that happened and it reverses the position this paper reported on Thursday. Trump said at Mar-a-Lago that he will sign the legislation restricting China's access to advanced computing chips, and that he will use the discretion the bill gives him over which chips are sold. The bill passed Congress unanimously and has drawn protests from Beijing; support grew after reporting that Nvidia's advanced artificial intelligence chips had reached China (<a href=\"https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips\" target=\"_blank\" rel=\"noopener\">the Associated Press report carried by NPR</a>; <a href=\"https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312\" target=\"_blank\" rel=\"noopener\">NBC News</a>)."
+            "html": "Start with the chip bill, because it is the only thing that happened and it reverses the position this paper reported on Thursday. Trump said at Mar-a-Lago that he will sign the legislation restricting China's access to advanced computing chips, and that he will use the discretion the bill gives him over which chips are sold. The bill passed Congress unanimously and has drawn protests from Beijing; support grew after reporting that Nvidia's advanced artificial intelligence chips had reached China. Beijing's answer came on Friday 25 December, through the commerce ministry: the law \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order\", and China \"will definitely take resolute countermeasures\". The same statement said that if the law is implemented it \"will inevitably trigger massive disruption and chaos in international supply chains\", and that the United States should bear full responsibility (<a href=\"https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips\" target=\"_blank\" rel=\"noopener\">the Associated Press report carried by NPR</a>; <a href=\"https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312\" target=\"_blank\" rel=\"noopener\">NBC News</a>)."
           },
           {
             "t": "p",
@@ -249,7 +249,7 @@
           },
           {
             "t": "p",
-            "html": "The chip bill becomes law, and the question moves from whether he would sign to what the licensing rules under it will allow. That is where the effect on chipmakers and on the trade will actually be felt."
+            "html": "The chip bill is set to become law, and the question moves from whether he would sign to what the licensing rules under it will allow. That is where the effect on chipmakers and on the trade will actually be felt."
           },
           {
             "t": "p",

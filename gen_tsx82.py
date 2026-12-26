@@ -93,7 +93,7 @@ function Anchor({ id }: { id: string }) { return <span id={id} />; }
 
 export function App() {
     return <FileCard>
-        <Header title="He signed it on Christmas Day"
+        <Header title="He said he would sign it on Christmas Eve"
             fact={`%s`}
             intro=%s />
         <Figure src={d76hero} alt="Abstract plate: wide bands of dark steel blue with a single bright bar near the top" caption="Abstract plate for edition 82." fit="cover" />
