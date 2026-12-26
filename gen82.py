@@ -97,12 +97,12 @@ for grp in groups:
             if k in b: txt.append(re.sub(r"<[^>]+>"," ",b[k]))
 words = len(" ".join(txt).split())
 fact = ("Edition 82. Saturday 26 December 2026. This edition runs {:,} words. Nothing traded yesterday: the Indian market and the American exchanges were both closed for Christmas, so the last prices in this paper are Thursday 24 December's. "
- "The president said on Christmas Day that he will sign the bill restricting China's access to advanced computing chips, using the discretion it gives him over which chips are sold. "
+ "The president said on Christmas Eve that he will sign the bill restricting China's access to advanced computing chips, using the discretion it gives him over which chips are sold. "
  "The Reserve Bank's December Bulletin says inflationary pressures are becoming entrenched and broad-based, with headline retail inflation at 6.17 per cent in November; the article does not represent the central bank's views. "
  "The Ministry of Electronics and Information Technology opened its consultation on AI regulation on 24 December, with submissions until 31 January. "
  "The long read: Kaynes Technology.").format(words)
 intro = ("The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. "
- "Yesterday's paper asked whether the chip bill would be signed or vetoed; on Christmas Day the president answered. "
+ "Yesterday's paper asked whether the chip bill would be signed or vetoed; on Christmas Eve the president answered, and he has not signed it. "
  "The market sections are one line each, because there was no session anywhere yesterday and this paper will not dress Thursday's prices up as new ones. "
  "The long read: Kaynes Technology, a Coimbatore board maker that built one of India's two semiconductor packaging plants, in the quarter its profit fell two thirds.")
 out = {"day": 82, "meta": {"date": "Saturday 26 December 2026", "short": "Sat 26 Dec", "longread": "82"},
