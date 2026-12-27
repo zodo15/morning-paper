@@ -20,7 +20,7 @@ SRC = {
 }
 SUFFIX = [
  ("Start with the chip bill", [("AP_CHIPS","the Associated Press report carried by NPR"),("BBC_CHIPS","the BBC")]),
- ("Beijing's response came on Friday", [("MOFCOM","the commerce ministry's statement"),("BBC_CHIPS","the BBC's report")]),
+ ("Beijing's statement is dated Friday", [("MOFCOM","the commerce ministry's statement"),("BBC_CHIPS","the BBC's report")]),
  ("India's own news is monetary", [("BT_RBI","BusinessToday's report of the December Bulletin")]),
  ("The third item is the government's own scorecard", [("PIB_REVIEW","the ministry's Year End Review 2026, published by PIB")]),
  ("The last close, Thursday 24 December", [("MC_CLOSE81","Moneycontrol's report of that session"),("ET_WEEK","The Economic Times on the weekly move")]),
@@ -107,12 +107,12 @@ for grp in groups:
             if k in b: txt.append(re.sub(r"<[^>]+>"," ",b[k]))
 words = len(" ".join(txt).split())
 fact = ("Edition 83. Sunday 27 December 2026. This edition runs {:,} words. Nothing has traded since Thursday 24 December: the Indian market closed for Christmas on Friday and the American exchanges closed early on Thursday, and both reopen on Monday, so the last prices in this paper are Thursday's. "
- "The American chip bill is still a bill: the president said on Christmas Eve that he would sign it, and Beijing answered the next day with a promise of countermeasures. "
+ "The American chip bill is still a bill: the president said on Christmas Eve that he would sign it, and Beijing's commerce ministry issued a statement on 25 December promising countermeasures. "
  "The Reserve Bank's own economists describe inflation as entrenched and broad-based, with headline retail inflation at 6.17 per cent in November; the article does not represent the central bank's views. "
  "The electronics ministry's year-end review puts IndiaAI's compute at 111.26 million GPU hours across 237 approved users and names five semiconductor units in commercial production. "
  "The long read: Titagarh Rail Systems.").format(words)
 intro = ("The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. "
- "The chip bill is not law and has not been signed; Beijing's answer on 25 December is the weekend's news. "
+ "The chip bill is not law and has not been signed; Beijing's statement of 25 December is the weekend's news. "
  "There has been no session since Thursday 24 December, so the market sections say that once and then give the week ahead rather than dressing Thursday's prices up as new ones. "
  "The long read: Titagarh Rail Systems, a Kolkata wagon maker that bought an Italian coach builder in 2015 and then bet the company on passenger rail.")
 out = {"day": 83, "meta": {"date": "Sunday 27 December 2026", "short": "Sun 27 Dec", "longread": "83"},
