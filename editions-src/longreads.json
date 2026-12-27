@@ -12867,8 +12867,12 @@
   ],
   "audio": {
    "full": "audio/lr84-full.mp3",
-   "durations": {},
-   "times": {}
+   "durations": {
+    "full": 855.4
+   },
+   "times": {
+    "full": "audio/lr84-full.times.json"
+   }
   },
   "_closing": "The quarter this paper is reporting is the one where that diversification is visible in a single table: domestic up a third, exports down slightly, the United States down nearly a third, the order book up two thirds and half of it from abroad, and profit up 78 per cent because the margin per tonne and the spread on transformer oil both widened. That is not a triumph and it is not a warning. It is what a mature exporter looks like when one market closes and another opens, and it is more informative than either the growth headline or the tariff story on its own. Sources for this piece, read in full: Apar Industries' unaudited results for the quarter and half year ended 30 September 2026, filed with the exchanges on 29 October 2026; its standalone and consolidated financial statements for the same period; its Q2 and H1 FY27 earnings call update; and its Integrated Annual Report for 2024-25.",
   "_intro": "Ten chapters: A quarter where the two halves went opposite ways, Thirty-seven years from Vadodara, What a conductor business actually is, Price, not tonnage, The order book, and where it comes from, Oil, the quiet second business, Cables, and the domestic build-out, Where the money is going, What the numbers do not say, and the point."
