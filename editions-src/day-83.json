@@ -1,0 +1,310 @@
+{
+  "day": 83,
+  "meta": {
+    "date": "Sunday 27 December 2026",
+    "short": "Sun 27 Dec",
+    "longread": "83"
+  },
+  "edition": {
+    "fact": "Edition 83. Sunday 27 December 2026. This edition runs 2,884 words. Nothing has traded since Thursday 24 December: the Indian market closed for Christmas on Friday and the American exchanges closed early on Thursday, and both reopen on Monday, so the last prices in this paper are Thursday's. The American chip bill is still a bill: the president said on Christmas Eve that he would sign it, and Beijing answered the next day with a promise of countermeasures. The Reserve Bank's own economists describe inflation as entrenched and broad-based, with headline retail inflation at 6.17 per cent in November; the article does not represent the central bank's views. The electronics ministry's year-end review puts IndiaAI's compute at 111.26 million GPU hours across 237 approved users and names five semiconductor units in commercial production. The long read: Titagarh Rail Systems.",
+    "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The chip bill is not law and has not been signed; Beijing's answer on 25 December is the weekend's news. There has been no session since Thursday 24 December, so the market sections say that once and then give the week ahead rather than dressing Thursday's prices up as new ones. The long read: Titagarh Rail Systems, a Kolkata wagon maker that bought an Italian coach builder in 2015 and then bet the company on passenger rail.",
+    "groups": [
+      {
+        "heading": "The 5-minute lead route",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The American chip bill is still a bill. The president said on Christmas Eve that he would sign it; he has not signed it, and until he does it is not law."
+          },
+          {
+            "t": "p",
+            "html": "Beijing answered the next day, on Friday 25 December, through its commerce ministry. The statement said the legislation \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order\", and that China \"will definitely take resolute countermeasures\". It added that if the law is implemented it \"will inevitably trigger massive disruption and chaos in international supply chains\", and that the United States should bear full responsibility."
+          },
+          {
+            "t": "p",
+            "html": "Nothing has traded since Thursday 24 December. The Indian market closed for Christmas on Friday and has been shut since; the American exchanges closed early on Thursday and are shut too. Both reopen on Monday. The last prices in this paper are Thursday's and every section that carries one says so."
+          },
+          {
+            "t": "p",
+            "html": "The Reserve Bank's own economists have described inflation as entrenched and broad-based, with headline retail inflation at 6.17 per cent in November, above the tolerance band for a second month. The article they wrote does not represent the central bank's views, and the paper says that every time it quotes it."
+          },
+          {
+            "t": "p",
+            "html": "The Ministry of Electronics and Information Technology published its year-end review on 22 December: 111.26 million GPU hours allocated under the IndiaAI Mission across 237 approved users, fifteen home-grown foundation models from nine startups, and five semiconductor units now in commercial production."
+          },
+          {
+            "t": "p",
+            "html": "The long read is Titagarh Rail Systems, a Kolkata wagon maker that bought an Italian coach builder in 2015 and then bet the company on passenger rail, in the year its freight revenue fell and its reported profit rose anyway."
+          }
+        ]
+      },
+      {
+        "heading": "Front page",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Start with the chip bill, because the weekend's news is what Beijing said about it and because the state of the thing is easy to misread. The president said at Mar-a-Lago on Thursday 24 December that he would sign the legislation restricting China's access to advanced computing chips, adding that \"a lot of the details are up to the president\" and that \"we want to guard our lead chips, but other chips we want to sell, we want to sell all over the world\". That is a statement of intent. A bill becomes law when it is signed, and this one has not been (<a href=\"https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips\" target=\"_blank\" rel=\"noopener\">the Associated Press report carried by NPR</a>; <a href=\"https://www.bbc.com/news/articles/c9x22ny8pjpno\" target=\"_blank\" rel=\"noopener\">the BBC</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Beijing's response came on Friday, and it was unusually direct for a commerce ministry statement. It accused Washington of interfering with other countries' sovereignty, promised countermeasures, and warned of chaos in supply chains. The BBC's reading, as reporting rather than as this paper's view, is that the strength of the language puts the trade truce the two countries extended days earlier under strain. That truce, extended through July 2027, keeps tariffs low and eases restrictions on rare earths (<a href=\"https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html\" target=\"_blank\" rel=\"noopener\">the commerce ministry's statement</a>; <a href=\"https://www.bbc.com/news/articles/c9x22ny8pjpno\" target=\"_blank\" rel=\"noopener\">the BBC's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The president had said on Wednesday, to the Wall Street Journal, that the bill would \"likely cause a large-scale trade war and worse\". His willingness to sign it while keeping the choice of which chips are sold is the compromise that sentence implies, and it leaves the practical question open rather than settled: what a licence to sell to China will look like."
+          },
+          {
+            "t": "p",
+            "html": "India's own news is monetary and unchanged since Christmas Eve. The State of the Economy article in the Reserve Bank's December Bulletin, written by central bank officials under the guidance of Deputy Governor Poonam Gupta, says inflationary pressures are becoming more entrenched and broad-based. Headline retail inflation was 6.17 per cent in November against 6.09 per cent in October, above the upper tolerance threshold for the second consecutive month. The article projects inflation above 6 per cent in the third and fourth quarters of this financial year before it moderates to 5.8 per cent in the first quarter of the next. Two caveats belong with it: the article says itself that it does not represent the central bank's views, and the repo rate is already 6 per cent after 75 basis points of increases since October, with analysts pricing another 25 to 50 (<a href=\"https://www.businesstoday.in/india/story/more-rate-hikes-loom-as-rbi-officials-warn-inflation-is-becoming-entrenched-and-broad-based-575683-2026-12-25\" target=\"_blank\" rel=\"noopener\">BusinessToday's report of the December Bulletin</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The third item is the government's own scorecard, published on 22 December. The Ministry of Electronics and Information Technology's year-end review puts the IndiaAI Mission's compute at about 111.26 million GPU hours allocated to 237 approved end users, names fifteen foundation models from nine startups on AIKosh, and records five semiconductor units in commercial production: Micron at Sanand, Kaynes, CG Semi, CDIL at Mohali and Suchi Semicon at Surat. It also puts Semicon 2.0, approved in July with an outlay of 1,27,500 crore rupees, on top of the original programme's 76,000 crore. This is a ministry describing its own year, and it should be read that way; the numbers are its numbers (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the ministry's Year End Review 2026, published by PIB</a>)."
+          }
+        ]
+      },
+      {
+        "heading": "Markets",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The exchanges were closed on Friday for Christmas, and again on Saturday and Sunday, because they are always closed at the weekend. There has been no session since Thursday 24 December, so this paper has no price from yesterday and will not dress Thursday's up as one."
+          },
+          {
+            "t": "p",
+            "html": "The last close, Thursday 24 December: the Sensex at 82,179.20, down 786.13 points or 0.95 per cent, and the Nifty 50 at 25,280.40, down 245.60 points or 0.96 per cent. Over that week the Nifty lost 448.15 points or 1.74 per cent and closed near its weekly low, and the India VIX fell 5.45 per cent to 12.66. Trading resumes on Monday 28 December (<a href=\"https://www.moneycontrol.com/news/business/stocks/taking-stock-no-santa-rally-on-d-st-sensex-plunges-786-pts-nifty-below-25-300-14110859.html\" target=\"_blank\" rel=\"noopener\">Moneycontrol's report of that session</a>; <a href=\"https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times on the weekly move</a>)."
+          },
+          {
+            "t": "p",
+            "html": "That is the whole of this section today, and it is the honest version of it. The third consecutive edition with no session is not a reason to invent one."
+          }
+        ]
+      },
+      {
+        "heading": "New issues",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The primary market's news is from Thursday, when four mainboard issues listed and three of them opened above their issue prices."
+          },
+          {
+            "t": "p",
+            "html": "Carlsberg India listed at 510 rupees on the BSE and 509 on the NSE against an issue price of 425, a 20 per cent premium, after the offer was subscribed 64.76 times; the issue was 3,672.80 crore rupees. Ujin Pharma and APPL Containers listed at modest premiums. Hotel Polo Towers opened nearly 10 per cent below its issue price (<a href=\"https://www.thehindubusinessline.com/markets/stock-markets/four-ipos-list-today-carlsberg-india-jumps-20-ujin-pharma-and-appl-containers-gain-hotel-polo-falls-10/article71851515.ece\" target=\"_blank\" rel=\"noopener\">The HinduBusinessLine's report of the listings</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Those debuts are Thursday's and are labelled as Thursday's. Nothing opened or closed on Friday, Saturday or Sunday, and this paper has not verified any issue scheduled for the coming week at an owning source, so it prints none."
+          }
+        ]
+      },
+      {
+        "heading": "Top movers - the session",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "There was no session, so there are no movers and no chart: the last close was Thursday 24 December's, printed in yesterday's paper from that session's official bhavcopy, and the next movers table will be Monday's."
+          }
+        ]
+      },
+      {
+        "heading": "Corporate actions",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "No Indian corporate action was recorded on Friday, Saturday or Sunday because there was no session. The market reopens on Monday 28 December."
+          },
+          {
+            "t": "p",
+            "html": "The American exchanges were closed on Friday after Thursday's early close, and reopen on Monday."
+          },
+          {
+            "t": "p",
+            "html": "This edition could not verify an ex-dividend or ex-date list for Monday at an owning source, so it prints none. Press lists of next week's dividends and splits exist; a press list is not a filing, and a wrong ex-date is a wrong price."
+          }
+        ]
+      },
+      {
+        "heading": "Finance Goldmine",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The American session that matters is Thursday's, and it was a good one. The Dow rose 432.69 points or 0.86 per cent to 50,539.15, the S&amp;P 500 rose 52.49 points or 0.71 per cent to 7,430.93, and the Nasdaq Composite rose 158.19 points or 0.63 per cent to 25,187.15. It was the second straight winning week, and the S&amp;P 500 finished within 5 per cent of its record (<a href=\"https://www.rttnews.com/3725494/nasdaq-s-p-500-reach-one-month-closing-highs-ahead-of-holiday-weekend.aspx\" target=\"_blank\" rel=\"noopener\">RTTNews's close report</a>; <a href=\"https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023\" target=\"_blank\" rel=\"noopener\">the Associated Press close report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Crude's last settle was Thursday's: Brent February at 90.80 dollars, up 15 cents, and West Texas Intermediate at 80.93, down 36 cents. The shape of that week is worth keeping in view: Brent went from 93.90 on Tuesday to 90.65 on Wednesday to 90.80 on Thursday, which is two days of collapse and then a flat Christmas Eve (<a href=\"https://english.news.cn/20261225/39d6d3c45d07483d8a887ca413649aa3/c.html\" target=\"_blank\" rel=\"noopener\">Xinhua's settle report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The rupee's last close was 93.00 to the dollar on Thursday, 21 paise weaker. Provisional flows for that session: foreign investors sold 1,855.15 crore rupees of Indian equities and domestic institutions bought 2,211.20 crore (<a href=\"https://www.ptinews.com/story/business/rupee-falls-21-paise-to-close-at-93-00-against-us-dollar/4390964\" target=\"_blank\" rel=\"noopener\">PTI's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The monetary story is Indian and it is about inflation rather than prices. With headline retail inflation at 6.17 per cent in November, the second consecutive month above the tolerance band, and the repo at 6 per cent after 75 basis points of tightening since October, analysts are pricing another 25 to 50 basis points. The projections the central bank's own economists published put inflation above 6 per cent through the March quarter and at 5.8 per cent in the June quarter of the next financial year (<a href=\"https://www.businesstoday.in/india/story/more-rate-hikes-loom-as-rbi-officials-warn-inflation-is-becoming-entrenched-and-broad-based-575683-2026-12-25\" target=\"_blank\" rel=\"noopener\">BusinessToday's report</a>)."
+          },
+          {
+            "t": "p",
+            "html": "All of those are Thursday's numbers or the central bank's own published projections, and they are the newest ones that exist, because nothing traded on Friday."
+          }
+        ]
+      },
+      {
+        "heading": "AI Race",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The Ministry of Electronics and Information Technology published its year-end review on 22 December, and the artificial intelligence section of it is the most concrete account the government has given of what the IndiaAI Mission has actually bought."
+          },
+          {
+            "t": "p",
+            "html": "Compute first, because that is where the money goes. The review says that as of the financial year 2025-26, 237 end users had been approved for compute support, with approximately 111.26 million GPU hours allocated. It describes a High-Performance AI Compute Facility of about 1.1 EFLOPS being established at Shastri Park in New Delhi, and a 15 EFLOPS data centre planned at Pune for government and strategic workloads. The mission's outlay is 10,371.92 crore rupees, approved in March 2024 (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the ministry's Year End Review 2026</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Models next. Nine startups have put fifteen indigenous foundation models on AIKosh, the review says, naming them: Sarvam's 30B and 105B, Gnani's Evon, BharatGen's Param2-17B, Patram-7B, Shrutam and Sooktam 2B, Avataar's Varya, Soket's EKA-1, ZenteiQ's Dheer 2B and 5B, GaN's Chariot-1, Shodh's LUCAN-Sci-32B and LUCAN-10B-Physics, and Intellihealth's Pratibha 2B. AIKosh itself hosts more than 16,250 datasets across 22 sectors and 386 models from 689 organisations. A Benchmarking Committee has been constituted to evaluate the supported models (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the ministry's Year End Review 2026</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The semiconductor half of the review is where the year's policy news sits. Semicon 2.0 was approved by the Cabinet on 15 July with an outlay of 1,27,500 crore rupees, on top of Semicon 1.0's 76,000 crore, and notifications for its six pillars were issued on 31 August. Twelve projects across six states are approved under the India Semiconductor Mission with commitments above 1.64 lakh crore rupees, and five units are in commercial production: Micron at Sanand, Kaynes, CG Semi, CDIL at Mohali and Suchi Semicon at Surat. Tata Electronics' 300 mm fab at Dholera is expected to be commissioned in 2028 (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the ministry's Year End Review 2026</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Two things are worth being clear about. This is a ministry's account of its own year, written to be read as an achievement, and every figure in it is the ministry's. And the gap between what is approved and what is producing is the whole story of Indian semiconductor policy: twelve projects approved, five producing, and the largest one still four years from commissioning."
+          }
+        ]
+      },
+      {
+        "heading": "One concept: why the last week of the year trades differently",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "This is the week when the market is open and half the people who move it are not."
+          },
+          {
+            "t": "p",
+            "html": "Four things happen at once, and none of them is a forecast. The derivative series expires: the BSE's December contracts expire on Thursday 31 December, and the NSE's series also ends this week. Positions that were held against those contracts have to be closed, rolled or settled, and that flow is mechanical rather than opinionated. Portfolios are marked to the year's last prices, which is why a fund manager's incentive in the final sessions is to protect a number rather than to chase one. Advance tax and year-end accounting fall due, which pulls cash in. And the people who make the largest trades take holidays, which thins the book and makes each remaining trade move the price more than it would in a normal week."
+          },
+          {
+            "t": "p",
+            "html": "The observable consequence is a market that can be quiet and jumpy at the same time. Volume falls, spreads widen, and a single large order moves the index further than its size deserves."
+          },
+          {
+            "t": "p",
+            "html": "What that means for a reader: prices in this week are real prices and they settle real contracts, but they are struck in a thinner market than the one that will price the same shares in January. That is a reason to read a move in this week carefully, not a reason to expect one in either direction."
+          }
+        ]
+      },
+      {
+        "heading": "Setup board",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "There has been no session since Thursday 24 December, so nothing has changed and nothing has been rescored. The four lines stand exactly as Thursday left them: Kotak Mahindra Bank at 510.20 rupees, a forty-second consecutive close above its 437.55 trigger; ONGC at 217.00, an eighth consecutive close below its 218.50 floor; JSW Steel at 1,307.15, with the 1,370 target 4.81 per cent away and reward-to-risk at the worst fill of 2.33 to 1; and Hindalco at 919.20, above its 911 to 912 zone and still without a published stop (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261224_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's bhavcopy for 24 December</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Nothing resolved, because nothing traded. The next scoring session is Monday 28 December, and the board will be rescored on Monday's official closes."
+          },
+          {
+            "t": "chart",
+            "svg": "<p>Official BSE closes, Thursday 24 December (no session since): <b>Kotak Mahindra Bank</b> 510.20 - a forty-second consecutive close above the 437.55 trigger, 16.60% above it, with the 420 stop 17.68% below. <b>ONGC</b> 217.00 - an eighth consecutive close below the 218.50 coil floor, 0.69% beneath it; the 228 breakout line is 5.07% away. <b>JSW Steel</b> 1,307.15 - the 1,370 target is 4.81% away and the 1,158.95 floor 11.34% below; at the worst fill of 1,222.30 the risk is 63.35 rupees and the reward 147.70, so 2.33 to 1. <b>Hindalco</b> 919.20 - above the 911-912 zone and above it all session with a low of 914.20; still no published stop.</p>"
+          },
+          {
+            "t": "chart",
+            "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"JSW Steel: floor to target, Thursday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">JSW Steel</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"476.1\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 1,158.95</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">target 1,370</text><text x=\"476.1\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Thu close 1,307.15</text><text x=\"397.9\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">4.81% to the target</text></svg>"
+          }
+        ]
+      },
+      {
+        "heading": "How the board scores",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The four rules that keep the board honest, unchanged: a setup activates only if the zone fills before any prior-day trade at or below the stop; entry is assumed at the worst price in the published zone; reward-to-risk is computed from that worst fill to the published stop and target; and every published setup stays on the board until its target or its stop resolves it, with resolved lines moving to the ledger at a 0.3 per cent cost convention."
+          }
+        ]
+      },
+      {
+        "heading": "The week ahead",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Monday 28 December is the first Indian session since Thursday 24 December, and the first American session since Thursday's early close. Four days of nothing end at nine fifteen on Monday morning."
+          },
+          {
+            "t": "p",
+            "html": "The derivative series ends this week. The BSE's own data settles the Sensex date: its contract file for Thursday 24 December lists expiries on the 24th, then 31 December, then 7, 14, 21 and 28 January. Those are weekly expiries as well as monthly ones, which is why the gap between the 24th and the 31st means what it says: no contract expires in between, and the 31st is the December series. The NSE's series also ends this week; this paper has not verified its date at an exchange document, so it does not print one (<a href=\"https://www.bseindia.com/download/Bhavcopy/Derivative/BhavCopy_BSE_FO_0_0_0_20261224_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's derivative bhavcopy for 24 December</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Friday 1 January 2027 is a normal trading day. The BSE's holiday list for 2027, published on 22 December, begins with Republic Day on 26 January and contains no New Year holiday (<a href=\"https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.html\" target=\"_blank\" rel=\"noopener\">BSE's 2027 trading holiday notice</a>)."
+          },
+          {
+            "t": "p",
+            "html": "Then the year's first full week brings the usual early-month data, and this paper will report those numbers when they are published rather than before."
+          }
+        ]
+      },
+      {
+        "heading": "Notes on this edition",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Sources read for this edition: the Associated Press report carried by NPR for the president's remarks on the chip bill, with the BBC for Beijing's response and the commerce ministry's statement itself; BusinessToday and the Reserve Bank's December Bulletin for the inflation figures, the projections and the repo rate; the Ministry of Electronics and Information Technology's Year End Review 2026, published by PIB on 22 December, read in full for every figure in the AI section; RTTNews and the Associated Press for Thursday's American closes; Xinhua for the oil settles; PTI for the rupee and CNBC-TV18 for the provisional flows; The HinduBusinessLine for Thursday's four listings; The Economic Times for the weekly index move and the VIX; the BSE's own derivative bhavcopy for 24 December for the expiry dates; the BSE's 2027 holiday notice; and for the long read, Titagarh Rail Systems' annual report for FY2025-26, its September-quarter investor presentation and earnings call transcript, its own Vande Bharat page and BHEL's release on their joint venture."
+          },
+          {
+            "t": "p",
+            "html": "Nothing traded on Friday, Saturday or Sunday, in India or the United States, so this edition carries no price dated yesterday. The last closes are Thursday 24 December's and are described as Thursday's, and every market section says so in its first lines rather than leaving a reader to work it out."
+          }
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "quick": "audio/d83-quick.mp3",
+    "full": "audio/d83-full.mp3",
+    "durations": {},
+    "segments": [
+      {
+        "key": "segment1",
+        "label": "Opening and the five-minute lead route"
+      },
+      {
+        "key": "segment2",
+        "label": "Front page: the chip bill and Beijing"
+      },
+      {
+        "key": "segment3",
+        "label": "Markets, new issues and the movers"
+      },
+      {
+        "key": "segment4",
+        "label": "Top movers and corporate actions"
+      },
+      {
+        "key": "segment5",
+        "label": "Finance Goldmine"
+      },
+      {
+        "key": "segment6",
+        "label": "AI Race and the year-end review"
+      },
+      {
+        "key": "segment7",
+        "label": "One concept: the last week of the year"
+      },
+      {
+        "key": "segment8",
+        "label": "The week ahead and the notes on this edition"
+      }
+    ],
+    "segment1": "audio/d83-seg1.mp3",
+    "segment2": "audio/d83-seg2.mp3",
+    "segment3": "audio/d83-seg3.mp3",
+    "segment4": "audio/d83-seg4.mp3",
+    "segment5": "audio/d83-seg5.mp3",
+    "segment6": "audio/d83-seg6.mp3",
+    "segment7": "audio/d83-seg7.mp3",
+    "segment8": "audio/d83-seg8.mp3"
+  }
+}
