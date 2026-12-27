@@ -93,3 +93,19 @@ So when only some chunks are re-synthesised:
 - Once the paper has been delivered, do not re-render the rest to even out the
   pace. Swapping audio under an edition the reader has already heard is worse
   than the seam itself. Leave it and carry the measurement into the next edition.
+
+## Audio sync (times.json) gotcha
+
+`scripts/align_audio.py` names the audio reference it writes from the source json:
+
+- With a `day` key it writes `audio/d<day>-full.m4a`.
+- Without a `day` key it derives the name from the output file, so
+  `audio/lr84-full.times.json` correctly points at `audio/lr84-full.m4a`.
+
+So align the long read against a source json **without** a `day` key. Passing
+`editions-src/day-84.json` for the long read silently produces a `d84-full`
+reference and the long-read player loses its sync. Extract the long read's own
+entry from `editions-src/longreads.json` and drop `day` first:
+
+    python3 -c "import json;d=json.load(open('editions-src/longreads.json'))['84'];d.pop('day',None);json.dump(d,open('/tmp/lr84-src.json','w'))"
+    python3 scripts/align_audio.py audio/lr84-full.mp3 /downloads/ed84audio/lr-full.txt /tmp/lr84-src.json audio/lr84-full.times.json
