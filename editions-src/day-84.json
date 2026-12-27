@@ -1,0 +1,287 @@
+{
+ "day": 84,
+ "meta": {
+  "date": "Monday 28 December 2026",
+  "short": "Mon 28 Dec",
+  "longread": "84"
+ },
+ "edition": {
+  "fact": "Edition 84. Monday 28 December 2026. This edition runs 3,101 words. The market reopens this morning after four days shut, so the last prices in this paper are Thursday 24 December's and every market section says so. The president said on Sunday that he will not sign the Export Controls Modernization Act of 2026 and will let it become law without his signature; the controls take effect on 1 January. The electronics ministry is taking comments until 31 January on online safety, and the minister described a three-level grievance system. Two mainboard issues open today, described here from their own offer documents. The long read: Apar Industries.",
+  "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. He will not sign the bill, and it becomes law on 1 January anyway; the paper states the ten-day rule that makes that possible and the reason he gave, in his own words. The market reopens at 9:15 this morning, after this edition publishes, so there is no session to report and the paper spends the space on the week ahead. The long read: Apar Industries, the Vadodara conductor maker whose American revenue fell by nearly a third while its order book grew by two thirds.",
+  "groups": [
+   {
+    "heading": "The 5-minute lead route",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "He will not sign it, and it becomes law anyway. On Sunday 27 December the president said he would not sign the Export Controls Modernization Act of 2026 and would let it become law without his signature; the new controls take effect on 1 January."
+     },
+     {
+      "t": "p",
+      "html": "He has moved twice and landed where he started. He first indicated he would not sign, then told reporters on Christmas Eve that he would read it \"very carefully\" and sign it, and on Sunday he refused. This paper reported the middle of that on Saturday."
+     },
+     {
+      "t": "p",
+      "html": "The route to law here is not a signature. A bill that is neither signed nor returned becomes law after ten days, not counting Sundays, while Congress is in session, and that is what happens on 1 January. Saturday's edition described the signature as the route and did not mention that rule."
+     },
+     {
+      "t": "p",
+      "html": "It is not only Beijing objecting. The European Union and Japan have criticised the law, and the European Council President, António Costa, said it would intrude on \"autonomous decisions regarding export controls and national security\"."
+     },
+     {
+      "t": "p",
+      "html": "India's news is a consultation. The Ministry of Electronics and Information Technology is taking comments until 31 January on online safety, and the minister, Ashwini Vaishnaw, described a three-level grievance system on Sunday: the platform first, then a State mechanism, then an independent national body."
+     },
+     {
+      "t": "p",
+      "html": "The market reopens this morning at 9:15 after four days shut. Nothing has traded since Thursday 24 December, so this paper carries no Indian price from after that close and says so in every market section."
+     },
+     {
+      "t": "p",
+      "html": "The long read is Apar Industries, the Vadodara company that calls itself the world's largest maker of aluminium and alloy conductors, in a year when its American business fell by nearly a third and its order book grew by two thirds."
+     }
+    ]
+   },
+   {
+    "heading": "Front page",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Start with the reversal, because it changes what this paper told you two days ago and because the change is a decision, not a clarification. On Sunday 27 December the president said he would not sign the Export Controls Modernization Act of 2026, and that he would \"allow this misguided Legislation to move forward\". In his Truth Social post he wrote that the bill is \"not necessary, and does serious damage to our relationship with China\", and called it \"bad and dangerous for our Country, and its National Security\". The new controls take effect on 1 January (<a href=\"https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>; <a href=\"https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/\" target=\"_blank\" rel=\"noopener\">CBS News</a>)."
+     },
+     {
+      "t": "p",
+      "html": "His stated reason is the relationship itself, and specifically agriculture. He wrote that Beijing was \"preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History - Now, all of that is DEAD\". A text message sent on his behalf to Republican members of Congress over the holiday weekend, obtained by CBS News and first reported by Axios, put it as: \"So now we've gone from the Best Relationship that we've ever had with China, to a Trade War, the likes of which we have never seen before.\" (<a href=\"https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/\" target=\"_blank\" rel=\"noopener\">CBS News's account of the post and the text message</a>)."
+     },
+     {
+      "t": "p",
+      "html": "It is worth seeing the sequence rather than a single switch, because a reader who followed it saw three positions. He first indicated he would not sign. On Christmas Eve he told reporters he planned to read the legislation \"very carefully\" and sign it, which is what this paper reported on Saturday. On Sunday he refused (<a href=\"https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/\" target=\"_blank\" rel=\"noopener\">CBS News</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The mechanism matters, and it is worth stating plainly rather than leaving a reader to wonder how a bill becomes law unsigned. A bill that is neither signed nor returned becomes law after ten days, not counting Sundays, while Congress is in session. Saturday's edition described the signature as the route to law and did not mention that rule; that was the gap, and it is why a decision not to sign still produces a law."
+     },
+     {
+      "t": "p",
+      "html": "What the law does is narrower and more consequential than the argument around it. It writes existing export controls into statute, limits the administration's discretion to approve advanced artificial intelligence chip sales to China, presses American allies to restrict their own exports of chipmaking equipment, and requires chipmakers to use security measures such as location verification to stop products being diverted. It passed the Senate unanimously on 20 December and the House of Representatives 331-0 the next day, a veto-proof majority, after bipartisan concern in Congress about advanced chips reaching China and about Nvidia's export compliance (<a href=\"https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html\" target=\"_blank\" rel=\"noopener\">CNBC's report</a>; <a href=\"https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/\" target=\"_blank\" rel=\"noopener\">CBS News</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The objection is not only Chinese. The European Union and Japan have criticised the law. The European Council President, António Costa, said it would intrude on \"autonomous decisions regarding export controls and national security\", and the EU Chamber of Commerce in China said its members could face American penalties for complying and Chinese retaliation for not complying. Beijing's commerce ministry called the legislation \"egregious in nature\" in its statement of 25 December and said China \"will resolutely take countermeasures\" (<a href=\"https://www.bbc.com/news/articles/cr4ggw79p2qvo\" target=\"_blank\" rel=\"noopener\">the BBC's report</a>; <a href=\"https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html\" target=\"_blank\" rel=\"noopener\">the commerce ministry's statement</a>)."
+     },
+     {
+      "t": "p",
+      "html": "India's own news is a consultation, and it is the second time in a week that this paper has reported one. The Ministry of Electronics and Information Technology opened its Consultation Paper on Online Safety on 24 December, with comments due by 31 January, on whether India needs a dedicated statutory framework for online harms. The ministry's own list of those harms runs from child sexual exploitation and abuse and non-consensual sharing of intimate images to sextortion, cyber stalking, \"digital arrest\" frauds and AI-generated deepfakes, and it says women, children and senior citizens are the most vulnerable (<a href=\"https://innovateindia.mygov.in/online-safety/\" target=\"_blank\" rel=\"noopener\">the ministry's consultation page</a>; <a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355643&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">PIB's release of 27 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The third item is the government's export push, and it comes from the Prime Minister's own account of a two-day conference. At the sixth National Conference of Chief Secretaries, held in New Delhi on 26 and 27 December, he asked States for district-level and product-specific strategies to use the opportunities from free trade agreements, to increase the value of exports, expand destinations and diversify the basket, and to develop at least one tourism destination of international standards in every State. It is a direction to States, not a decision with a number attached (<a href=\"https://www.pmindia.gov.in/en/news_updates/pm-chairs-sixth-national-conference-of-chief-secretaries-in-new-delhi/\" target=\"_blank\" rel=\"noopener\">the Prime Minister's office release</a>)."
+     }
+    ]
+   },
+   {
+    "heading": "Markets",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The exchanges reopen this morning at 9:15, after Friday's Christmas holiday and the weekend. Nothing has traded since Thursday 24 December, so this paper has no price from after that session and will not dress Thursday's up as one."
+     },
+     {
+      "t": "p",
+      "html": "The last close, Thursday 24 December: the Sensex at 82,179.20, down 786.13 points or 0.95 per cent, and the Nifty 50 at 25,280.40, down 245.60 points or 0.96 per cent. Over that week the Nifty lost 448.15 points or 1.74 per cent and closed near its weekly low, and the India VIX fell 5.45 per cent to 12.66 (<a href=\"https://www.moneycontrol.com/news/business/stocks/taking-stock-no-santa-rally-on-d-st-sensex-plunges-786-pts-nifty-below-25-300-14110859.html\" target=\"_blank\" rel=\"noopener\">Moneycontrol's report of that session</a>; <a href=\"https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times on the weekly move</a>)."
+     },
+     {
+      "t": "p",
+      "html": "That is the whole of this section today. The next price this paper prints will be today's close, and it will be printed as today's."
+     }
+    ]
+   },
+   {
+    "heading": "New issues",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Two mainboard issues open today, and both are described here from their own offer documents rather than from a round-up."
+     },
+     {
+      "t": "p",
+      "html": "Shriram Food Industry's abridged prospectus, filed with the securities regulator on 23 December, sets the bid period as opening Monday 28 December and closing Wednesday 30 December. The offer is a fresh issue by the company together with an offer for sale by promoter selling shareholders, and the company does not receive the sale proceeds (<a href=\"https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Shriram%20Food%20Industry%20Limited%20%20-%20AP_p.pdf\" target=\"_blank\" rel=\"noopener\">the abridged prospectus filed with the securities regulator</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Oswal Cables' abridged prospectus, filed on 21 December, shows a fresh issue of up to 300 crore rupees and an offer for sale of up to 12,736,000 equity shares, with the offer closing on 30 December (<a href=\"https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Oswal%20Cables%20IPO%20-%20Abridged%20Prospectus_p.pdf\" target=\"_blank\" rel=\"noopener\">the abridged prospectus filed with the securities regulator</a>)."
+     },
+     {
+      "t": "p",
+      "html": "A third mainboard issue is reported to open today. This paper has not verified its dates at an offer document, so it prints none, and it does not print the combined size of the week's issues because that figure is a press calculation across offers rather than a number from any document."
+     }
+    ]
+   },
+   {
+    "heading": "Top movers - the session",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "There was no session, so there are no movers and no chart: the last close was Thursday 24 December's, printed in Saturday's paper from that session's official bhavcopy, and the next movers table will be built from today's."
+     }
+    ]
+   },
+   {
+    "heading": "Corporate actions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Yes Bank's board meets on Wednesday 30 December, and the agenda in the bank's own filing to the exchanges is fund raising. The intimation was filed on 24 December and its trading window is closed from 24 December to 31 December. This paper reports the meeting and its agenda; it does not report what the board will decide, and it does not repeat the speculation about who might buy a stake (<a href=\"https://www.bseindia.com/XBRLFILES/PIBMDuplicateUploadDocument/PIBM_531950_2412202613457_PIBM.html\" target=\"_blank\" rel=\"noopener\">the bank's prior intimation of board meeting filed with BSE</a>)."
+     },
+     {
+      "t": "p",
+      "html": "No other Indian corporate action was recorded on Friday, Saturday or Sunday because there was no session. This edition could not verify an ex-dividend or ex-date list for today at an owning source, so it prints none."
+     }
+    ]
+   },
+   {
+    "heading": "Finance Goldmine",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The American close that still stands is Thursday's, because the American market was shut on Friday and reopens today. The Dow rose 432.69 points or 0.86 per cent to 50,539.15, the S&amp;P 500 rose 52.49 points or 0.71 per cent to 7,430.93, and the Nasdaq Composite rose 158.19 points or 0.63 per cent to 25,187.15 (<a href=\"https://www.rttnews.com/3725494/nasdaq-s-p-500-reach-one-month-closing-highs-ahead-of-holiday-weekend.aspx\" target=\"_blank\" rel=\"noopener\">RTTNews's close report</a>; <a href=\"https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023\" target=\"_blank\" rel=\"noopener\">the Associated Press close report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Crude's last settle was Thursday's: Brent February at 90.80 dollars, up 15 cents, and West Texas Intermediate at 80.93, down 36 cents (<a href=\"https://english.news.cn/20261225/39d6d3c45d07483d8a887ca413649aa3/c.html\" target=\"_blank\" rel=\"noopener\">Xinhua's settle report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The rupee closed at 93.00 to the dollar on Thursday, 21 paise weaker. Provisional flows for that session: foreign investors sold 1,855.15 crore rupees of Indian equities and domestic institutions bought 2,211.20 crore (<a href=\"https://www.ptinews.com/story/business/rupee-falls-21-paise-to-close-at-93-00-against-us-dollar/4390964\" target=\"_blank\" rel=\"noopener\">PTI's report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The week's monetary event is American. The minutes of the Federal Reserve's December meeting are due on Wednesday 30 December, according to reporting of the calendar; this paper has not read them, and it will report what they say when they are published."
+     }
+    ]
+   },
+   {
+    "heading": "AI Race",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The Ministry of Electronics and Information Technology is taking comments until 31 January on a Consultation Paper on Online Safety, and the minister spent Sunday explaining what it proposes."
+     },
+     {
+      "t": "p",
+      "html": "The paper's premise, in the ministry's own words, is scale: close to a billion internet users in India, and harms that are \"new and constantly evolving\", including child sexual exploitation and abuse, non-consensual sharing of intimate images, sextortion, cyber stalking, \"digital arrest\" frauds and AI-generated deepfakes, \"with women, children and senior citizens being the most vulnerable\". It asks whether a dedicated statutory framework is needed, with clear identification of harmful online activities, proportionate obligations on service providers, specific protections for children, time-bound grievance redressal and specialised regulatory oversight (<a href=\"https://innovateindia.mygov.in/online-safety/\" target=\"_blank\" rel=\"noopener\">the consultation page</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The mechanism the minister described on 27 December has three levels. The platform hears the complaint first, following natural justice, and the aim is to resolve 99 per cent of cases there. A citizen who is not satisfied can go to a State-level mechanism. What remains goes to an independent national body, and the aim is that only about 0.1 per cent of cases reach it. He said the point is that a user should be able to complain \"in a language they understand, whether in written or verbal form\" (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355643&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">PIB's release of 27 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "On the balance between platforms and users he was direct: \"When you have to compare between the firms' profits and revenues and citizen safety, then citizen safety has to be paramount compared to what your business interests are.\" On compliance: \"Everybody who is working in our country must abide by the Constitution of India. And if they are not, there has to be some consequences. Those consequences have to be proportional.\" (<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355643&lang=1&reg=3\" target=\"_blank\" rel=\"noopener\">the same release</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Two things are worth being clear about. The proposals are not decisions, and the government says so itself: \"We are very open-minded on it, and would be actively listening to the inputs which come from all sections of society.\" And the percentages are the aims the minister described for a system that does not exist yet, not commitments in a draft law."
+     },
+     {
+      "t": "p",
+      "html": "There is a pattern worth naming, and it is not decoration. In six days this ministry has opened two consultations, on artificial intelligence regulation and on online safety, both closing on 31 January. Whatever India's rules for technology look like next year, they are being written now, in public, by anyone who chooses to write in."
+     }
+    ]
+   },
+   {
+    "heading": "One concept: how a bill becomes law without a signature",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "This edition's lead turns on a piece of constitutional mechanics that most readers never need, so here it is plainly."
+     },
+     {
+      "t": "p",
+      "html": "When Congress passes a bill it goes to the president, who has three options. He can sign it, and it becomes law. He can return it with objections, which is a veto, and Congress can then attempt to override. Or he can do nothing: if he neither signs nor returns it while Congress is in session, it becomes law after ten days, not counting Sundays, without his signature. That third route is why a president can oppose a bill, say so publicly, decline to sign it, and still end up with it on the statute book."
+     },
+     {
+      "t": "p",
+      "html": "The ten-day clock is the reason the date matters. The controls take effect on 1 January, and the president's refusal did not stop them."
+     },
+     {
+      "t": "p",
+      "html": "There is a fourth possibility worth knowing because it is often confused with the third: if Congress adjourns within those ten days, the bill does not become law, which is what people mean by a pocket veto. That is not what happened here."
+     },
+     {
+      "t": "p",
+      "html": "So the plain reading of Sunday: the president declined to put his name on the law, and the law arrives anyway. That is a real decision with a real consequence, and it is neither a signing nor a veto."
+     }
+    ]
+   },
+   {
+    "heading": "Setup board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "There has been no session since Thursday 24 December, so nothing has changed and nothing has been rescored. The four lines stand exactly as Thursday left them: Kotak Mahindra Bank at 510.20 rupees, a forty-second consecutive close above its 437.55 trigger; ONGC at 217.00, an eighth consecutive close below its 218.50 floor; JSW Steel at 1,307.15, with the 1,370 target 4.81 per cent away and reward-to-risk at the worst fill of 2.33 to 1; and Hindalco at 919.20, above its 911 to 912 zone and still without a published stop (<a href=\"https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261224_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's bhavcopy for 24 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Nothing resolved, because nothing traded. Today is the first scoring session since Thursday, and the board will be rescored on today's official closes."
+     },
+     {
+      "t": "chart",
+      "svg": "<p>Official BSE closes, Thursday 24 December (no session since): <b>Kotak Mahindra Bank</b> 510.20 - a forty-second consecutive close above the 437.55 trigger, 16.60% above it, with the 420 stop 17.68% below. <b>ONGC</b> 217.00 - an eighth consecutive close below the 218.50 coil floor, 0.69% beneath it; the 228 breakout line is 5.07% away. <b>JSW Steel</b> 1,307.15 - the 1,370 target is 4.81% away and the 1,158.95 floor 11.34% below; at the worst fill of 1,222.30 the risk is 63.35 rupees and the reward 147.70, so 2.33 to 1. <b>Hindalco</b> 919.20 - above the 911-912 zone and above it all session with a low of 914.20; still no published stop.</p>"
+     },
+     {
+      "t": "chart",
+      "svg": "<svg viewBox=\"0 0 760 125\" role=\"img\" aria-label=\"JSW Steel: floor to target, Thursday close marked\"><text x=\"8\" y=\"44\" font-size=\"23\">JSW Steel</text><line x1=\"204.5\" x2=\"591.3\" y1=\"38\" y2=\"38\" stroke=\"#15803d\" stroke-width=\"10\"/><circle cx=\"476.1\" cy=\"38\" r=\"10\" fill=\"#172b3c\"/><text x=\"204.5\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">floor 1,158.95</text><text x=\"591.3\" y=\"82\" font-size=\"19\" text-anchor=\"middle\">target 1,370</text><text x=\"476.1\" y=\"18\" font-size=\"19\" text-anchor=\"middle\">Thu close 1,307.15</text><text x=\"397.9\" y=\"82\" font-size=\"19\" text-anchor=\"middle\" fill=\"#64748b\">4.81% to the target</text></svg>"
+     }
+    ]
+   },
+   {
+    "heading": "How the board scores",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The four rules that keep the board honest, unchanged: a setup activates only if the zone fills before any prior-day trade at or below the stop; entry is assumed at the worst price in the published zone; reward-to-risk is computed from that worst fill to the published stop and target; and every published setup stays on the board until its target or its stop resolves it, with resolved lines moving to the ledger at a 0.3 per cent cost convention."
+     }
+    ]
+   },
+   {
+    "heading": "The week ahead",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Today is the first Indian session since Thursday 24 December, and the first American session since Thursday's early close. Four days of nothing end at 9:15 this morning."
+     },
+     {
+      "t": "p",
+      "html": "The derivative series ends this week. The BSE's December contracts expire on Thursday 31 December, which the exchange's own contract file for 24 December settles: it lists expiries on the 24th, then the 31st, then 7, 14, 21 and 28 January, weekly as well as monthly, so nothing expires in between. The NSE's series also ends this week; this paper has not verified its date at an exchange document, so it does not print one (<a href=\"https://www.bseindia.com/download/Bhavcopy/Derivative/BhavCopy_BSE_FO_0_0_0_20261224_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's derivative bhavcopy for 24 December</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Wednesday 30 December brings the minutes of the Federal Reserve's December meeting, and Yes Bank's board meets the same day (<a href=\"https://www.bseindia.com/XBRLFILES/PIBMDuplicateUploadDocument/PIBM_531950_2412202613457_PIBM.html\" target=\"_blank\" rel=\"noopener\">the bank's prior intimation of board meeting filed with BSE</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Friday 1 January 2027 is a normal trading day. The BSE's holiday list for 2027, published on 22 December, begins with Republic Day on 26 January and contains no New Year holiday (<a href=\"https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.html\" target=\"_blank\" rel=\"noopener\">BSE's 2027 trading holiday notice</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The year's first data arrive at the start of January, with December auto sales among them, and this paper will report those numbers when they are published rather than before."
+     }
+    ]
+   },
+   {
+    "heading": "Notes on this edition",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Sources read for this edition: the Associated Press and the BBC for the president's decision, the bill's passage and the European and Japanese objections, with the European Council President's words from the BBC's report and the commerce ministry's statement itself for Beijing's language; the Ministry of Electronics and Information Technology's Consultation Paper on Online Safety page and PIB's release of 27 December for the consultation and the minister's words; the Prime Minister's office release on the sixth National Conference of Chief Secretaries; Yes Bank's prior intimation of board meeting filed with BSE on 24 December; the abridged prospectuses of Shriram Food Industry and Oswal Cables filed with the securities regulator on 23 and 21 December; RTTNews and the Associated Press for Thursday's American closes; Xinhua for the oil settles; PTI for the rupee and CNBC-TV18 for the provisional flows; the BSE's own derivative bhavcopy for 24 December for the expiry dates; the BSE's 2027 holiday notice; and for the long read, Apar Industries' September-quarter results filing, its financial statements for the same period, its earnings call update and its Integrated Annual Report for 2024-25."
+     },
+     {
+      "t": "p",
+      "html": "Nothing traded on Friday, Saturday or Sunday, in India or the United States, so this edition carries no price dated after Thursday 24 December. The market reopens this morning, after this paper publishes, and the next edition will carry today's close."
+     }
+    ]
+   }
+  ]
+ }
+}
