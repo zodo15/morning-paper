@@ -1,0 +1,800 @@
+{
+ "version": 1,
+ "audio": "audio/d83-full.mp3",
+ "blocks": [
+  {
+   "s": 106.56,
+   "e": 116.44,
+   "sentences": [
+    {
+     "t": "The American chip bill is still a bill.",
+     "s": 106.56,
+     "e": 109.1
+    },
+    {
+     "t": "The president said on Christmas Eve that he would sign it; he has not signed it, and until he does it is not law.",
+     "s": 109.1,
+     "e": 116.44
+    }
+   ]
+  },
+  {
+   "s": 116.51,
+   "e": 148.61,
+   "sentences": [
+    {
+     "t": "Beijing's commerce ministry issued a statement on Friday 25 December.",
+     "s": 116.51,
+     "e": 121.14
+    },
+    {
+     "t": "It said the legislation \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order\", and that China \"will definitely take resolute countermeasures\".",
+     "s": 121.14,
+     "e": 135.92
+    },
+    {
+     "t": "It added that if the law is implemented it \"will inevitably trigger massive disruption and chaos in international supply chains\", and that the United States should bear full responsibility.",
+     "s": 135.92,
+     "e": 148.61
+    }
+   ]
+  },
+  {
+   "s": 148.67,
+   "e": 169.08,
+   "sentences": [
+    {
+     "t": "Nothing has traded since Thursday 24 December.",
+     "s": 148.67,
+     "e": 151.85
+    },
+    {
+     "t": "The Indian market closed for Christmas on Friday and has been shut since; the American exchanges closed early on Thursday and are shut too.",
+     "s": 151.85,
+     "e": 161.47
+    },
+    {
+     "t": "Both reopen on Monday.",
+     "s": 161.47,
+     "e": 162.99
+    },
+    {
+     "t": "The last prices in this paper are Thursday's and every section that carries one says so.",
+     "s": 162.99,
+     "e": 169.08
+    }
+   ]
+  },
+  {
+   "s": 169.15,
+   "e": 190.26,
+   "sentences": [
+    {
+     "t": "The Reserve Bank's own economists have described inflation as entrenched and broad-based, with headline retail inflation at 6.17 per cent in November, above the tolerance band for a second month.",
+     "s": 169.15,
+     "e": 182.39
+    },
+    {
+     "t": "The article they wrote does not represent the central bank's views, and the paper says that every time it quotes it.",
+     "s": 182.39,
+     "e": 190.26
+    }
+   ]
+  },
+  {
+   "s": 190.33,
+   "e": 214.03,
+   "sentences": [
+    {
+     "t": "The Ministry of Electronics and Information Technology published its year-end review on 22 December: 111.26 million GPU hours allocated under the IndiaAI Mission across 237 approved users, fifteen home-grown foundation models from nine startups, and five semiconductor units now in commercial production.",
+     "s": 190.33,
+     "e": 214.03
+    }
+   ]
+  },
+  {
+   "s": 214.1,
+   "e": 229.21,
+   "sentences": [
+    {
+     "t": "The long read is Titagarh Rail Systems, a Kolkata wagon maker that bought an Italian coach builder in 2015 and then bet the company on passenger rail, in the year its freight revenue fell and its reported profit rose anyway.",
+     "s": 214.1,
+     "e": 229.21
+    }
+   ]
+  },
+  {
+   "s": 229.21,
+   "e": 268.85,
+   "sentences": [
+    {
+     "t": "Start with the chip bill, because the weekend's news is what Beijing said about it and because the state of the thing is easy to misread.",
+     "s": 229.21,
+     "e": 238.2
+    },
+    {
+     "t": "The president said at Mar-a-Lago on Thursday 24 December that he would sign the legislation restricting China's access to advanced computing chips, adding that \"a lot of the details are up to the president\" and that \"we want to guard our lead chips, but other chips we want to sell, we want to sell all over the world\".",
+     "s": 238.2,
+     "e": 259.13
+    },
+    {
+     "t": "That is a statement of intent.",
+     "s": 259.13,
+     "e": 261.1
+    },
+    {
+     "t": "A bill becomes law when it is signed, and this one has not been (the Associated Press report carried by NPR; the BBC).",
+     "s": 261.1,
+     "e": 268.85
+    }
+   ]
+  },
+  {
+   "s": 268.91,
+   "e": 307.23,
+   "sentences": [
+    {
+     "t": "Beijing's statement is dated Friday 25 December, and it is unusually direct for a commerce ministry document.",
+     "s": 268.91,
+     "e": 276.22
+    },
+    {
+     "t": "It accused Washington of interfering with other countries' sovereignty, promised countermeasures, and warned of chaos in supply chains.",
+     "s": 276.22,
+     "e": 285.28
+    },
+    {
+     "t": "The BBC's reading, as reporting rather than as this paper's view, is that the strength of the language puts the trade truce the two countries extended days earlier under strain.",
+     "s": 285.28,
+     "e": 297.16
+    },
+    {
+     "t": "That truce, extended through July 2027, keeps tariffs low and eases restrictions on rare earths (the commerce ministry's statement; the BBC's report).",
+     "s": 297.16,
+     "e": 307.23
+    }
+   ]
+  },
+  {
+   "s": 307.29,
+   "e": 330.03,
+   "sentences": [
+    {
+     "t": "The president had said on Wednesday, to the Wall Street Journal, that the bill would \"likely cause a large-scale trade war and worse\".",
+     "s": 307.29,
+     "e": 315.73
+    },
+    {
+     "t": "His willingness to sign it while keeping the choice of which chips are sold is the compromise that sentence implies, and it leaves the practical question open rather than settled: what a licence to sell to China will look like.",
+     "s": 315.73,
+     "e": 330.03
+    }
+   ]
+  },
+  {
+   "s": 330.09,
+   "e": 392.03,
+   "sentences": [
+    {
+     "t": "India's own news is monetary and unchanged since Christmas Eve.",
+     "s": 330.09,
+     "e": 334.37
+    },
+    {
+     "t": "The State of the Economy article in the Reserve Bank's December Bulletin, written by central bank officials under the guidance of Deputy Governor Poonam Gupta, says inflationary pressures are becoming more entrenched and broad-based.",
+     "s": 334.37,
+     "e": 350.2
+    },
+    {
+     "t": "Headline retail inflation was 6.17 per cent in November against 6.09 per cent in October, above the upper tolerance threshold for the second consecutive month.",
+     "s": 350.2,
+     "e": 361.0
+    },
+    {
+     "t": "The article projects inflation above 6 per cent in the third and fourth quarters of this financial year before it moderates to 5.8 per cent in the first quarter of the next.",
+     "s": 361.0,
+     "e": 372.74
+    },
+    {
+     "t": "Two caveats belong with it: the article says itself that it does not represent the central bank's views, and the repo rate is already 6 per cent after 75 basis points of increases since October, with analysts pricing another 25 to 50 (BusinessToday's report of the December Bulletin).",
+     "s": 372.74,
+     "e": 392.03
+    }
+   ]
+  },
+  {
+   "s": 392.03,
+   "e": 455.74,
+   "sentences": [
+    {
+     "t": "The third item is the government's own scorecard, published on 22 December.",
+     "s": 392.03,
+     "e": 398.42
+    },
+    {
+     "t": "The Ministry of Electronics and Information Technology's year-end review puts the IndiaAI Mission's compute at about 111.26 million GPU hours allocated to 237 approved end users, names fifteen foundation models from nine startups on AIKosh, and records five semiconductor units in commercial production: Micron at Sanand, Kaynes, CG Semi, CDIL at Mohali and Suchi Semicon at Surat.",
+     "s": 398.42,
+     "e": 430.87
+    },
+    {
+     "t": "It also puts Semicon 2.0, approved in July with an outlay of 1,27,500 crore rupees, on top of the original programme's 76,000 crore.",
+     "s": 430.87,
+     "e": 442.11
+    },
+    {
+     "t": "This is a ministry describing its own year, and it should be read that way; the numbers are its numbers (the ministry's Year End Review 2026, published by PIB).",
+     "s": 442.11,
+     "e": 455.74
+    }
+   ]
+  },
+  {
+   "s": 455.95,
+   "e": 474.89,
+   "sentences": [
+    {
+     "t": "The exchanges were closed on Friday for Christmas, and again on Saturday and Sunday, because they are always closed at the weekend.",
+     "s": 455.95,
+     "e": 465.24
+    },
+    {
+     "t": "There has been no session since Thursday 24 December, so this paper has no price from yesterday and will not dress Thursday's up as one.",
+     "s": 465.24,
+     "e": 474.89
+    }
+   ]
+  },
+  {
+   "s": 474.95,
+   "e": 523.75,
+   "sentences": [
+    {
+     "t": "The last close, Thursday 24 December: the Sensex at 82,179.20, down 786.13 points or 0.95 per cent, and the Nifty 50 at 25,280.40, down 245.60 points or 0.96 per cent.",
+     "s": 474.95,
+     "e": 494.22
+    },
+    {
+     "t": "Over that week the Nifty lost 448.15 points or 1.74 per cent and closed near its weekly low, and the India VIX fell 5.45 per cent to 12.66.",
+     "s": 494.22,
+     "e": 510.25
+    },
+    {
+     "t": "Trading resumes on Monday 28 December (Moneycontrol's report of that session; The Economic Times on the weekly move).",
+     "s": 510.25,
+     "e": 523.75
+    }
+   ]
+  },
+  {
+   "s": 523.81,
+   "e": 533.94,
+   "sentences": [
+    {
+     "t": "That is the whole of this section today, and it is the honest version of it.",
+     "s": 523.81,
+     "e": 528.88
+    },
+    {
+     "t": "The third consecutive edition with no session is not a reason to invent one.",
+     "s": 528.88,
+     "e": 533.94
+    }
+   ]
+  },
+  {
+   "s": 534.01,
+   "e": 542.48,
+   "sentences": [
+    {
+     "t": "The primary market's news is from Thursday, when four mainboard issues listed and three of them opened above their issue prices.",
+     "s": 534.01,
+     "e": 542.48
+    }
+   ]
+  },
+  {
+   "s": 542.55,
+   "e": 575.58,
+   "sentences": [
+    {
+     "t": "Carlsberg India listed at 510 rupees on the BSE and 509 on the NSE against an issue price of 425, a 20 per cent premium, after the offer was subscribed 64.76 times; the issue was 3,672.80 crore rupees.",
+     "s": 542.55,
+     "e": 560.3
+    },
+    {
+     "t": "Ujin Pharma and APPL Containers listed at modest premiums.",
+     "s": 560.3,
+     "e": 565.42
+    },
+    {
+     "t": "Hotel Polo Towers opened nearly 10 per cent below its issue price (The HinduBusinessLine's report of the listings).",
+     "s": 565.42,
+     "e": 575.58
+    }
+   ]
+  },
+  {
+   "s": 575.65,
+   "e": 590.68,
+   "sentences": [
+    {
+     "t": "Those debuts are Thursday's and are labelled as Thursday's.",
+     "s": 575.65,
+     "e": 579.57
+    },
+    {
+     "t": "Nothing opened or closed on Friday, Saturday or Sunday, and this paper has not verified any issue scheduled for the coming week at an owning source, so it prints none.",
+     "s": 579.57,
+     "e": 590.68
+    }
+   ]
+  },
+  {
+   "s": 590.74,
+   "e": 606.03,
+   "sentences": [
+    {
+     "t": "There was no session, so there are no movers and no chart: the last close was Thursday 24 December's, printed in yesterday's paper from that session's official bhavcopy, and the next movers table will be Monday's.",
+     "s": 590.74,
+     "e": 606.03
+    }
+   ]
+  },
+  {
+   "s": 606.03,
+   "e": 616.6,
+   "sentences": [
+    {
+     "t": "No Indian corporate action was recorded on Friday, Saturday or Sunday because there was no session.",
+     "s": 606.03,
+     "e": 613.51
+    },
+    {
+     "t": "The market reopens on Monday 28 December.",
+     "s": 613.51,
+     "e": 616.6
+    }
+   ]
+  },
+  {
+   "s": 616.67,
+   "e": 623.05,
+   "sentences": [
+    {
+     "t": "The American exchanges were closed on Friday after Thursday's early close, and reopen on Monday.",
+     "s": 616.67,
+     "e": 623.05
+    }
+   ]
+  },
+  {
+   "s": 623.12,
+   "e": 638.68,
+   "sentences": [
+    {
+     "t": "This edition could not verify an ex-dividend or ex-date list for Monday at an owning source, so it prints none.",
+     "s": 623.12,
+     "e": 630.53
+    },
+    {
+     "t": "Press lists of next week's dividends and splits exist; a press list is not a filing, and a wrong ex-date is a wrong price.",
+     "s": 630.53,
+     "e": 638.68
+    }
+   ]
+  },
+  {
+   "s": 638.74,
+   "e": 686.87,
+   "sentences": [
+    {
+     "t": "The American session that matters is Thursday's, and it was a good one.",
+     "s": 638.74,
+     "e": 646.71
+    },
+    {
+     "t": "The Dow rose 432.69 points or 0.86 per cent to 50,539.15, the S&amp;P 500 rose 52.49 points or 0.71 per cent to 7,430.93, and the Nasdaq Composite rose 158.19 points or 0.63 per cent to 25,187.15.",
+     "s": 646.71,
+     "e": 668.7
+    },
+    {
+     "t": "It was the second straight winning week, and the S&amp;P 500 finished within 5 per cent of its record (RTTNews's close report; the Associated Press close report).",
+     "s": 668.7,
+     "e": 686.87
+    }
+   ]
+  },
+  {
+   "s": 686.94,
+   "e": 716.59,
+   "sentences": [
+    {
+     "t": "Crude's last settle was Thursday's: Brent February at 90.80 dollars, up 15 cents, and West Texas Intermediate at 80.93, down 36 cents.",
+     "s": 686.94,
+     "e": 698.46
+    },
+    {
+     "t": "The shape of that week is worth keeping in view: Brent went from 93.90 on Tuesday to 90.65 on Wednesday to 90.80 on Thursday, which is two days of collapse and then a flat Christmas Eve (Xinhua's settle report).",
+     "s": 698.46,
+     "e": 716.59
+    }
+   ]
+  },
+  {
+   "s": 716.66,
+   "e": 739.06,
+   "sentences": [
+    {
+     "t": "The rupee's last close was 93.00 to the dollar on Thursday, 21 paise weaker.",
+     "s": 716.66,
+     "e": 723.78
+    },
+    {
+     "t": "Provisional flows for that session: foreign investors sold 1,855.15 crore rupees of Indian equities and domestic institutions bought 2,211.20 crore (PTI's report).",
+     "s": 723.78,
+     "e": 739.06
+    }
+   ]
+  },
+  {
+   "s": 739.13,
+   "e": 777.95,
+   "sentences": [
+    {
+     "t": "The monetary story is Indian and it is about inflation rather than prices.",
+     "s": 739.13,
+     "e": 744.57
+    },
+    {
+     "t": "With headline retail inflation at 6.17 per cent in November, the second consecutive month above the tolerance band, and the repo at 6 per cent after 75 basis points of tightening since October, analysts are pricing another 25 to 50 basis points.",
+     "s": 744.57,
+     "e": 762.59
+    },
+    {
+     "t": "The projections the central bank's own economists published put inflation above 6 per cent through the March quarter and at 5.8 per cent in the June quarter of the next financial year (BusinessToday's report).",
+     "s": 762.59,
+     "e": 777.95
+    }
+   ]
+  },
+  {
+   "s": 778.02,
+   "e": 788.59,
+   "sentences": [
+    {
+     "t": "All of those are Thursday's numbers or the central bank's own published projections, and they are the newest ones that exist, because nothing traded on Friday.",
+     "s": 778.02,
+     "e": 788.59
+    }
+   ]
+  },
+  {
+   "s": 788.59,
+   "e": 806.77,
+   "sentences": [
+    {
+     "t": "The Ministry of Electronics and Information Technology published its year-end review on 22 December, and the artificial intelligence section of it is the most concrete account the government has given of what the IndiaAI Mission has actually bought.",
+     "s": 788.59,
+     "e": 806.77
+    }
+   ]
+  },
+  {
+   "s": 806.84,
+   "e": 855.29,
+   "sentences": [
+    {
+     "t": "Compute first, because that is where the money goes.",
+     "s": 806.84,
+     "e": 811.63
+    },
+    {
+     "t": "The review says that as of the financial year 2025-26, 237 end users had been approved for compute support, with approximately 111.26 million GPU hours allocated.",
+     "s": 811.63,
+     "e": 826.55
+    },
+    {
+     "t": "It describes a High-Performance AI Compute Facility of about 1.1 EFLOPS being established at Shastri Park in New Delhi, and a 15 EFLOPS data centre planned at Pune for government and strategic workloads.",
+     "s": 826.55,
+     "e": 845.25
+    },
+    {
+     "t": "The mission's outlay is 10,371.92 crore rupees, approved in March 2024 (the ministry's Year End Review 2026).",
+     "s": 845.25,
+     "e": 855.29
+    }
+   ]
+  },
+  {
+   "s": 855.36,
+   "e": 902.23,
+   "sentences": [
+    {
+     "t": "Models next.",
+     "s": 855.36,
+     "e": 856.33
+    },
+    {
+     "t": "Nine startups have put fifteen indigenous foundation models on AIKosh, the review says, naming them: Sarvam's 30B and 105B, Gnani's Evon, BharatGen's Param2-17B, Patram-7B, Shrutam and Sooktam 2B, Avataar's Varya, Soket's EKA-1, ZenteiQ's Dheer 2B and 5B, GaN's Chariot-1, Shodh's LUCAN-Sci-32B and LUCAN-10B-Physics, and Intellihealth's Pratibha 2B.",
+     "s": 856.33,
+     "e": 884.56
+    },
+    {
+     "t": "AIKosh itself hosts more than 16,250 datasets across 22 sectors and 386 models from 689 organisations.",
+     "s": 884.56,
+     "e": 892.79
+    },
+    {
+     "t": "A Benchmarking Committee has been constituted to evaluate the supported models (the ministry's Year End Review 2026).",
+     "s": 892.79,
+     "e": 902.23
+    }
+   ]
+  },
+  {
+   "s": 902.3,
+   "e": 955.18,
+   "sentences": [
+    {
+     "t": "The semiconductor half of the review is where the year's policy news sits.",
+     "s": 902.3,
+     "e": 908.43
+    },
+    {
+     "t": "Semicon 2.0 was approved by the Cabinet on 15 July with an outlay of 1,27,500 crore rupees, on top of Semicon 1.0's 76,000 crore, and notifications for its six pillars were issued on 31 August.",
+     "s": 908.43,
+     "e": 924.43
+    },
+    {
+     "t": "Twelve projects across six states are approved under the India Semiconductor Mission with commitments above 1.64 lakh crore rupees, and five units are in commercial production: Micron at Sanand, Kaynes, CG Semi, CDIL at Mohali and Suchi Semicon at Surat.",
+     "s": 924.43,
+     "e": 945.48
+    },
+    {
+     "t": "Tata Electronics' 300 mm fab at Dholera is expected to be commissioned in 2028 (the ministry's Year End Review 2026).",
+     "s": 945.48,
+     "e": 955.18
+    }
+   ]
+  },
+  {
+   "s": 955.45,
+   "e": 981.3,
+   "sentences": [
+    {
+     "t": "Two things are worth being clear about.",
+     "s": 955.45,
+     "e": 958.16
+    },
+    {
+     "t": "This is a ministry's account of its own year, written to be read as an achievement, and every figure in it is the ministry's.",
+     "s": 958.16,
+     "e": 966.85
+    },
+    {
+     "t": "And the gap between what is approved and what is producing is the whole story of Indian semiconductor policy: twelve projects approved, five producing, and the largest one still four years from commissioning.",
+     "s": 966.85,
+     "e": 981.3
+    }
+   ]
+  },
+  {
+   "s": 981.37,
+   "e": 986.97,
+   "sentences": [
+    {
+     "t": "This is the week when the market is open and half the people who move it are not.",
+     "s": 981.37,
+     "e": 986.97
+    }
+   ]
+  },
+  {
+   "s": 987.04,
+   "e": 1038.4,
+   "sentences": [
+    {
+     "t": "Four things happen at once, and none of them is a forecast.",
+     "s": 987.04,
+     "e": 991.27
+    },
+    {
+     "t": "The derivative series expires: the BSE's December contracts expire on Thursday 31 December, and the NSE's series also ends this week.",
+     "s": 991.27,
+     "e": 1000.79
+    },
+    {
+     "t": "Positions that were held against those contracts have to be closed, rolled or settled, and that flow is mechanical rather than opinionated.",
+     "s": 1000.79,
+     "e": 1010.75
+    },
+    {
+     "t": "Portfolios are marked to the year's last prices, which is why a fund manager's incentive in the final sessions is to protect a number rather than to chase one.",
+     "s": 1010.75,
+     "e": 1022.14
+    },
+    {
+     "t": "Advance tax and year-end accounting fall due, which pulls cash in.",
+     "s": 1022.14,
+     "e": 1026.87
+    },
+    {
+     "t": "And the people who make the largest trades take holidays, which thins the book and makes each remaining trade move the price more than it would in a normal week.",
+     "s": 1026.87,
+     "e": 1038.4
+    }
+   ]
+  },
+  {
+   "s": 1038.47,
+   "e": 1051.33,
+   "sentences": [
+    {
+     "t": "The observable consequence is a market that can be quiet and jumpy at the same time.",
+     "s": 1038.47,
+     "e": 1044.31
+    },
+    {
+     "t": "Volume falls, spreads widen, and a single large order moves the index further than its size deserves.",
+     "s": 1044.31,
+     "e": 1051.33
+    }
+   ]
+  },
+  {
+   "s": 1051.4,
+   "e": 1071.99,
+   "sentences": [
+    {
+     "t": "What that means for a reader: prices in this week are real prices and they settle real contracts, but they are struck in a thinner market than the one that will price the same shares in January.",
+     "s": 1051.4,
+     "e": 1064.85
+    },
+    {
+     "t": "That is a reason to read a move in this week carefully, not a reason to expect one in either direction.",
+     "s": 1064.85,
+     "e": 1071.99
+    }
+   ]
+  },
+  {
+   "s": 1071.99,
+   "e": 1125.52,
+   "sentences": [
+    {
+     "t": "There has been no session since Thursday 24 December, so nothing has changed and nothing has been rescored.",
+     "s": 1071.99,
+     "e": 1082.28
+    },
+    {
+     "t": "The four lines stand exactly as Thursday left them: Kotak Mahindra Bank at 510.20 rupees, a forty-second consecutive close above its 437.55 trigger; ONGC at 217.00, an eighth consecutive close below its 218.50 floor; JSW Steel at 1,307.15, with the 1,370 target 4.81 per cent away and reward-to-risk at the worst fill of 2.33 to 1; and Hindalco at 919.20, above its 911 to 912 zone and still without a published stop (BSE's bhavcopy for 24 December).",
+     "s": 1082.28,
+     "e": 1125.52
+    }
+   ]
+  },
+  {
+   "s": 1125.58,
+   "e": 1135.87,
+   "sentences": [
+    {
+     "t": "Nothing resolved, because nothing traded.",
+     "s": 1125.58,
+     "e": 1128.43
+    },
+    {
+     "t": "The next scoring session is Monday 28 December, and the board will be rescored on Monday's official closes.",
+     "s": 1128.43,
+     "e": 1135.87
+    }
+   ]
+  },
+  {
+   "s": 1135.93,
+   "e": 1164.26,
+   "sentences": [
+    {
+     "t": "The four rules that keep the board honest, unchanged: a setup activates only if the zone fills before any prior-day trade at or below the stop; entry is assumed at the worst price in the published zone; reward-to-risk is computed from that worst fill to the published stop and target; and every published setup stays on the board until its target or its stop resolves it, with resolved lines moving to the ledger at a 0.3 per cent cost convention.",
+     "s": 1135.93,
+     "e": 1164.26
+    }
+   ]
+  },
+  {
+   "s": 1164.26,
+   "e": 1179.22,
+   "sentences": [
+    {
+     "t": "Monday 28 December is the first Indian session since Thursday 24 December, and the first American session since Thursday's early close.",
+     "s": 1164.26,
+     "e": 1174.67
+    },
+    {
+     "t": "Four days of nothing end at nine fifteen on Monday morning.",
+     "s": 1174.67,
+     "e": 1179.22
+    }
+   ]
+  },
+  {
+   "s": 1179.28,
+   "e": 1223.83,
+   "sentences": [
+    {
+     "t": "The derivative series ends this week.",
+     "s": 1179.28,
+     "e": 1182.23
+    },
+    {
+     "t": "The BSE's own data settles the Sensex date: its contract file for Thursday 24 December lists expiries on the 24th, then 31 December, then 7, 14, 21 and 28 January.",
+     "s": 1182.23,
+     "e": 1195.22
+    },
+    {
+     "t": "Those are weekly expiries as well as monthly ones, which is why the gap between the 24th and the 31st means what it says: no contract expires in between, and the 31st is the December series.",
+     "s": 1195.22,
+     "e": 1210.36
+    },
+    {
+     "t": "The NSE's series also ends this week; this paper has not verified its date at an exchange document, so it does not print one (BSE's derivative bhavcopy for 24 December).",
+     "s": 1210.36,
+     "e": 1223.83
+    }
+   ]
+  },
+  {
+   "s": 1223.89,
+   "e": 1243.38,
+   "sentences": [
+    {
+     "t": "Friday 1 January 2027 is a normal trading day.",
+     "s": 1223.89,
+     "e": 1228.1
+    },
+    {
+     "t": "The BSE's holiday list for 2027, published on 22 December, begins with Republic Day on 26 January and contains no New Year holiday (BSE's 2027 trading holiday notice).",
+     "s": 1228.1,
+     "e": 1243.38
+    }
+   ]
+  },
+  {
+   "s": 1243.44,
+   "e": 1253.22,
+   "sentences": [
+    {
+     "t": "Then the year's first full week brings the usual early-month data, and this paper will report those numbers when they are published rather than before.",
+     "s": 1243.44,
+     "e": 1253.22
+    }
+   ]
+  },
+  {
+   "s": 1253.28,
+   "e": 1329.09,
+   "sentences": [
+    {
+     "t": "Sources read for this edition: the Associated Press report carried by NPR for the president's remarks on the chip bill, with the BBC for Beijing's response and the commerce ministry's statement itself; BusinessToday and the Reserve Bank's December Bulletin for the inflation figures, the projections and the repo rate; the Ministry of Electronics and Information Technology's Year End Review 2026, published by PIB on 22 December, read in full for every figure in the AI section; RTTNews and the Associated Press for Thursday's American closes; Xinhua for the oil settles; PTI for the rupee and CNBC-TV18 for the provisional flows; The HinduBusinessLine for Thursday's four listings; The Economic Times for the weekly index move and the VIX; the BSE's own derivative bhavcopy for 24 December for the expiry dates; the BSE's 2027 holiday notice; and for the long read, Titagarh Rail Systems' annual report for FY2025-26, its September-quarter investor presentation and earnings call transcript, its own Vande Bharat page and BHEL's release on their joint venture.",
+     "s": 1253.28,
+     "e": 1329.09
+    }
+   ]
+  },
+  {
+   "s": 1329.16,
+   "e": 1349.68,
+   "sentences": [
+    {
+     "t": "Nothing traded on Friday, Saturday or Sunday, in India or the United States, so this edition carries no price dated yesterday.",
+     "s": 1329.16,
+     "e": 1337.83
+    },
+    {
+     "t": "The last closes are Thursday 24 December's and are described as Thursday's, and every market section says so in its first lines rather than leaving a reader to work it out.",
+     "s": 1337.83,
+     "e": 1349.68
+    }
+   ]
+  }
+ ]
+}
