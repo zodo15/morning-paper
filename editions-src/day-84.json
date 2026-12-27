@@ -6,7 +6,7 @@
   "longread": "84"
  },
  "edition": {
-  "fact": "Edition 84. Monday 28 December 2026. This edition runs 3,101 words. The market reopens this morning after four days shut, so the last prices in this paper are Thursday 24 December's and every market section says so. The president said on Sunday that he will not sign the Export Controls Modernization Act of 2026 and will let it become law without his signature; the controls take effect on 1 January. The electronics ministry is taking comments until 31 January on online safety, and the minister described a three-level grievance system. Two mainboard issues open today, described here from their own offer documents. The long read: Apar Industries.",
+  "fact": "Edition 84. Monday 28 December 2026. This edition runs 3,158 words. The market reopens this morning after four days shut, so the last prices in this paper are Thursday 24 December's and every market section says so. The president said on Sunday that he will not sign the Export Controls Modernization Act of 2026 and will let it become law without his signature; the Act becomes law on 1 January. The electronics ministry is taking comments until 31 January on online safety, and the minister described a three-level grievance system. Two mainboard issues open today, described here from their own offer documents. The long read: Apar Industries.",
   "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. He will not sign the bill, and it becomes law on 1 January anyway; the paper states the ten-day rule that makes that possible and the reason he gave, in his own words. The market reopens at 9:15 this morning, after this edition publishes, so there is no session to report and the paper spends the space on the week ahead. The long read: Apar Industries, the Vadodara conductor maker whose American revenue fell by nearly a third while its order book grew by two thirds.",
   "groups": [
    {
@@ -14,7 +14,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "He will not sign it, and it becomes law anyway. On Sunday 27 December the president said he would not sign the Export Controls Modernization Act of 2026 and would let it become law without his signature; the new controls take effect on 1 January."
+      "html": "He will not sign it, and it becomes law anyway. On Sunday 27 December the president said he would not sign the Export Controls Modernization Act of 2026 and would let it become law without his signature; the Act becomes law on 1 January."
      },
      {
       "t": "p",
@@ -47,7 +47,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Start with the reversal, because it changes what this paper told you two days ago and because the change is a decision, not a clarification. On Sunday 27 December the president said he would not sign the Export Controls Modernization Act of 2026, and that he would \"allow this misguided Legislation to move forward\". In his Truth Social post he wrote that the bill is \"not necessary, and does serious damage to our relationship with China\", and called it \"bad and dangerous for our Country, and its National Security\". The new controls take effect on 1 January (<a href=\"https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>; <a href=\"https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/\" target=\"_blank\" rel=\"noopener\">CBS News</a>)."
+      "html": "Start with the reversal, because it changes what this paper told you two days ago and because the change is a decision, not a clarification. On Sunday 27 December the president said he would not sign the Export Controls Modernization Act of 2026, and that he would \"allow this misguided Legislation to move forward\". In his Truth Social post he wrote that the bill is \"not necessary, and does serious damage to our relationship with China\", and called it \"bad and dangerous for our Country, and its National Security\". The Act becomes law on 1 January (<a href=\"https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d\" target=\"_blank\" rel=\"noopener\">the Associated Press</a>; <a href=\"https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/\" target=\"_blank\" rel=\"noopener\">CBS News</a>)."
      },
      {
       "t": "p",
@@ -165,11 +165,11 @@
     "blocks": [
      {
       "t": "p",
-      "html": "The Ministry of Electronics and Information Technology is taking comments until 31 January on a Consultation Paper on Online Safety, and the minister spent Sunday explaining what it proposes."
+      "html": "This section is about artificial intelligence, and the reason the consultation sits here is the ministry's own list of harms, which ends where this section begins: child sexual exploitation and abuse, non-consensual sharing of intimate images, sextortion, cyber stalking, \"digital arrest\" frauds and AI-generated deepfakes. The deepfake is the one on that list that a model makes rather than a person, and it is why a paper about online safety belongs in a section about AI. The Ministry of Electronics and Information Technology is taking comments until 31 January on a Consultation Paper on Online Safety, and the minister spent Sunday explaining how it proposes to handle them."
      },
      {
       "t": "p",
-      "html": "The paper's premise, in the ministry's own words, is scale: close to a billion internet users in India, and harms that are \"new and constantly evolving\", including child sexual exploitation and abuse, non-consensual sharing of intimate images, sextortion, cyber stalking, \"digital arrest\" frauds and AI-generated deepfakes, \"with women, children and senior citizens being the most vulnerable\". It asks whether a dedicated statutory framework is needed, with clear identification of harmful online activities, proportionate obligations on service providers, specific protections for children, time-bound grievance redressal and specialised regulatory oversight (<a href=\"https://innovateindia.mygov.in/online-safety/\" target=\"_blank\" rel=\"noopener\">the consultation page</a>)."
+      "html": "The paper's premise, in the ministry's own words, is scale: close to a billion internet users in India, and harms that are \"new and constantly evolving\", \"with women, children and senior citizens being the most vulnerable\". It asks whether a dedicated statutory framework is needed, with clear identification of harmful online activities, proportionate obligations on service providers, specific protections for children, time-bound grievance redressal and specialised regulatory oversight (<a href=\"https://innovateindia.mygov.in/online-safety/\" target=\"_blank\" rel=\"noopener\">the consultation page</a>)."
      },
      {
       "t": "p",
@@ -202,7 +202,7 @@
      },
      {
       "t": "p",
-      "html": "The ten-day clock is the reason the date matters. The controls take effect on 1 January, and the president's refusal did not stop them."
+      "html": "The ten-day clock is the reason the date matters. The Act becomes law on 1 January, and the president's refusal did not stop it."
      },
      {
       "t": "p",

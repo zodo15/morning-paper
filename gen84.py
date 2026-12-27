@@ -116,7 +116,7 @@ for grp in groups:
             if k in b: txt.append(re.sub(r"<[^>]+>"," ",b[k]))
 words = len(" ".join(txt).split())
 fact = ("Edition 84. Monday 28 December 2026. This edition runs {:,} words. The market reopens this morning after four days shut, so the last prices in this paper are Thursday 24 December's and every market section says so. "
- "The president said on Sunday that he will not sign the Export Controls Modernization Act of 2026 and will let it become law without his signature; the controls take effect on 1 January. "
+ "The president said on Sunday that he will not sign the Export Controls Modernization Act of 2026 and will let it become law without his signature; the Act becomes law on 1 January. "
  "The electronics ministry is taking comments until 31 January on online safety, and the minister described a three-level grievance system. "
  "Two mainboard issues open today, described here from their own offer documents. "
  "The long read: Apar Industries.").format(words)
