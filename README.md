@@ -109,3 +109,16 @@ entry from `editions-src/longreads.json` and drop `day` first:
 
     python3 -c "import json;d=json.load(open('editions-src/longreads.json'))['84'];d.pop('day',None);json.dump(d,open('/tmp/lr84-src.json','w'))"
     python3 scripts/align_audio.py audio/lr84-full.mp3 /downloads/ed84audio/lr-full.txt /tmp/lr84-src.json audio/lr84-full.times.json
+
+### Sync fallback: allowed only when transcription is impossible
+
+`align84_run.py` (and its siblings) force `align_audio.py`'s
+silence-anchored path by stubbing `transcribe_clips`. That path places
+sentences proportionally across real speech time and snaps each boundary to a
+pause the audio actually contains. It is pause-anchored, not transcript-anchored.
+
+Allowed only when the transcription route is genuinely unavailable (the tool
+that reads a clip is missing from the box, or the per-clip retry ladder would
+run past the command window). Not allowed because it is faster. The preferred
+route is the transcript-anchored one, and when the fallback is used the run
+report must say so, with the block coverage and average match ratio.
