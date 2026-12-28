@@ -642,7 +642,14 @@ def group_text(g):
 fact_clean = re.sub(r"This edition runs (?:[0-9,]+|WORDCOUNT) words\.", "", ed['fact'])
 fact_clean = re.sub(r"^Edition 78\. [^.]+\. ", "", fact_clean)
 _fc = re.sub(r"^Edition \d+\.\s*", "", fact_clean)
-opening = respell("Slow Burn, Saturday the twenty-sixth of December twenty twenty-six, edition eighty. " + _fc + " " + ed['intro'])
+_fc_nodate = re.sub(r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) \d+ [A-Z][a-z]+ \d{4}\.\s*", "", _fc)
+# derive the date and edition words from the edition itself: never hard-code them
+_dm = re.search(r"((?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) \d{1,2} [A-Z][a-z]+ \d{4})", fact_clean)
+if not _dm:
+    raise SystemExit("FATAL: no weekday date found in the fact line; refusing to build audio with a guessed date")
+_datetxt = respell(_dm.group(1))
+_edwords = respell(str(ed["day"])) if "day" in ed else respell("84")
+opening = respell("Slow Burn, " + _datetxt + ", edition " + _edwords + ". " + _fc_nodate + " " + ed['intro'])
 
 segs = [
     ("Opening and the five-minute lead route", [0]),
@@ -671,7 +678,7 @@ for _k in list(texts):
     texts[_k]=_t
 texts['full'] = ' '.join(texts[f'segment{i}'] for i in range(1,9))
 
-quick = "Slow Burn quick read, Saturday the twenty-sixth of December twenty twenty-six. " + respell(group_text(groups[0])) + " Nothing in this paper is investment advice."
+quick = "Slow Burn quick read, " + _datetxt + ". " + respell(group_text(groups[0])) + " Nothing in this paper is investment advice."
 texts['quick'] = quick
 
 
