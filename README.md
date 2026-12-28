@@ -137,3 +137,23 @@ So after any late text change: sweep the masters themselves. Split every mp3
 into 30-second clips, transcribe each clip with `tools read`, and read what the
 audio actually says. `tools read` works from the tools box on workspace paths, so
 the clips can be cut in the workspace and read from the tools box.
+
+### Verify the exchange's answer, not just the lookup
+
+A BSE scrip code that looks valid can return a different company silently.
+Edition 84 cited a filing at scrip 531950, which BSE returns as VERTEX, not Yes
+Bank (532648). An announcement search on the wrong code comes back empty, and a
+document URL on the wrong code resolves to another company's filing.
+
+So: every filing, before it goes in the paper, is checked by the company name
+the exchange returns for that code, not only by the code looking plausible.
+
+### Check the URLs, not just the prose
+
+The same fault passed every text check: the sentence read correctly, the link
+label was accurate, and the URL was syntactically fine. It just pointed at
+another company's document. Preflight cannot see that.
+
+So: for each citation, open what the URL resolves to and confirm the document is
+the one the label names. Never construct a filing URL from a pattern; if the real
+URL is not in hand, print the label without a link.

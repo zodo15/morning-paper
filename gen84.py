@@ -34,7 +34,7 @@ SUFFIX = [
  ("The last close, Thursday 24 December", [("MC_CLOSE81","Moneycontrol's report of that session"),("ET_WEEK","The Economic Times on the weekly move")]),
  ("Shriram Food Industry's abridged prospectus", [("SEBI_SHRI","the abridged prospectus filed with the securities regulator")]),
  ("Oswal Cables' abridged prospectus", [("SEBI_OSWAL","the abridged prospectus filed with the securities regulator")]),
- ("Yes Bank's board meets", [("YES_PIBM","the bank's prior intimation of board meeting filed with BSE")]),
+ ("Yes Bank's board meets", []),  # link removed 28 Dec: the URL we had was scrip 531950, which is Vertex, not Yes Bank
  ("The American close that still stands", [("RTH_US","RTTNews's close report"),("AP_US","the Associated Press close report")]),
  ("Crude's last settle was Thursday's", [("XINHUA_OIL81","Xinhua's settle report")]),
  ("The rupee closed at 93.00", [("PTI_RUPEE81","PTI's report")]),

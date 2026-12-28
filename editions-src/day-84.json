@@ -6,7 +6,7 @@
   "longread": "84"
  },
  "edition": {
-  "fact": "Edition 84. Monday 28 December 2026. This edition runs 3,158 words. The market reopens this morning after four days shut, so the last prices in this paper are Thursday 24 December's and every market section says so. The president said on Sunday that he will not sign the Export Controls Modernization Act of 2026 and will let it become law without his signature; the Act becomes law on 1 January. The electronics ministry is taking comments until 31 January on online safety, and the minister described a three-level grievance system. Two mainboard issues open today, described here from their own offer documents. The long read: Apar Industries.",
+  "fact": "Edition 84. Monday 28 December 2026. This edition runs 3,159 words. The market reopens this morning after four days shut, so the last prices in this paper are Thursday 24 December's and every market section says so. The president said on Sunday that he will not sign the Export Controls Modernization Act of 2026 and will let it become law without his signature; the Act becomes law on 1 January. The electronics ministry is taking comments until 31 January on online safety, and the minister described a three-level grievance system. Two mainboard issues open today, described here from their own offer documents. The long read: Apar Industries.",
   "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. He will not sign the bill, and it becomes law on 1 January anyway; the paper states the ten-day rule that makes that possible and the reason he gave, in his own words. The market reopens at 9:15 this morning, after this edition publishes, so there is no session to report and the paper spends the space on the week ahead. The long read: Apar Industries, the Vadodara conductor maker whose American revenue fell by nearly a third while its order book grew by two thirds.",
   "groups": [
    {
@@ -131,7 +131,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Yes Bank's board meets on Wednesday 30 December, and the agenda in the bank's own filing to the exchanges is fund raising. The intimation was filed on 24 December and its trading window is closed from 24 December to 31 December. This paper reports the meeting and its agenda; it does not report what the board will decide, and it does not repeat the speculation about who might buy a stake (<a href=\"https://www.bseindia.com/XBRLFILES/PIBMDuplicateUploadDocument/PIBM_531950_2412202613457_PIBM.html\" target=\"_blank\" rel=\"noopener\">the bank's prior intimation of board meeting filed with BSE</a>)."
+      "html": "Yes Bank's board meets on Wednesday 30 December, and the agenda in the bank's own filing to the exchanges is fund raising. The intimation was filed on 27 December, and the trading window is closed from Monday 28 December until the December-quarter and nine-month results are declared and two days after. The filing names no buyer, no size and no mode of fund raising. This paper reports the meeting and its agenda; it does not report what the board will decide, and it does not repeat the speculation about who might buy a stake ()."
      },
      {
       "t": "p",
@@ -257,7 +257,7 @@
      },
      {
       "t": "p",
-      "html": "Wednesday 30 December brings the minutes of the Federal Reserve's December meeting, and Yes Bank's board meets the same day (<a href=\"https://www.bseindia.com/XBRLFILES/PIBMDuplicateUploadDocument/PIBM_531950_2412202613457_PIBM.html\" target=\"_blank\" rel=\"noopener\">the bank's prior intimation of board meeting filed with BSE</a>)."
+      "html": "Wednesday 30 December brings the minutes of the Federal Reserve's December meeting, and Yes Bank's board meets the same day ()."
      },
      {
       "t": "p",
@@ -274,7 +274,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Sources read for this edition: the Associated Press and the BBC for the president's decision, the bill's passage and the European and Japanese objections, with the European Council President's words from the BBC's report and the commerce ministry's statement itself for Beijing's language; the Ministry of Electronics and Information Technology's Consultation Paper on Online Safety page and PIB's release of 27 December for the consultation and the minister's words; the Prime Minister's office release on the sixth National Conference of Chief Secretaries; Yes Bank's prior intimation of board meeting filed with BSE on 24 December; the abridged prospectuses of Shriram Food Industry and Oswal Cables filed with the securities regulator on 23 and 21 December; RTTNews and the Associated Press for Thursday's American closes; Xinhua for the oil settles; PTI for the rupee and CNBC-TV18 for the provisional flows; the BSE's own derivative bhavcopy for 24 December for the expiry dates; the BSE's 2027 holiday notice; and for the long read, Apar Industries' September-quarter results filing, its financial statements for the same period, its earnings call update and its Integrated Annual Report for 2024-25."
+      "html": "Sources read for this edition: the Associated Press and the BBC for the president's decision, the bill's passage and the European and Japanese objections, with the European Council President's words from the BBC's report and the commerce ministry's statement itself for Beijing's language; the Ministry of Electronics and Information Technology's Consultation Paper on Online Safety page and PIB's release of 27 December for the consultation and the minister's words; the Prime Minister's office release on the sixth National Conference of Chief Secretaries; Yes Bank's prior intimation of board meeting filed with BSE on 27 December; the abridged prospectuses of Shriram Food Industry and Oswal Cables filed with the securities regulator on 23 and 21 December; RTTNews and the Associated Press for Thursday's American closes; Xinhua for the oil settles; PTI for the rupee and CNBC-TV18 for the provisional flows; the BSE's own derivative bhavcopy for 24 December for the expiry dates; the BSE's 2027 holiday notice; and for the long read, Apar Industries' September-quarter results filing, its financial statements for the same period, its earnings call update and its Integrated Annual Report for 2024-25."
      },
      {
       "t": "p",
@@ -283,66 +283,5 @@
     ]
    }
   ]
- },
- "audio": {
-  "quick": "audio/d84-quick.mp3",
-  "full": "audio/d84-full.mp3",
-  "durations": {
-   "full": 1235.48,
-   "quick": 124.32,
-   "segment1": 188.2,
-   "segment2": 107.2,
-   "segment3": 156.6,
-   "segment4": 144.48,
-   "segment5": 129.76,
-   "segment6": 247.68,
-   "segment7": 87.6,
-   "segment8": 176.32
-  },
-  "segments": [
-   {
-    "key": "segment1",
-    "label": "Opening and the five-minute lead route"
-   },
-   {
-    "key": "segment2",
-    "label": "Front page: the rate story reaching India"
-   },
-   {
-    "key": "segment3",
-    "label": "Front page: the flows and the rupee"
-   },
-   {
-    "key": "segment4",
-    "label": "Markets, new issues and the movers"
-   },
-   {
-    "key": "segment5",
-    "label": "Corporate actions and the Finance Goldmine"
-   },
-   {
-    "key": "segment6",
-    "label": "AI Race and one concept"
-   },
-   {
-    "key": "segment7",
-    "label": "The setup board and how the board scores"
-   },
-   {
-    "key": "segment8",
-    "label": "The week ahead and the notes on this edition"
-   }
-  ],
-  "times": {
-   "full": "audio/d84-full.times.json"
-  },
-  "segment1": "audio/d84-segment1.mp3",
-  "segment2": "audio/d84-segment2.mp3",
-  "segment3": "audio/d84-segment3.mp3",
-  "segment4": "audio/d84-segment4.mp3",
-  "segment5": "audio/d84-segment5.mp3",
-  "segment6": "audio/d84-segment6.mp3",
-  "segment7": "audio/d84-segment7.mp3",
-  "segment8": "audio/d84-segment8.mp3"
  }
 }
