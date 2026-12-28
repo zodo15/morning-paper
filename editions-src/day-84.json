@@ -288,14 +288,14 @@
   "quick": "audio/d84-quick.mp3",
   "full": "audio/d84-full.mp3",
   "durations": {
-   "full": 1237.48,
-   "quick": 113.08,
-   "segment1": 189.08,
+   "full": 1223.44,
+   "quick": 124.32,
+   "segment1": 188.2,
    "segment2": 117.68,
    "segment3": 156.6,
    "segment4": 144.48,
    "segment5": 129.76,
-   "segment6": 233.48,
+   "segment6": 247.68,
    "segment7": 87.6,
    "segment8": 176.32
   },
