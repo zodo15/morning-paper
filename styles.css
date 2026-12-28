@@ -354,6 +354,11 @@ html.cards-fs, html.cards-fs body { overflow: hidden; height: 100%; overscroll-b
 .pg-in.phc .ph-s { display: none; }
 .pg-in.phc .ncard-img.plate-ph::after { width: 90px; height: 90px; right: -24px; top: -34px; }
 
+/* Plate text reserves the red disc's footprint at every width, so a long name wraps instead of running under the disc. One rule for both plate variants; --disc-reserve follows each disc's geometry (140px disc at right:-30px needs 90px past the 20px padding; 90px disc at right:-24px needs 50px past the 16px padding). */
+.ncard-img.plate-ph .ph-t, .ncard-img.plate-ph .ph-s { padding-right: var(--disc-reserve, 90px); max-width: 100%; }
+.ncard-img.plate-ph .ph-t { white-space: normal; overflow-wrap: anywhere; }
+.pg-in.phc .ncard-img.plate-ph { --disc-reserve: 50px; }
+
 /* Unread tracking on cards */
 .ncard-new { display: inline-block; margin-left: 8px; padding: 2px 7px; border-radius: 999px; background: var(--red); color: #fff; font-size: 9.5px; letter-spacing: .12em; vertical-align: 2px; transition: opacity .4s; }
 .ncard-new.off { opacity: 0; visibility: hidden; }
