@@ -350,7 +350,7 @@ html.cards-fs, html.cards-fs body { overflow: hidden; height: 100%; overscroll-b
 .pg-in .ncard-img img, .pg-in .ncard-img.plate-ph { height: var(--ih, min(28vh, 190px)); min-height: 0; max-height: none; }
 
 .pg-in.phc .ncard-img.plate-ph { padding: 0 16px; }
-.pg-in.phc .ph-t { font-size: 20px; }
+.pg-in.phc .ph-t { font-size: 26px; line-height: 1.06; letter-spacing: 0; white-space: normal; overflow-wrap: anywhere; }
 .pg-in.phc .ph-s { display: none; }
 .pg-in.phc .ncard-img.plate-ph::after { width: 90px; height: 90px; right: -24px; top: -34px; }
 
@@ -373,3 +373,4 @@ html.cards-fs, html.cards-fs body { overflow: hidden; height: 100%; overscroll-b
 .cfs-home { flex: none; }
 
 .chapter-audio{margin:16px 0 22px}.chapter-audio summary{cursor:pointer;color:#766f62;font-size:14px;padding:10px 0}.chapter-audio .player{margin:10px 0}
+
