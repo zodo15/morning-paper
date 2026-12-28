@@ -122,3 +122,18 @@ that reads a clip is missing from the box, or the per-clip retry ladder would
 run past the command window). Not allowed because it is faster. The preferred
 route is the transcript-anchored one, and when the fallback is used the run
 report must say so, with the block coverage and average match ratio.
+
+### A check for presence is not a check for absence
+
+Copy-forward and stale-carryover faults survive a grep for the corrected wording,
+because grepping the new phrase finds the files that have it and says nothing
+about the files that still have the old one. Edition 84 shipped a full read whose
+first seconds said "edition eighty" and "Saturday the twenty-sixth", and a
+front-page paragraph still saying "the controls take effect", because the fix was
+applied to the parts that contained the corrected sentence and nobody looked at
+the parts that did not.
+
+So after any late text change: sweep the masters themselves. Split every mp3
+into 30-second clips, transcribe each clip with `tools read`, and read what the
+audio actually says. `tools read` works from the tools box on workspace paths, so
+the clips can be cut in the workspace and read from the tools box.
