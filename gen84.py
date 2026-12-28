@@ -10,7 +10,7 @@ SRC = {
  "MEITY_OS": "https://innovateindia.mygov.in/online-safety/",
  "PIB_OS": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355643&lang=1&reg=3",
  "PM_CONF": "https://www.pmindia.gov.in/en/news_updates/pm-chairs-sixth-national-conference-of-chief-secretaries-in-new-delhi/",
- "YES_PIBM": "https://www.bseindia.com/XBRLFILES/PIBMDuplicateUploadDocument/PIBM_531950_2412202613457_PIBM.html",
+ "YES_PIBM": "https://www.bseindia.com/corporates/anndet_new.aspx?newsid=5477edfb-688f-4f36-a876-87e6977906db",
  "SEBI_SHRI": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Shriram%20Food%20Industry%20Limited%20%20-%20AP_p.pdf",
  "SEBI_OSWAL": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Oswal%20Cables%20IPO%20-%20Abridged%20Prospectus_p.pdf",
  "MC_CLOSE81": "https://www.moneycontrol.com/news/business/stocks/taking-stock-no-santa-rally-on-d-st-sensex-plunges-786-pts-nifty-below-25-300-14110859.html",
@@ -34,7 +34,7 @@ SUFFIX = [
  ("The last close, Thursday 24 December", [("MC_CLOSE81","Moneycontrol's report of that session"),("ET_WEEK","The Economic Times on the weekly move")]),
  ("Shriram Food Industry's abridged prospectus", [("SEBI_SHRI","the abridged prospectus filed with the securities regulator")]),
  ("Oswal Cables' abridged prospectus", [("SEBI_OSWAL","the abridged prospectus filed with the securities regulator")]),
- ("Yes Bank's board meets", []),  # link removed 28 Dec: the URL we had was scrip 531950, which is Vertex, not Yes Bank
+ ("Yes Bank's board meets", [("YES_PIBM","the bank's prior intimation of board meeting filed with BSE, 27 December")]),
  ("The American close that still stands", [("RTH_US","RTTNews's close report"),("AP_US","the Associated Press close report")]),
  ("Crude's last settle was Thursday's", [("XINHUA_OIL81","Xinhua's settle report")]),
  ("The rupee closed at 93.00", [("PTI_RUPEE81","PTI's report")]),
