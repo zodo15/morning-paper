@@ -921,7 +921,29 @@
         ap();
       }
     }
+    fitPlateWords();
   }
+  function fitPlateWords() {
+    var ts = document.querySelectorAll('.plate-ph .ph-t');
+    if (!ts.length) return;
+    var c = document.createElement('canvas').getContext('2d');
+    for (var k = 0; k < ts.length; k++) {
+      var el = ts[k]; var plate = el.parentNode;
+      while (plate && plate.className && String(plate.className).indexOf('plate-ph') < 0) plate = plate.parentNode;
+      if (!plate || !plate.getBoundingClientRect) continue;
+      el.style.fontSize = '';
+      var cs = getComputedStyle(el), ps = getComputedStyle(plate);
+      var avail = plate.clientWidth - parseFloat(ps.paddingLeft || 0) - parseFloat(ps.paddingRight || 0) - parseFloat(cs.paddingRight || 0);
+      var words = (el.textContent || '').trim().split(/\s+/).filter(Boolean);
+      if (!words.length || avail <= 0) continue;
+      var start = parseFloat(cs.fontSize);
+      function widest(sz) { c.font = cs.fontWeight + ' ' + sz + 'px ' + cs.fontFamily; var m = 0; for (var i = 0; i < words.length; i++) { var w = c.measureText(words[i]).width; if (w > m) m = w; } return m; }
+      var size = start, guard = 0;
+      while (size > 17 && widest(size) > avail - 1 && guard++ < 40) size -= 1;
+      if (size < start) el.style.fontSize = size + 'px';
+    }
+  }
+
   function renderCardsView() {
     if (CARDS.lane === 'unread') CARDS.unreadSnap = unseenCards(); else CARDS.unreadSnap = null;
     var list = filteredCards(), n = list.length;
