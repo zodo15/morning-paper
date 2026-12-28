@@ -28,6 +28,11 @@ SRC = {
  "BHAV28": "https://www.bseindia.com/download/Bhavcopy/Equity/BhavCopy_BSE_CM_0_0_0_20261228_F_0000.CSV",
  "BSE_FO24": "https://www.bseindia.com/download/Bhavcopy/Derivative/BhavCopy_BSE_FO_0_0_0_20261224_F_0000.CSV",
  "BSE_HOL27": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.html",
+ "AP_CLOSE": "https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe",
+ "CNBC_CLOSE": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+ "REUTERS_OIL28": "https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html",
+ "DEEPMIND_CRYPTO": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+ "YAHOO_CRYPTO": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
 }
 SUFFIX = [
  ("American aircraft struck the port of Havana", [("AP_CUBA","the Associated Press"),("NPR_CUBA","NPR")]),
@@ -59,6 +64,13 @@ SUFFIX = [
  ("The ministry is also consulting", [("MEDIANAMA_AI","Medianama's reading of the consultation paper")]),
  ("Four lines are open", [("BHAV28","BSE's equity bhavcopy for 28 December")]),
  ("The four rules that keep the board honest", [("BHAV28","BSE's equity bhavcopy for 28 December")]),
+ ("It leads a markets paper for one reason", [("CNBC_CLOSE","CNBC's close report"),("REUTERS_OIL28","Reuters's oil settle report"),("PTI_RUPEE","PTI's rupee report")]),
+ ("Cuba then severed its remaining diplomatic ties", [("AP_CUBA","the Associated Press")]),
+ ("Oil's last official settle is Monday's", [("REUTERS_OIL28","Reuters's settle report")]),
+ ("American equities closed lower rather than sharply lower", [("CNBC_CLOSE","CNBC's close report"),("AP_CLOSE","the Associated Press's markets wrap")]),
+ ("The dollar firmed about 0.3 per cent", [("CNBC_CLOSE","CNBC's close report")]),
+ ("The third of the three largest labs moved on Sunday", [("DEEPMIND_CRYPTO","the DeepMind post of 27 December"),("YAHOO_CRYPTO","Yahoo Finance's report of 28 December")]),
+ ("DeepMind ties the timing", [("DEEPMIND_CRYPTO","the DeepMind post"),("YAHOO_CRYPTO","Yahoo Finance's report")]),
  ("Wednesday 30 December brings the minutes", [("YES_PIBM","the bank's prior intimation filed with BSE")]),
  ("Friday 1 January 2027 is a normal trading day", [("BSE_HOL27","BSE's 2027 trading holiday notice")]),
 ]
@@ -117,13 +129,13 @@ for grp in groups:
         for k in ("html","svg"):
             if k in b: txt.append(re.sub(r"<[^>]+>"," ",b[k]))
 words = len(" ".join(txt).split())
-fact = ("Edition 85. Tuesday 29 December 2026. This edition runs {:,} words. American aircraft struck the port of Havana before dawn on Monday; the paper reports the strike, the claim behind it and Cuba's denial, and the channels through which it reaches Indian prices without a forecast. "
+fact = ("Edition 85. Tuesday 29 December 2026. This edition runs {:,} words. American aircraft struck the port of Havana before dawn on Monday; Cuba severed its remaining diplomatic ties in response, and the paper reports the strike, the claim behind it and the denial. The first market reading is in: the S&P 500 fell 0.16 per cent to 7,418.97, Brent settled 0.72 per cent lower at 90.15 dollars, and the rupee closed at 93.51. "
  "The Sensex rose 0.41 per cent on Monday while 2,789 BSE names fell against 1,688 that rose, and the rupee closed 50 paise weaker at 93.51. "
  "The IT minister said companies building artificial intelligence applications are service providers and not intermediaries, and the government will back at least two Indian firms to build trillion-parametre models. "
  "Shriram Food Industry's offer was subscribed 2.82 times on its first day. "
  "The long read: Safari Industries.").format(words)
 intro = ("The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. "
- "The Cuba strike leads because it moves prices, and the paper keeps the president's stated reason separate from what is established, which is nothing yet. "
+ "The Cuba strike leads because it moves prices, and by Monday's close the first reading was in: equities slightly lower, cruise lines hardest hit, crude lower still. The paper keeps the president's stated reason separate from what is established, which is nothing yet. "
  "Monday's session closed with the index up and the market down, and that is the markets section's line rather than the index level. "
  "The long read: Safari Industries, the luggage maker that decided to make its own hard cases and its own components, and what that cost.")
 out = {"day": 85, "meta": {"date": "Tuesday 29 December 2026", "short": "Tue 29 Dec", "longread": "85"},
