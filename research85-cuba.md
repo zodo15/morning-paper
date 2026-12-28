@@ -52,3 +52,21 @@ Edition date: Tuesday 29 December 2026. All facts below were read on 28 December
 - Trump held a press conference and sought to justify the strikes there; AP's body begins "Trump sought to justify the strikes, claiming at a press conference that Cuba had drones that could..." (AP text truncated on fetch; read the full piece before quoting him from the presser).
 - Market print to replace the "magnitude unknown" line at 05:45, once the US session has closed: S&P 500, Nasdaq 100, Stoxx 600, dollar index, US 10-year yield, Bitcoin and ether. Main reported an intraday set (S&P -0.5%, Nasdaq 100 -1%, Stoxx 600 +0.33%, DXY +0.2%, 10-year 5.03, Bitcoin 48,506 -2.3%, ether -2.9%, chipmakers leading falls) from Bloomberg via swissinfo at 16:01 on 28 December and CBS at 09:33 ET. Those are intraday, not closes. Take closes from a source with its own date and do not use a search-result date.
 - Rule: if the close cannot be sourced with its own date by 05:45, leave the paper's "does not yet know" line in place and say so to main. Do not fill the gap with an undated index level.
+
+## AI section addition for the 05:45 pass — cryptanalysis safeguards (verified at the owning source)
+
+DeepMind blog, dated 27 December 2026, https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+- "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap" between them.
+- It will update its Generative AI Prohibited Use Policy "to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited", after "extensive discussions with defenders and engagement with the U.S. government".
+- Ties timing to "a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption"; DeepMind joined seven other AI labs and internet companies in pledging support for the transition.
+- Defensive security work, post-quantum migration, security reviews and academic cryptanalysis study remain allowed.
+Yahoo Finance, 28 December 2026, 09:12 EST, https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html
+- "Anthropic banned similar uses of Claude on Dec. 8, and OpenAI followed suit on Dec. 17."
+- Anthropic and OpenAI "had disclosed that they independently discovered weaknesses in existing cryptography while testing unreleased AI models, though they said the findings posed no immediate threat to the public."
+- "Fears that AI could crack the encryption underpinning digital assets have roiled crypto markets this month." (attribute if used; do not assert causation for Monday's bitcoin fall)
+
+Draft paragraphs (two, ~120 words) to append to the AI Race group if it still reads well:
+1. The third of the three largest labs moved on Sunday: DeepMind's Gemini safeguards on Carbon and Neon, the prohibited-use policy wording, Anthropic on 8 December and OpenAI on 17 December, and the 2 December NSA/CISA/ONCD advisory as DeepMind's stated timing.
+2. Both Anthropic and OpenAI said they found weaknesses in existing cryptography while testing unreleased models and that the findings posed no immediate threat to the public; the paper reports that as their statement.
+
+Audio impact: AI Race sits in segment6 and full-p6, so the clip list grows by full-p6, segment6-p1 and segment6-p2.
