@@ -698,7 +698,7 @@ if _bad: print('WARNING: dups above are expected only when the print edition its
 
 lrs = json.load(open('/downloads/morning-paper/editions-src/longreads.json'))
 lr = lrs['85']
-lr_parts = ["Slow Burn long read. " + lr['title'] + ". " + re.sub(r"^A Slow Burn long read, Saturday 26 December 2026. ", "", lr['fact'])]
+lr_parts = ["Slow Burn long read. " + lr['title'] + ". " + re.sub(r"^A Slow Burn long read, [^.]+\.\s*", "", lr['fact'])]
 for g in lr['groups']:
     h = re.sub(r"^(\d{1,2})\. ", r"Chapter \1. ", g['heading'])
     lr_parts.append(h + '. ' + group_text(g))
