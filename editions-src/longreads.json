@@ -12229,15 +12229,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr81-full.mp3",
-   "durations": {
-    "full": 941.6
-   },
-   "times": {
-    "full": "audio/lr81-full.times.json"
-   }
-  },
   "_closing": "Sources read for this long read: Coforge's Q2 FY27 results release and the results filing of 23 October 2026 for the quarter's revenue, EBITDA, EBIT, profit after tax, order intake, order book, attrition, margin guidance and the chief executive's own words; the company's Q4 FY26 investor presentation and factsheet for the full-year figures of 1,870.3 million dollars of revenue, 269.6 million of EBIT, a 14.4 per cent margin and the 16.6 per cent March-quarter margin; the company's own releases announcing the closure of the Encora acquisition on 23 April 2026 and the Cigniti Technologies acquisition on 30 April 2026, including the share allotment at 1,815.91 rupees, the 550 million dollar loan at 4.6 per cent and the margin and client figures for Cigniti; the joint release of 23 December 2026 with Vobis ARC on identity security for AI agents, including the IDC projection quoted in it; NDTV Profit's report of the Baring Private Equity Asia exit for the 2019 purchase at 1,394 rupees a share, the open offer, the renaming and the final sale at 4,550 rupees; and VCCircle's report of the renaming from NIIT Technologies. No figure in this piece comes from an aggregator, and the IDC projection is attributed to IDC as quoted by the company rather than verified here.",
   "_intro": "Ten chapters: Two acquisitions in a fortnight, What it was before, The bet that got it there, How it paid for growth, The margin argument, The week it went strange, The owner who left, What the numbers do not say, What to watch, and the point."
  },
@@ -13055,8 +13046,12 @@
   ],
   "audio": {
    "full": "audio/lr85-full.mp3",
-   "durations": {},
-   "times": {}
+   "durations": {
+    "full": 779.52
+   },
+   "times": {
+    "full": "audio/lr85-full.times.json"
+   }
   },
   "_closing": "Safari's decision is not glamorous and it is not large. It is a luggage company that started by making its own wheels because a supplier was late, then changed the order of operations in its presses to waste less sheet, and has now committed 230 crore rupees to more of both. (the press release of 5 November 2026). The interesting part is not the ambition. It is that each step was taken for a reason written down at the time: supply delays, volatile import prices, offcut and electricity per unit, and a structural shift in where cases are made. A build story that can be told entirely in the company's own arithmetic is a rarer thing than one that can be told in its adjectives. (the press release of 5 November 2026). Sources for this piece, all the company's own: the press release and capex resolution filed on 5 November 2026, the September-quarter results filed the same day, the annual report for 2023-24 for the product split and the component and machine decisions, and the investor page for the description of what is made in-house and what is imported. No segment split is published because the company reports a single operating segment, so the 66 to 34 figure comes from the product disclosure in the annual report rather than from a segment note. (the press release of 5 November 2026).",
   "_intro": "Ten chapters: The decision on 5 November, What the company actually is, Why a case is a machine, The first decision, and the reason given at the time, The second decision was an engineering one, The shift the whole industry was making, What the new capacity is for, What it costs, What to watch, and closing."
