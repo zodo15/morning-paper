@@ -351,7 +351,8 @@ html.cards-fs, html.cards-fs body { overflow: hidden; height: 100%; overscroll-b
 
 .pg-in.phc .ncard-img.plate-ph { padding: 0 16px; }
 .pg-in.phc .ph-t { font-size: 26px; line-height: 1.06; letter-spacing: 0; white-space: normal; overflow-wrap: anywhere; }
-.pg-in.phc .ph-s { display: none; }
+.pg-in.phc .ph-s { display: block; font-size: 9px; letter-spacing: .12em; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pg-in.phxs .ph-s { display: none; }
 .pg-in.phc .ncard-img.plate-ph::after { width: 90px; height: 90px; right: -24px; top: -34px; }
 
 /* Plate text reserves the red disc's footprint at every width, so a long name wraps instead of running under the disc. One rule for both plate variants; --disc-reserve follows each disc's geometry (140px disc at right:-30px needs 90px past the 20px padding; 90px disc at right:-24px needs 50px past the 16px padding). */
