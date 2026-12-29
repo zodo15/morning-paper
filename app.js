@@ -920,6 +920,7 @@
         else break;
         ap();
       }
+      el.classList.toggle('phxs', !!(isPh && st.ih && st.ih < 50));
     }
     fitPlateWords();
   }
