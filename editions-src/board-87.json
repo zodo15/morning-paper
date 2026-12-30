@@ -26,7 +26,7 @@
     "Watchlist - trigger held, 45th close above",
     "Watchlist - coil broken on an eleventh close",
     "Watchlist - target in reach",
-    "Watchlist - further below the zone, no stop"
+    "Watchlist - no invalidation, no exit rule"
    ]
   },
   {
@@ -44,7 +44,7 @@
     "Below Rs 420 shelves it",
     "Coil floor Rs 218.50, broken on the close",
     "Under 1,158.95 breaks the floor",
-    "n/a (not a setup)"
+    "None published - with no stop this line cannot resolve and has no exit rule, so it stays a watch until a setup with a defined stop is published or the line is retired"
    ]
   },
   {

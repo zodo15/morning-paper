@@ -15,4 +15,6 @@ ONGC is the one line whose invalidation condition is stated in the board and has
 
 Market context for the session: 1,300 BSE equities rose, 3,542 fell and 253 were unchanged, on turnover of 9,237.1 crore rupees. Three of the four lines fell with the market.
 
+One presentation change, from main: Hindalco carries no published stop, and a line with no stop cannot resolve on one, so it can sit on the board indefinitely with nothing to end it. It has not been given an invented level - there is no setup structure in the record to derive one from. It is now marked plainly as a line with no invalidation and therefore no exit rule, in the Status row and in the Stop row, so a reader is not looking at it as though it worked like the other three.
+
 Carried into the next edition: board-87.json holds the updated values and the caption for the 30 December session. The Setup Board and How the board scores sections are written in the next build leg from that file.
