@@ -54,3 +54,35 @@ Still to do before the long read can be written, and not to be guessed at:
 - The founder history: the annual report gives incorporation in 1960 and the family's involvement, but I have not read a document that narrates the founding.
 
 Until those are done this is a subject, not a story, and the build leg should not write it as one.
+
+## Fed minutes, read at the owning document (added 04:25)
+
+Fetched https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm , published 30 December. Verbatim, from the minutes:
+
+- "all participants supported raising the target range for the federal funds rate 1/4 percentage point to 4 to 4-1/4 percent to help support a timely return of inflation to its target."
+- "A couple of participants indicated that they saw some merit in an increase of 50 basis points in the target range at this meeting but decided that an increase of 25 basis points at this meeting was appropriate."
+- "Several participants noted that they had raised their estimates of the neutral rate in response to strong investment demand and productivity growth and assessed that a higher policy rate would be needed to achieve a sufficiently restrictive policy stance."
+- "Most participants assessed that progress on lowering inflation toward the Committee's 2 percent goal had stalled."
+- "Many participants noted that price pressures had remained persistent, and several participants also noted that recent price pressures had become more widespread across sectors."
+- "Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks."
+- "Many participants observed that financial conditions had tightened somewhat since the previous FOMC meeting but, on balance, were not restraining aggregate demand."
+- Economic activity "had continued to expand strongly" and labour market conditions "remained broadly balanced".
+
+One correction to the summary I was given: the minutes say "all participants supported" the 25 basis point increase. They do not describe the policy vote as unanimous in that sentence; the word unanimous in the document attaches to ratifying the Desk's domestic transactions. Print "all participants supported", not "the vote was unanimous".
+
+## Long read: Solar Industries India (BSE 532725), subject changed at 04:25
+
+Elgi is parked, not abandoned: its numbers and document links stay above for a future edition. The reason for the switch is main's rule that a subject without a decision scene is the failure this section exists to avoid, and Elgi's decision scene is not in a document I have read.
+
+Solar Industries has one, and it is dated. The company filed on 29 December, signed 14:31:08 by director Suresh Menon: "our Company Solar Industries India Limited and its subsidiary have received export orders worth INR 3400 Crores for Supply of Defence Products, to be delivered over a period of 5 years." https://www.bseindia.com/xml-data/corpfiling/AttachLive/57e3bcd7-c966-4856-bf8a-fbf52b7d2d58.pdf
+
+The numbers that go with it, from the company's own September-quarter press release filed 3 November: consolidated revenue 3,519 crore rupees for the quarter, up 69 per cent; EBITDA 1,021 crore at a 29.02 per cent margin, up 75 per cent; profit after tax 650 crore, up 80 per cent. First half revenue 7,187 crore, up 70 per cent; EBITDA 2,045 crore; profit after tax 1,316 crore. Order book 20,178 crore rupees. https://www.bseindia.com/xml-data/corpfiling/AttachHis/7960588d-9835-4f24-85f5-f61e79fa79fe.pdf
+
+Documents already pulled and re-downloadable:
+- Order filing, 29 December: https://www.bseindia.com/xml-data/corpfiling/AttachLive/57e3bcd7-c966-4856-bf8a-fbf52b7d2d58.pdf
+- Integrated annual report 2025-26 (347 pages): https://www.bseindia.com/xml-data/corpfiling/AttachHis/83d2a209-44e0-4b21-8585-4905541a7832.pdf
+- September-quarter press release: https://www.bseindia.com/xml-data/corpfiling/AttachHis/7960588d-9835-4f24-85f5-f61e79fa79fe.pdf
+- Investor presentation, 3 November: https://www.bseindia.com/xml-data/corpfiling/AttachLive/dc3432c8-2b79-4448-8c64-81193b2872d1.pdf
+- Earnings call transcript, 6 November: https://www.bseindia.com/xml-data/corpfiling/AttachHis/f0c8af66-1e5c-4b88-a0c2-dd7de85f1e61.pdf
+
+Still to read before writing, and not to be guessed at: the annual report's account of how an industrial explosives business came to make defence products, with the dates and the first defence order; the transcript for management's own words on the defence order book and on exports; and the size of the defence business against explosives in the revenue split. The decision scene has to come from one of those, and the shape of the piece is "an explosives maker that became an arms exporter", not a company profile.
