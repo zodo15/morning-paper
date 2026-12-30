@@ -12433,15 +12433,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr82-full.mp3",
-   "durations": {
-    "full": 657.92
-   },
-   "times": {
-    "full": "audio/lr82-full.times.json"
-   }
-  },
   "_closing": "Sources read for this long read: Kaynes Technology's unaudited results for the quarter and half year ended 30 September 2026, filed with the exchanges, for revenue, profit, finance costs and the restatement notes; the company's annual report for FY2022-23 for its establishment in 1988, its promoters Ramesh Kunhikannan and Savitha Ramesh, and its business; the offer document for its November 2022 initial public offer of 14,613,624 shares aggregating 8,578.20 million rupees; the Prime Minister's office release on the inauguration of the Kaynes Semicon plant at Sanand; Alpha and Omega Semiconductor's release on the start of production of its intelligent power modules at the site; and BusinessLine's reporting on the plant's inauguration, its reported 3,300 crore rupee cost and its reported 2.3 billion unit annual capacity. Where a figure is the reporting of a newspaper rather than a company document, the piece says so, and the customer list is limited to the one customer named in a release rather than assembled from memory.",
   "_intro": "Ten chapters: A quarter that went the wrong way, Thirty years of making other people's boards, The bet: from boards to packaging, What a packaging plant costs, The restatement, and what it says, Why the stock has been volatile, The industry backdrop, What the numbers do not say, What to watch, and the point."
  },
