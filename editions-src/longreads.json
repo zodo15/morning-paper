@@ -13219,9 +13219,13 @@
    }
   ],
   "audio": {
-   "full": "audio/lr85-full.mp3",
-   "durations": {},
-   "times": {}
+   "full": "audio/lr86-full.mp3",
+   "durations": {
+    "full": 805.56
+   },
+   "times": {
+    "full": "audio/lr86-full.times.json"
+   }
   },
   "_closing": "Waaree is a company that spent thirty-five years becoming the largest module maker in the country, and this week it made the choice that most such companies eventually face: whether to keep walking up the chain into every component, or to own the assembly, the brand and the channel and buy the rest from partners who do it for a living. It chose partners for glass and kept the factory for cells. That is not a retreat and it is not a triumph; it is a capital allocation decision, filed at eight minutes past eight on a Tuesday evening, nine months after the same board decided the opposite. The documents behind this read are Waaree's board outcome of 29 December 2026, its board outcome of 31 October 2026, its annual report for 2025-26, the transcript of its September-quarter earnings call and its press release of 23 December 2026, with CNBC-TV18's report of the glass joint venture for the committed supply figures. (the board outcome of 29 December 2026; the board outcome of 31 October 2026; the annual report for 2025-26; the September-quarter earnings call; the press release of 23 December 2026; CNBC-TV18 report of the joint venture).",
   "_intro": "Ten chapters: A decision filed at eight minutes past eight, 1990, and a firm that started in trade, What it makes now, The part of the chain that is not built, America, and a tax credit that paid, Three partners, then seven hundred and seventy-five, What the March board approved, What the December board did instead, The other thing that moved, What the filing will not tell you, and closing."
