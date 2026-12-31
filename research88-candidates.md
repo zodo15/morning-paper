@@ -27,3 +27,19 @@ Coverager is reported to have covered two incidents, and neither has been read a
 - Delta Dental of Iowa reportedly taking member, dentist, employer and broker portals plus its automated phone line offline.
 
 Both are leads, not facts. If either can be reached at the company's own status page or statement, it clusters with the AI Race thread of model and agent risk; if not, they do not run.
+
+## Draft SAF framework: reported, not published (main, 31 Dec 07:20)
+
+What I could establish: the Ministry of Civil Aviation has not, as far as I can find, posted the draft National Framework on Sustainable Aviation Fuels on its own site. I checked the ministry homepage and searched within civilaviation.gov.in; the only SAF material there is a milestone item about a first international commercial flight on indigenously produced SAF, and a July stakeholder meeting on SAF and CORSIA. There is no draft document, no comment invitation and no deadline on the ministry's pages that I could reach. PIB searches did not surface a release on it either.
+
+What is reported, and by whom. The Hindu, first on 29 December and updated 07:16 on 30 December, says the framework was "shared with industry stakeholders" and that it has reviewed a copy: https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece . It reports mandatory blending for international flights to and from India at 1 per cent from 2027, 2 per cent 2028, 3 per cent 2029 and 5 per cent 2030, with indicative targets of 6 per cent in 2031, 8 per cent in 2032, 10 per cent in 2035 and 20 per cent in 2040; a National Council on SAF to set the mandatory levels beyond 2030; domestic SAF only; a 90 per cent uplift requirement at Indian airports for scheduled international services; a DGCA-run National SAF Registry with a Proof of Sustainability per batch; CORSIA-aligned monitoring and independent verification through NABCB-accredited bodies; and **comments sought till 12 January 2027**, which is the actionable fact main asked for.
+
+Other outlets carried the same draft on 30 and 31 December, including Business Standard, Moneycontrol, ET Sustainability and S&P Global, the last adding a price cap and a 10 million tonne capacity ambition. Agreement across them raises confidence in the content but none of them is the document.
+
+How it can run, and how it cannot. It cannot be written as though this paper read the draft, and it cannot carry the ministry as the source. The accurate form is: "The Hindu reported on 29 December that the ministry has circulated a draft framework to industry stakeholders, with comments sought until 12 January 2027, and that it proposes ...", with every target attributed to that report. That is a labelled item, not a confirmed policy.
+
+My recommendation: it is worth two or three sentences in the week ahead or the corporate section, because the comment deadline is a real date a reader could act on, and the CORSIA start in January 2027 gives it a reason to be in this week's paper rather than any other. But it should not be a section and it should not lead. If main would rather hold it, the better moment is when the ministry publishes the draft or the final framework, and I would flag it again then.
+
+## Source warning (main, 31 Dec 07:20)
+
+inchamhanoi.vn is re-dating old wire copy as current: it published "India rejects BYD's 1 billion dollar factory proposal" dated 31 December, which is the July 2023 story, image path included. Treat that domain as suspect until any date it prints is confirmed elsewhere. I have not used it and will not.
