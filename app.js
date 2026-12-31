@@ -140,17 +140,17 @@
   function playerHTML(day, kind, label, sub, dark) {
     var audio = D.audio[String(day)];
     var src = audio && audio[kind];
-    var off = !src;
-    var times = audio && audio.times && audio.times[kind];
-    return '<div class="player' + (dark ? ' dark' : '') + (off ? ' off' : '') + '" data-src="' + (src || '') + '"' +
+    if (!src) return ''; // nothing recorded for this edition: no player, no dead control, no placeholder
+    var times = audio.times && audio.times[kind];
+    return '<div class="player' + (dark ? ' dark' : '') + '" data-src="' + src + '"' +
       (times ? ' data-times="' + times + '"' : '') + ' data-kind="' + kind + '">' +
-      '<button class="play-btn" ' + (off ? 'disabled' : '') + ' aria-label="Play ' + label + '"></button>' +
+      '<button class="play-btn" aria-label="Play ' + label + '"></button>' +
       '<div class="player-mid"><div class="player-meta"><b>' + label + '</b><span>' + sub + '</span></div>' +
-      (off ? '<div class="player-note">No recording for this edition - print only.</div>' : '<div class="player-track"><div class="player-fill"></div></div>') +
+      '<div class="player-track"><div class="player-fill"></div></div>' +
       '</div>' +
       '<div class="player-right">' +
-      (off ? '<span class="player-soon">Soon</span>' : '<button class="speed-btn">1&times;</button>') +
-      '<span class="player-dur">' + (off ? '--:--' : '0:00') + '</span></div></div>';
+      '<button class="speed-btn">1&times;</button>' +
+      '<span class="player-dur">0:00</span></div></div>';
   }
   function fmt(t) { if (!isFinite(t)) return '--:--'; var m = Math.floor(t / 60), s = Math.floor(t % 60); return m + ':' + (s < 10 ? '0' : '') + s; }
 
@@ -784,7 +784,9 @@
       h += '<figure class="plate"><img src="' + lr.hero.img + '" alt="' + esc(lr.hero.alt || '') + '">' +
         (lr.hero.caption ? '<figcaption>' + esc(lr.hero.caption) + '</figcaption>' : '') + '</figure>';
     }
-    if (D.audio && D.audio['lr' + n] && D.audio['lr' + n].full) {  // recorded read of the whole long read (no on-device voice)
+    var lrA = D.audio && D.audio['lr' + n];
+    // recorded read of the whole long read (no on-device voice); a probed duration is what makes an entry real
+    if (lrA && lrA.full && lrA.durations && lrA.durations.full) {
       h += playerHTML('lr' + n, 'full', 'Listen to this long read', 'Recorded read', true);
       h += chapterPlayersHTML('lr' + n);
     }
