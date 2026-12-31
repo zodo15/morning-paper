@@ -43,3 +43,24 @@ My recommendation: it is worth two or three sentences in the week ahead or the c
 ## Source warning (main, 31 Dec 07:20)
 
 inchamhanoi.vn is re-dating old wire copy as current: it published "India rejects BYD's 1 billion dollar factory proposal" dated 31 December, which is the July 2023 story, image path included. Treat that domain as suspect until any date it prints is confirmed elsewhere. I have not used it and will not.
+
+## Refined copper tariff: 15% from 1 January 2027, 30% from 1 January 2028 (main, 31 Dec 19:31)
+
+Read at the proclamation itself, not the fact sheet. "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States", dated December 30, 2026 and signed "this thirtieth day of December": https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/
+
+Verified from the document:
+- Clause (1): 15 per cent on imports of refined copper products set out in the Annex, for goods entered for consumption or withdrawn from warehouse on or after 12:01 a.m. eastern time on 1 January 2027, continuing until 11:59 p.m. eastern on 31 December 2027 unless reduced, modified or terminated. In addition to any other duties.
+- Clause (2): 30 per cent from 12:01 a.m. eastern on 1 January 2028, continuing unless modified. That is 10:31 a.m. IST on 1 January 2027 and on 1 January 2028 for a reader here.
+- The stated ground, in the document's own account of the Commerce advice: United States refinery production needs to rise more quickly to meet demand and cut reliance on imports, which have risen in the past year. The Secretary recommended exactly these two rates and dates.
+- Clause (9): manufacturing drawback only where the copper content was smelted and cast in the UK, EU, Japan, Korea, Mexico, Canada, or a partner with which the US concludes a final Agreement on Reciprocal Trade. Clause (11): the Secretary may pause or modify the tariffs for countries that conclude a trade agreement by 1 January 2028. Clause (12): importers must give CBP the countries where the copper was smelted and the article cast. Clause (4): foreign trade zone goods must be admitted as privileged foreign status.
+- Builds on Proclamation 10962 of 30 July 2025 and the two 2026 modifications, 11021 of 2 April and 11032 of 1 June.
+
+Two things main's brief has that the document does not, and that must not be written from it:
+1. "including copper alloys" is the fact sheet's phrase, not the proclamation's. The proclamation covers "refined copper products, as set forth in the Annex", and the Annex does not render on the page (it prints the word and nothing after it). The Federal Register has not published this proclamation yet - its newest copper entries are 10962, 11021 and 11032 - so the HTS list cannot be read there either. Until the Annex is read, write "refined copper products", not "including alloys".
+2. The AI-infrastructure framing is not in the proclamation at all, and the fact sheet says "the buildout of SI infrastructure and the electric power grid" - I checked the bytes, it is S-I, not A-I. So the AI angle cannot be sourced to this document. If it runs, it needs its own owning source on copper intensity in data centres or grid buildout, and it should be a separate sentence with that source named, not a gloss on the tariff.
+
+Fact sheet, for what it adds and only as the administration's own words: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ . It carries the alloy wording, and that "the Commerce Department will propose additional inclusions to the tariffs on copper derivatives in the coming weeks" - which is the fact sheet, not the proclamation, so it is a stated intention with no date.
+
+India angle: not grounded and not to be guessed. What a US duty on refined copper does to Indian producers and users needs trade data or company disclosure, and I have neither. Leave it out unless the research leg can ground it.
+
+Freeport-McMoRan's move that main mentions is a lead, not a fact: verify it from a US close table in the research leg, never from the wire headline alone.
