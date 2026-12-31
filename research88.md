@@ -6,7 +6,10 @@ Written by the editor at 04:25 IST because the 04:15 research wake had not fired
 
 Brent for March delivery settled at 90.33 dollars a barrel, up 6.01 or 7.13 per cent, and WTI for February at 80.87, up 4.51 or 5.91 per cent. Brent ended 2026 up about 48 per cent, its biggest annual gain since 2021. The move came on reports, attributed to US officials, that the President was weighing a resumption of major military strikes on Iran; Trump told Axios nothing had been decided and Iran's foreign minister said the country was ready for war. The Wall Street Journal and the New York Times both carried the report. Sources: https://www.marketwatch.com/ (OPIS Nymex overview, 31 Dec, 5:16 p.m. ET), Reuters via https://www.investing.com/news/stock-market-news/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day-4412761 , CNBC 31 Dec.
 
-Language discipline: these are reports of a decision not taken. No prediction, no "strikes expected". The paper says who reported what and what the principals said.
+Language discipline, from main (1 Jan 04:22) and binding on the build:
+- The headline is the price move, not the strikes. Brent up 7.13 per cent to 90.33 is what happened; the reports that the President is weighing strikes are the attributed cause, and both principals say nothing is decided. A headline that reads as though strikes are coming is a prediction, which the paper does not do.
+- Both principals' own words belong in the body, not just the officials' reports: Trump to Axios that nothing is decided, and Iran's foreign minister that the country is ready for war. Those two lines are what make this a report of a deliberation rather than a warning.
+- The missing US close must be visible to the reader, not just to us: one clause saying US markets were shut for New Year is enough, so the paper does not look as though it missed something.
 
 ## India: a green last session, a red year
 
@@ -64,6 +67,19 @@ Facts already grounded:
 - Engine dependence: 99 GE F404-IN20 engines ordered in 2021 for about 5,375 crore rupees, first unit arriving March 2025, two years late; 16 delivered by mid-December 2026, four more expected before the new year. The indigenous Kaveri did not deliver the thrust.
 - Order book about 2.5 to 2.55 lakh crore rupees at the end of FY26, with fresh orders of about 97,000 crore in the year including 97 Tejas worth 62,400 crore.
 - Radar integration: the first batch flies the Israeli ELTA EL/M-2052 AESA; integration with the EW suite needed repeated software work.
+
+Read at HAL's own annual report for 2025-26 (63rd annual report, the BSE copy at https://www.bseindia.com/xml-data/corpfiling/Attachhis/3acba06e-38a8-4dd8-8524-1875087acd5b.pdf), all in lakh unless stated:
+- Order book Rs 2,54,53,848 lakh, which is 2.545 lakh crore, as on 31 March 2026.
+- Revenue from operations 33,08,979, up 7 per cent from 30,98,092; turnover 31,79,183, up 6 per cent; exports 50,131 against 39,992.
+- Profit before tax 12,11,208, up 12 per cent; profit after tax 9,07,567, up 9 per cent; R&D spend 2,79,447; capex 2,46,535.
+- Earnings per share 135.71 rupees, book value 611.01, total dividend 45 rupees a share for the year, borrowings nil.
+- During the year it took manufacturing contracts worth over 69,60,000 lakh and repair and overhaul contracts worth over 17,30,000 lakh; major orders were 97 LCA Mk1A, 6 ALH MkIII MR, 8 Do-228, 10 ALH Dhruv NG to Pawan Hans and 2 Hindustan-228 to Guyana.
+
+From PIB's release of 25 September 2025 on the 97-aircraft contract: 68 fighters and 29 twin seaters, over 62,370 crore rupees excluding taxes, deliveries to begin in 2027-28 and run six years, indigenous content over 64 per cent with 67 additional items over the previous contract, and PIB dates that previous contract to January 2021, which is the CCS approval date; the signing was 3 February 2021 and the build leg should check that before writing it.
+
+Q2 FY27, from the company's results of 12 November 2026: consolidated net profit 1,935.67 crore rupees, up 16 per cent from 1,669.07; revenue from operations 7,613.25 crore, up 14.9 per cent.
+
+Engine supply, from the reporting: GE shipped the 16th F404-IN20 on 7 December 2026 with four more expected by the end of the year, so about 20 by 31 December against 99 ordered in 2021; GE delivered six engines in FY26 against eleven promised, and attributed the delay to the Gulf war; HAL imposed penalties on GE in April 2026. Those last three are press reports and should be attributed to the outlets, not stated as company fact.
 
 Sources to read fully in the build leg, in this order: HAL's annual report FY26 and its Q2FY27 results (hal-india.co.in investor section), the PIB and MoD releases for the 2021 and 2025 contracts, GE Aerospace's own statements on the F404 and the F414 co-production talks, the CMD interview in The Hindu BusinessLine of 17 September 2026, The Wire of 22 December 2026 and The Diplomat of 29 December 2026.
 
