@@ -106,3 +106,11 @@ The state of the claims as of midnight. Anadolu, in a report dated and updated 3
 So the arithmetic does not reconcile, the claims are all from Iranian military bodies, and no independent body has confirmed a vessel count. That is the fact to print if the item runs: who is claiming what, and that it is unverified and internally inconsistent. Not "nine tankers", not "four tankers struck", and not a flat "no confirmed strike" either, which would now be its own inaccuracy.
 
 Owning sources for the confirmed half, to be pulled in the research leg rather than taken from aggregators: UKMTO advisories for the warnings it issued, and the company and government statements themselves where a named ship or a named death is involved. forwardernews.com is not an owning source and carries predictions of its own; it can point at a document but nothing in it is quotable.
+
+## Nakilat's Bu Samra statement, stood up at the company (main, 1 Jan 01:15)
+
+Verified at Nakilat's own site, not through a report: https://www.nakilat.com/bu-samra-vessel-incident-in-the-strait-of-hormuz/ , a statement dated 28 December 2026 and posted on 29 December. Its words: Qatar Gas Transport Company (Nakilat) confirms that its LNG carrier Bu Samra was hit by multiple unidentified objects while transiting the Strait of Hormuz on Monday, 28 December 2026; none of the crew on board were injured; assessment of any potential pollution or environmental impact is ongoing; the vessel sustained damage and assessments of its full extent are ongoing. It calls any action that jeopardises the safety of seafarers and commercial shipping unacceptable, and says Nakilat is in direct coordination with the vessel, its crew and the relevant maritime and security authorities in the region.
+
+What it gives the edition: a named ship, a named owner and a date that are not an Iranian claim. What it does not give: a cause, the nature of the objects, any count, or any confirmation of the later claims. The statement names no source for the objects.
+
+Handling, per main: dated in the text rather than presented as overnight, since it is four days old by publication. Call it an LNG carrier, which is what Nakilat calls it; do not add Q-Max or any class the statement does not use. It does not resolve the count, so the oil item still carries no vessel number.
