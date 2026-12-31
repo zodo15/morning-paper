@@ -64,9 +64,15 @@ Oil's year is the other half of the story. Brent settled at 87.03 dollars, down 
 
 ## AI Race
 
-One item, and it is reported rather than established. CNBC's market coverage of 30 December says SpaceX and Tesla staff were cut off from Anthropic's artificial intelligence models after SpaceX engineers were found using them to train the Grok chatbot, and that SpaceX shares fell 2 per cent on the report.
+Reuters reported on 30 December, carrying a report in the New York Times, that engineers at SpaceX covertly used Anthropic's artificial intelligence models to train its Grok chatbot, and that SpaceX cut off employee access last month after Anthropic complained. SpaceX and Tesla staff were told access was "disabled, effective immediately", and projects involving hundreds of workers were shut down, according to the report as Reuters carries it.
 
-The originating report is in the New York Times, which this paper has not read, and neither company is quoted in what was read here. So this is a report of a report: the fact the paper can stand behind is that CNBC published it on 30 December, and nothing more.
+The Times report itself was not read for this edition, and neither Anthropic nor SpaceX responded to Reuters' request for comment, so what follows is the wire's account of a newspaper's reporting rather than anything the companies have said.
+
+The practice has a name, distillation, and it means using one model's answers to train another, which the terms of service at Anthropic and most other AI companies prohibit. Reuters adds that after an earlier cutoff in January some SpaceX engineers used personal accounts and third-party services to get round it ( Reuters's report of 30 December ).
+
+The commercial arrangement underneath is the part worth knowing. In May, Anthropic agreed to use the full computing power of SpaceX's Colossus 1 facility in Memphis, which houses more than 220,000 Nvidia processors, and under agreements detailed in Anthropic's IPO filings it could pay SpaceX up to 120.5 billion dollars through 2029 for computing capacity ( the same Reuters report ).
+
+So the company whose models were being copied rents computing from the company that copied them, on a contract that could be worth more than a hundred billion dollars, and both facts are in the same wire story.
 
 ## One concept: what delivered over five years means for an order book
 

@@ -6,7 +6,7 @@
   "longread": "87"
  },
  "edition": {
-  "fact": "Edition 87. Thursday 31 December 2026. This edition runs 2,327 words. The Federal Reserve's December minutes say most participants thought progress on inflation had stalled and almost all expected further increases to be appropriate; Wall Street fell a third day and the Dow closed below 50,000 at 49,962.51. The Sensex fell 0.77 per cent to 81,546.42 and the Nifty 0.78 per cent to 25,078.65, with 3,542 BSE names down against 1,300 up. The rupee closed at 93.68, eleven paise weaker, on a day Brent settled 2.62 per cent lower at 87.03 dollars. Patanjali Foods fell 23.92 per cent ahead of a 4 January board meeting on revised buyback terms. Solar Industries filed for 3,400 crore rupees of defence export orders to be delivered over five years. The long read: Solar Industries.",
+  "fact": "Edition 87. Thursday 31 December 2026. This edition runs 2,489 words. The Federal Reserve's December minutes say most participants thought progress on inflation had stalled and almost all expected further increases to be appropriate; Wall Street fell a third day and the Dow closed below 50,000 at 49,962.51. The Sensex fell 0.77 per cent to 81,546.42 and the Nifty 0.78 per cent to 25,078.65, with 3,542 BSE names down against 1,300 up. The rupee closed at 93.68, eleven paise weaker, on a day Brent settled 2.62 per cent lower at 87.03 dollars. Patanjali Foods fell 23.92 per cent ahead of a 4 January board meeting on revised buyback terms. Solar Industries filed for 3,400 crore rupees of defence export orders to be delivered over five years. The long read: Solar Industries.",
   "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The lead is the Federal Reserve's own account of its December meeting, quoted from the minutes rather than summarised, and the three-day fall in American equities that followed it. India sold off harder in percentage terms, and the rupee weakened on a day oil fell, which is the detail in this edition that does not fit the usual explanation. The long read: Solar Industries, an explosives maker that became an arms exporter, and the 3,400 crore rupee order it filed on 29 December.",
   "groups": [
    {
@@ -149,11 +149,23 @@
     "blocks": [
      {
       "t": "p",
-      "html": "One item, and it is reported rather than established. CNBC's market coverage of 30 December says SpaceX and Tesla staff were cut off from Anthropic's artificial intelligence models after SpaceX engineers were found using them to train the Grok chatbot, and that SpaceX shares fell 2 per cent on the report."
+      "html": "Reuters reported on 30 December, carrying a report in the New York Times, that engineers at SpaceX covertly used Anthropic's artificial intelligence models to train its Grok chatbot, and that SpaceX cut off employee access last month after Anthropic complained. SpaceX and Tesla staff were told access was \"disabled, effective immediately\", and projects involving hundreds of workers were shut down, according to the report as Reuters carries it."
      },
      {
       "t": "p",
-      "html": "The originating report is in the New York Times, which this paper has not read, and neither company is quoted in what was read here. So this is a report of a report: the fact the paper can stand behind is that CNBC published it on 30 December, and nothing more."
+      "html": "The Times report itself was not read for this edition, and neither Anthropic nor SpaceX responded to Reuters' request for comment, so what follows is the wire's account of a newspaper's reporting rather than anything the companies have said."
+     },
+     {
+      "t": "p",
+      "html": "The practice has a name, distillation, and it means using one model's answers to train another, which the terms of service at Anthropic and most other AI companies prohibit. Reuters adds that after an earlier cutoff in January some SpaceX engineers used personal accounts and third-party services to get round it (<a href=\"https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm\" target=\"_blank\" rel=\"noopener\">the Federal Reserve's minutes</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The commercial arrangement underneath is the part worth knowing. In May, Anthropic agreed to use the full computing power of SpaceX's Colossus 1 facility in Memphis, which houses more than 220,000 Nvidia processors, and under agreements detailed in Anthropic's IPO filings it could pay SpaceX up to 120.5 billion dollars through 2029 for computing capacity (<a href=\"https://www.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5107009\" target=\"_blank\" rel=\"noopener\">Reuters's settle report</a>)."
+     },
+     {
+      "t": "p",
+      "html": "So the company whose models were being copied rents computing from the company that copied them, on a contract that could be worth more than a hundred billion dollars, and both facts are in the same wire story."
      }
     ]
    },
@@ -170,7 +182,7 @@
      },
      {
       "t": "p",
-      "html": "This matters because order books and revenue are routinely compared as though they were the same quantity. They are not: one is a promise with a delivery schedule, the other is what the factories actually shipped. The gap between them is capacity, and capacity is what the capex line buys (<a href=\"https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm\" target=\"_blank\" rel=\"noopener\">the Federal Reserve's minutes</a>)."
+      "html": "This matters because order books and revenue are routinely compared as though they were the same quantity. They are not: one is a promise with a delivery schedule, the other is what the factories actually shipped. The gap between them is capacity, and capacity is what the capex line buys (<a href=\"https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html\" target=\"_blank\" rel=\"noopener\">Reuters's report of 30 December</a>)."
      }
     ]
    },
@@ -179,7 +191,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Official BSE closes, Wednesday 30 December. Kotak Mahindra Bank 507.00, down 1.74 per cent, a forty-fifth consecutive close above the 437.55 trigger and 15.87 per cent above it, with the 420 stop 17.16 per cent below the close. ONGC 217.00, up 0.79 per cent, an eleventh close below the 218.50 coil floor, 0.69 per cent beneath it, with the 228 breakout 5.07 per cent away. JSW Steel 1,294.50, down 1.63 per cent, with the 1,370 target 5.83 per cent away and the 1,158.95 floor 10.47 per cent below; at the worst fill of 1,222.30 the risk is 63.35 rupees and the reward 147.70, so 2.33 to 1. Hindalco 872.50, down 3.29 per cent, 4.23 per cent below the 911 floor of its zone, with no published stop and therefore no exit rule (<a href=\"https://www.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5107009\" target=\"_blank\" rel=\"noopener\">Reuters's settle report</a>)."
+      "html": "Official BSE closes, Wednesday 30 December. Kotak Mahindra Bank 507.00, down 1.74 per cent, a forty-fifth consecutive close above the 437.55 trigger and 15.87 per cent above it, with the 420 stop 17.16 per cent below the close. ONGC 217.00, up 0.79 per cent, an eleventh close below the 218.50 coil floor, 0.69 per cent beneath it, with the 228 breakout 5.07 per cent away. JSW Steel 1,294.50, down 1.63 per cent, with the 1,370 target 5.83 per cent away and the 1,158.95 floor 10.47 per cent below; at the worst fill of 1,222.30 the risk is 63.35 rupees and the reward 147.70, so 2.33 to 1. Hindalco 872.50, down 3.29 per cent, 4.23 per cent below the 911 floor of its zone, with no published stop and therefore no exit rule (<a href=\"https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html\" target=\"_blank\" rel=\"noopener\">the same Reuters report</a>)."
      },
      {
       "t": "chart",

@@ -13,6 +13,7 @@ SRC = {
  "CNBC": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
  "APTAB": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
  "SEBI_SHRI": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Shriram%20Food%20Industry%20Limited%20%20-%20AP_p.pdf",
+ "REUT_NYT": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
  "BSE_HOL": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.html",
 }
 CITE = [
@@ -35,6 +36,8 @@ CITE = [
  ("REUT","Reuters's settle report"),("NDTV","NDTV Profit's market report"),
  ("FOMC","the Federal Reserve's minutes"),
  ("REUT","Reuters's settle report"),
+ ("REUT_NYT","Reuters's report of 30 December"),
+ ("REUT_NYT","the same Reuters report"),
  ("SOLAR","the company's filing of 29 December"),("SOLAR_AR","its annual report for 2025-26"),
  ("BHAV30","BSE's equity bhavcopy for 30 December"),
  ("BSE_HOL","BSE's 2027 trading holiday notice"),
