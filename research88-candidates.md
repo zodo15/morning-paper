@@ -138,3 +138,22 @@ NSE. NSE's announcement of 27 July 2022 says Ashishkumar Chauhan assumed office 
 So the sentence the paper can carry is narrower and better than the one it was going to: both exchanges will have new chiefs in 2027, the BSE chief because he reaches 65 in June, the NSE chief because his five-year term ends in July and the new fifteen-year ceiling across MIIs leaves no room for another. It cannot say the rules force either out, because they do not.
 
 Sourcing note, settled to main's condition (1 Jan 04:25). The NSE July date may not rest on a search snippet, so I read the Business Today piece of 31 December at https://www.businesstoday.in/latest/corporate/story/sebi-sets-8-year-tenure-cap-for-stock-exchange-mds-10-years-for-those-already-in-office-576700-2026-12-31 and the line is in the page, not only in the snippet: "Ashishkumar Chauhan's current five-year term runs until July 25, 2027", with "managing director and CEO of BSE from November 2012 to July 2022" and combined service "about 14 years and nine months when his current term ends". So the paper cites Business Today for the NSE date and the arithmetic, and BSE's own filings for the BSE side. The NSE announcement of 27 July 2022 remains corroboration only, never the citation.
+
+## The SEBI cluster: four instruments, not two, and one of them rewires the others (1 Jan 05:23)
+
+Main's framing holds, with one correction: it is four, not five. There is no custodian amendment on SEBI's 31 December notification list. The four, all gazetted on Wednesday 30 December 2026 and posted on the site on 31 December:
+
+| Instrument | Notification | Gazette | In force |
+| --- | --- | --- | --- |
+| SCRA (Stock Exchanges and Clearing Corporations) (Amendment), No. SEBI/LAD-DOP/2026/334 | Mumbai, 28 December | No. 835 | on gazette publication, 30 December 2026 |
+| AIF (Fourth Amendment), No. SEBI/LAD-DOP/2026/333 | Mumbai, 28 December | No. 834 | on gazette publication, 30 December 2026 |
+| ICDR (Second Amendment), No. SEBI/LAD-DOP/2026/336 | Mumbai, 29 December | No. 838 | split: part on the thirtieth day, 29 January 2027; the rest on the ninetieth day, 30 March 2027 |
+| LODR (Fourth Amendment), No. SEBI/LAD-DOP/2026/337 | Mumbai, 29 December | No. 839 | on the thirtieth day from gazette publication, 29 January 2027 |
+
+Read at the PDFs, not the reports: https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798693028590.pdf (SCRA), .../1798693078871.pdf (AIF), .../1798695651353.pdf (ICDR), .../1798695609650.pdf (LODR).
+
+What makes it a cluster rather than four coincidences is that they fit together. ICDR's regulation 41 now requires an issuer to appoint a monitoring agency that is a SEBI-registered credit rating agency, to monitor the use of proceeds "in the manner specified under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015" - which is the regulation the LODR amendment rewrites. So the same package sets who monitors, how they report, and when each part starts. The AIF amendment changes definitions in regulation 2(1), including dropping "a director or trustee or partner or" from one clause.
+
+The sentence the paper can carry: SEBI notified four sets of amendments on the last day of the year, gazetted on 30 December, and they interlock - the issue-proceeds monitoring chain moves to registered credit rating agencies, with the LODR rules from 29 January 2027 and the ICDR changes split between then and 30 March. Add the tenure rules taking effect on 30 December and the item is one paragraph, not four.
+
+Dating rule stays as set: instruments dated 28 and 29 December, gazetted 30 December, posted 31 December, with the operative dates the regulations themselves give.
