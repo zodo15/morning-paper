@@ -13,11 +13,20 @@ Carried the CENTCOM strike on three Iranian tankers as current on 30 December 20
 ## ddnews.gov.in
 A piece dated 31 December 2026 describing US destroyers transiting the Strait of Hormuz under fire, Iran accusing the US of hitting an oil tanker, and attacks on Qeshm Island. Its own page carries an 08/05/26 stamp and its text describes a month-old ceasefire in a conflict that began on 28 February, which fits early May. No CENTCOM release in December corresponds to it. (Recorded 1 January 2027.)
 
-## An oil and gas trade site, unnamed (1 January 2027, from main)
-Ran Expro's purchase of Baker Hughes' subsea and surface pressure systems as a 1 January story, with the figure in its own headline as 35 billion dollars. Baker Hughes' own release is dated 13 December 2026 and puts the transaction at approximately 3.5 billion dollars, including about 1.9 billion in cash proceeds and roughly 47 per cent of Expro's shares to Baker Hughes: https://investors.bakerhughes.com/ . Reuters carried it the same day, saying the deal is expected to close in the second half of 2027. So the piece was wrong twice, re-dated by more than two weeks and out by a factor of ten. I could not identify the site from search, so the domain is not recorded; add it if it turns up.
+## ognnews.com (Oil & Gas News)
+Two pieces stamped Friday 1 January 2027 carry the Baker Hughes sale of its subsea businesses to Expro, a deal announced on 13 December 2026:
+https://ognnews.com/ArticleOGN/492053/expro-to-acquire-baker-hughes-subsea-businesses-in-%2435bn-deal
+https://ognnews.com/ArticleOGN/492048/expro-to-buy-baker-hughes%E2%80%99-subsea-businesses-for-%2435bn
+Both pages resolve. The re-dating is plain on the first one: its lead image sits at img.tradearabia.com/source/OG/2026/12/30/, so the piece was built on 30 December and stamped 1 January.
 
-## A Chinese aggregator, unnamed (1 January 2027, from main)
-Carried Visa's purchase of BioCatch as though it were new. Visa signed the definitive agreement on 3 August 2026 for 2.4 billion dollars in cash, from funds advised by Permira and other shareholders, and completed the acquisition on 1 December 2026, both on Visa's own site. Domain not recorded; add it if it turns up.
+One correction to what was passed to me, and it matters because a warnings file must not accuse a site of something it did not do. I was told the headline carried 35 billion dollars, out by a factor of ten. Both headlines as fetched read 3.5bn: "Expro to acquire Baker Hughes subsea businesses in $3.5bn deal" and "Expro to buy Baker Hughes' subsea businesses for $3.5bn". The URL slugs read $35bn because the decimal point is stripped there, which is probably where the factor-of-ten came from. So the fault here is the re-date, not the figure.
+
+The owning releases, both dated 13 December 2026, put the transaction at approximately 3.5 billion dollars, including about 1.9 billion in cash and roughly 47 per cent of Expro's shares to Baker Hughes, with closing expected in the second half of 2027:
+https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Advances-Portfolio-Transformation-with-3-5-Billion-Agreement-to-Sell-Subsea--Surface-Pressure-Systems-Business-to-Expro/default.aspx
+https://www.expro.com/media-hub/news/proposed-combination
+
+## lpqz.cn
+http://www.lpqz.cn/news/33874 resolves and is stamped 2027/1/1 0:07:24 under the headline "Visa will acquire BioCatch". Its body is a rendering of Visa's own announcement of the definitive agreement, 3 August 2026, to buy BioCatch for 2.4 billion dollars in cash from funds advised by Permira and other shareholders, so a four-month-old announcement is carrying a 1 January stamp. Visa completed the acquisition on 1 December 2026. Per the Cards researcher the body was not read, only the headline and the stamp; the domain is the fact here.
 
 ## Also seen, per main
 warpbeat and a "GMT EIGHT flash" have both re-dated old copy in the same three-day stretch. Treat the same way.
