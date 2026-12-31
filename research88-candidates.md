@@ -64,3 +64,9 @@ Fact sheet, for what it adds and only as the administration's own words: https:/
 India angle: not grounded and not to be guessed. What a US duty on refined copper does to Indian producers and users needs trade data or company disclosure, and I have neither. Leave it out unless the research leg can ground it.
 
 Freeport-McMoRan's move that main mentions is a lead, not a fact: verify it from a US close table in the research leg, never from the wire headline alone.
+
+What could change this, and what cannot:
+- The Annex is the only open item. If the Federal Register publishes the proclamation before the edition runs, read the HTS list and settle whether alloys are in it; if it publishes after, the wording stands at "refined copper products" and the gap is stated as the gap.
+- Clause (11) lets the Secretary pause or modify the rates for countries that conclude a trade agreement by 1 January 2028. That is a future development, not a doubt about today's facts.
+- The fact sheet's promised derivative inclusions have no date and no document. Report them only as the administration saying it.
+- The rates and both dates are in a signed proclamation. They are not provisional and should not be hedged.
