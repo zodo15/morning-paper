@@ -6,7 +6,7 @@
   "longread": "87"
  },
  "edition": {
-  "fact": "Edition 87. Thursday 31 December 2026. This edition runs 2,489 words. The Federal Reserve's December minutes say most participants thought progress on inflation had stalled and almost all expected further increases to be appropriate; Wall Street fell a third day and the Dow closed below 50,000 at 49,962.51. The Sensex fell 0.77 per cent to 81,546.42 and the Nifty 0.78 per cent to 25,078.65, with 3,542 BSE names down against 1,300 up. The rupee closed at 93.68, eleven paise weaker, on a day Brent settled 2.62 per cent lower at 87.03 dollars. Patanjali Foods fell 23.92 per cent ahead of a 4 January board meeting on revised buyback terms. Solar Industries filed for 3,400 crore rupees of defence export orders to be delivered over five years. The long read: Solar Industries.",
+  "fact": "Edition 87. Thursday 31 December 2026. This edition runs 2,507 words. The Federal Reserve's December minutes say most participants thought progress on inflation had stalled and almost all expected further increases to be appropriate; Wall Street fell a third day and the Dow closed below 50,000 at 49,962.51. The Sensex fell 0.77 per cent to 81,546.42 and the Nifty 0.78 per cent to 25,078.65, with 3,542 BSE names down against 1,300 up. The rupee closed at 93.68, eleven paise weaker, on a day Brent settled 2.62 per cent lower at 87.03 dollars. Patanjali Foods fell 23.92 per cent ahead of a 4 January board meeting on revised buyback terms. Solar Industries filed for 3,400 crore rupees of defence export orders to be delivered over five years. The long read: Solar Industries.",
   "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The lead is the Federal Reserve's own account of its December meeting, quoted from the minutes rather than summarised, and the three-day fall in American equities that followed it. India sold off harder in percentage terms, and the rupee weakened on a day oil fell, which is the detail in this edition that does not fit the usual explanation. The long read: Solar Industries, an explosives maker that became an arms exporter, and the 3,400 crore rupee order it filed on 29 December.",
   "groups": [
    {
@@ -84,7 +84,7 @@
      },
      {
       "t": "p",
-      "html": "American closes for Wednesday: S&amp;P 500 7,331.44, down 0.84 per cent; Nasdaq composite 24,729.82, down 0.83 per cent; Dow 49,962.51, down 493.43 points or 0.98 per cent. It was the third consecutive losing day for all three (<a href=\"https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's market coverage, updated 30 December</a>)."
+      "html": "American closes for Wednesday: S&amp;P 500 7,331.44, down 0.84 per cent; Nasdaq composite 24,729.82, down 0.83 per cent; Dow 49,962.51, down 493.43 points or 0.98 per cent. It was the third consecutive losing day for all three (<a href=\"https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html\" target=\"_blank\" rel=\"noopener\">CNBC's market coverage, updated 30 December</a>; <a href=\"https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4\" target=\"_blank\" rel=\"noopener\">the Associated Press's index table for 30 December</a>)."
      }
     ]
    },
@@ -93,7 +93,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Shriram Food Industry's offer closed on Wednesday. This paper has not seen the final subscription figures and will not estimate them; allotment and listing follow the exchange's schedule (<a href=\"https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4\" target=\"_blank\" rel=\"noopener\">the Associated Press's index table for 30 December</a>)."
+      "html": "Shriram Food Industry's offer closed on Wednesday. This paper has not seen the final subscription figures and will not estimate them; allotment and listing follow the exchange's schedule (<a href=\"https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Shriram%20Food%20Industry%20Limited%20%20-%20AP_p.pdf\" target=\"_blank\" rel=\"noopener\">the abridged prospectus filed with the securities regulator</a>)."
      }
     ]
    },
@@ -102,7 +102,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Patanjali Foods fell 23.92 per cent to 229.00 rupees, Cupid 22.29 per cent to 295.00, Tourism Finance Corporation 19.99 per cent to 124.45, Jeena Sikho Lifecare 19.53 per cent to 220.70 and SBC Exports 16.71 per cent to 65.21 (<a href=\"https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Shriram%20Food%20Industry%20Limited%20%20-%20AP_p.pdf\" target=\"_blank\" rel=\"noopener\">the abridged prospectus filed with the securities regulator</a>)."
+      "html": "Patanjali Foods fell 23.92 per cent to 229.00 rupees, Cupid 22.29 per cent to 295.00, Tourism Finance Corporation 19.99 per cent to 124.45, Jeena Sikho Lifecare 19.53 per cent to 220.70 and SBC Exports 16.71 per cent to 65.21 (<a href=\"https://www.bseindia.com/download/Bhavcopy/Equity/BhavCopy_BSE_CM_0_0_0_20261230_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's equity bhavcopy for 30 December</a>)."
      },
      {
       "t": "p",
@@ -119,11 +119,11 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Solar Industries' filing gives the order value, the five-year delivery period and nothing else: no customer, no product, no schedule within the period, and no margin (<a href=\"https://www.bseindia.com/download/Bhavcopy/Equity/BhavCopy_BSE_CM_0_0_0_20261230_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's equity bhavcopy for 30 December</a>)."
+      "html": "Solar Industries' filing gives the order value, the five-year delivery period and nothing else: no customer, no product, no schedule within the period, and no margin (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachLive/57e3bcd7-c966-4856-bf8a-fbf52b7d2d58.pdf\" target=\"_blank\" rel=\"noopener\">Solar Industries' filing of 29 December</a>)."
      },
      {
       "t": "p",
-      "html": "Patanjali Foods' board meets on 4 January to consider revised terms of its share repurchase. The company put its open-market buyback on hold earlier this month, and the stock fell 15 per cent on 11 December when the buyback was announced (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachLive/57e3bcd7-c966-4856-bf8a-fbf52b7d2d58.pdf\" target=\"_blank\" rel=\"noopener\">Solar Industries' filing of 29 December</a>)."
+      "html": "Patanjali Foods' board meets on 4 January to consider revised terms of its share repurchase. The company put its open-market buyback on hold earlier this month, and the stock fell 15 per cent on 11 December when the buyback was announced (<a href=\"https://www.moneycontrol.com/news/business/markets/patanjali-foods-shares-crash-record-30-ahead-of-board-meeting-on-jan-4-here-s-what-investors-should-do-14113691.html\" target=\"_blank\" rel=\"noopener\">Moneycontrol's report of 30 December</a>)."
      }
     ]
    },
@@ -132,15 +132,15 @@
     "blocks": [
      {
       "t": "p",
-      "html": "The rupee at 93.68 is the number that reaches furthest into company accounts, and this week it moved for reasons other than crude. Oil fell 2.62 per cent and the rupee still weakened, which tells you the dollar and the rate differential are doing the work (<a href=\"https://www.moneycontrol.com/news/business/markets/patanjali-foods-shares-crash-record-30-ahead-of-board-meeting-on-jan-4-here-s-what-investors-should-do-14113691.html\" target=\"_blank\" rel=\"noopener\">Moneycontrol's report of 30 December</a>)."
+      "html": "The rupee at 93.68 is the number that reaches furthest into company accounts, and this week it moved for reasons other than crude. Oil fell 2.62 per cent and the rupee still weakened, which tells you the dollar and the rate differential are doing the work (<a href=\"https://www.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5107009\" target=\"_blank\" rel=\"noopener\">Reuters's settle report</a>; <a href=\"https://www.ndtvprofit.com/markets/stock-market-today-sensex-nifty-50-gold-rate-today-silver-prices-bitcoin-crude-oil-prices-us-treasury-yields-30-december-2026-12528765\" target=\"_blank\" rel=\"noopener\">NDTV Profit's market report</a>)."
      },
      {
       "t": "p",
-      "html": "The rate differential is now explicit in the minutes. Several participants had raised their estimates of the neutral rate and judged a higher policy rate would be needed for a sufficiently restrictive stance, which is the sentence that keeps American yields high and pulls money toward dollars (<a href=\"https://www.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5107009\" target=\"_blank\" rel=\"noopener\">Reuters's settle report</a>)."
+      "html": "The rate differential is now explicit in the minutes. Several participants had raised their estimates of the neutral rate and judged a higher policy rate would be needed for a sufficiently restrictive stance, which is the sentence that keeps American yields high and pulls money toward dollars (<a href=\"https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm\" target=\"_blank\" rel=\"noopener\">the Federal Reserve's minutes</a>)."
      },
      {
       "t": "p",
-      "html": "Oil's year is the other half of the story. Brent settled at 87.03 dollars, down 2.62 per cent on the day, and up 43 per cent over the year, the largest annual gain since 2021 by Reuters's count (<a href=\"https://www.ndtvprofit.com/markets/stock-market-today-sensex-nifty-50-gold-rate-today-silver-prices-bitcoin-crude-oil-prices-us-treasury-yields-30-december-2026-12528765\" target=\"_blank\" rel=\"noopener\">NDTV Profit's market report</a>)."
+      "html": "Oil's year is the other half of the story. Brent settled at 87.03 dollars, down 2.62 per cent on the day, and up 43 per cent over the year, the largest annual gain since 2021 by Reuters's count (<a href=\"https://www.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5107009\" target=\"_blank\" rel=\"noopener\">Reuters's settle report</a>)."
      }
     ]
    },
@@ -157,11 +157,11 @@
      },
      {
       "t": "p",
-      "html": "The practice has a name, distillation, and it means using one model's answers to train another, which the terms of service at Anthropic and most other AI companies prohibit. Reuters adds that after an earlier cutoff in January some SpaceX engineers used personal accounts and third-party services to get round it (<a href=\"https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm\" target=\"_blank\" rel=\"noopener\">the Federal Reserve's minutes</a>)."
+      "html": "The practice has a name, distillation, and it means using one model's answers to train another, which the terms of service at Anthropic and most other AI companies prohibit. Reuters adds that after an earlier cutoff in January some SpaceX engineers used personal accounts and third-party services to get round it (<a href=\"https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html\" target=\"_blank\" rel=\"noopener\">Reuters's report of 30 December</a>)."
      },
      {
       "t": "p",
-      "html": "The commercial arrangement underneath is the part worth knowing. In May, Anthropic agreed to use the full computing power of SpaceX's Colossus 1 facility in Memphis, which houses more than 220,000 Nvidia processors, and under agreements detailed in Anthropic's IPO filings it could pay SpaceX up to 120.5 billion dollars through 2029 for computing capacity (<a href=\"https://www.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5107009\" target=\"_blank\" rel=\"noopener\">Reuters's settle report</a>)."
+      "html": "The commercial arrangement underneath is the part worth knowing. In May, Anthropic agreed to use the full computing power of SpaceX's Colossus 1 facility in Memphis, which houses more than 220,000 Nvidia processors, and under agreements detailed in Anthropic's IPO filings it could pay SpaceX up to 120.5 billion dollars through 2029 for computing capacity (<a href=\"https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html\" target=\"_blank\" rel=\"noopener\">the same Reuters report</a>)."
      },
      {
       "t": "p",
@@ -182,7 +182,7 @@
      },
      {
       "t": "p",
-      "html": "This matters because order books and revenue are routinely compared as though they were the same quantity. They are not: one is a promise with a delivery schedule, the other is what the factories actually shipped. The gap between them is capacity, and capacity is what the capex line buys (<a href=\"https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html\" target=\"_blank\" rel=\"noopener\">Reuters's report of 30 December</a>)."
+      "html": "This matters because order books and revenue are routinely compared as though they were the same quantity. They are not: one is a promise with a delivery schedule, the other is what the factories actually shipped. The gap between them is capacity, and capacity is what the capex line buys (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachLive/57e3bcd7-c966-4856-bf8a-fbf52b7d2d58.pdf\" target=\"_blank\" rel=\"noopener\">the company's filing of 29 December</a>; <a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachHis/83d2a209-44e0-4b21-8585-4905541a7832.pdf\" target=\"_blank\" rel=\"noopener\">its annual report for 2025-26</a>)."
      }
     ]
    },
@@ -191,7 +191,7 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Official BSE closes, Wednesday 30 December. Kotak Mahindra Bank 507.00, down 1.74 per cent, a forty-fifth consecutive close above the 437.55 trigger and 15.87 per cent above it, with the 420 stop 17.16 per cent below the close. ONGC 217.00, up 0.79 per cent, an eleventh close below the 218.50 coil floor, 0.69 per cent beneath it, with the 228 breakout 5.07 per cent away. JSW Steel 1,294.50, down 1.63 per cent, with the 1,370 target 5.83 per cent away and the 1,158.95 floor 10.47 per cent below; at the worst fill of 1,222.30 the risk is 63.35 rupees and the reward 147.70, so 2.33 to 1. Hindalco 872.50, down 3.29 per cent, 4.23 per cent below the 911 floor of its zone, with no published stop and therefore no exit rule (<a href=\"https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html\" target=\"_blank\" rel=\"noopener\">the same Reuters report</a>)."
+      "html": "Official BSE closes, Wednesday 30 December. Kotak Mahindra Bank 507.00, down 1.74 per cent, a forty-fifth consecutive close above the 437.55 trigger and 15.87 per cent above it, with the 420 stop 17.16 per cent below the close. ONGC 217.00, up 0.79 per cent, an eleventh close below the 218.50 coil floor, 0.69 per cent beneath it, with the 228 breakout 5.07 per cent away. JSW Steel 1,294.50, down 1.63 per cent, with the 1,370 target 5.83 per cent away and the 1,158.95 floor 10.47 per cent below; at the worst fill of 1,222.30 the risk is 63.35 rupees and the reward 147.70, so 2.33 to 1. Hindalco 872.50, down 3.29 per cent, 4.23 per cent below the 911 floor of its zone, with no published stop and therefore no exit rule (<a href=\"https://www.bseindia.com/download/Bhavcopy/Equity/BhavCopy_BSE_CM_0_0_0_20261230_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's equity bhavcopy for 30 December</a>)."
      },
      {
       "t": "chart",
@@ -221,15 +221,15 @@
     "blocks": [
      {
       "t": "p",
-      "html": "Friday 1 January 2027 is a normal trading day for Indian equities under the exchange's 2027 holiday notice, which is worth stating because the assumption that the year opens with a holiday is wrong this time (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachLive/57e3bcd7-c966-4856-bf8a-fbf52b7d2d58.pdf\" target=\"_blank\" rel=\"noopener\">the company's filing of 29 December</a>)."
+      "html": "Friday 1 January 2027 is a normal trading day for Indian equities under the exchange's 2027 holiday notice, which is worth stating because the assumption that the year opens with a holiday is wrong this time (<a href=\"https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.html\" target=\"_blank\" rel=\"noopener\">BSE's 2027 trading holiday notice</a>)."
      },
      {
       "t": "p",
-      "html": "Patanjali Foods' board meets on Monday 4 January to consider revised buyback terms, and that meeting is the next scheduled event for the stock after Wednesday's fall (<a href=\"https://www.bseindia.com/xml-data/corpfiling/AttachHis/83d2a209-44e0-4b21-8585-4905541a7832.pdf\" target=\"_blank\" rel=\"noopener\">its annual report for 2025-26</a>)."
+      "html": "Patanjali Foods' board meets on Monday 4 January to consider revised buyback terms, and that meeting is the next scheduled event for the stock after Wednesday's fall (<a href=\"https://www.moneycontrol.com/news/business/markets/patanjali-foods-shares-crash-record-30-ahead-of-board-meeting-on-jan-4-here-s-what-investors-should-do-14113691.html\" target=\"_blank\" rel=\"noopener\">Moneycontrol's report of 30 December</a>)."
      },
      {
       "t": "p",
-      "html": "The December-quarter earnings season begins in the second week of January and this paper will report companies as they file rather than preview them. The Federal Reserve's next meeting is in late January; its December minutes are now public and are reported above (<a href=\"https://www.bseindia.com/download/Bhavcopy/Equity/BhavCopy_BSE_CM_0_0_0_20261230_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE's equity bhavcopy for 30 December</a>)."
+      "html": "The December-quarter earnings season begins in the second week of January and this paper will report companies as they file rather than preview them. The Federal Reserve's next meeting is in late January; its December minutes are now public and are reported above (<a href=\"https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm\" target=\"_blank\" rel=\"noopener\">the Federal Reserve's published minutes</a>)."
      }
     ]
    },

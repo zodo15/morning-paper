@@ -44,18 +44,22 @@ CITE = [
  ("MC","Moneycontrol's report of 30 December"),
  ("FOMC","the Federal Reserve's published minutes"),
 ]
+LABELS = {"the company's filing of 29 December": [("SOLAR","Solar Industries' filing of 29 December")],"the Federal Reserve's minutes of the 9 December meeting, published 30 December": [('FOMC', "the Federal Reserve's minutes of the 9 December meeting, published 30 December")], 'the same minutes': [('FOMC', 'the same minutes')], "BSE's equity bhavcopy for 30 December": [('BHAV30', "BSE's equity bhavcopy for 30 December")], "NDTV Profit's market report of 30 December": [('NDTV', "NDTV Profit's market report of 30 December")], "CNBC-TV18's provisional flow data for 30 December": [('FLOWS', "CNBC-TV18's provisional flow data for 30 December")], "Reuters's settle report, datelined 30 December": [('REUT', "Reuters's settle report, datelined 30 December")], "Solar Industries' filing of 29 December": [('SOLAR', "Solar Industries' filing of 29 December")], "Moneycontrol's report of 30 December; the board meeting date is the report's, and the paper has not read the company's own notice": [('MC', "Moneycontrol's report of 30 December")], "CNBC's market coverage, updated 30 December; the Associated Press's index table for 30 December": [('CNBC', "CNBC's market coverage, updated 30 December"), ('APTAB', "the Associated Press's index table for 30 December")], 'the abridged prospectus filed with the securities regulator': [('SEBI_SHRI', 'the abridged prospectus filed with the securities regulator')], 'the filing of 29 December': [('SOLAR', "Solar Industries' filing of 29 December")], "Moneycontrol's report of 30 December": [('MC', "Moneycontrol's report of 30 December")], "Reuters's settle report; NDTV Profit's market report": [('REUT', "Reuters's settle report"), ('NDTV', "NDTV Profit's market report")], "the Federal Reserve's minutes": [('FOMC', "the Federal Reserve's minutes")], "Reuters's settle report": [('REUT', "Reuters's settle report")], "the company's filing of 29 December and its annual report for 2025-26": [('SOLAR', "the company's filing of 29 December"), ('SOLAR_AR', 'its annual report for 2025-26')], "BSE's 2027 trading holiday notice": [('BSE_HOL', "BSE's 2027 trading holiday notice")], "the Federal Reserve's published minutes": [('FOMC', "the Federal Reserve's published minutes")], "Reuters's report of 30 December": [('REUT_NYT', "Reuters's report of 30 December")], 'the same Reuters report': [('REUT_NYT', 'the same Reuters report')]}
 def linkify(groups):
-    idx = [0]
+    unmatched = []
     for grp in groups:
         for b in grp["blocks"]:
             if b["t"] != "p": continue
             def rep(m):
-                i = idx[0]; idx[0] += 1
-                pairs = [CITE[i]] if i < len(CITE) else []
-                if not pairs: return m.group(0)
-                return " (" + "; ".join(L(SRC[k], lab) for k, lab in pairs) + ")."
-            h = re.sub(r"\s*\( ([^()]{3,140}?) \)\.", rep, b["html"])
+                lab = m.group(1)
+                pairs = LABELS.get(lab)
+                if not pairs:
+                    unmatched.append(lab); return m.group(0)
+                return " (" + "; ".join(L(SRC[k], l) for k, l in pairs) + ")."
+            h = re.sub(r"\s*\( ([^()]{3,160}?) \)\.", rep, b["html"])
             b["html"] = re.sub(r"\s{2,}", " ", h)
+    if unmatched:
+        print("UNMATCHED CITATIONS:", unmatched)
 SUFFIX = []
 def para(text):
     text = text.strip()
