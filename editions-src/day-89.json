@@ -1,0 +1,234 @@
+{
+ "day": 89,
+ "meta": {
+  "date": "Saturday 2 January 2027",
+  "short": "Sat 2 Jan",
+  "longread": "89"
+ },
+ "edition": {
+  "fact": "Edition 89. Saturday 2 January 2027. December GST was Rs 2,16,363 crore gross, up 24.0 per cent, and Rs 1,74,568 crore net, up 19.9 per cent, after refunds rose 44.2 per cent to Rs 41,795 crore. The Sensex closed the first session of 2027 at 82,154.55, down 94.64 points, and the rupee at 93.56. Domestic passenger vehicle wholesales fell 4.4 per cent in December, and Maruti Suzuki's fell 27.5 per cent after a fire at one of its suppliers.",
+  "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The lead is December's GST, where a 24 per cent gross rise sits on top of a 44.2 per cent rise in refunds and the faster half of the growth comes from imports. Then the first session of 2027, the December car batch, and a Red Sea file in which every claim belongs to a party to the conflict. The front page also carries a village in Gurez that was buried on 27 December and reported on 31 December, and the long read is about a fire that cost India's largest carmaker 35,000 cars and that the company has never fully described.",
+  "groups": [
+   {
+    "heading": "The 5-minute lead route",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "India's first economic number of 2027 is a tax number, and it is two numbers. Gross GST for December was Rs 2,16,363 crore, up 24.0 per cent from Rs 1,74,550 crore a year earlier. Net GST, after refunds, was Rs 1,74,568 crore, up 19.9 per cent from Rs 1,45,570 crore. Refunds rose 44.2 per cent to Rs 41,795 crore. <a href=\"https://economictimes.indiatimes.com/news/economy/indicators/indias-gross-gst-collections-up-24-in-december-to-rs-2-16-lakh-crore/articleshow/137218073.cms\" target=\"_blank\" rel=\"noopener\">The Economic Times</a>, <a href=\"https://timesofindia.indiatimes.com/business/india-business/december-gst-collections-surge-24-to-rs-2-16-lakh-crore-on-strong-import-revenues/articleshow/137219449.cms\" target=\"_blank\" rel=\"noopener\">the Times of India</a> and IANS carry the same figures from the Finance Ministry's release of Friday; <a href=\"https://www.thehindubusinessline.com/economy/gross-gst-collection-rises-24-to-over-216-lakh-crore/article71879363.ece\" target=\"_blank\" rel=\"noopener\">The Hindu BusinessLine</a> adds that net revenue was a four-month low. The figures are provisional."
+     },
+     {
+      "t": "p",
+      "html": "The composition matters more than the total. Gross revenue from domestic transactions rose 17.9 per cent to Rs 1,44,476 crore, while revenue from imports rose 38.3 per cent to Rs 71,887 crore, so the faster half of the growth depends on goods crossing a border. For April to December, gross collections are Rs 19.1 lakh crore, up 15.8 per cent. November's gross was Rs 2.17 lakh crore, up 27.2 per cent."
+     },
+     {
+      "t": "p",
+      "html": "The first session of 2027 was flat and thin. The Sensex closed at 82,154.55, down 94.64 points or 0.12 per cent, after falling as far as 81,782.66 and recovering. The Nifty 50 closed at 25,275.50, down 34.40 points or 0.14 per cent. Realty, PSU banks, oil and gas, metal and IT fell; automobiles and FMCG rose. Turnover across A and B on the BSE was Rs 5,177 crore. Every stock print in this paper is from the exchange's own <a href=\"https://www.bseindia.com/download/Bhavcopy/Equity/BhavCopy_BSE_CM_0_0_0_20270101_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">bhavcopy for 1 January</a>."
+     },
+     {
+      "t": "p",
+      "html": "December's car numbers landed the same day. Domestic passenger vehicle wholesales were 389,505, down 4.4 per cent, and one company explains the fall: <a href=\"https://www.marutisuzuki.com/corporate/media/press-releases/2027/january/maruti-suzuki-sales-in-december-2026\" target=\"_blank\" rel=\"noopener\">Maruti Suzuki's own release</a> shows total sales of 1,76,153, down 19.1 per cent, with domestic passenger vehicles at 1,29,575 against 1,78,646. Mahindra's passenger vehicles rose 22.9 per cent, Tata Motors' 17.3 per cent and Hyundai's 8.6 per cent. Maruti says its December should be read in the context of a fire at one of its supplier plants."
+     },
+     {
+      "t": "p",
+      "html": "Two other things belong here. In Jammu and Kashmir the death toll from avalanches in the Gurez valley reached 72 on Friday, with 10 people untraced, and the state had learned of the worst of it only on Thursday. And in the Red Sea the Saudi-led coalition reported intercepting a cruise missile aimed at Riyadh and destroying an explosives-laden boat, and said it had removed 26 drifting mines. Every one of those is a claim by a party to the conflict; none has been independently confirmed."
+     }
+    ]
+   },
+   {
+    "heading": "Front page",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The avalanche at Gund Gul Sheikh village in Tulail, in the Gurez valley of Bandipora district, came down on the morning of 27 December. The government learned of it on the morning of 31 December, when a villager walked past several hamlets to reach patchy mobile signal and telephoned the National Conference legislator Nazir Gurezi. By Friday evening the police put the toll across the valley at 72 dead, up from 31 a day earlier, with 10 still untraced: 47 bodies at Gund Gul Sheikh, 13 at Abdulahan village about 30 km away, and the rest from separate slides at Sonamarg, Drass and Minamarg. Officials said 107 people had been rescued and 120 civilians evacuated, the Air Force had set up helipads, and network connectivity in Tulail was restored after 71 hours. The search was halted in the evening. The number is the police's and it is still moving."
+     },
+     {
+      "t": "p",
+      "html": "The delimitation of parliamentary and assembly seats began on 1 January with a letter rather than a map. Justice Satish Chandra Sharma (retired), chair of the Delimitation Commission, wrote to the Speaker of the Lok Sabha and to the Speakers of the state and union territory assemblies asking them to nominate associate members, who sit with the commission while it works and do not vote on its orders. On the same day India and Pakistan exchanged lists of their nuclear installations, the annual practice under an agreement more than three decades old that bars attacks on each other's atomic facilities, and the external affairs ministry asked Pakistan to expedite the release of 196 Indian fishermen and civilian prisoners who have completed their sentences."
+     },
+     {
+      "t": "p",
+      "html": "On Iran, the principals spoke for themselves and the reporting spoke past them. Donald Trump, at his New Year's Eve party, said there was \"nothing imminent\" planned, that Iran was \"misbehaving\", and that he never talks about strikes. He said he had no information about reported explosions in Hormozgan, which a United States official called fake news and the provincial governorate denied. Iran's foreign minister, Abbas Araghchi, said the armed forces were \"locked and loaded\" and that Iran was ready for war. Qatar's emir telephoned Trump about de-escalation and freedom of navigation, and the United Kingdom withdrew its embassy staff. Against that, the New York Post reported on Friday afternoon, citing three unnamed sources, that Trump is expected to authorise new airstrikes. That is an unattributed report of an intention, and it sits next to the president's own words rather than replacing them."
+     },
+     {
+      "t": "p",
+      "html": "The coalition's statements, carried by the Saudi Press Agency, are precise about what it says happened and silent about everything else. Its spokesman, Major General Turki Al-Malki, said air defences intercepted and destroyed a cruise missile launched towards the Riyadh region, and that naval forces in the southern Red Sea intercepted and destroyed an explosives-laden boat. The day before, he said the Houthis had begun laying drifting mines in the southern Red Sea and that 26 had been detected and removed along international shipping routes. None of the statements gives a position, a casualty or a photograph, the Houthis had not responded, and nobody has independently confirmed the mines. The independent voice on the water is UKMTO, which logged 14 alerts in the seven days to 31 December, 13 of them attacks on ships, and issued Warning 001-27 on Friday after a third party reported an unidentified projectile landing in the sea 10 nautical miles north of Sohar in Oman; the tanker was undamaged. Iran's navy claims nine tankers struck mines and the Revolutionary Guard's navy claims four explosions; the Joint Maritime Information Center says no authority has confirmed those claims and that official reports point to projectiles. The coalition says southern Red Sea. It does not say Bab al-Mandab, and neither does this paper."
+     }
+    ]
+   },
+   {
+    "heading": "Markets",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The Sensex opened weak, fell 466.53 points to 81,782.66, and spent the rest of the session getting back. It closed at 82,154.55, down 94.64 points or 0.12 per cent, with a high of 82,373.70. The Nifty 50 moved between 25,138.80 and 25,339.95 and closed at 25,275.50, down 34.40 points or 0.14 per cent. The Bank Nifty fell 121.55 points or 0.19 per cent to 62,838.00. India VIX fell 0.61 per cent to 13.28. Realty was the worst sector at 0.97 per cent down, then PSU Bank at 0.96, Oil and Gas at 0.92, Metal at 0.80 and IT at 0.65; Auto rose 0.51 per cent and FMCG 0.40 (<a href=\"https://www.indiatoday.in/business/story/dalal-street-starts-2027-on-cautious-note-sensex-nifty-end-first-session-in-red-2837141-2027-01-01\" target=\"_blank\" rel=\"noopener\">India Today's close report</a>; <a href=\"https://www.moneycontrol.com/news/business/markets/sensex-news-today-sensex-rises-500-pts-from-days-low-nifty-reclaims-25300-3-key-reasons-behind-markets-turning-green-13721915.html\" target=\"_blank\" rel=\"noopener\">Moneycontrol's</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Breadth was positive even as the indices fell: 2,648 stocks advanced on the BSE and 1,681 declined. The bhavcopy's A and B groups, a narrower universe, count 1,611 up and 927 down, and the two figures should not be read as one. Turnover was thin at Rs 5,177.4 crore across A and B. The most traded names by value were Cupid at Rs 512 crore, NSE at Rs 487 crore, Eternal at Rs 185 crore, Groww at Rs 152 crore and Avalon at Rs 71 crore."
+     },
+     {
+      "t": "p",
+      "html": "The rupee closed at 93.56 to the dollar, down 10 paise, on provisional figures from PTI; Reuters has 93.55, and the reference rate fixed at 1 pm was 93.6409. It opened at 93.75, touched 93.90 and 93.16, and had closed at 93.46 on Thursday. The dollar index was 107.44, up 0.41 per cent, a 22-month high. Provisional flow data showed foreign portfolio investors selling Rs 683.65 crore of Indian equities and domestic institutions selling Rs 1,215.61 crore. Gold was around Rs 1.24 lakh per 10 grams and down 0.75 per cent on the week."
+     }
+    ]
+   },
+   {
+    "heading": "New issues",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The first week of the year is a week of listings rather than of new issues. Four companies whose offers closed on 30 December list on Monday 4 January: Transline Technologies at Rs 265 a share, subscribed 12.20 times; Shriram Food Industry at Rs 57, subscribed 12.51 times; Oswal Cables at Rs 106, subscribed 6.09 times; and Conceptia Technologies, an SME issue, at Rs 81, subscribed about 1,038 times (<a href=\"https://finduniya.com/ipos-next-week-4-8-january-2027/\" target=\"_blank\" rel=\"noopener\">Finduniya's calendar</a>). Those are the tops of the bands; final prices follow allotment."
+     },
+     {
+      "t": "p",
+      "html": "Only one new issue has dates. Nexa Defence, an SME offer of Rs 42.05 crore, opens on Thursday 7 January at Rs 119 to Rs 125 and closes on 11 January, with anchor investors on 6 January and listing planned for 14 January. Utazzo Services, whose SME issue was postponed from 28 to 30 December, has not given new dates. The large offers that people are waiting for have not set dates."
+     }
+    ]
+   },
+   {
+    "heading": "Top movers - the session",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Among stocks that traded at least Rs 5 crore of value, the biggest gainers on Friday were Fischer at 22.45 rupees, up 19.80 per cent; Hirect at 655.45, up 19.14; Ujin Pharma at 221.55, up 16.09; Kalamandir at 100.34, up 15.36; Bajel at 141.65, up 12.51; Waaree Renewables at 608.80, up 11.72; JSLL at 286.60, up 9.68; and Affle at 1,681.10, up 9.34 per cent (<a href=\"https://www.bseindia.com/download/Bhavcopy/Equity/BhavCopy_BSE_CM_0_0_0_20270101_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">bhavcopy</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The biggest fallers on the same test were SBC at 48.38, down 19.99 per cent; Aone Steels at 323.35, down 19.99; TFCI at 89.64, down 10.00; Shalimar Paints at 103.80, down 9.97; Delhivery at 430.00, down 6.94; Swiggy at 188.30, down 6.74; Shadowfax at 313.05, down 6.20; and Style Bazaar at 436.35, down 5.00 per cent. SBC and Aone Steels both printed at exactly the 20 per cent band, which is a limit rather than a session."
+     },
+     {
+      "t": "p",
+      "html": "Among the names this paper tracks, Eicher Motors rose 4.72 per cent to 8,874.00, the largest move in the Sensex, and Axis Bank rose 1.73 per cent to 1,422.15. MCX rose 2.60 per cent to 4,020.00 and Kaynes 2.14 per cent to 2,363.50. Maruti closed at 13,026.20, up 0.99 per cent, and Force Motors at 28,154.05, up 3.54 per cent. No reason is offered for any of these moves: a print is not an explanation."
+     }
+    ]
+   },
+   {
+    "heading": "Corporate actions",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The export duty on diesel went to nil from 1 January. The instrument is Central Excise notification 01/2027, published as G.S.R. 1(E), which substitutes \"Nil\" for the rate against serial number 2 in the table of the notification of 26 March 2026 that brought these levies back (<a href=\"https://gazettetracker.com/g/CG-DL-E-01012027-279256\" target=\"_blank\" rel=\"noopener\">the notification's text</a>). The rate it replaces was Rs 0.50 a litre, set on 17 December; petrol and aviation turbine fuel were already at nil. The levy applies only to exports, so nothing here changes a pump price (<a href=\"https://www.cnbctv18.com/economy/india-cuts-windfall-tax-on-diesel-exports-to-nil-from-rs0-5-per-litre-20064250.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
+     },
+     {
+      "t": "p",
+      "html": "SEBI withdrew the Additional Disclosure Framework for foreign portfolio investors, their segregated portfolios and subscribers to offshore derivative instruments, with immediate effect (<a href=\"https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html\" target=\"_blank\" rel=\"noopener\">its circular of 1 January</a>). The legal basis went first: the SEBI (Foreign Portfolio Investors) (Second Amendment) Regulations, notified on 29 December, deleted regulations 22(6) and 22(7). The framework, introduced in August 2023, required granular disclosure of ownership, economic interest and control from funds concentrated in a single corporate group or above a size threshold. Depositories and custodians have been told to remove purchase freezes imposed under it, and funds that were required to realign holdings or liquidate no longer are (<a href=\"https://www.business-standard.com/markets/news/sebi-withdraws-additional-disclosure-framework-for-fpis-odi-subscribers-127010100850_1.html\" target=\"_blank\" rel=\"noopener\">Business Standard</a>)."
+     },
+     {
+      "t": "p",
+      "html": "The export refund scheme RoDTEP expired on 31 December. The commerce and textiles ministries are working on a replacement that would set refund rates for several years at a time and create a market for trading the duty credit scrips, according to CNBC-TV18, which attributes the plan to people familiar with it. Until a new scheme is notified, exporters have no refund mechanism for the domestic taxes the old one covered. That is a report of a plan, not a notification."
+     }
+    ]
+   },
+   {
+    "heading": "Finance Goldmine",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The quietest number published on 1 January was the RBI's tally of what its swap window brought in. Cumulative inflows under the special dollar-rupee swap facility, introduced on 8 June 2026, stood at 166,883 million dollars at 31 December: 132,980 million through FCNR(B) deposits, 22,427 million through external commercial borrowings and 11,476 million through overseas foreign currency borrowings (<a href=\"https://www.rbi.org.in/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770\" target=\"_blank\" rel=\"noopener\">the RBI's release, 2026-2027/1732</a>). The window for FCNR(B) deposits closed on 31 August; the window for ECB and OFCB flows closed on 31 December; the facility stays open to 15 January for eligible drawdowns made by the end of the year."
+     },
+     {
+      "t": "p",
+      "html": "Four-fifths of the money is deposits: non-resident Indians moving foreign currency into Indian bank deposits on a guaranteed exchange rate. That is what a swap window buys. The bank brings dollars in, the RBI takes them and pays rupees, and the forward leg fixes the rate at which the dollars go back, so the dollars count in the reserves now and the obligation sits in the forward book. That is why the RBI calls the position provisional and pending reconciliation (<a href=\"https://www.cnbctv18.com/economy/indias-forex-inflows-under-rbi-swap-facility-reach-usd-166-88-billion-20064258.htm\" target=\"_blank\" rel=\"noopener\">CNBC-TV18</a>)."
+     },
+     {
+      "t": "p",
+      "html": "Read it next to the currency. The rupee ended 2026 near its weakest level in about six weeks and closed Friday at 93.56, with the dollar index at a 22-month high after the Federal Reserve's December minutes showed a solid majority of policymakers seeing further increases in 2027. The scheme that pulled 166.9 billion dollars of supply into the market has stopped taking new deposits, and the RBI publishes the final number after 15 January. What the swap did to the rupee in 2026 is a matter of record. What its absence does in 2027 is not, and this paper will not guess."
+     }
+    ]
+   },
+   {
+    "heading": "AI Race",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "SpaceX Super Intelligence, the company formerly called xAI, opened Grok 5 in beta on 31 December. The company's own figures are a 1.8 trillion parameter model trained on 100 trillion tokens in 11 days on 220,000 Nvidia GPUs, at 2 dollars per million input tokens and 6 dollars per million output, half price during the beta. The independent score is the one to keep: <a href=\"https://artificialanalysis.ai/models/grok-5\" target=\"_blank\" rel=\"noopener\">Artificial Analysis</a> puts Grok 5 at 60 on its intelligence index, behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61. Its claims about beating every model on SpaceX and Tesla engineering tests cannot be checked outside the company."
+     },
+     {
+      "t": "p",
+      "html": "River AI, founded by an xAI co-founder, released River-1-Base, a 2.66 trillion parameter open-weight model it says four engineers trained in about 60 days for roughly 7.5 million dollars. The weights are downloadable and the licence allows commercial use, but it is a base model, trained to continue text rather than to follow instructions, so it is a starting point for someone else's fine-tuning rather than a product. Every number in the release is the company's own."
+     },
+     {
+      "t": "p",
+      "html": "Two price changes took effect on 1 January, and they run the other way. Google doubled the price of its Gemini 3.8 Flash and 3.6 Flash models, from 0.75 to 1.50 dollars per million input tokens and from 3.75 to 7.50 dollars per million output tokens, with cache reads doubling too. Microsoft raised its Copilot credit pack from 200 to 250 dollars per tenant per month for the same 25,000 credits, which affects new purchases and renewals. Cheap intelligence is not a trend yet; it is a promotion that ended."
+     }
+    ]
+   },
+   {
+    "heading": "One concept: what refunds do to a net tax number",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Every month the government publishes two GST numbers and most coverage prints the first. Gross is everything collected. Net is gross minus refunds, which is what the government keeps. In December gross was Rs 2,16,363 crore and net was Rs 1,74,568 crore, because Rs 41,795 crore went back to exporters and to businesses claiming input credit. Refunds were 19.3 per cent of gross; a year earlier they were 16.6 per cent."
+     },
+     {
+      "t": "p",
+      "html": "That is why a 24.0 per cent gross rise became a 19.9 per cent net rise, and why the net figure was the lowest for four months. The refund jump is not necessarily a leak. An automated, risk-based provisional refund mechanism introduced in November 2026 pays claims faster, and faster payment shows up as a bigger refund number in the month it happens. That explanation comes from an analyst at AKM Global, quoted by The Hindu BusinessLine, not from the ministry."
+     },
+     {
+      "t": "p",
+      "html": "The useful habit is to read the pair together, then the split underneath. December's domestic gross rose 17.9 per cent and its import gross rose 38.3 per cent. A month in which the growth is import-led and refunds are running 44 per cent ahead is a month in which the headline flatters the underlying, whatever the total says."
+     }
+    ]
+   },
+   {
+    "heading": "Setup board",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Four open lines, scored on Friday's official closes. Kotak Mahindra Bank closed at 518.40, 18.48 per cent above the 437.55 price that would activate the line, which has now been held for a forty-seventh session without triggering. ONGC closed at 217.00, 0.69 per cent below the 218.50 coil floor, a thirteenth close beneath it, with the 228 breakout untouched. JSW Steel closed at 1,299.00, with its 1,370 target 5.47 per cent away and its 1,158.95 floor far below. Hindalco closed at 905.20, back under the 911 floor of its zone, and it still has no published stop."
+     },
+     {
+      "t": "p",
+      "html": "Nothing resolved on Friday. No trigger fired, no stop was hit, no target was reached, and no new line is published. The screen behind the board is a triage tool; a name reaches the board only after a zone, a stop and a target have been written for it, and none was written this week. JSW Steel remains the one line with a defined exit rule, and Hindalco the one that cannot resolve, because with no stop there is nothing to be hit."
+     }
+    ]
+   },
+   {
+    "heading": "How the board scores",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "The board is a scoreboard, not a portfolio. Each line records what was published, the price that would activate it, what would invalidate it and what it aims at, and each session's official close is scored against those three numbers. A line that has not triggered is a line that has not triggered; the count of sessions is kept because a setup that never triggers is information about the setup."
+     },
+     {
+      "t": "p",
+      "html": "The screen that feeds it takes BSE cash-segment stocks in series A, under Rs 1,500, with at least Rs 5 crore of traded value, a close above the 50-session average, a positive 20-session return and volume at least 1.2 times its 20-session average. It returns candidates, not recommendations, and its ranked output never appears in this paper. Prices are official BSE closes and nothing here is advice."
+     }
+    ]
+   },
+   {
+    "heading": "The week ahead",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Indian markets were shut on Saturday and Sunday and reopen on Monday 4 January, the same day Maruti's Haryana plants restart after a maintenance shutdown and four new listings begin trading. Nexa Defence's SME offer opens on Thursday 7 January. December quarter earnings begin in the second week of the month; no company has confirmed a date that this paper has seen."
+     },
+     {
+      "t": "p",
+      "html": "In the United States the week carries December payrolls on Friday 8 January, with ISM manufacturing and job openings on Tuesday, ADP on Wednesday, and ISM services and weekly claims on Thursday (<a href=\"https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html\" target=\"_blank\" rel=\"noopener\">CNBC's calendar</a>). The Federal Reserve meets on 26 and 27 January, and futures pricing at the end of December implied a quarter-point increase with 87 per cent probability, which is a price, not a decision. The date that matters for this paper's own machinery is 15 January, when the RBI closes the swap facility and publishes the final figure for the 166.9 billion dollars."
+     }
+    ]
+   },
+   {
+    "heading": "Notes on this edition",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Sources read for this edition: the Finance Ministry's December GST release as carried by The Hindu BusinessLine, The Economic Times, the Times of India and IANS; the BSE bhavcopy for 1 January for every stock print; India Today and Moneycontrol for the session, with The Hindu BusinessLine for the sectors, the flows and the rupee; Maruti Suzuki's December release and its annual report for 2025-26, and ICRA's rating rationale for its supplier, for the long read; Central Excise notification 01/2027 and CNBC-TV18's report on it; SEBI's circular of 1 January, with Business Standard; the RBI's release 2026-2027/1732, with CNBC-TV18; the Saudi Press Agency's statements of 31 December and 1 January, with Anadolu Agency and Dawn for UKMTO Warning 001-27 and GlobalSecurity's day-308 summary for the Iranian claims and the maritime centre's response; BBC, ABC, the Times of Israel, Al Jazeera, UPI and the New York Post for the Iran statements; The Hindu and Reuters for the avalanche, the delimitation letter and the nuclear-list exchange; CNBC for the US calendar and Finduniya for the IPO calendar; Artificial Analysis for the Grok 5 score."
+     },
+     {
+      "t": "p",
+      "html": "Where sources disagreed, this is what was printed and why. The rupee is printed at 93.56 on PTI's provisional figure, with Reuters at 93.55 and the 1 pm reference rate named, because the difference is a paise. Breadth is printed twice, on The Hindu BusinessLine's BSE-wide count and on the bhavcopy's A and B groups, because the two measure different universes. Toyota's December domestic number differs between two outlets, so Toyota is not in the auto paragraph. The GST figures are the ministry's release and are provisional; the GST portal is where the ministry now publishes them, and a portal page for December could not be opened. The avalanche toll is the police's figure as of Friday evening and is still moving. The New York Post's report appears only beside the president's own statement, and carries its sourcing. The Iranian tanker claims are printed as claims. The coalition's 26 mines are the coalition's number and nobody else's. The cause of the fire at Maruti's supplier has not been published, and this paper does not name the plant in its own voice."
+     }
+    ]
+   }
+  ],
+  "concept": {
+   "label": "One concept a day",
+   "name": "what refunds do to a net tax number",
+   "line": "Gross GST is what was collected and net is what was kept. Refunds rose 44.2 per cent in December, so a 24.0 per cent gross rise became a 19.9 per cent net rise. Read the net."
+  }
+ },
+ "audio": null,
+ "times": null
+}
