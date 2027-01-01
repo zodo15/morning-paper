@@ -13493,7 +13493,13 @@
     ]
    }
   ],
-  "audio": {},
+  "audio": {
+   "full": "audio/lr88-full.m4a",
+   "durations": {
+    "full": 335.24
+   },
+   "times": {}
+  },
   "_closing": "The constraint in this story is a single component, and the company's own numbers show it can afford to wait for it. Whether the trade was right is a question for the people who will fly the aircraft. Research, not advice.",
   "_intro": "Eleven chapters: the handover that was three years late, what the company is now, the orders it is working through, the engine from Ohio, the engine that never arrived, what HAL did with the years, the penalty, the radar, the money, what comes next, and why this is a build story rather than a delay story."
  }
