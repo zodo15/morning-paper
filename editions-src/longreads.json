@@ -12629,15 +12629,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr83-full.mp3",
-   "durations": {
-    "full": 1026.16
-   },
-   "times": {
-    "full": "audio/lr83-full.times.json"
-   }
-  },
   "_closing": "That is not a turnaround and it is not a warning. It is what a company looks like in the middle of changing what it is, at the point where the new business is large enough to see and not yet large enough to carry everything else. Sources for this piece, read in full: Titagarh Rail Systems' annual report for FY2025-26; its investor presentation and its earnings call transcript for the September 2026 quarter, both filed with the exchanges; the company's Vande Bharat page; BHEL's release on the joint venture of 15 September 2026; and BusinessLine's report of the 2015 acquisition of Firema Trasporti.",
   "_intro": "Ten chapters: A year when the profit rose and the business shrank, Wagons, for twenty-five years, The Italian detour, Uttarpara, and a plant built for a business that did not exist yet, The numbers the passenger business is now producing, The Vande Bharat contract, and what it commits the company to, The rest of the bet, What the balance sheet shows about the transition, What the numbers do not say, and the point."
  },
@@ -12838,15 +12829,6 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr84-full.mp3",
-   "durations": {
-    "full": 855.4
-   },
-   "times": {
-    "full": "audio/lr84-full.times.json"
-   }
-  },
   "_closing": "The quarter this paper is reporting is the one where that diversification is visible in a single table: domestic up a third, exports down slightly, the United States down nearly a third, the order book up two thirds and half of it from abroad, and profit up 78 per cent because the margin per tonne and the spread on transformer oil both widened. That is not a triumph and it is not a warning. It is what a mature exporter looks like when one market closes and another opens, and it is more informative than either the growth headline or the tariff story on its own. Sources for this piece, read in full: Apar Industries' unaudited results for the quarter and half year ended 30 September 2026, filed with the exchanges on 29 October 2026; its standalone and consolidated financial statements for the same period; its Q2 and H1 FY27 earnings call update; and its Integrated Annual Report for 2024-25.",
   "_intro": "Ten chapters: A quarter where the two halves went opposite ways, Thirty-seven years from Vadodara, What a conductor business actually is, Price, not tonnage, The order book, and where it comes from, Oil, the quiet second business, Cables, and the domestic build-out, Where the money is going, What the numbers do not say, and the point."
  },
@@ -13375,11 +13357,7 @@
     ]
    }
   ],
-  "audio": {
-   "full": "audio/lr85-full.mp3",
-   "durations": {},
-   "times": {}
-  },
+  "audio": {},
   "_closing": "Solar Industries is what happens when a dangerous, licensed, unglamorous business decides its skills are worth more in a market with one demanding customer and a long qualification cycle. It took the turn somewhere between 2006 and 2011, built the plants between 2016 and 2018, and this week booked 3,400 crore rupees of export orders to be delivered by the end of 2031. The decision that matters was made long before the order, and the annual report's timeline is the only place it is written down. (the filing of 29 December 2026; the integrated annual report for 2025-26; the September-quarter press release; the investor presentation of 3 November 2026; the earnings call transcript of 6 November 2026).",
   "_intro": "Ten chapters: An order filed at 14:31, Nagpur, and a business built on controlled explosions, Listing, Africa, and the turn, The years that made it real, The first private Pinaka, What the numbers look like, The awkward arithmetic of a queue, Why defence changes the shape of the company, The export dimension, What the filing will not tell you, and closing."
  },
@@ -13498,7 +13476,9 @@
    "durations": {
     "full": 335.24
    },
-   "times": {}
+   "times": {
+    "full": "audio/lr88-full.times.json"
+   }
   },
   "_closing": "The constraint in this story is a single component, and the company's own numbers show it can afford to wait for it. Whether the trade was right is a question for the people who will fly the aircraft. Research, not advice.",
   "_intro": "Eleven chapters: the handover that was three years late, what the company is now, the orders it is working through, the engine from Ohio, the engine that never arrived, what HAL did with the years, the penalty, the radar, the money, what comes next, and why this is a build story rather than a delay story."
