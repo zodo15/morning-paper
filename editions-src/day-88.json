@@ -255,69 +255,68 @@
    "label": "One concept a day",
    "name": "what a contract switch does to a headline number",
    "line": "Brent's front month changed this week, so the same day's move is 7.13 per cent against March and about 3.8 per cent against the expiring February contract. Ask which contract before asking how much."
-  },
-  "audio": {
-   "quick": "audio/d88-quick.m4a",
-   "full": "audio/d88-full.m4a",
-   "durations": {
-    "full": 1317.85,
-    "quick": 127.36,
-    "segment1": 113.6,
-    "segment2": 159.36,
-    "segment3": 248.08,
-    "segment4": 116.12,
-    "segment5": 186.84,
-    "segment6": 196.36,
-    "segment7": 107.56,
-    "segment8": 189.76
-   },
-   "segments": [
-    {
-     "key": "segment1",
-     "label": "The front page: oil, Iran and the year"
-    },
-    {
-     "key": "segment2",
-     "label": "India and the copper chain"
-    },
-    {
-     "key": "segment3",
-     "label": "Markets and the session movers"
-    },
-    {
-     "key": "segment4",
-     "label": "New issues and corporate actions"
-    },
-    {
-     "key": "segment5",
-     "label": "Finance and the AI race"
-    },
-    {
-     "key": "segment6",
-     "label": "One concept, and the setup board"
-    },
-    {
-     "key": "segment7",
-     "label": "How the board scores, and the week ahead"
-    },
-    {
-     "key": "segment8",
-     "label": "Notes on this edition"
-    }
-   ],
-   "times": {
-    "full": "audio/d88-full.times.json"
-   },
-   "segment1": "audio/d88-segment1.m4a",
-   "segment2": "audio/d88-segment2.m4a",
-   "segment3": "audio/d88-segment3.m4a",
-   "segment4": "audio/d88-segment4.m4a",
-   "segment5": "audio/d88-segment5.m4a",
-   "segment6": "audio/d88-segment6.m4a",
-   "segment7": "audio/d88-segment7.m4a",
-   "segment8": "audio/d88-segment8.m4a"
   }
  },
- "audio": null,
+ "audio": {
+  "quick": "audio/d88-quick.m4a",
+  "full": "audio/d88-full.m4a",
+  "durations": {
+   "full": 1317.85,
+   "quick": 127.36,
+   "segment1": 113.6,
+   "segment2": 159.36,
+   "segment3": 248.08,
+   "segment4": 116.12,
+   "segment5": 186.84,
+   "segment6": 196.36,
+   "segment7": 107.56,
+   "segment8": 189.76
+  },
+  "segments": [
+   {
+    "key": "segment1",
+    "label": "The front page: oil, Iran and the year"
+   },
+   {
+    "key": "segment2",
+    "label": "India and the copper chain"
+   },
+   {
+    "key": "segment3",
+    "label": "Markets and the session movers"
+   },
+   {
+    "key": "segment4",
+    "label": "New issues and corporate actions"
+   },
+   {
+    "key": "segment5",
+    "label": "Finance and the AI race"
+   },
+   {
+    "key": "segment6",
+    "label": "One concept, and the setup board"
+   },
+   {
+    "key": "segment7",
+    "label": "How the board scores, and the week ahead"
+   },
+   {
+    "key": "segment8",
+    "label": "Notes on this edition"
+   }
+  ],
+  "times": {
+   "full": "audio/d88-full.times.json"
+  },
+  "segment1": "audio/d88-segment1.m4a",
+  "segment2": "audio/d88-segment2.m4a",
+  "segment3": "audio/d88-segment3.m4a",
+  "segment4": "audio/d88-segment4.m4a",
+  "segment5": "audio/d88-segment5.m4a",
+  "segment6": "audio/d88-segment6.m4a",
+  "segment7": "audio/d88-segment7.m4a",
+  "segment8": "audio/d88-segment8.m4a"
+ },
  "times": null
 }
