@@ -1,0 +1,262 @@
+{
+  "day": 88,
+  "meta": {
+    "date": "Friday 1 January 2027",
+    "short": "Fri 1 Jan",
+    "longread": "88"
+  },
+  "edition": {
+    "fact": "Edition 88. Friday 1 January 2027. This edition runs 2877 words. Brent for March settled at 90.33 dollars, up 7.13 per cent, on reports that the American president is weighing fresh strikes on Iran; both principals say nothing is decided. The Sensex closed the year at 82,249.19, up 0.86 per cent on the day and down more than 3 per cent on the year, the first annual fall in eleven years.",
+    "intro": "The 5-minute lead route is first - the whole front page in five minutes; sections carry the detail. The lead is oil's 7.13 per cent jump, a report of a decision not taken rather than a warning. India closed the year higher on the day and lower on the year. A copper duty took effect at 10:31 this morning and moved the whole metals chain, and SEBI's four gazetted amendments fit together more than they look.",
+    "groups": [
+      {
+        "heading": "The 5-minute lead route",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Oil did the talking on the last day of the year. Brent for March delivery settled at 90.33 dollars a barrel, up 6.01 or 7.13 per cent, and West Texas Intermediate for February at 80.87, up 4.51 or 5.91 per cent. The trigger was a report, not an event: that the American president was weighing a resumption of major strikes on Iran."
+          },
+          {
+            "t": "p",
+            "html": "Both principals spoke to it themselves. Donald Trump told Axios that nothing had been decided, and Iran's foreign minister said his country was ready for war. So this is a report of a deliberation, not a warning. Brent ends 2026 up about 48 per cent, its biggest annual gain since 2021."
+          },
+          {
+            "t": "p",
+            "html": "India closed the year higher on the day and lower on the year. The Sensex rose 702.77 points, or 0.86 per cent, to 82,249.19 and the Nifty 231.25 points, or 0.92 per cent, to 25,309.90. Both ended 2026 down more than 3 per cent, the first annual fall in eleven years."
+          },
+          {
+            "t": "p",
+            "html": "The metals complex ran because a tariff took effect this morning: 15 per cent on refined copper products entering the United States from 12:01 a.m. eastern, which is 10:31 here. Hindustan Copper rose 6.79 per cent, Hindalco 4.41, Polycab 8.52 and KEI 7.08, while air-conditioner makers fell on input costs."
+          },
+          {
+            "t": "p",
+            "html": "Two other things belong on the front page. Yes Bank's board approved a scheme that brings Sumitomo Mitsui's four Indian branches into the bank, with up to 53,180 crore rupees of fresh equity, the largest primary equity investment in an Indian financial institution. And SEBI notified four sets of amendments on the last day of the year, gazetted on 30 December, that fit together: the monitoring of issue proceeds moves to registered credit rating agencies, with the listing rules from 29 January and the issue rules split between then and 30 March."
+          }
+        ]
+      },
+      {
+        "heading": "Front page",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The oil move is worth taking apart because the headline number depends on which contract you compare. March Brent settled at 90.33 on Thursday against 84.32 on Wednesday, a gain of 7.13 per cent. The February contract, which expired on Wednesday, settled at 87.03, so measured against that the rise was about 3.8 per cent. Both are true; only one is a like-for-like comparison, and the larger number is the like-for-like one (<a href=\"https://www.marketwatch.com/\" target=\"_blank\" rel=\"noopener\">OPIS Nymex overview, 31 December</a>)."
+          },
+          {
+            "t": "p",
+            "html": "The reports behind it came from American officials, carried by the Wall Street Journal and the New York Times, that the president was weighing fresh strikes on Iran after stalled diplomacy and renewed attacks on shipping in the Strait of Hormuz. Trump told Axios nothing had been decided. Iran's foreign minister, Abbas Araghchi, said the country was ready for war."
+          },
+          {
+            "t": "p",
+            "html": "On the water itself, the one fact that is not an Iranian claim belongs to a company. Nakilat, the Qatari gas carrier, said in a statement dated 28 December that its LNG carrier Bu Samra was hit by multiple unidentified objects while transiting the strait that Monday, that none of the crew were injured, and that the vessel sustained damage with the extent still being assessed (<a href=\"https://www.nakilat.com/bu-samra-vessel-incident-in-the-strait-of-hormuz/\" target=\"_blank\" rel=\"noopener\">Nakilat's statement</a>). Iran's Revolutionary Guards navy said on Thursday that four tankers caught fire in and around the strait; its regular navy said two more were disabled by mines. Those claims could not be independently verified and their arithmetic does not reconcile, so no count appears here."
+          },
+          {
+            "t": "p",
+            "html": "India's year: the Sensex and the Nifty both fell more than 3 per cent, ending a decade-long run of annual gains. The Nifty's fall is its first in eleven years. Both had clawed back much of the ground lost at October's lows, helped by record foreign inflows in November."
+          },
+          {
+            "t": "p",
+            "html": "The copper duty is why the metal stocks ran. The proclamation, signed on 30 December, puts 15 per cent on refined copper products from 12:01 a.m. eastern on 1 January 2027, which is 10:31 this morning in India, and 30 per cent from 1 January 2028 (<a href=\"https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/\" target=\"_blank\" rel=\"noopener\">the proclamation</a>). The annex that lists the covered products has not been published in readable form, so this paper says refined copper products and not alloys."
+          },
+          {
+            "t": "p",
+            "html": "Yes Bank and Sumitomo Mitsui. The board approved a composite scheme on 30 December: SMBC's branches in New Delhi, Mumbai, Chennai and Bengaluru merge into Yes Bank, excluding its GIFT City unit; Yes Bank issues 757.84 crore shares at 22.10 rupees for the branches, worth 16,748 crore; and SMBC subscribes to up to 2,406.33 crore fresh shares at the same price, up to 53,180 crore with a minimum of 16,000 crore. A mandatory open offer follows for up to 26 per cent of the expanded voting capital at 22.10. SMBC goes from 24.89 per cent to at least 62 per cent, becomes the promoter, and the bank stays listed (Yes Bank's disclosure to the exchanges of 31 December, and SMBC Group's filing of 30 December)."
+          },
+          {
+            "t": "p",
+            "html": "SEBI's year-end batch is four instruments, not one. The tenure rules for market infrastructure institutions were gazetted on 30 December and took effect that day; the listing obligations amendment takes effect 29 January 2027; the issue of capital amendment splits between 29 January and 30 March; and the alternative investment funds amendment took effect on gazette publication. What ties them is that the issue rules now require a monitoring agency that is a registered credit rating agency, reporting in the manner the listing rules set out."
+          },
+          {
+            "t": "p",
+            "html": "Wall Street closed the year lower for a fourth straight session and higher over twelve months. The Dow fell 441.73 points, or 0.88 per cent, to 49,520.78; the S&amp;P 500 fell 0.90 per cent to 7,265.61 and the Nasdaq 0.96 per cent to 24,493.17. For the year the S&amp;P gained 6.14 per cent, the Nasdaq 5.38 and the Dow 3.03, the smallest annual gains since 2022. American markets are shut today for New Year's Day, so tomorrow's paper carries no overnight American close."
+          }
+        ]
+      },
+      {
+        "heading": "Markets",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Official BSE closes for Thursday 31 December. Sensex 82,249.19, up 702.77 points or 0.86 per cent; Nifty 50 25,309.90, up 231.25 or 0.92 per cent; Nifty Bank 62,959.55, up 306.10 or 0.49 per cent. For December both benchmarks fell 3.2 per cent, and for the year both fell more than 3 per cent."
+          },
+          {
+            "t": "p",
+            "html": "Breadth from the exchange's own file: 2,833 stocks rose, 2,029 fell and 266 were unchanged across 5,128 scrips, on turnover of 7,047.6 crore rupees. Sectors: Nifty Metal up 2.15 per cent, Auto 1.46, Financial Services 1.29, FMCG 1.12, IT 1.09; Pharma down 1.05 per cent, Cement 0.80 and Healthcare 0.57."
+          },
+          {
+            "t": "p",
+            "html": "Flows, provisional: foreign investors bought 1,492.62 crore rupees more than they sold, and domestic institutions 1,282.50 crore. The previous session foreign investors had sold 369.08 crore. Final foreign figures from the depository can differ from these exchange numbers."
+          }
+        ]
+      },
+      {
+        "heading": "New issues",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The year's last primary market news is a bank rather than a listing. Yes Bank's scheme carries up to 53,180 crore rupees of fresh equity at 22.10 rupees a share, with the bank's authorised share capital rising from 8,200 crore rupees to 15,200 crore. Shareholders vote at an extraordinary general meeting on 23 January 2027, and the scheme then needs the Reserve Bank, the government, the competition regulator, SEBI, the exchanges and Japan's financial services agency. The long-stop date is fifteen months."
+          }
+        ]
+      },
+      {
+        "heading": "Top movers - the session",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Among stocks with more than 5 crore rupees of turnover, the day's biggest gainers were Kratikal Tech at 239.10 rupees, up 20.00 per cent on 11.0 crore of turnover; Jeena Sikho Lifecare at 261.30, up 18.40 per cent on 33.9 crore; Dilip Buildcon at 392.60, up 15.57 per cent on 18.1 crore; Patanjali Foods at 254.10, up 10.96 per cent on 62.3 crore; and Capri Global Capital at 237.10, up 10.20 per cent on 18.9 crore."
+          },
+          {
+            "t": "p",
+            "html": "The biggest fallers on the same test were Cupid at 200.35 rupees, down 32.08 per cent on 36.8 crore of turnover; Tourism Finance Corporation at 99.60, down 19.97 per cent on 17.8 crore; One Point One Solutions at 50.38, down 8.38 per cent; SBC Exports at 60.47, down 7.27 per cent; and Motherson Sumi Wiring at 38.07, down 6.78 per cent on 53.0 crore."
+          },
+          {
+            "t": "p",
+            "html": "The copper chain moved together in both directions. Hindustan Copper closed at 372.15, up 6.79 per cent; Hindalco at 911.00, up 4.41; Polycab at 7,293.60, up 8.52 per cent; KEI Industries at 3,698.70, up 7.08; RR Kabel at 1,573.75, up 5.68; and Finolex Cables at 969.75, up 3.52. Against them Voltas fell 2.37 per cent to 1,076.65 and Blue Star 2.35 per cent to 1,561.95."
+          }
+        ]
+      },
+      {
+        "heading": "Corporate actions",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Yes Bank's board approved the Sumitomo Mitsui scheme on 30 December and the filings reached the exchanges on 31 December. The structure has three parts: the merger of SMBC's four Indian branches into the bank for 757.84 crore shares at 22.10 rupees, worth 16,748 crore; a subscription by SMBC to up to 2,406.33 crore fresh shares at the same price, up to 53,180 crore; and a mandatory open offer for up to 26 per cent of the expanded voting capital at 22.10. The shares closed at 21.01 rupees, down 3.22 per cent, below the offer price."
+          },
+          {
+            "t": "p",
+            "html": "The restated shareholders' agreement gives SMBC the right to nominate a majority of the board, including at least one executive director, while its voting rights stay capped at 26 per cent, and the right to require the bank to carry SMBC in its name while it holds more than half. The extraordinary general meeting is on 23 January 2027 at Yes Bank House in Mumbai. Dissenting shareholders may claim the value the Reserve Bank determines, within three months of sanction."
+          }
+        ]
+      },
+      {
+        "heading": "Finance Goldmine",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "The SEBI amendments matter most to anyone who owns shares bought in an issue. From 29 January 2027 the listing rules require a company that raised money to file a quarterly statement of how it used the proceeds, showing any variation from the stated objects and the gap against its own projections, with a statutory auditor's certificate alongside its quarterly results, and an annual statement of funds used for purposes other than those stated. That continues until every rupee is spent."
+          },
+          {
+            "t": "p",
+            "html": "Where a monitoring agency is required, the chain changes too: the agency drafts the report, the audit committee comments, the board is informed, and the agency files the final version with the exchanges within 45 days of the quarter's end, or 60 days for the last quarter. If the company does not cooperate, the agency files anyway with a statement of non-cooperation."
+          },
+          {
+            "t": "p",
+            "html": "The issue of capital rules move the monitoring agency to a SEBI-registered credit rating agency, reporting in the manner the listing rules set. Those changes start on 29 January 2027 and 30 March 2027 in two tranches, so the first full quarter under the new regime is the one ending June 2027."
+          }
+        ]
+      },
+      {
+        "heading": "AI Race",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Chubb has created a named underwriting role for artificial intelligence liability, appointing Zachary Korman a vice president and underwriting officer for AI liability while he chairs global cyber insurance (<a href=\"https://news.chubb.com/2026-12-29-Chubb-Names-Zachary-Korman-Vice-President%2C-Underwriting-Officer-for-AI-Liability-and-Chairman%2C-Global-Cyber-Insurance\" target=\"_blank\" rel=\"noopener\">Chubb's release of 29 December</a>). The release describes a role, not a product: no policy wording, limits or pricing are published, so what is new is that a large insurer has put a person in charge of the question."
+          },
+          {
+            "t": "p",
+            "html": "The question is a real one for Indian buyers too, because the liability does not sit where the model is built. A company that puts an AI system into a customer-facing process carries the loss when it goes wrong, and insurers have so far answered with cyber cover, which was written for breaches rather than for a model that answers wrongly."
+          },
+          {
+            "t": "p",
+            "html": "Datadog told a partner network company that an intruder reached a Datadog system earlier this week and used an application key held there to reach that partner's organisation settings, user information and API keys (<a href=\"https://www.theinformation.com/\" target=\"_blank\" rel=\"noopener\">The Information, 31 December</a>). Datadog has made no public statement and has filed no current report; its shares closed down 3.5 per cent at 195.39 dollars. One partner was told, and no count of affected customers is public."
+          },
+          {
+            "t": "p",
+            "html": "The pattern in both is the same: the security and liability questions arrive before the products do. A monitoring platform is reached through a credential it issued, and an insurer names an AI liability officer before it will say what it covers."
+          },
+          {
+            "t": "p",
+            "html": "Neither item is a prediction about AI spending, and this paper does not make one. Both are dated facts about named companies."
+          }
+        ]
+      },
+      {
+        "heading": "One concept: what a contract switch does to a headline number",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Every year-end oil number carries a trap, and this year's is the contract. Brent's front month changed this week: February expired on Wednesday and March became the front month. Compare March with March and Thursday's gain is 7.13 per cent. Compare Thursday's March settlement with Wednesday's February settlement, as a screen that simply shows the front month will, and the gain looks like about 3.8 per cent. Both figures are in circulation, and neither is a lie, but only one of them measures a day's trading."
+          },
+          {
+            "t": "p",
+            "html": "This is why a futures price is never just a price. A futures contract is a promise about a month, and the month changes. When the contract rolls, the number on the screen changes owner as well as value, and a daily change computed across the roll mixes two different promises. The trade press handles it by naming the contract; the mistake is to drop the name and keep the number."
+          },
+          {
+            "t": "p",
+            "html": "The same discipline applies to any series with an expiry, a reset or a reclassification: a mutual fund plan, an index whose constituents change, a company that has merged and restated its past. The number moved, but not the way the headline says. Ask which contract, which vintage, which entity, before asking how much."
+          }
+        ]
+      },
+      {
+        "heading": "Setup board",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Official BSE closes, Thursday 31 December. Kotak Mahindra Bank 521.00, up 2.76 per cent, a forty-sixth consecutive close above the 437.55 trigger and 19.07 per cent above it, with the 420 stop 19.39 per cent below the close. ONGC 217.00, unchanged, a twelfth close below the 218.50 coil floor, 0.69 per cent beneath it, with the 228 breakout 5.07 per cent away. JSW Steel 1,303.90, up 0.73 per cent, with the 1,370 target 5.07 per cent away and the 1,158.95 floor 11.12 per cent below; at the worst fill of 1,222.30 the risk is 63.35 rupees and the reward 147.70, so 2.33 to 1. Hindalco 911.00, up 4.41 per cent, exactly at the 911 floor of its zone, with no published stop and therefore no exit rule (<a href=\"https://www.bseindia.com/download/Bhavcopy/Equity/BhavCopy_BSE_CM_0_0_0_20261231_F_0000.CSV\" target=\"_blank\" rel=\"noopener\">BSE bhavcopy for 31 December</a>)."
+          },
+          {
+            "t": "p",
+            "html": "None of the four activated and none resolved, so all four carry into the next edition. Intraday, no line touched its trigger or its invalidation: Kotak's low was 507.00 against a 437.55 trigger, ONGC's high 217.00 against the 228 breakout, JSW's high 1,316.00 against a 1,370 target and its low 1,293.55 against a 1,158.95 floor."
+          },
+          {
+            "t": "p",
+            "html": "No new line clears the screen. The board stays at four."
+          }
+        ]
+      },
+      {
+        "heading": "How the board scores",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "A line resolves only on its target or its stop, and only if it activated first. ONGC has now closed below its stated floor twelve times without ever activating the 228 breakout, so it stays a watch whose floor is long broken rather than a live setup. Hindalco has no published stop, so nothing in the record can end it either way; it is carried plainly as a line with no exit rule."
+          },
+          {
+            "t": "p",
+            "html": "Distances are measured from the close to the level for targets and triggers, and from the close to the stop for risk. The reward-to-risk figure uses the worst fill in the published entry zone, not the close. Gross and net figures assume a 0.3 per cent round-trip cost. Research, not advice."
+          }
+        ]
+      },
+      {
+        "heading": "The week ahead",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Monday 4 January is the first trading day of 2027, and American markets reopen after the holiday. Patanjali Foods holds a board meeting that day, which the market will read against the stock's 10.96 per cent rise on Thursday."
+          },
+          {
+            "t": "p",
+            "html": "12 January is the last day for comments on the civil aviation ministry's draft sustainable aviation fuel framework, as reported; the ministry has not published the draft itself. 13 January is the record date for the two Ambuja Cements amalgamations that took effect on 1 January. 23 January is Yes Bank's extraordinary general meeting on the Sumitomo Mitsui scheme."
+          },
+          {
+            "t": "p",
+            "html": "29 January brings the SEBI listing obligations amendment into force, with the first tranche of the issue of capital changes; the second follows on 30 March. The market infrastructure tenure rules that took effect on 30 December will shape two successions in 2027: the BSE chief reaches 65 in June, and the NSE chief's five-year term ends in July with the new fifteen-year ceiling across institutions leaving no room for another full term."
+          }
+        ]
+      },
+      {
+        "heading": "Notes on this edition",
+        "blocks": [
+          {
+            "t": "p",
+            "html": "Prices are official BSE closes from the bhavcopy for 31 December 2026; the Sensex, Nifty and sector figures are the exchange and wire closes of the same session. Oil prices are ICE and Nymex settlements for the contracts named in the text. American index levels are the final closes of 31 December."
+          },
+          {
+            "t": "p",
+            "html": "The Yes Bank terms are taken from the bank's disclosures to the exchanges and SMBC Group's filing of 30 December. The SEBI instruments were read at the gazette text: the tenure regulations of 28 December, the alternative investment funds amendment of 28 December, the issue of capital amendment of 29 December and the listing obligations amendment of 29 December, all gazetted on 30 December 2026."
+          },
+          {
+            "t": "p",
+            "html": "Corrections and sourcing notes for this edition are kept in the paper's repository. This edition runs 2877 words. Research, not advice."
+          }
+        ]
+      }
+    ],
+    "concept": {
+      "label": "One concept a day",
+      "name": "what a contract switch does to a headline number",
+      "line": "Brent's front month changed this week, so the same day's move is 7.13 per cent against March and about 3.8 per cent against the expiring February contract. Ask which contract before asking how much."
+    }
+  },
+  "audio": null,
+  "times": null
+}
